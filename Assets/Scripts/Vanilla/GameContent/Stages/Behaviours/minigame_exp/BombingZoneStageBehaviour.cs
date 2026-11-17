@@ -16,7 +16,7 @@ using MVZ2.Vanilla.Pickups;
 using MVZ2.Vanilla.Projectiles;
 using MVZ2.Vanilla.Properties;
 using MVZ2Logic.Blueprints;
-using MVZ2Logic.Contents.Enemies;
+using MVZ2.Vanilla.Enemies;
 using MVZ2Logic.Entities;
 using MVZ2Logic.Games;
 using MVZ2Logic.Level;

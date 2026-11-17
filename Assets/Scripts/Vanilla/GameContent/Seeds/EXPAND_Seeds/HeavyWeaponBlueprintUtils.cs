@@ -1,7 +1,7 @@
 ﻿#nullable enable
 
 using MVZ2.GameContent.Effects;
-using MVZ2Logic.Contents.Enemies;
+using MVZ2.Vanilla.Enemies;
 using PVZEngine.Entities;
 using PVZEngine.Level;
 

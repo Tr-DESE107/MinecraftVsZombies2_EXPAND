@@ -88,13 +88,6 @@ namespace MVZ2.GameContent.Commands
 
             if (!cheatBuffs.TryGetValue(cheatCode, out var info))
             {
-                case "all":
-                    var cheatTypes = new[] { "godmode", "energy", "recharge", "starshard" };
-                    foreach (var cheat in cheatTypes)
-                    {
-                        Invoke(new[] { cheat });
-                    }
-                    return;
                 throw new ArgumentException(Global.Localization.GetTextParticular(VanillaStrings.COMMAND_CHEAT_NOT_FOUND, LogicStrings.CONTEXT_COMMAND_OUTPUT, cheatCode));
             }
             BuffDefinition? buffDefinition = game.GetBuffDefinition(info.cheatBuffID);

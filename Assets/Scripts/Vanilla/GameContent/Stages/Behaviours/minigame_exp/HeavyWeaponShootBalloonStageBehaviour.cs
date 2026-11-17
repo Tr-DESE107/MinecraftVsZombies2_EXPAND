@@ -12,7 +12,7 @@ using MVZ2.Vanilla.Audios;
 using MVZ2.Vanilla.Localization;  
 using MVZ2.Vanilla.Properties;  
 using MVZ2Logic.Blueprints;  
-using MVZ2Logic.Contents.Enemies;  
+using MVZ2.Vanilla.Enemies;  
 using MVZ2Logic.Entities;  
 using MVZ2Logic.Level;  
 using MVZ2Logic.Modifiers;  

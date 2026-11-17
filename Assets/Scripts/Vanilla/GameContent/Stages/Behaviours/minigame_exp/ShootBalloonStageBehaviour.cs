@@ -22,7 +22,7 @@ using MVZ2Logic.Entities;
 using PVZEngine.Buffs;
 using PVZEngine.Callbacks;
 using PVZEngine.Properties;
-using MVZ2Logic.Contents.Enemies;
+using MVZ2.Vanilla.Enemies;
 using MVZ2.GameContent.Sprites;  
 using MVZ2Logic.Modifiers;  
 using PVZEngine.Modifiers;  
