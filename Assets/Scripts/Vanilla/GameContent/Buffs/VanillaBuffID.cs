@@ -87,7 +87,7 @@ namespace MVZ2.GameContent.Buffs
             public const string krakenNoEnemySpawn = "kraken_no_enemy_spawn";
             public const string krakenTransition = "kraken_transition";
             public const string krakenCleared = "kraken_cleared";
-            public const string nitoriGivesLilyPad = "nitori_gives_lily_pad"; 
+            public const string nitoriGivesLilyPad = "nitori_gives_lily_pad";
 
             // Random China
             public const string greedyVacuum = "greedy_vacuum";
@@ -293,6 +293,8 @@ namespace MVZ2.GameContent.Buffs
 
             // Core
             public const string randomEnemySpeed = "random_enemy_speed";
+            public const string beingRiden = "being_riden";
+            public const string ridingPassenger = "riding_passenger";
             public const string VanguardResistance = "VanguardResistance";
             public const string WarriorResistance = "WarriorResistance";
 
@@ -738,6 +740,8 @@ namespace MVZ2.GameContent.Buffs
 
             // Core
             public static readonly NamespaceID randomEnemySpeed = Get(VanillaBuffNames.Enemy.randomEnemySpeed);
+            public static readonly NamespaceID beingRiden = Get(VanillaBuffNames.Enemy.beingRiden);
+            public static readonly NamespaceID ridingPassenger = Get(VanillaBuffNames.Enemy.ridingPassenger);
 
             // Prologue
             public static readonly NamespaceID gemCarrier = Get(VanillaBuffNames.Enemy.gemCarrier);

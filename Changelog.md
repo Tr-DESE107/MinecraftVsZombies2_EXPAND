@@ -1,8 +1,125 @@
+# 0.7.4
+## Modified
+- Updated localization.
+- Bumped the resource pack version to 2.
+- Split the sprite used by the three heads of the Triplenser into three separate sprites.
+
+### Balance
+- Gravel-pult
+  - The first projectile can now possibly be gravel.
+
+## Fixed
+- Fixed an issue where the second half of the “Starshard Tutorial” dialogue could not be viewed in the Archive.
+- Fixed an issue where the Furnace’s initial production time was sometimes slightly longer than that of the Gunpowder Barrel.
+- Fixed an issue where the texture would display incorrectly when modifying the slider handle texture using a resource pack.
+- Fixed an issue where the state textures of some UI components, and textures for curves could not be modified by resource packs.
+- Fixed an issue where the splash damage of the Soul Furnace was considered explosion damage.
+- Fixed an issue where carrying Kraken's Backplate caused rolling hay bales to be unable to be blown away.
+- Fixed an issue where CAT-TL MK-II's projectiles would still disappear upon contact with the ground.
+- Fixed an issue where Autotraps would attack bosses.
+- Fixed an issue where contraptions with on-landing effects thrown by the Ejector could not directly destroy Gargoyle Statues or Spawners like other contraptions.
+- Fixed an issue where special monsters such as Locked Chest's Balloon, rolling blocks, and bubbles would not disappear after flying past the left side.
+- Fixed an issue where contraptions on disabled tiles could be upgraded into upgrade contraptions.
+- Fixed an issue where the fallen texture of the Zombie Cat was missing stitch lines.
+- Fixed an issue where the source height of the Amethyst Pylon's Hyperbeam would change depending on the intensity of the light source it receives.
+
+---
+
+# 0.7.3
+## Added
+- Added Command /cheat all.
+- In levels with water, if the player does not carry Lily Pad, a warning will now be displayed.
+- Wooden balls in the river of Youkai Mountain now drift with water.
+- Added some options for the list of sponsors.
+- Added the following tags for the Almanac:
+  - Cold
+  - Damage Type: Normal
+  - Damage Type: Explosion
+  - Damage Type: Slice
+  - Damage Type: Impact
+  - Damage Type: Fire
+  - Damage Type: Ice
+  - Damage Type: Lightning
+  - Damage Type: Light
+  - Damage Type: Armor-piercing
+  - Damage Type: Gold
+
+## Modified
+- Added counter-monster tags to the following contraptions; when these contraptions are brought, the corresponding warnings will no longer pop up:
+  - Punchton: Short
+  - Necrotombstone: Short
+  - Ejector: Short, Flying
+  - Infectenser: Short
+- Now, even if the "HP Bar Enabled" option is turned off, as long as the "Hover Display Range" option is greater than 0, entities within the cursor range will still display HP bars.
+- Added a 0.5-second game-over delay to "I, Zombie" levels to prevent an issue where a Wisp Fly's self-destruction causes the game to end immediately when the Furnace is about to produce redstone.
+- The priority of placement error messages for terrain-related contraptions, such as “Place Lily Pad first”, is now lower than that of entity-related error messages, such as “Position Occupied” (i.e., will not be displayed in preference).
+- Changed the loading of the sponsor list to asynchronous loading, no longer blocking access to the game.
+
+### Balance
+- Youkai Mountain Day 6
+  - The number of waves between huge waves of monsters is 7 instead of the usual 10.
+  - After a huge wave of zombies, Lightning Orb, Elastic Cloud, Giant Ice, and Giant Magma Block now drop randomly.
+  - Added Leather Cap Zombie.
+  - Number of contraptions dropped per wave: 3 -> 2
+  - Starshards are now allowed, but not for Teleporters.
+- Youkai Mountain Day 11
+  - Nitori now provides Lily Pads twice as fast as before.
+  - If Nitori has already started providing Lily Pads, the conveyor belt will no longer provide any Lily Pads.
+- Primal Force
+  - After a huge wave of zombies, Lightning Orb, Elastic Cloud, Giant Ice, and Giant Magma Block now drop randomly.
+  - Number of contraptions dropped per wave: 3 -> 2
+  - Starshards are now allowed, but not for Teleporters.
+- Mine TNT, Necrotombstone
+  - Added "Anchored" tag.
+- Pistenser, CAT-TL MK-II
+  - Size of spike projectiles: 20x11x11 (px)->20x8x8 (px)
+- Desire Pot
+  - The movement speed of blueprint pickups spawned by the evocation now randomly fluctuates between 50% and 200%.
+- Bubble Gun Gurgle
+  - Bubbles now take 20x spike damage or ground-spike damage.
+  - Bubbles now burst immediately after being chilled or frozen.
+
+## Fixed
+- Fixed the issue where the movement status of the ejected contraption would not be removed when using a Ejector.
+- Fixed the issue of Cow Horn not displaying its silhouette in the Almanac.
+- Fixed the issue where the description dialogue for Hoe in the store was not updated.
+- Fixed the issue of console outputs not breaking lines.
+- Fixed an issue in the music room where, after enabling a track's horde version, switching to another track that has a horde version and playing it would cause that track's horde version to continue for a few seconds after playback begins.
+- Fixed an issue in touch mode where the Pickaxe, Trigger, or Starshard could not correctly target the contraption directly below a Brick Cannon.
+- Fixed an issue where Prismatic Pylon caused the Iron Curtain effect of Stone Shield on the pylon to change from red to rainbow-colored.
+- Fixed an issue where explosive contraptions could explode multiple times under certain special circumstances (such as being killed by a Wisp Fly's self-destruction while being ejected).
+- Fixed an issue where forcibly moved monsters would not exit the change lane state.
+
+---
+
+# 0.7.2
+## Added
+- Added the horde version for theme "Witherstep".
+
 ## Modified
 - Add alternating patterns to the land tiles of the level background of Youkai Mountain.
+- Freezenser will now freeze the water stains created by Zombie Clouds.
+
+### Balance
+- Youkai Mountain Day 11
+  - The speed of the Lily Pads provided by Nitori will now be dynamically adjusted based on the number of Lily Pads on the battlefield: 5 seconds when there are no Lily Pads, and 20 seconds when there are 16 Lily Pads.
+- Force Pad
+  - Effect adjustment:
+    - Previously: If a projectile's velocity along the direction of the Force Pad was positive, it would apply a knockback effect to the projectile; otherwise, the projectile would not be redirected (this caused bullets with velocities such as 0.0001 not to turn).
+    - Now: If the angle between the projectile's velocity and the direction of the Force Pad is less than 45°, it applies a knockback effect to the projectile. Passing projectiles are always redirected toward the direction of the Force Pad.
 
 ## Fixed
 - Fixed the issue where when a huge wave of monsters arrived, the number of spawned monsters actually increased by another huge wave.
+- Fixed the issue where a boss in a vulnerable state would remain invincible for a period of time when receiving damage exceeding the damage limit.
+- Fixed the issue where when a CAT-TL MK-II is destroyed by a Nuke, it would leave a Lily Pad on the broken tile.
+- Fixed the issue where the Skeleton Horse would become immobilized after jumping, causing it to pass over tall contraptions.
+- Fixed the issue of "Starshard" not having hyperlinks in the Almanac description of Loan Sign.
+- Fixed the issue where the Anvils summoned by the Random China event 'Anvil Shower' does not have impact damage.
+- Fixed the issue where Gravity Pads will pull monsters in the Bubbles.
+- Fixed the issue where Gravity Pads cannot be displayed correctly in the interface of Teleporter Team.
+- Fixed the issue where Dream Silk and Cooling Cell in Teleporter Team, when summoned onto an existing contraption, would apply their effects to the existing contraption first instead of prioritizing the contraption at the same position in the team.
+- Fixed the issue where the translation of the "Earned!" text in the achievements interface was not working.
+- Fixed the issue where the sound effect of the moonlight sensor is still stone.
 
 ---
 

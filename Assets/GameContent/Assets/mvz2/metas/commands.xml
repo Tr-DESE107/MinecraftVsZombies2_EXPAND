@@ -139,7 +139,7 @@
             <params />
         </variant>
         <variant subname="all">
-            <description>全部作弊效果。</description>
+            <description>如果有没有启用的作弊选项，启用所有作弊选项；否则关闭所有作弊选项。</description>
             <params />
         </variant>
     </command>

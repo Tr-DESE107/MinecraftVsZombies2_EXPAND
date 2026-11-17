@@ -86,34 +86,61 @@ v2f_entity EntityVert(appdata_entity v)
     return o;
 }
 
-half4 EntityFrag(v2f_entity i) : SV_Target
+half4 GetEntityFragColor(v2f_entity i)
 {
-    ClipTerrain(i.levelUV);
+    // 地形裁切
+    if (!CheckTerrainValid(i.levelUV))
+    {
+        return 0;
+    }
 #if DEPTH_TEST
-    ClipDepth(i.world, i.levelUV);
+    // 场景深度裁切
+    if (!CheckDepthValid(i.world, i.levelUV))
+    {
+        return 0;
+    }
+#endif
+#if CIRCLE_TILED
+    // 扇形裁切效果
+    if (!CheckCircleTile(i.uv))
+    {
+        return 0;
+    }
 #endif
     
     half4 col = tex2D(_MainTex, i.uv);
+    // Renderer提供的颜色
     col *= i.color;
+    // 灰度
     if (_Grayscale > 0 || _GrayscaleMaterial > 0)
     {
         col = Grayscale(col, _GrayscaleFactor);
     }
-    col *= _Color;
+    // HSV偏移
     col = ModifyHSV(col, _HSVOffset);
-                
+    // Tint属性
+    col *= _Color;
+    // ColorOffset属性
     col.rgb = col.rgb + _ColorOffset.rgb;
                             
-#if CIRCLE_TILED
-    CircleTile(col, i.uv);
-#endif
-    
+    // 燃烧溶解效果
     burn_struct burnParams = GetBurnParameters(i);
     col = Burn(col, burnParams);
+    if (col.a <= 0)
+    {
+        return 0;
+    }
     
 #if LIT
+    // 光照效果
     col = ApplyLight(col, i.levelUV);
 #endif
+    return col;
+}
+
+half4 EntityFrag(v2f_entity i) : SV_Target
+{
+    half4 col = GetEntityFragColor(i);
     
     clip(col.a - 0.01);
     col.rgb *= col.a;

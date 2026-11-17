@@ -2422,6 +2422,12 @@ MonoBehaviour:
   - name: entity/contraption/giant_bowl_point
     texture: {fileID: 2800000, guid: 75127238d9b7c934395ce66830a82cf1, type: 3}
     tags: []
+  - name: entity/contraption/giant_ice
+    texture: {fileID: 2800000, guid: ec528ff67a6e9334bb92cb1644714112, type: 3}
+    tags: []
+  - name: entity/contraption/giant_magma_block
+    texture: {fileID: 2800000, guid: 02b63fb3d84ee6d4285222681f7efdb1, type: 3}
+    tags: []
   - name: entity/contraption/giant_stone
     texture: {fileID: 2800000, guid: 7b1334a62a5fff041937f24a0d490eaa, type: 3}
     tags: []
@@ -2493,6 +2499,9 @@ MonoBehaviour:
     tags: []
   - name: entity/contraption/mine_dirt
     texture: {fileID: 2800000, guid: caad8c3049dedbb4796afa81b872ead5, type: 3}
+    tags: []
+  - name: entity/contraption/mine_tnt_body
+    texture: {fileID: 2800000, guid: 74b06f4b29b2a654a826531705e9f36a, type: 3}
     tags: []
   - name: entity/contraption/moonlight_sensor
     texture: {fileID: 2800000, guid: 6b600f1f5110d7644843e4595de25748, type: 3}
@@ -4033,6 +4042,9 @@ MonoBehaviour:
     tags: []
   - name: ui/almanac/book
     texture: {fileID: 2800000, guid: a06be91936876c74d8f5b245197688cf, type: 3}
+    tags: []
+  - name: ui/almanac/damage_type_tags
+    texture: {fileID: 2800000, guid: 4e291712c9eb42d439feadd7b17f058b, type: 3}
     tags: []
   - name: ui/almanac/grid_layer_tags
     texture: {fileID: 2800000, guid: f4743b7a556142b4db02b61d15e9da06, type: 3}
@@ -9961,6 +9973,30 @@ MonoBehaviour:
     index: 0
     sprite: {fileID: 21300000, guid: 75127238d9b7c934395ce66830a82cf1, type: 3}
     tags: []
+  - name: entity/contraption/giant_ice
+    index: 0
+    sprite: {fileID: -1372900575, guid: ec528ff67a6e9334bb92cb1644714112, type: 3}
+    tags: []
+  - name: entity/contraption/giant_ice
+    index: 1
+    sprite: {fileID: -766960839, guid: ec528ff67a6e9334bb92cb1644714112, type: 3}
+    tags: []
+  - name: entity/contraption/giant_ice
+    index: 2
+    sprite: {fileID: -803925945, guid: ec528ff67a6e9334bb92cb1644714112, type: 3}
+    tags: []
+  - name: entity/contraption/giant_magma_block
+    index: 0
+    sprite: {fileID: -1986583328, guid: 02b63fb3d84ee6d4285222681f7efdb1, type: 3}
+    tags: []
+  - name: entity/contraption/giant_magma_block
+    index: 1
+    sprite: {fileID: -1887793823, guid: 02b63fb3d84ee6d4285222681f7efdb1, type: 3}
+    tags: []
+  - name: entity/contraption/giant_magma_block
+    index: 2
+    sprite: {fileID: 668279836, guid: 02b63fb3d84ee6d4285222681f7efdb1, type: 3}
+    tags: []
   - name: entity/contraption/giant_stone
     index: 0
     sprite: {fileID: -1604843374, guid: 7b1334a62a5fff041937f24a0d490eaa, type: 3}
@@ -10220,6 +10256,10 @@ MonoBehaviour:
   - name: entity/contraption/mine_dirt
     index: 5
     sprite: {fileID: -1830890523, guid: caad8c3049dedbb4796afa81b872ead5, type: 3}
+    tags: []
+  - name: entity/contraption/mine_tnt_body
+    index: 0
+    sprite: {fileID: 21300000, guid: 74b06f4b29b2a654a826531705e9f36a, type: 3}
     tags: []
   - name: entity/contraption/moonlight_sensor
     index: 0
@@ -10808,6 +10848,14 @@ MonoBehaviour:
   - name: entity/contraption/triplenser
     index: 1
     sprite: {fileID: -637868653, guid: 1ce6dc58e8464274cb75bcc29d1ce3f8, type: 3}
+    tags: []
+  - name: entity/contraption/triplenser
+    index: 2
+    sprite: {fileID: -923847220, guid: 1ce6dc58e8464274cb75bcc29d1ce3f8, type: 3}
+    tags: []
+  - name: entity/contraption/triplenser
+    index: 3
+    sprite: {fileID: -621593334, guid: 1ce6dc58e8464274cb75bcc29d1ce3f8, type: 3}
     tags: []
   - name: entity/contraption/vortex_hopper
     index: 0
@@ -16316,6 +16364,10 @@ MonoBehaviour:
     index: 16
     sprite: {fileID: -572628743, guid: c419009eb7b0cae44aca6be02f48b0d4, type: 3}
     tags: []
+  - name: ui/almanac/attribute_tags
+    index: 17
+    sprite: {fileID: 720949154, guid: c419009eb7b0cae44aca6be02f48b0d4, type: 3}
+    tags: []
   - name: ui/almanac/background
     index: 0
     sprite: {fileID: 21300000, guid: eb748549348de4d458c512aac07bb380, type: 3}
@@ -16323,6 +16375,46 @@ MonoBehaviour:
   - name: ui/almanac/book
     index: 0
     sprite: {fileID: 21300000, guid: a06be91936876c74d8f5b245197688cf, type: 3}
+    tags: []
+  - name: ui/almanac/damage_type_tags
+    index: 0
+    sprite: {fileID: -1856127768, guid: 4e291712c9eb42d439feadd7b17f058b, type: 3}
+    tags: []
+  - name: ui/almanac/damage_type_tags
+    index: 1
+    sprite: {fileID: 1937430841, guid: 4e291712c9eb42d439feadd7b17f058b, type: 3}
+    tags: []
+  - name: ui/almanac/damage_type_tags
+    index: 2
+    sprite: {fileID: -64151711, guid: 4e291712c9eb42d439feadd7b17f058b, type: 3}
+    tags: []
+  - name: ui/almanac/damage_type_tags
+    index: 3
+    sprite: {fileID: -523058485, guid: 4e291712c9eb42d439feadd7b17f058b, type: 3}
+    tags: []
+  - name: ui/almanac/damage_type_tags
+    index: 4
+    sprite: {fileID: -100895950, guid: 4e291712c9eb42d439feadd7b17f058b, type: 3}
+    tags: []
+  - name: ui/almanac/damage_type_tags
+    index: 5
+    sprite: {fileID: 516432569, guid: 4e291712c9eb42d439feadd7b17f058b, type: 3}
+    tags: []
+  - name: ui/almanac/damage_type_tags
+    index: 6
+    sprite: {fileID: 191500660, guid: 4e291712c9eb42d439feadd7b17f058b, type: 3}
+    tags: []
+  - name: ui/almanac/damage_type_tags
+    index: 7
+    sprite: {fileID: 1256585116, guid: 4e291712c9eb42d439feadd7b17f058b, type: 3}
+    tags: []
+  - name: ui/almanac/damage_type_tags
+    index: 8
+    sprite: {fileID: -926835973, guid: 4e291712c9eb42d439feadd7b17f058b, type: 3}
+    tags: []
+  - name: ui/almanac/damage_type_tags
+    index: 9
+    sprite: {fileID: -2029378141, guid: 4e291712c9eb42d439feadd7b17f058b, type: 3}
     tags: []
   - name: ui/almanac/grid_layer_tags
     index: 0
@@ -16555,6 +16647,10 @@ MonoBehaviour:
   - name: ui/almanac/tag_backgrounds
     index: 4
     sprite: {fileID: 1456763691, guid: fd045d9b19051854898d84facdd55d17, type: 3}
+    tags: []
+  - name: ui/almanac/tag_backgrounds
+    index: 5
+    sprite: {fileID: -955291341, guid: fd045d9b19051854898d84facdd55d17, type: 3}
     tags: []
   - name: ui/arcade/background
     index: 0

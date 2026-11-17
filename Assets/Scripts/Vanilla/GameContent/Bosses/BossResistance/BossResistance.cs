@@ -23,13 +23,14 @@ namespace MVZ2.GameContent.Bosses
         {
             base.Update(entity);
 
+            var max = GetMaxDamageAmount(entity);
             //EXPAND 无限 Boss 关统一禁用时，各 Boss 自身的限伤行为完全不生效。
             if (GetDisabled(entity))
                 return;
 
             var current = GetCurrentDamageAmount(entity);
             var decay = GetDecay(entity);
-            SetCurrentDamageAmount(entity, Mathf.Max(0, current - decay));
+            SetCurrentDamageAmount(entity, Mathf.Clamp(current - decay, 0, max));
         }
         public override void PreTakeDamage(DamageInput damageInfo, CallbackResult<bool> result)
         {

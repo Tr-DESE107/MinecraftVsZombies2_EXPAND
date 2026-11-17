@@ -187,6 +187,7 @@ namespace MVZ2.GameContent.Contraptions
                 return;  
             DestroyEntitiesInGrid(grid, entity);  
             BrokenTileBuff.Break(grid);  
+            DestroyEntitiesInGrid(tile, source);
         }  
         public static void DestroyEntitiesInGrid(LawnGrid grid, Entity source)  
         {  

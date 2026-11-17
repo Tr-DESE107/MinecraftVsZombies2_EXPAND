@@ -16,7 +16,6 @@ using PVZEngine.Buffs;
 using PVZEngine.Definitions;
 using PVZEngine.Entities;
 using PVZEngine.Models;
-using PVZEngine.Tools;
 using UnityEngine;
 
 namespace MVZ2.GameContent.Contraptions
@@ -53,10 +52,11 @@ namespace MVZ2.GameContent.Contraptions
             base.OnEvoke(entity);
             var pos = entity.Position + Vector3.up * 600;
             entity.SpawnUnlockArtifactPickup(VanillaAreaID.castle, VanillaUnlockID.brokenLantern, VanillaArtifactID.brokenLantern, pos + Vector3.up * 100);
-            entity.SpawnWithParams(VanillaContraptionID.anvil, pos)?.Let(anvil =>
+            var anvil = entity.SpawnWithParams(VanillaContraptionID.anvil, pos);
+            if (anvil != null)
             {
                 anvil.AddBuff<ContraptionFallBuff>();
-            });
+            }
 
             foreach (var e in entity.Level.FindEntities(e => e.ExistsAndAlive() && e.GetFaction() != entity.GetFaction() && e.Type != EntityTypes.BOSS))
             {

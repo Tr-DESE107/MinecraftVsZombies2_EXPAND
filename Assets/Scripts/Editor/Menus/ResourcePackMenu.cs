@@ -6,6 +6,7 @@ using System.IO;
 using System.Linq;
 using MVZ2.IO;
 using MVZ2.Metas;
+using MVZ2.MusicRoom;
 using MVZ2.ResourcePacks;
 using MVZ2.Sprites;
 using MVZ2.Vanilla;
@@ -16,6 +17,7 @@ using PVZEngine;
 using PVZEngine.Tools.Unity;
 using TMPro;
 using UnityEditor;
+using UnityEditor.SceneManagement;
 using UnityEditor.U2D.Sprites;
 using UnityEngine;
 using UnityEngine.UI;
@@ -57,13 +59,13 @@ namespace MVZ2.Editor
 
         #region Resolver Components
         /// <summary>
-        /// ¸üÐÂËùÓÐPrefabÖÐµÄResolver×é¼þ¡£
+        /// ï¿½ï¿½ï¿½ï¿½ï¿½Prefabï¿½ï¿½ï¿½esolverï¿½ï¿½ï¿½ï¿½ï¿½
         /// </summary>
         public static void UpdateAllResolverComponents()
         {
             Debug.Log("Updating resolver components...");
 
-            // ËÑË÷ËùÓÐPrefabsÎÄ¼þ¼Ð£¬ÒÔ¼°GameContentÖÐµÄprefab¡£
+            // ï¿½ï¿½ï¿½ï¿½Prefabsï¿½ï¿½ï¿½ï¿½Ð£ï¿½ï¿½ï¿½ï¿½GameContentï¿½ï¿½ï¿½refabï¿½ï¿½
             var prefabsDirectory = Path.Combine(Application.dataPath, "Prefabs");
             var nsp = "mvz2";
             var modelDirectory = Path.Combine(GetGameContentAssetsDirectory(), nsp);
@@ -71,28 +73,29 @@ namespace MVZ2.Editor
             PrefabHelper.SearchPrefabPaths(prefabsDirectory, filePaths);
             PrefabHelper.SearchPrefabPaths(modelDirectory, filePaths);
 
-            // ¸üÐÂËùÓÐResolver×é¼þ¡£
+            var assetPaths = filePaths.Select(p => AssetsMenu.FileToAssetPath(p).Replace("\\", "/")).ToList();
+            filePaths = PrefabHelper.SortPrefabsByNesting(assetPaths);
+
+            // ï¿½ï¿½ï¿½ï¿½ï¿½Resolverï¿½ï¿½ï¿½ï¿½ï¿½
             var addedResolvers = 0;
             foreach (string path in filePaths)
             {
-                var fullPath = Path.Combine("Assets", Path.GetRelativePath(Application.dataPath, path));
-                UpdateResolverComponents(path);
+                addedResolvers += UpdateResolverComponents(path);
             }
 
-            // ÒÆ³ýËùÓÐÈßÓàµÄResolver×é¼þ¡£
+            // ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½esolverï¿½ï¿½ï¿½ï¿½ï¿½
             var removedResolvers = 0;
             foreach (string path in filePaths)
             {
-                var fullPath = Path.Combine("Assets", Path.GetRelativePath(Application.dataPath, path));
-                CheckRedundantComponents(path);
+                removedResolvers += CheckRedundantComponents(path);
             }
             Debug.Log($"Update resolver components completed: added {addedResolvers}, removed {removedResolvers} duplicated, totally {addedResolvers - removedResolvers}.");
         }
         /// <summary>
-        /// ¸üÐÂÂ·¾¶ÉÏµÄPrefabµÄResolver×é¼þ¡£
+        /// ï¿½ï¿½ï¿½Â·ï¿½ï¿½ï¿½ï¿½ï¿½refabï¿½ï¿½esolverï¿½ï¿½ï¿½ï¿½ï¿½
         /// </summary>
-        /// <param name="path">PrefabÂ·¾¶¡£</param>
-        /// <returns>Ìí¼ÓµÄResolver×é¼þÊýÁ¿¡£</returns>
+        /// <param name="path">PrefabÂ·ï¿½ï¿½ï¿½ï¿½</param>
+        /// <returns>ï¿½ï¿½Óµï¿½esolverï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½</returns>
         private static int UpdateResolverComponents(string path)
         {
             Debug.Log($"{path}: Starting to add resolver components.");
@@ -103,17 +106,21 @@ namespace MVZ2.Editor
             int addedComponents = 0;
             foreach (var transform in transforms)
             {
-                // SpriteRendererResolver¡£
+                // SpriteRendererResolverï¿½ï¿½
                 addedComponents += UpdateResolverComponent<SpriteRenderer, SpriteRendererResolver>(transform) ? 1 : 0;
-                // ImageResolver¡£
+                // ImageResolverï¿½ï¿½
                 addedComponents += UpdateResolverComponent<Image, ImageResolver>(transform) ? 1 : 0;
-                // ParticleRendererResolver¡£
+                // SelectableResolverï¿½ï¿½
+                addedComponents += UpdateResolverComponent<Selectable, SelectableResolver>(transform) ? 1 : 0;
+                // ParticleRendererResolverï¿½ï¿½
                 addedComponents += UpdateResolverComponent<ParticleSystem, ParticleRendererResolver>(transform) ? 1 : 0;
-                // MeshRendererResolver¡£
+                // MeshRendererResolverï¿½ï¿½
                 if (!HasTextComponents(transform))
                 {
                     addedComponents += UpdateResolverComponent<MeshRenderer, MeshRendererResolver>(transform) ? 1 : 0;
                 }
+                // LineRendererResolverï¿½ï¿½
+                addedComponents += UpdateResolverComponent<LineRenderer, LineRendererResolver>(transform) ? 1 : 0;
             }
 
             var successfully = PrefabHelper.ModifyPrefabEnd(obj, path);
@@ -146,14 +153,18 @@ namespace MVZ2.Editor
             int removedComponents = 0;
             foreach (var transform in transforms)
             {
-                // SpriteRendererResolver¡£
+                // SpriteRendererResolverï¿½ï¿½
                 removedComponents += CheckRedundantComponent<SpriteRendererResolver>(transform, transform.GetComponent<SpriteRenderer>() ? 1 : 0);
-                // ImageResolver¡£
+                // SelectableResolverï¿½ï¿½
+                removedComponents += CheckRedundantComponent<SelectableResolver>(transform, transform.GetComponent<Selectable>() ? 1 : 0);
+                // ImageResolverï¿½ï¿½
                 removedComponents += CheckRedundantComponent<ImageResolver>(transform, transform.GetComponent<Image>() ? 1 : 0);
-                // ParticleRendererResolver¡£
+                // ParticleRendererResolverï¿½ï¿½
                 removedComponents += CheckRedundantComponent<ParticleRendererResolver>(transform, transform.GetComponent<ParticleSystem>() ? 1 : 0);
-                // MeshRendererResolver¡£
+                // MeshRendererResolverï¿½ï¿½
                 removedComponents += CheckRedundantComponent<MeshRendererResolver>(transform, transform.GetComponent<MeshRenderer>() && !HasTextComponents(transform) ? 1 : 0);
+                // LineRendererResolverï¿½ï¿½
+                removedComponents += CheckRedundantComponent<LineRendererResolver>(transform, transform.GetComponent<LineRenderer>() ? 1 : 0);
             }
 
             var successfully = PrefabHelper.ModifyPrefabEnd(obj, path);
@@ -168,13 +179,18 @@ namespace MVZ2.Editor
             var component = transform.GetComponent<T>();
             if (!component)
                 return 0;
-            var resolvers = component.gameObject.GetComponents<T>();
-            if (resolvers.Length <= targetCount)
+            List<T> list = new List<T>();
+            component.gameObject.GetComponents<T>(list);
+            if (list.Count <= targetCount)
                 return 0;
+            list.Sort(delegate (T t1, T t2) {
+                int t1Override = PrefabUtility.IsAddedComponentOverride(t1) ? 1 : 0;
+                int t2Override = PrefabUtility.IsAddedComponentOverride(t2) ? 1 : 0;
+                return t1Override.CompareTo(t2Override);
+            });
             int count = 0;
-            for (int i = resolvers.Length - 1; i >= targetCount; i--)
+            foreach (var resolver in list)
             {
-                var resolver = resolvers[i];
                 Object.DestroyImmediate(resolver, true);
                 count++;
             }
@@ -188,7 +204,7 @@ namespace MVZ2.Editor
 
         #region Resource Pack
         /// <summary>
-        /// ¸üÐÂ×ÊÔ´°üµÄÄÚÈÝÇåµ¥¡£
+        /// ï¿½ï¿½ï¿½ï¿½Ô´ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½åµ¥ï¿½ï¿½
         /// </summary>
         public static void UpdateResourcePackManifest()
         {
@@ -201,10 +217,10 @@ namespace MVZ2.Editor
             UpdateResourcePackManifestsFromLanguagePack(packDir, factories, resourcePackManifests);
             resourcePackManifests.Write(packDir);
 
-            Debug.Log($"ÄÚÖÃ×ÊÔ´°üÇåµ¥ÒÑ¸üÐÂ£º{packDir}");
+            Debug.Log($"ï¿½ï¿½ï¿½Ô´ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½{packDir}");
         }
         /// <summary>
-        /// ¸üÐÂ×ÊÔ´°üµÄ½Ì³Ì×ÊÔ´¡£
+        /// ï¿½ï¿½ï¿½ï¿½Ô´ï¿½ï¿½ï¿½Ä½Ì³ï¿½ï¿½ï¿½ï¿½ï¿½
         /// </summary>
         public static void UpdateResourcePackTutorialResources()
         {
@@ -218,20 +234,20 @@ namespace MVZ2.Editor
                 Directory.Delete(packDir, true);
             }
 
-            // ½«GameContentÖÐµÄÌùÍ¼¡¢ÒôÐ§¡¢ÒôÀÖ¸´ÖÆµ½ResourcePack/resourcesÎÄ¼þ¼ÐÖÐ¡£
+            // ï¿½ï¿½GameContentï¿½ï¿½ï¿½ï¿½Í¼ï¿½ï¿½ï¿½Ð§ï¿½ï¿½ï¿½ï¿½Ö¸ï¿½ï¿½ï¿½ï¿½ResourcePack/resourcesï¿½ï¿½ï¿½ï¿½ï¿½Ð¡ï¿½
             var gameContentAssetsDirectory = Path.Combine(GetGameContentAssetsDirectory());
             var resourcesDestDirectory = Path.Combine(GetResourcePackResourcesDirectory(), "assets");
             CopyDirectory(gameContentAssetsDirectory, resourcesDestDirectory, "*.*", false, ".png", ".jpg", ".mp3", ".wav", ".ogg");
 
-            // ½«ÓïÑÔÌùÍ¼¸´ÖÆµ½ResourcePack/resources/spritesÎÄ¼þ¼ÐÖÐ¡£
+            // ï¿½ï¿½ï¿½ï¿½ï¿½Í¼ï¿½ï¿½ï¿½ï¿½ï¿½ResourcePack/resources/spritesï¿½ï¿½ï¿½ï¿½ï¿½Ð¡ï¿½
             var languagePackDirectory = Path.Combine(LocalizationMenu.GetBuiltinLanguagePackDirectory(), "assets");
             CopyDirectory(languagePackDirectory, resourcesDestDirectory, "*.*" ,false, ".png", ".jpg");
             CopyDirectory(languagePackDirectory, resourcesDestDirectory, "*.*", false, ".mo");
 
-            Debug.Log($"×ÊÔ´°ü×ÊÔ´ÒÑ¸´ÖÆ£º{packDir}");
+            Debug.Log($"ï¿½Ô´ï¿½ï¿½ï¿½Ô´ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½{packDir}");
 
 
-            // ¸üÐÂ×ÊÔ´°üÇåµ¥¡£
+            // ï¿½ï¿½ï¿½ï¿½Ô´ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
             var resourcePackManifests = new ResourcePackManifests();
 
             var builtinPackDir = LocalizationMenu.GetBuiltinLanguagePackDirectory();
@@ -240,30 +256,30 @@ namespace MVZ2.Editor
 
             resourcePackManifests.Write(packDir);
 
-            Debug.Log($"×ÊÔ´°üÇåµ¥ÒÑ¸üÐÂ£º{packDir}");
+            Debug.Log($"ï¿½Ô´ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½{packDir}");
 
-            Debug.Log("×ÊÔ´°ü×ÊÔ´¸üÐÂÍê³É¡£");
+            Debug.Log("ï¿½Ô´ï¿½ï¿½ï¿½Ô´ï¿½ï¿½ï¿½ï¿½ï¿½É¡ï¿½");
         }
         /// <summary>
-        /// ¸üÐÂ×ÊÔ´°üµÄ½Ì³ÌÄ£°å¡£
+        /// ï¿½ï¿½ï¿½ï¿½Ô´ï¿½ï¿½ï¿½Ä½Ì³ï¿½ï¿½ï¿½å¡£
         /// </summary>
         public static void UpdateResourcePackTutorialTemplates()
         {
             var templatesDir = GetResourcePackTemplatesDirectory();
 
-            // ½«*.potÎÄ¼þ¸´ÖÆµ½LanguagePack\templates\text_templatesÖÐ¡£
-            Debug.Log("¸üÐÂ×ÊÔ´°üÎÄ±¾Ä£°å¡­¡­");
+            // ï¿½ï¿½*.potï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½LanguagePack\templates\text_templatesï¿½ï¿½ï¿½
+            Debug.Log("ï¿½ï¿½ï¿½ï¿½Ô´ï¿½ï¿½ï¿½ï¿½ï¿½Ä£ï¿½å¡­ï¿½ï¿½");
             var potSource = LocalizationMenu.GetPoTemplateDirectory();
             var potDest = Path.Combine(templatesDir, "catalog_templates");
             CopyDirectory(potSource, potDest, "*.pot");
 
-            // ½«Ó¢ÎÄµÄ*.poÎÄ¼þ¸´ÖÆµ½LanguagePack\templates\text_enÖÐ¡£
-            Debug.Log("¸üÐÂ×ÊÔ´°üÓ¢ÎÄÎÄ±¾·­Òë¡­¡­");
+            // ï¿½ï¿½Ó¢ï¿½ï¿½ï¿½.poï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½LanguagePack\templates\text_enï¿½ï¿½ï¿½
+            Debug.Log("ï¿½ï¿½ï¿½ï¿½Ô´ï¿½ï¿½Ó¢ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½");
             var poSource = LocalizationMenu.GetPoDirectory("en-US");
             var poDest = Path.Combine(templatesDir, "catalog_en");
             CopyDirectory(poSource, poDest, "*.po");
 
-            Debug.Log("×ÊÔ´°üÊ¾Àý¸üÐÂÍê³É¡£");
+            Debug.Log("ï¿½Ô´ï¿½ï¿½Ê¾ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½É¡ï¿½");
         }
         private static void UpdateResourcePackManifestsFromLanguagePack(string packDir, SpriteDataProviderFactories factories, ResourcePackManifests resourcePackManifests)
         {
@@ -275,11 +291,11 @@ namespace MVZ2.Editor
             {
                 var nsp = Path.GetRelativePath(packAssetsDir, nspDir);
 
-                // ÌùÍ¼¡£
+                // ï¿½Í¼ï¿½ï¿½
                 var spritesDir = Path.Combine(nspDir, "sprites");
                 UpdateResourcePackTextureManifestFromLanguagePack(spritesDir, nsp, factories, resourcePackManifests);
 
-                // ·­ÒëÎÄ±¾¡£
+                // ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
                 var catalogsDir = Path.Combine(nspDir, "catalogs");
                 UpdateResourcePackCatalogManifest(catalogsDir, packAssetsDir, resourcePackManifests);
             }
@@ -290,28 +306,28 @@ namespace MVZ2.Editor
                 return;
             var gameContentDir = GetGameContentAssetsDirectory();
 
-            // ÌùÍ¼¡£
+            // ï¿½Í¼ï¿½ï¿½
             foreach (var spritePath in Directory.EnumerateFiles(spritesDir, "*.*", SearchOption.AllDirectories))
             {
-                // »ñÈ¡ÌùÍ¼Â·¾¶Ïà¶ÔÓÚspritesÎÄ¼þ¼ÐµÄÂ·¾¶¡£
+                // ï¿½ï¿½ï¿½ï¿½Í¼Â·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½pritesï¿½ï¿½ï¿½ï¿½Ðµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
                 var spriteRelativePath = Path.GetRelativePath(spritesDir, spritePath).Replace("\\", "/");
                 var extension = Path.GetExtension(spriteRelativePath);
                 if (extension != ".png" && extension != ".jpg")
                     continue;
 
-                // È¥µôÎÄ¼þÃûµÄÀ©Õ¹Ãû¡£
+                // È¥ï¿½ï¿½Ä¼ï¿½ï¿½ï¿½ï¿½ï¿½Õ¹ï¿½ï¿½ï¿½
                 var spriteTexturePathWithoutExt = FileHelper.RemoveExtension(spriteRelativePath);
 
-                // ·Ö¸îÂ·¾¶µÄtag¡£
+                // ï¿½Ö¸ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½agï¿½ï¿½
                 SpriteHelper.ParseIDAndTags(spriteTexturePathWithoutExt, out var spriteIDPath, out var tags);
 
-                // »ñÈ¡°üÖÐµÄTextureÏà¶ÔÂ·¾¶¡£
+                // ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½extureï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
                 var texturePath = Path.Combine(nsp, "sprites", spriteRelativePath).Replace("\\", "/");
 
-                // Ñ°ÕÒGameContentÖÐµÄÔ­ÌùÍ¼¡£
+                // Ñ°ï¿½GameContentï¿½ï¿½ï¿½ï¿½ï¿½Í¼ï¿½ï¿½
                 var fullPath = Path.Combine(gameContentDir, nsp, "sprites", $"{spriteIDPath}{extension}").Replace("\\", "/");
 
-                // ÐÂ½¨ÌùÍ¼ID¡£
+                // ï¿½ï¿½ï¿½ï¿½Í¼IDï¿½ï¿½
                 var id = new NamespaceID(nsp, spriteIDPath);
 
                 var packTexture = GetResourcePackSpritesFromSpriteAsset(texturePath, fullPath, tags, id, factories);
@@ -356,15 +372,15 @@ namespace MVZ2.Editor
                 UpdateResourcePackManifestsFromFragmentsMeta(gameContentDir, nsp, "fragments.xml", resourcePackManifests);
                 UpdateResourcePackManifestsFromCharactersMeta(gameContentDir, nsp, "talkcharacters.xml", resourcePackManifests);
 
-                // ÒôÀÖ¡£
+                // ï¿½ï¿½Ö¡ï¿½
                 var musicDir = Path.Combine(nspDir, "music");
                 UpdateResourcePackAudioManifestFromGameContent(musicDir, gameContentDir, nsp, resourcePackManifests);
 
-                // ÒôÐ§¡£
+                // ï¿½Ð§ï¿½ï¿½
                 var soundDir = Path.Combine(nspDir, "sounds");
                 UpdateResourcePackAudioManifestFromGameContent(soundDir, gameContentDir, nsp, resourcePackManifests);
 
-                // ÌùÍ¼¡£
+                // ï¿½Í¼ï¿½ï¿½
                 var spritesDir = Path.Combine(nspDir, "sprites");
                 UpdateResourcePackTextureManifestFromGameContent(spritesDir, gameContentDir, nsp, factories, resourcePackManifests);
             }
@@ -375,25 +391,25 @@ namespace MVZ2.Editor
                 return;
             foreach (var spritePath in Directory.EnumerateFiles(spritesDir, "*.*", SearchOption.AllDirectories))
             {
-                // »ñÈ¡ÌùÍ¼Â·¾¶Ïà¶ÔÓÚspritesÎÄ¼þ¼ÐµÄÂ·¾¶¡£
+                // ï¿½ï¿½ï¿½ï¿½Í¼Â·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½pritesï¿½ï¿½ï¿½ï¿½Ðµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
                 var spriteRelativePath = Path.GetRelativePath(spritesDir, spritePath).Replace("\\", "/");
                 var extension = Path.GetExtension(spriteRelativePath);
                 if (extension != ".png" && extension != ".jpg")
                     continue;
 
-                // È¥µôÎÄ¼þÃûµÄÀ©Õ¹Ãû¡£
+                // È¥ï¿½ï¿½Ä¼ï¿½ï¿½ï¿½ï¿½ï¿½Õ¹ï¿½ï¿½ï¿½
                 var spriteTexturePathWithoutExt = FileHelper.RemoveExtension(spriteRelativePath);
 
-                // ·Ö¸îÂ·¾¶µÄtag¡£
+                // ï¿½Ö¸ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½agï¿½ï¿½
                 SpriteHelper.ParseIDAndTags(spriteTexturePathWithoutExt, out var spriteIDPath, out var tags);
 
-                // »ñÈ¡°üÖÐµÄTextureÏà¶ÔÂ·¾¶¡£
+                // ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½extureï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
                 var texturePath = Path.GetRelativePath(gameContentDir, spritePath).Replace("\\", "/");
 
-                // Ñ°ÕÒGameContentÖÐµÄÌùÍ¼¡£
+                // Ñ°ï¿½GameContentï¿½ï¿½ï¿½ï¿½Í¼ï¿½ï¿½
                 var fullPath = spritePath.Replace("\\", "/");
 
-                // ÐÂ½¨ÌùÍ¼ID¡£
+                // ï¿½ï¿½ï¿½ï¿½Í¼IDï¿½ï¿½
                 var id = new NamespaceID(nsp, spriteIDPath);
 
                 var packTexture = GetResourcePackSpritesFromSpriteAsset(texturePath, fullPath, tags, id, factories);
@@ -408,7 +424,7 @@ namespace MVZ2.Editor
             var originTexture = AssetDatabase.LoadAssetAtPath<Texture2D>(assetRelativePath);
             int filterMode = originTexture ? (int)originTexture.filterMode : (int)FilterMode.Bilinear;
 
-            // ´ÓAssetsÖÐµ¼ÈëÔ­ÌùÍ¼¡£
+            // ï¿½ï¿½ssetsï¿½ï¿½ï¿½ï¿½Ô­ï¿½Í¼ï¿½ï¿½
             List<ResourcePackSprite> resoucePackSprites = new List<ResourcePackSprite>();
             var sprites = SpriteMenu.GetOrderedSpriteSheet(assetRelativePath, factories);
             if (sprites != null)
@@ -514,22 +530,22 @@ namespace MVZ2.Editor
         {
             foreach (var clipPath in Directory.EnumerateFiles(audioDir, "*.*", SearchOption.AllDirectories))
             {
-                // »ñÈ¡ÒôÆµÂ·¾¶Ïà¶ÔÓÚmusicÎÄ¼þ¼ÐµÄÂ·¾¶¡£
+                // ï¿½ï¿½ï¿½ï¿½ÆµÂ·ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½usicï¿½ï¿½ï¿½ï¿½Ðµï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
                 var audioRelativePath = Path.GetRelativePath(audioDir, clipPath).Replace("\\", "/");
                 var extension = Path.GetExtension(audioRelativePath);
                 if (extension != ".wav" && extension != ".mp3" && extension != ".ogg")
                     continue;
 
-                // È¥µôÎÄ¼þÃûµÄÀ©Õ¹Ãû¡£
+                // È¥ï¿½ï¿½Ä¼ï¿½ï¿½ï¿½ï¿½ï¿½Õ¹ï¿½ï¿½ï¿½
                 var musicRelativePathWithoutExt = FileHelper.RemoveExtension(audioRelativePath);
 
-                // »ñÈ¡°üÖÐµÄTextureÏà¶ÔÂ·¾¶¡£
+                // ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½extureï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½
                 var audioPathInPack = Path.GetRelativePath(gameContentDir, clipPath).Replace("\\", "/");
 
-                // Ñ°ÕÒGameContentÖÐµÄÌùÍ¼¡£
+                // Ñ°ï¿½GameContentï¿½ï¿½ï¿½ï¿½Í¼ï¿½ï¿½
                 var fullPath = clipPath.Replace("\\", "/");
 
-                // ÐÂ½¨ÌùÍ¼ID¡£
+                // ï¿½ï¿½ï¿½ï¿½Í¼IDï¿½ï¿½
                 var id = new NamespaceID(nsp, musicRelativePathWithoutExt);
 
                 var importer = AssetImporter.GetAtPath(fullPath) as AudioImporter;

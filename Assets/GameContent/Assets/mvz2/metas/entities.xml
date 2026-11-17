@@ -631,6 +631,7 @@
                 <bool name="mvz2:canDeactive" value="false" />
                 <bool name="mvz2:loyal" value="true" />
                 <bool name="mvz2:dynamite" value="true" />
+                <bool name="mvz2:anchored_contraption" value="true" />
                 <float name="mvz2:damage" value="1800" />
                 <float name="mvz2:range" value="120" />
                 <id name="mvz2:placeSound" value="mvz2:grass" />
@@ -705,6 +706,9 @@
                 <color name="mvz2:lightColor" value="#0000FF" />
                 <int name="mvz2:lightLevel" value="6" />
                 <id name="mvz2:shell" value="mvz2:wood" />
+                <id name="mvz2:hitSound" value="mvz2:wood" />
+                <id name="mvz2:placeSound" value="mvz2:wood" />
+                <id name="mvz2:deathSound" value="mvz2:wood" />
 
                 <int name="mvz2:cost" value="0" />
                 <id name="mvz2:rechargeId" value="mvz2:short" />
@@ -737,6 +741,7 @@
                 <float name="mvz2:damage" value="100" />
                 <float name="mvz2:range" value="120" />
                 <vector3 name="mvz2:size" x="32" y="48" z="32" />
+                <idArray name="mvz2:counter_for" value="mvz2:low_enemy" />
 
                 <int name="mvz2:cost" value="125" />
                 <id name="mvz2:rechargeId" value="mvz2:short" />
@@ -1005,6 +1010,7 @@
                 <bool name="mvz2:water_displacement_immune" value="true" />
                 <int name="mvz2:cost" value="175" />
                 <int name="mvz2:hp_bar_visibility" value="-1" />
+                <int name="mvz2:teleporter_team_spawn_order" value="1" />
                 <id name="mvz2:rechargeId" value="mvz2:medium" />
             </properties>
         </entity>
@@ -1282,9 +1288,11 @@
             </behaviours>
             <properties>
                 <bool name="mvz2:nocturnal" value="true" />
+                <bool name="mvz2:anchored_contraption" value="true" />
                 <id name="mvz2:placement" value="mvz2:buried" />
                 <vector3 name="mvz2:size" x="48" y="48" z="48" />
                 <idArray name="mvz2:gridLayers" value="mvz2:main mvz2:carrier" />
+                <idArray name="mvz2:counter_for" value="mvz2:low_enemy" />
 
                 <int name="mvz2:cost" value="125" />
                 <id name="mvz2:rechargeId" value="mvz2:long" />
@@ -1619,6 +1627,7 @@
                 <idArray name="mvz2:gridLayers" value="" />
                 <bool name="mvz2:water_displacement_immune" value="true" />
                 <int name="mvz2:hp_bar_visibility" value="-1" />
+                <int name="mvz2:teleporter_team_spawn_order" value="1" />
 
                 <int name="mvz2:cost" value="150" />
                 <id name="mvz2:rechargeId" value="mvz2:long" />
@@ -1744,6 +1753,7 @@
                 <bool name="mvz2:canDeactive" value="false" />
                 <vector3 name="mvz2:size" x="80" y="40" z="64" />
                 <idArray name="mvz2:gridLayers" value="mvz2:protector" />
+                <idArray name="mvz2:counter_for" value="mvz2:low_enemy mvz2:flying_enemy" />
                 <id name="mvz2:shell" value="mvz2:metal" />
                 <bool name="mvz2:loyal" value="true" />
                 <bool name="mvz2:triggerActive" value="true" />
@@ -1813,6 +1823,7 @@
             <properties>
                 <id name="mvz2:shell" value="mvz2:ice" />
                 <id name="mvz2:deathSound" value="mvz2:glass_break" />
+                <bool name="mvz2:is_frost" value="true" />
 
                 <int name="mvz2:cost" value="175" />
             </properties>
@@ -1911,6 +1922,7 @@
                 <bool name="mvz2:nocturnal" value="true" />
                 <bool name="mvz2:upgradeBlueprint" value="true" />
                 <id name="mvz2:upgradeFrom" value="mvz2:small_dispenser" />
+                <idArray name="mvz2:counter_for" value="mvz2:low_enemy" />
 
                 <float name="mvz2:range" value="360" />
                 <id name="mvz2:projectileId" value="mvz2:parabot" />
@@ -2772,6 +2784,58 @@
                 <float name="mvz2:water_ground_limit_offset" value="-34" />
                 <int name="mvz2:waterInteraction" value="3" />
                 <id name="mvz2:placement" value="mvz2:amphibious" />
+                <vector3 name="mvz2:shadowScale" x="1.5" y="1.5" z="1.5" />
+
+                <int name="mvz2:cost" value="50" />
+                <id name="mvz2:rechargeId" value="mvz2:long" />
+            </properties>
+        </entity>
+        <entity template="contraption" id="giant_ice" name="巨型冰块" tooltip="阻碍怪物的前进，并保护背后的其他器械">
+            <behaviours includeSelf="false">
+                <behaviour operator="add" id="mvz2:model_damage_percent" />
+                <behaviour operator="add" id="mvz2:giant_stone" />
+            </behaviours>
+            <properties>
+                <bool name="mvz2:canDeactive" value="false" />
+                <bool name="mvz2:defensive" value="true" />
+                <bool name="mvz2:is_frost" value="true" />
+                <float name="mvz2:maxHealth" value="2000" />
+                <vector3 name="mvz2:size" x="58" y="58" z="58" />
+                <bool name="mvz2:instantEvoke" value="false" />
+                <bool name="mvz2:no_evoke" value="true" />
+                <int name="mvz2:force_against_kraken" value="1" />
+                <float name="mvz2:fallResistance" value="10000" />
+                <float name="mvz2:ejector_damage_override" value="400" />
+                <float name="mvz2:water_ground_limit_offset" value="-34" />
+                <int name="mvz2:waterInteraction" value="3" />
+                <id name="mvz2:placement" value="mvz2:amphibious" />
+                <id name="mvz2:shell" value="mvz2:ice" />
+                <vector3 name="mvz2:shadowScale" x="1.5" y="1.5" z="1.5" />
+
+                <int name="mvz2:cost" value="50" />
+                <id name="mvz2:rechargeId" value="mvz2:long" />
+            </properties>
+        </entity>
+        <entity template="contraption" id="giant_magma_block" name="巨型岩浆块" tooltip="阻碍怪物的前进，并保护背后的其他器械">
+            <behaviours includeSelf="false">
+                <behaviour operator="add" id="mvz2:model_damage_percent" />
+                <behaviour operator="add" id="mvz2:giant_stone" />
+            </behaviours>
+            <properties>
+                <bool name="mvz2:isFire" value="true" />
+                <bool name="mvz2:canDeactive" value="false" />
+                <bool name="mvz2:defensive" value="true" />
+                <float name="mvz2:maxHealth" value="2000" />
+                <vector3 name="mvz2:size" x="58" y="58" z="58" />
+                <bool name="mvz2:instantEvoke" value="false" />
+                <bool name="mvz2:no_evoke" value="true" />
+                <int name="mvz2:force_against_kraken" value="1" />
+                <float name="mvz2:fallResistance" value="10000" />
+                <float name="mvz2:ejector_damage_override" value="900" />
+                <float name="mvz2:water_ground_limit_offset" value="-34" />
+                <int name="mvz2:waterInteraction" value="3" />
+                <id name="mvz2:placement" value="mvz2:amphibious" />
+                <id name="mvz2:shell" value="mvz2:netherrack" />
                 <vector3 name="mvz2:shadowScale" x="1.5" y="1.5" z="1.5" />
 
                 <int name="mvz2:cost" value="50" />
@@ -5670,6 +5734,7 @@
             <properties>
                 <bool name="mvz2:harmless" value="true" />
                 <bool name="mvz2:notActiveEnemy" value="true" />
+                <bool name="mvz2:remove_when_enter_house" value="true" />
                 <bool name="mvz2:noReward" value="true" />
                 <bool name="mvz2:canDeactive" value="false" />
                 <int name="mvz2:maxTimeout" value="240" />
@@ -6019,6 +6084,7 @@
             <properties>
                 <bool name="mvz2:harmless" value="true" />
                 <bool name="mvz2:notActiveEnemy" value="true" />
+                <bool name="mvz2:remove_when_enter_house" value="true" />
                 <bool name="mvz2:noReward" value="true" />
                 <bool name="mvz2:loyal" value="true" />
                 <bool name="mvz2:canDeactive" value="false" />
@@ -6056,6 +6122,7 @@
             <properties>
                 <bool name="mvz2:harmless" value="true" />
                 <bool name="mvz2:notActiveEnemy" value="true" />
+                <bool name="mvz2:remove_when_enter_house" value="true" />
                 <bool name="mvz2:noReward" value="true" />
                 <bool name="mvz2:loyal" value="true" />
                 <bool name="mvz2:canDeactive" value="false" />
@@ -6067,7 +6134,7 @@
                 <id name="mvz2:deathSound" value="mvz2:grass" />
                 <float name="mvz2:maxHealth" value="3000" />
                 <float name="mvz2:mass" value="1" />
-                <float name="mvz2:blow_mass_offset" value="-3" />
+                <float name="mvz2:blow_mass_offset" value="-100" />
                 <float name="mvz2:speed" value="2" />
                 <vector3 name="mvz2:size" x="100" y="100" z="40" />
                 <vector3 name="mvz2:shadowScale" x="4" y="4" z="4" />
@@ -6095,6 +6162,7 @@
             <properties>
                 <bool name="mvz2:harmless" value="true" />
                 <bool name="mvz2:notActiveEnemy" value="true" />
+                <bool name="mvz2:remove_when_enter_house" value="true" />
                 <bool name="mvz2:noReward" value="true" />
                 <bool name="mvz2:loyal" value="true" />
                 <bool name="mvz2:canDeactive" value="false" />
@@ -6131,6 +6199,7 @@
             <properties>
                 <bool name="mvz2:harmless" value="true" />
                 <bool name="mvz2:notActiveEnemy" value="true" />
+                <bool name="mvz2:remove_when_enter_house" value="true" />
                 <bool name="mvz2:noReward" value="true" />
                 <bool name="mvz2:loyal" value="true" />
                 <bool name="mvz2:canDeactive" value="false" />
@@ -6205,6 +6274,7 @@
             <properties>
                 <bool name="mvz2:harmless" value="true" />
                 <bool name="mvz2:notActiveEnemy" value="true" />
+                <bool name="mvz2:remove_when_enter_house" value="true" />
                 <bool name="mvz2:noReward" value="true" />
                 <bool name="mvz2:loyal" value="true" />
                 <bool name="mvz2:canDeactive" value="false" />
@@ -6831,7 +6901,8 @@
             </behaviours>
             <properties>
                 <bool name="mvz2:pointToDirection" value="true" />
-                <vector3 name="mvz2:size" x="20" y="11" z="11" />
+                <vector3 name="mvz2:size" x="20" y="8" z="8" />
+                <idArray name="mvz2:damageEffects" value="mvz2:pointy" />
             </properties>
         </entity>
         <entity template="projectile" id="spike_ball">
@@ -6842,6 +6913,7 @@
                 <bool name="mvz2:no_homing" value="true" />
                 <bool name="mvz2:ignore_gravity_pad" value="true" />
                 <bool name="mvz2:ignore_force_pad" value="true" />
+                <idArray name="mvz2:damageEffects" value="mvz2:pointy mvz2:ignore_armor" />
             </properties>
         </entity>
         <entity template="projectile" id="diamond_caltrop">
@@ -6900,6 +6972,7 @@
         <entity template="projectile" id="wooden_ball">
             <behaviours>
                 <behaviour operator="add" id="mvz2:projectile_rotating" />
+                <behaviour operator="add" id="mvz2:projectile_drift_with_water" />
             </behaviours>
             <properties>
                 <bool name="mvz2:killOnGround" value="false" />
@@ -7805,6 +7878,7 @@
             </properties>
         </entity>
         <entity template="effect" id="giant_spike">
+            <behaviours includeSelf="false"/>
             <properties>
                 <bool name="mvz2:decorative" value="false" />
                 <int name="mvz2:maxTimeout" value="42" />
@@ -8240,6 +8314,7 @@
         <entity template="effect" id="water_stain">
             <behaviours>
                 <behaviour operator="add" id="mvz2:water_stain_blown" />
+                <behaviour operator="add" id="mvz2:water_stain_frozen" />
             </behaviours>
             <properties>
                 <string name="mvz2:sortingLayer" value="Ground" />

@@ -4,6 +4,7 @@ using System.Collections.Generic;
 
 using MVZ2.GameContent.Buffs.Enemies;
 using MVZ2.GameContent.Damages;
+using MVZ2.Vanilla.Enemies;
 using MVZ2.Vanilla.Entities;
 using MVZ2.Vanilla.Properties;
 
@@ -54,7 +55,7 @@ namespace MVZ2.GameContent.Enemies
                 SetStickOnGround(entity, false);
                 SetVelocityDampen(entity, Vector3.zero);
             }
-            entity.StopChangingLane();
+            entity.StopMonsterMotionBuffs();
 
             entity.SetModelProperty("InAir", !onGround);
             entity.SetAnimationFloat("Range", entity.GetRange());
