@@ -171,6 +171,20 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0238fc2446bd78744a25cbceee03a5d5
+    m_Address: mvz2:mountain_boss
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Music
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0247cd36ced288f4f8c45c53226978c3
+    m_Address: mvz2:entity/boss/kraken_eyelid_left
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 024e01fe827c5b94fa2db9d6d6072831
     m_Address: mvz2:entity/armor/mountaineering_helmet
     m_ReadOnly: 0
@@ -194,6 +208,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 02b2a6769dd3bb84d92a60b6d1867601
     m_Address: mvz2:entity/projectile/stoneball
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 02b63fb3d84ee6d4285222681f7efdb1
+    m_Address: mvz2:entity/contraption/giant_magma_block
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -289,6 +310,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sound
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 039a0ad0e04655c4abfbb1c147573a52
+    m_Address: mvz2:units/gun_fire
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 03a01e1df2865d441a9fa227eab6a1f6
     m_Address: mvz2:mobile_blueprint/golden_apple
@@ -458,6 +486,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 05bd01ecfceda5f4897c446b696f7cd1
+    m_Address: mvz2:arcade/SeijaRevenge
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 05be70da756d5b140b7ae02c4b6c0897
     m_Address: mvz2:ui/arcade/clear_trophy
     m_ReadOnly: 0
@@ -467,6 +502,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 0619923c92bbc6046b85e68acb7317a1
     m_Address: mvz2:entity/projectile/CopperBall
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0631963a30b407c4495ffa4eed0f3951
+    m_Address: mvz2:entity/EXPAND_Enemy/Host/AberrantHostZombie_censored
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -488,6 +530,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 067521958e94fd440bf2d5a8c1b62383
     m_Address: mvz2:mobile_blueprint/zombie_cloud_thunder
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 067c63d6948db0f44b9f5c65ebe0d7fd
+    m_Address: mvz2:entity/contraption/EXPAND_Skin/CoolingCell
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -682,6 +731,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 081d579b6731a884dbcbc99d93e517a6
+    m_Address: mvz2:mobile_blueprint/HeavyWeaponBulletCount
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 082b92feb2464254caf375f0fecb451d
     m_Address: mvz2:armor/umbrella_shield
     m_ReadOnly: 0
@@ -737,6 +793,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0914b8876893d74498f15b5d5c48eb4e
+    m_Address: mvz2:kraken_laser_charge
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 092bd1ff1f36cd948ae3a48bb5655dc1
     m_Address: mvz2:contraption/palace/AmethystPylon
@@ -1179,6 +1242,13 @@ MonoBehaviour:
     - Main
     - Sound
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0ed470f103647d8429034cfb3db18fbc
+    m_Address: mvz2:entity/contraption/time_bomb
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 0ee514c074ca3dd4cafad1abc2e8d5a6
     m_Address: mvz2:mobile_blueprint/undead_flying_object_blue
     m_ReadOnly: 0
@@ -1410,6 +1480,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 119620b92e8026044982534873f81a6a
+    m_Address: mvz2:entity/boss/kraken
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 11ac6f32e59e29e4aa1067a79c215185
     m_Address: mvz2:mobile_blueprint/soul_furnace
     m_ReadOnly: 0
@@ -1510,6 +1587,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 13026b5d2e6efdc4e9f551e6433d1600
     m_Address: mvz2:note/background_halloween
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1302921f4e5d60c48988c4559f03a94f
+    m_Address: mvz2:ui/level/progress_bar/kraken_background
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -1781,6 +1865,13 @@ MonoBehaviour:
     - Main
     - Sound
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 15dcdb0b2cc2a8a46b27bd8cee0be1e4
+    m_Address: mvz2:achievements/notify/curse_unlocked
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 15de98ead800a9c4ca2520692b758a9f
     m_Address: mvz2:enemy/halloween/SuperMegaZombie
     m_ReadOnly: 0
@@ -1893,6 +1984,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 16d8ae1b40eaded4f9770dc99b287a0a
+    m_Address: mvz2:arcade/krakens_revenge
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 16dd5f741bfc0694694c611f5d1de198
     m_Address: mvz2:entity/bubble/hit
     m_ReadOnly: 0
@@ -1962,6 +2060,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sound
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 17603344107c96a4c928f40181f9bfa1
+    m_Address: mvz2:achievements/notify/music_room_unlocked
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 1774c2ed9635c694080b89ce4c6e09bf
     m_Address: mvz2:entity/enemy/holy_sword
@@ -2293,7 +2398,7 @@ MonoBehaviour:
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 1c1ebf5d824609c4b9d3e923a986d1f2
-    m_Address: mvz2:enemy/EXPAND/RandomSkeleton
+    m_Address: mvz2:enemy/Random/RandomSkeleton
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -2333,6 +2438,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sound
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1c8fb5a201f2bfb4e8b305bedea3e7f2
+    m_Address: mvz2:note/mountain
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 1ca1d7816d59cbe48bf40c774794bc5e
     m_Address: mvz2:entity/ghost/ghost_cry3
@@ -2397,6 +2509,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1d0d588ab1fc59142b84d05714bc8dde
+    m_Address: mvz2:entity/Silverfish/Silverfish_kill
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 1d619edd17fa97f4d84f6f598fd740ad
     m_Address: mvz2:mobile_blueprint/vulture
     m_ReadOnly: 0
@@ -2446,6 +2565,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1df351e73509faf4490f67d55a6e2029
+    m_Address: mvz2:entity/contraption/EXPANDispenser/EXPANDispenser_DrivenserGear
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 1e040a7ca0ea87148a69fcf7c9a900a3
     m_Address: mvz2:mechanism
     m_ReadOnly: 0
@@ -2466,6 +2592,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1e419583af9144740988beecf5ba6bf2
+    m_Address: mvz2:ui/almanac/EXPAND_Tag/BodyType
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 1e506edb309b8d746a23a81efefd33c2
     m_Address: mvz2:entity/effect/skyward_beam
@@ -2511,6 +2644,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 1f0a8eaf9b153b3429a373a0155f968f
     m_Address: mvz2:entity/contraption/tnt
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1f2f47a5236a63143822fc0d6b242417
+    m_Address: mvz2:options/HeavyWeaponContraptionSwap
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -2581,6 +2721,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 1fadbf08bd9a0504db10721f41834d1c
     m_Address: mvz2:entity/contraption/EXPAND_Contraption/ExplosionCore_GlowingObsidian
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1fb58e13be515ac4ba86881026972d7b
+    m_Address: mvz2:misc/kraken_appears
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -2658,6 +2805,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 20e366ae3ad04144489c4e881a2d2b4a
     m_Address: mvz2:entity/enemy/skeleton
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 20f62567e2777f949a40677808f8a129
+    m_Address: mvz2:misc/nitoris_key
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -2859,6 +3013,13 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 22abe1d2d3d11004ca61de9239bb6755
+    m_Address: mvz2:effect/cursed_fire_breath
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 22b85ec07e4d4cf4fa6cd20ae2b6cf65
     m_Address: mvz2:armor/NetherVanguardHelmet
     m_ReadOnly: 0
@@ -2916,7 +3077,7 @@ MonoBehaviour:
     - Music
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 2331249d33be2bc43943801aaf3558eb
-    m_Address: mvz2:enemy/EXPAND/RandomZombie
+    m_Address: mvz2:enemy/Random/RandomZombie
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -3216,6 +3377,13 @@ MonoBehaviour:
     - Main
     - Sound
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2677b35242f2f93439793805fd1929ca
+    m_Address: mvz2:misc/kraken_pov_underwater
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 268b8b4827c8ede4195ce3bff8a0e620
     m_Address: mvz2:projectile/fire_charge
     m_ReadOnly: 0
@@ -3265,6 +3433,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 271cc8677a82aeb4e9571fe68b871c9c
+    m_Address: mvz2:kraken_roar
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 274fe14239cfc904690be243b7a2e8dc
     m_Address: mvz2:icons/blueprint_lock
     m_ReadOnly: 0
@@ -3295,6 +3470,20 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 2844d55fd599f0348a29e3ba6776c932
     m_Address: mvz2:mainmenu/almanac
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 28515643b5cf3d544b0ad98b4aa6ea51
+    m_Address: mvz2:enemy/Random/RandomMannequin
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2852f645bc702264a8d5c7c1ccf69d07
+    m_Address: mvz2:level/dream/EXPAND/DreamNightHouseCover
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -3341,6 +3530,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sound
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 28b2a81d2dfedf444826311414e56ef0
+    m_Address: mvz2:icon/frozen_feet
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 28c640ffd2f69164ba7d916c0450857b
     m_Address: mvz2:enemy/ship/Endermite
@@ -3782,6 +3978,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2e457e9c18fa62b45aea568a8906b0a9
+    m_Address: mvz2:entity/Silverfish/Silverfish_say4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 2e48453c7c8a82149a6f02ac874f5d38
     m_Address: mvz2:customize
     m_ReadOnly: 0
@@ -3866,6 +4069,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2f1f69a067e5f814abad8f4787aff611
+    m_Address: mvz2:entity/armor/EXPAND_armor/HostHelmet_censored
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 2f323def3212a0b42b94148483971c52
     m_Address: mvz2:starshards/mountain
     m_ReadOnly: 0
@@ -3882,6 +4092,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 2f3ddf82a6251b743b3e647d2f839e64
     m_Address: mvz2:mobile_blueprint/magichest
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2f4081f86456f1642acda342a85435c1
+    m_Address: mvz2:arcade/InfinityFrankenstein
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -3907,6 +4124,20 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2fb4610d3736e804c9c5282a578ae64e
+    m_Address: mvz2:entity/effect/kraken_death_ray
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 30001ef2c68ab2b4fbb8fb8e8d3c6d8b
+    m_Address: mvz2:kraken_laser_ready_roar
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 3006a32148cf3bb478c9021243d90895
     m_Address: mvz2:contraption/EXPAND/ExplosionCore
@@ -3950,6 +4181,13 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 30beb36a0adec5443b340f638e3e518f
+    m_Address: mvz2:entity/contraption/EXPANDispenser/EXPANDispenser_PistenserTop
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 311343d4a0954c14cb62acbaf0e5ef16
     m_Address: mvz2:projectile/seija_bullet
     m_ReadOnly: 0
@@ -3978,6 +4216,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 319a842257d3a074a807a2a2806fe3fa
+    m_Address: mvz2:castle_level_sub
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Music
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 31a2ed62f5e848b4ba2a5fe086f96e72
     m_Address: mvz2:entity/EXPAND_Enemy/mega_mutant_zombie
     m_ReadOnly: 0
@@ -3991,6 +4236,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sound
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 31fe0f41d379d7b4e8b6b728f403c20d
+    m_Address: mvz2:misc/nitoris_machine
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 320d8175eed475b46895644e463de091
     m_Address: mvz2:mobile_blueprint/NetherCourier
@@ -4110,6 +4362,20 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 333884de44c808948bd4de8115aed4c9
+    m_Address: mvz2:underwater_ambience
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 33407578696d9d4498f6ca0dcff042dd
+    m_Address: mvz2:kraken_death_ray
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 3358e00bce0b2da4cafbb5941d366592
     m_Address: mvz2:mainmenu/help
@@ -4355,6 +4621,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3642e43cee363bd47b7df8b75dd10e21
+    m_Address: mvz2:talks/mountain
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Meta
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 364cbf731035032499adb5896b6b058e
     m_Address: mvz2:grind2
     m_ReadOnly: 0
@@ -4453,6 +4726,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3783dfea2c3291a47afbf50095ff6951
+    m_Address: mvz2:artifacts/InfiniteCore_Old
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 379066792c259bc4395550f6e7dec161
     m_Address: mvz2:throw
     m_ReadOnly: 0
@@ -4518,6 +4798,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 3816b1ac92926794f8be0374fd4656aa
     m_Address: mvz2:mobile_blueprint/NetherTroopCarrier
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 38202251749970243b3779ef6623045c
+    m_Address: mvz2:misc/kraken_broken_eye
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -4761,6 +5048,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3aef6ace1e13e7042ab8f59884bdb4dc
+    m_Address: mvz2:kraken_hatch_close
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 3afaf2b4c67113848b1fff109e80f52d
     m_Address: mvz2:revived
     m_ReadOnly: 0
@@ -4781,6 +5075,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3b4bbe1587df62b4797ea16b8f5a188e
+    m_Address: mvz2:projectile/EXPAND_projectile/AndesiteAlloySpike
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 3b514fad3b9b8fd49aa628ea1cc401a1
     m_Address: mvz2:enemy/castle/AssaultDullahan
@@ -4833,6 +5134,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 3bdb573813cd1d040af044de95c31862
     m_Address: mvz2:mobile_blueprint/PirateZombie
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3bdf7dcfe0783c24a906a5f5318e710f
+    m_Address: mvz2:arcade/InfinityNightmare
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -5209,6 +5517,13 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3fff445d83fdbd0418217dbd59fa499f
+    m_Address: mvz2:contraption/mountain/time_bomb
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 401ca0bfd92ce274a9ca8b1c10c04cf0
     m_Address: mvz2:enemy/halloween/FlagSkeleton
     m_ReadOnly: 0
@@ -5320,13 +5635,6 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Meta
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 412474974d83c1441840e3f07734ae7c
-    m_Address: mvz2:level/dream/DreamNight
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Main
-    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 412713fe007467441a2952c3fd3f3ba9
     m_Address: mvz2:entity/contraption/black_hole_bomb
@@ -5503,6 +5811,13 @@ MonoBehaviour:
     - AreaModel
     - Main
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4345fda2cd86628478a1ce628b29dd6c
+    m_Address: mvz2:characters/seija_icon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 434824b4c6871cb40b7121122b27dfd9
     m_Address: mvz2:charged_bolt2
     m_ReadOnly: 0
@@ -5594,6 +5909,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 444693e6215c24448a6ed93131579cac
+    m_Address: mvz2:time_bomb_appears
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 44565ef1fc6252749a4404e7143e3343
     m_Address: mvz2:mobile_blueprint/BrainInVat
     m_ReadOnly: 0
@@ -5607,6 +5929,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4480fd7f73fb4c14680778916ba67ec1
+    m_Address: mvz2:effect/kraken_drainage_splash
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 4494512fbdc4ae74493dde69625e10d7
     m_Address: mvz2:random/iron/break1
@@ -5663,6 +5992,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Music
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 44fdc3f416c1b094a80c7e2502b3a910
+    m_Address: mvz2:entity/contraption/anti_gravity_pad
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 450e6aea7722acc4191546342ffd43e8
     m_Address: mvz2:entity/nightmareaper/wheel_of_death_start
@@ -5733,6 +6069,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 45ea938212880e445acc9a1f73e32018
+    m_Address: mvz2:effect/rising_ice_pillar
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 45fa75a2fd2faf34298c3a83332f9035
     m_Address: mvz2:ui/almanac/EXPAND_Tag/lightLevel
@@ -5806,6 +6149,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 467655dda6a792442875b3c72b9aaf73
     m_Address: mvz2:icon/wither_particles
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 46ae3466e50026e44918c501f0c02ba9
+    m_Address: mvz2:enemy/mountain/leather_capped_drowned
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -5980,7 +6330,7 @@ MonoBehaviour:
     - Model
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 48bfd4b3f4a245340b38d0fcab0c7edd
-    m_Address: mvz2:enemy/EXPAND/RandomImp
+    m_Address: mvz2:enemy/Random/RandomImp
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -6008,7 +6358,7 @@ MonoBehaviour:
     - Sound
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 48f4733abfcc21d4a9d0b71aa00e1967
-    m_Address: mvz2:mobile_blueprint/snipenser
+    m_Address: mvz2:mobile_blueprint/Snipenser
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -6086,6 +6436,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 49ce9f6fb80015c47ae81c9411d9d103
     m_Address: mvz2:entity/contraption/golden_dropper
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4a15051768bd02a429ae025a3a8812db
+    m_Address: mvz2:entity/contraption/EXPAND_Contraption/CopperDropper_0235
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -6259,8 +6616,22 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4b87b9c210c08fe4983993690b764c1e
+    m_Address: mvz2:death_tarot
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 4b87f74f6f1e97f4386165be6bd910c9
     m_Address: mvz2:ui/level/target_skyward_beacon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4bae6e5f7f5b40a4fbb3390236587c73
+    m_Address: mvz2:entity/boss/kraken_tentacle
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -6342,6 +6713,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4d2bd3cd0a578c944b9b26cc3042cf0d
+    m_Address: mvz2:critical
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 4d302cd3c2b446b43995be19e002dc43
     m_Address: mvz2:entity/EXPAND_Enemy/HeavyGutant
@@ -6461,6 +6839,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4e291712c9eb42d439feadd7b17f058b
+    m_Address: mvz2:ui/almanac/damage_type_tags
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 4e3cd9bca2bf19f41a4dabfa8af2d5ae
     m_Address: mvz2:spider_cry2
@@ -6616,6 +7001,13 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5051d60c79867e94ba378af6397db7f7
+    m_Address: mvz2:level/halloween/depth_map
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 508b6af64add28a4aa27df24e84640ff
     m_Address: mvz2:map/dream/map
     m_ReadOnly: 0
@@ -6692,6 +7084,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sound
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 512d13e3df1de6d4c9c6d4450a48aa28
+    m_Address: mvz2:level/mountain/depth_map
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 514ab93d42a9aac4095942b065e3352d
     m_Address: mvz2:contraption/dream/drivenser
@@ -6973,6 +7372,20 @@ MonoBehaviour:
     - Main
     - Sound
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 548b398968776fe499100956f8e71e0c
+    m_Address: mvz2:effect/critical_sparks
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 54ad5c4d8faf2904ba63b26bc46ce577
+    m_Address: mvz2:misc/fake_chapter_transition_7
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 54bc088c32f11c04db97b3da3dbe1c02
     m_Address: mvz2:entity/Player/Player_hurt_Old
     m_ReadOnly: 0
@@ -7112,6 +7525,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sound
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 56b942bdf4381c8429fffea76d2f9088
+    m_Address: mvz2:units/kraken
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 56d9698bb3001c84ca50c3f36113cb5d
     m_Address: mvz2:entity/effect/combat_trail_punch
@@ -7344,6 +7764,13 @@ MonoBehaviour:
     - Main
     - Meta
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5944025fda4d2094b8cf2f64c041365a
+    m_Address: mvz2:mobile_blueprint/time_bomb
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 59570312d7625f042870edf5afca18e7
     m_Address: mvz2:mobile_blueprint/StoneGenerator
     m_ReadOnly: 0
@@ -7437,6 +7864,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 5a887b75643f0234094fdd97781c272e
     m_Address: mvz2:entity/EXPAND_Enemy/C6/WraithDullhan
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5aec50f2d3cad4848a37653c78595409
+    m_Address: mvz2:level/dream/EXPAND/NightmareNightSky
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -7540,12 +7974,26 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5c9d92b859873624595f1e4a9722c4fc
+    m_Address: mvz2:entity/effect/critical_spark
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 5ca362fac41be824dbf32d58fb7bb26c
     m_Address: mvz2:entity/terror/terror_cry3
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
     - Sound
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5cabc55ed05492d4486f84b9eb04388b
+    m_Address: mvz2:effect/nightmare_portal_pandora
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 5cb65fd577d7e08419b04d3ec0a43859
     m_Address: mvz2:entity/wither_skeleton/wither_skeleton2
@@ -7695,6 +8143,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 5da6821f9e8a8a44f863cd3f63615cd0
     m_Address: mvz2:mobile_blueprint/GlowingObsidian
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5dbc9f602d05f2c4487c5f86fcd17525
+    m_Address: mvz2:entity/boss/kraken_charge_line
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -7855,7 +8310,7 @@ MonoBehaviour:
     - Model
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 5fb13e85c6dadb1439d91ada7c9d577c
-    m_Address: mvz2:enemy/EXPAND/Akuah
+    m_Address: mvz2:enemy/Random/Akuah
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -7898,6 +8353,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 5ff28871fd459c0479645419965e61d4
     m_Address: mvz2:mobile_blueprint/undead_flying_object_rainbow
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 600d5920c6039f040bc0c11816818368
+    m_Address: mvz2:characters/marisa_icon
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -8176,6 +8638,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 63bfb0648a3690647862ded6613bbead
+    m_Address: mvz2:entity/projectile/EXPAND_projectiles/AndesiteAlloySpike
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 63e64c26dd6685b47b1f1682392df422
     m_Address: mvz2:entity/contraption/EXPAND_Contraption/StoneGenerator
     m_ReadOnly: 0
@@ -8281,6 +8750,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6537608cf1a243044ad2a7b5364d0306
+    m_Address: mvz2:mountain_map
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Music
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 6547c6ff033b6bb4ab184eb67c67183f
     m_Address: mvz2:harp
     m_ReadOnly: 0
@@ -8371,13 +8847,6 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 6626f4ec92be21645802c6030cab1aeb
-    m_Address: mvz2:mountain_map
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Main
-    - Music
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 662ad73b6df279841bdbeb127460cf96
     m_Address: mvz2:entity/EXPAND_Enemy/Mannequin/WickedHermitMannequin
@@ -8610,12 +9079,26 @@ MonoBehaviour:
     - Main
     - Sound
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6922b0b1b8e4a3d4eaabc2e3c1bcde66
+    m_Address: mvz2:kraken_death
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 6972e1bfaf4fd3d418c8fe9b4d15e478
     m_Address: mvz2:mobile_blueprint/HeavyWeaponRegen
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
     - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6982e56759ecce941b8e874f44295878
+    m_Address: mvz2:boss/kraken_tentacle
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 6990d1364b53e3b40b784f6e3b7754e5
     m_Address: mvz2:mobile_blueprint/shikaisen_staff
@@ -8812,6 +9295,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6ccf9f2e24fcc0b4c86908d53b865817
+    m_Address: mvz2:entity/armor/EXPAND_shield/OakDoor
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 6cd4f38f05c55804dbfef3281bf43251
     m_Address: mvz2:entity/EXPAND_Enemy/WintherMage
@@ -9044,6 +9534,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6fbdb1f1d4d6ba44fbbcf0abbe8cd3f1
+    m_Address: mvz2:entity/boss/kraken_laser_gun
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 6fd7f39aa0a47b84687c0fb1016c4945
     m_Address: mvz2:ui/select_all
     m_ReadOnly: 0
@@ -9155,6 +9652,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sound
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 71b4461aed005fd4cb5084cfffcc4554
+    m_Address: mvz2:archive/mountain_note
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 71f48786f7f9b7842918c094e82252c9
     m_Address: mvz2:entity/zombie_cow/say4
@@ -9359,15 +9863,15 @@ MonoBehaviour:
     - Main
     - Sound
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 74c9e214b0751ab4f8816ddfb4e09745
-    m_Address: mvz2:mobile_blueprint/TorchKongfuZombie
+  - m_GUID: 74b06f4b29b2a654a826531705e9f36a
+    m_Address: mvz2:entity/contraption/mine_tnt_body
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 74d20e5d00a671e4c8fc95b83b0e9703
-    m_Address: mvz2:entity/contraption/EXPAND_Contraption/EXPANDispenser_Drivenser
+  - m_GUID: 74c9e214b0751ab4f8816ddfb4e09745
+    m_Address: mvz2:mobile_blueprint/TorchKongfuZombie
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -9904,6 +10408,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7b02c064d8862d043b3f72e9b597fb6b
+    m_Address: mvz2:mobile_blueprint/kraken
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 7b0c65aa1b6f186488a0e171913281ba
     m_Address: mvz2:effect/pagoda_laser
     m_ReadOnly: 0
@@ -10183,6 +10694,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7db8af8a2bd227c4ab008d2eeaa1514e
+    m_Address: mvz2:arcade/ShootBalloon2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 7df0f4c9f219e794795e1e3082cfd0bb
     m_Address: mvz2:enemy/castle/NetherArcher
@@ -10639,6 +11157,13 @@ MonoBehaviour:
     - Main
     - Music
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 82c6e658f46d763498c78528bca383a4
+    m_Address: mvz2:misc/eye_on_nitoris_machine
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 82ca6d08081ef804899c8e96a1492992
     m_Address: mvz2:entity/contraption/freezenser
     m_ReadOnly: 0
@@ -10702,6 +11227,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 83dec3f12f9e3b6488eac50496909347
+    m_Address: mvz2:entity/boss/kraken_gatlin
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 83e1ae8913a9ec8419039be064f49ee1
     m_Address: mvz2:entity/enemy/imperial_sword
     m_ReadOnly: 0
@@ -10730,6 +11262,13 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8486146f42c7dd543afe7f56c74fda34
+    m_Address: mvz2:arcade/iz/puzzle_among_us
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 8494573086f607245af4f3dd35644156
     m_Address: mvz2:ui/level/pause_image_3
     m_ReadOnly: 0
@@ -10743,6 +11282,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 84a592dd8e4487b4daeb56d239c14555
+    m_Address: mvz2:entity/EXPAND_Enemy/C6/Balloon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 84a7f7624ce186d43bdfe0a7c6d53f6b
     m_Address: mvz2:entity/contraption/giant_bowl
@@ -10758,6 +11304,13 @@ MonoBehaviour:
     - Main
     - Sound
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 84de6080eb4ceb14ba8e79f53d55a5b5
+    m_Address: mvz2:misc/new_prosthesis
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 84ea5899875c5414d909271bfb0c2d74
     m_Address: mvz2:arcade/TrueAndFalseSteve
     m_ReadOnly: 0
@@ -10767,6 +11320,20 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 850d4c9b6833d8047ac10f992af536ff
     m_Address: mvz2:products/artifact_slot
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 851cb5aaad3ad1d49b513f782589fe3f
+    m_Address: mvz2:arcade/iz/puzzle_break_apart
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 852536933faed164ea28577a7706b1a5
+    m_Address: mvz2:ui/level/held_target_bubble
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -10989,6 +11556,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 879d4f2efbb04984881af139f0189b52
+    m_Address: mvz2:enemy/mountain/iron_helmetted_drowned
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 87b336d7b20b7a145a9300914c7bf0e8
     m_Address: mvz2:characters/marisa
     m_ReadOnly: 0
@@ -11164,6 +11738,13 @@ MonoBehaviour:
     - Main
     - Sound
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8a53854f8710b3145ac47d4faba478f0
+    m_Address: mvz2:contraption/upgrade/anti_gravity_pad
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 8a70d92a6c7b75340b98df7a8a5bee15
     m_Address: mvz2:random/crystal/crystal3
     m_ReadOnly: 0
@@ -11192,6 +11773,13 @@ MonoBehaviour:
     - Main
     - MapModel
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8aca6e4a3c9a32444bd754d29229c461
+    m_Address: mvz2:entity/boss/kraken_eye_green
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 8aed62c87bd530a44ac53df8b4ede2b0
     m_Address: mvz2:steve_roar1
     m_ReadOnly: 0
@@ -11212,6 +11800,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sound
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8b47a02d8a5b94646a64744a176ef476
+    m_Address: mvz2:mobile_blueprint/RandomSpider
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 8b54263a7ca06cd478193e70b407f293
     m_Address: mvz2:entity/projectile/fire_trail
@@ -11283,15 +11878,15 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 8c379122e36e4f3479596153acc3e20d
-    m_Address: mvz2:contraption/GoldCard/EXPANDispenser/EXPANDispenser_Drivenser
+  - m_GUID: 8c5ca34c05e942546b33c8461e020be1
+    m_Address: mvz2:entity/EXPAND_Enemy/SkeletonHead
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
-    - Model
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 8c5ca34c05e942546b33c8461e020be1
-    m_Address: mvz2:entity/EXPAND_Enemy/SkeletonHead
+  - m_GUID: 8c64ca25f06e50342a0dc9628c381323
+    m_Address: mvz2:misc/gems_icon
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -11408,6 +12003,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Meta
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 8dbbb5f727946924da65631b77bd8cc1
+    m_Address: mvz2:options/HeavyWeaponBulletCount
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 8dcc2690d2c749b4ea16902b528af25c
     m_Address: mvz2:ui/almanac/EXPAND_Tag/Contraption_EXPAND
@@ -11751,6 +12353,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9183a57c807999f448422b7fc08ba742
+    m_Address: mvz2:misc/kraken_entangled
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 918f12843c5e74a42a07dbd415e91d1c
     m_Address: mvz2:effect/soulfire
     m_ReadOnly: 0
@@ -11865,6 +12474,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 92c38217e084470499178a44014b451c
     m_Address: mvz2:entity/enemy/balloon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 92c4375d1ea0656428e74e371fd3a4d6
+    m_Address: mvz2:misc/debris_of_nitoris_lab
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -12171,6 +12787,13 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 95f829664d0a9a546a6f77238e24443d
+    m_Address: mvz2:arcade/ShootBalloon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 9665e7bba6c3e9849887c079a9f4c3cd
     m_Address: mvz2:damage/hit1
     m_ReadOnly: 0
@@ -12184,6 +12807,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 966ec5d1b3ab917429cae0355d2d4a5c
+    m_Address: mvz2:enemy/mountain/drowned
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 9696331d07114754fbccc29acd1b4846
     m_Address: mvz2:map/gensokyo/pins/castle
@@ -12213,6 +12843,13 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9705ae0c3e12fab4fa3e6b9b67708755
+    m_Address: mvz2:entity/Silverfish/Silverfish_say3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 9764b891ab8483a4ba7e830211f1cda8
     m_Address: mvz2:mobile_blueprint/Bedrock
     m_ReadOnly: 0
@@ -12236,6 +12873,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 97fb6eef6b0b240438ad3bc4f783cf48
     m_Address: mvz2:entity/cart/rainbow_trail
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 981e06318f0565543b9f7d17a3dd56d8
+    m_Address: mvz2:misc/ender_pearl_fragment
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -12320,6 +12964,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 98be614d3bbda5a499685b92f54d26d8
     m_Address: mvz2:entity/EXPAND_Enemy/nether_vanguard_shield
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 98c3c4abfa390cd42b9f9fb459149755
+    m_Address: mvz2:entity/effect/frozen_shard
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -12437,6 +13088,13 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9aaee497935f04c4ca5ed7f9ec77a896
+    m_Address: mvz2:contraption/GoldCard/EXPANDispenser/EXPANDispenser_Drivenser
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 9ab8f328390e02048946a62ab55427d0
     m_Address: mvz2:projectile/meowmere_projectile
     m_ReadOnly: 0
@@ -12542,6 +13200,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9bd684baef76f674694130f5bdda1f93
+    m_Address: mvz2:level/depth_map_default
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 9bdca5ac48ec0b544bbe298bec6e82a7
     m_Address: mvz2:armor/wicked_hermit_hat
     m_ReadOnly: 0
@@ -12614,6 +13279,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 9c4ff1d6b97d4d54fbe7ea3d182965ac
     m_Address: mvz2:arcade/InfinityWither
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9c71c68fc2d193f42aead21219d0c05e
+    m_Address: mvz2:mobile_blueprint/RandomEnemy
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -12752,6 +13424,20 @@ MonoBehaviour:
     - Main
     - Sound
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9db39f74ca6bf954db8bbcb78e4b8841
+    m_Address: mvz2:MobileManeuvers
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Music
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9dd483601f2a1f04ebd970b364f055fa
+    m_Address: mvz2:contraption/mountain/giant_ice
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 9decbf7bacbe3b0429fa80811d0a000a
     m_Address: mvz2:entity/contraption/dream_crystal
     m_ReadOnly: 0
@@ -12796,6 +13482,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 9e859336bcdaf054593a5dc4ca4b79ae
     m_Address: mvz2:mobile_blueprint/dullahan_head
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9e8ab73081f4927499a65ce0b848ba33
+    m_Address: mvz2:level/dream/EXPAND/DreamNightPool
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -12864,12 +13557,33 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9f5deac37b2dd074fbf216b9fd119b57
+    m_Address: mvz2:misc/kraken_shot_by_laser
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9f858d359d58aaf4b8c8c90deffcb3db
+    m_Address: mvz2:misc/balance_insufficient
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 9f887f3e85dc48d4e8d4bd36aa0a9e12
     m_Address: mvz2:entity/effect/nightmare_portal_frame
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
     - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9fc3aa71f87a9934ab4d841cb5a1fa7a
+    m_Address: mvz2:effect/miracle_mallet_minion
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 9fd348792cb250d419f2ac5c7effec83
     m_Address: mvz2:contraption/ship/elastic_cloud
@@ -13004,6 +13718,13 @@ MonoBehaviour:
     - Main
     - Sound
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a10d9e99736eeaf4e983426d14cc2160
+    m_Address: mvz2:mobile_blueprint/kraken_tentacle
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: a1132a67883efb442a49359b288bea2a
     m_Address: mvz2:entity/nightmareaper/wheel_of_death_loop
     m_ReadOnly: 0
@@ -13109,6 +13830,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a2cd642208324b14ebe87ed6b9a48a8b
+    m_Address: mvz2:ui/level/progress_bar/kraken_fill
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: a2cfaa6b4cafa4e4cb84af18ad63d07f
     m_Address: mvz2:ui/level/card_upgrade_mobile
     m_ReadOnly: 0
@@ -13179,12 +13907,33 @@ MonoBehaviour:
     - Main
     - Music
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a3698e01407869b4a9910d4cadeb4c56
+    m_Address: mvz2:note/background_mountain
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a37171e343036dd49a50079cb29a04f4
+    m_Address: mvz2:arcade/iz/puzzle_catzomware
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: a375b3420dd9da54b8197294f005405b
     m_Address: mvz2:huge_wave
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
     - Sound
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a3c56b34ce5f8204792ee0ccd2d1d482
+    m_Address: mvz2:mobile_blueprint/anti_gravity_pad
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: a3df683af025d3e43a240497f95d57be
     m_Address: mvz2:mobile_blueprint/HostHead
@@ -13221,12 +13970,26 @@ MonoBehaviour:
     - Main
     - Sound
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a4527531e0871614782e6617b773c4c9
+    m_Address: mvz2:level/dream/EXPAND/NightmareNightHouseCover
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: a461bc5fcabbccd4f9c5ee8c2e85957e
     m_Address: mvz2:projectile/EXPAND_projectile/PulseArrow
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a4651535c4836dc47bdb75587a5e5155
+    m_Address: mvz2:achievements/notify/arcade_unlocked
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: a4dea0edb3164a64a84a57821e191087
     m_Address: mvz2:random/gravel/hit4
@@ -13293,6 +14056,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: a551336c1b81e2f4f8ab80e9da99a71b
     m_Address: mvz2:units/colliders/cart
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a57730f571879504b8ec35d2a3f72eb2
+    m_Address: mvz2:boss/kraken
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -13410,8 +14180,15 @@ MonoBehaviour:
     - Main
     - Sound
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: a6a0e2c3323ebcf469d5e3591dfb9e2a
-    m_Address: mvz2:entity/contraption/EXPANDispenser/EXPANDispenser_Drivenser
+  - m_GUID: a66d2eb5f06b4cf42b3a4bfbf639842b
+    m_Address: mvz2:level/dream/depth_map
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a6a4e37a98e19de4f8c76ac4b2ad5e2c
+    m_Address: mvz2:entity/EXPAND_Enemy/Host/AberrantHostZombie
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -13459,6 +14236,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a74f451fe1273464584432c71c90cd9e
+    m_Address: mvz2:entity/Silverfish/Silverfish_say2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: a7b657bef639dc54dba8f816b2a7510e
     m_Address: mvz2:mobile_blueprint/Zalat
     m_ReadOnly: 0
@@ -13503,6 +14287,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: a81e7ee6085bf10488c8ac5cec8948f8
     m_Address: mvz2:misc/fall_from_ship
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a82bf19cd8ff1cb46a9f6192aba0b587
+    m_Address: mvz2:mobile_blueprint/RandomMannequin
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -13662,6 +14453,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aa1476bbdb242744497d6c716caa764d
+    m_Address: mvz2:entity/boss/kraken_core
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: aa57240ce488f26419e9106c10fac142
     m_Address: mvz2:enemy/dream/HostIMP
     m_ReadOnly: 0
@@ -13809,6 +14607,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ac237bc3a80a23240b1314ff7617b5a3
+    m_Address: mvz2:arcade/InfinityLockedChest
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: ac23f927050170d419427bf1e53befa8
     m_Address: mvz2:travel
     m_ReadOnly: 0
@@ -13942,6 +14747,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ae01cffe24012cd45af046845ed4fb09
+    m_Address: mvz2:level/dream/EXPAND/DreamNightSky
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: ae0c515886ad9094d94d5b5e179d3c29
     m_Address: mvz2:entity/contraption/EXPAND_Contraption/MineTNT
     m_ReadOnly: 0
@@ -14034,7 +14846,7 @@ MonoBehaviour:
     - Sound
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: aeb5279dbbbd54846a56726179e3aa6f
-    m_Address: mvz2:enemy/EXPAND/RandomSpider
+    m_Address: mvz2:enemy/Random/RandomSpider
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -14105,6 +14917,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: af725a78e9cd5dc48b3a9e744405b7b7
     m_Address: mvz2:mainmenu/view/mountain
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: af8792d825c458342b0f0f787135ae6c
+    m_Address: mvz2:entity/effect/nightmare_portal_background_pandora
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -14236,6 +15055,13 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b215c5c72fa809a4790f6932f86f74c4
+    m_Address: mvz2:contraption/mountain/giant_magma_block
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: b2385c35695e45846a215788533e520a
     m_Address: mvz2:entity/boss/seija
     m_ReadOnly: 0
@@ -14273,6 +15099,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: b2bf598c00945bb44bb3ca45c9a2a9f6
     m_Address: mvz2:characters/tokiko
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b2e7ce43aa269844fb7ad1df34213bbf
+    m_Address: mvz2:arcade/InfinityGiant
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -14480,6 +15313,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b4afdab92f4b85646b50d18d8a20820f
+    m_Address: mvz2:kraken_barrage
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: b4b1a3333741b8540887756663edbb40
     m_Address: mvz2:artifacts/AngelsFeather
@@ -14742,6 +15582,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: b72151badb68c8846ac8c796bf412fa4
     m_Address: mvz2:mobile_blueprint/gargoyle
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b727fdfa047071d4cb97c0358353372b
+    m_Address: mvz2:level/castle/depth_map
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -15292,6 +16139,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bef3ead7a1b3dc64f8747353a026d63c
+    m_Address: mvz2:arcade/HeavyWeaponShootBalloon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: bf13519ae2dc4d14d863408fe29d69be
     m_Address: mvz2:entity/enemy/nether_mage_head
     m_ReadOnly: 0
@@ -15383,6 +16237,20 @@ MonoBehaviour:
     - Main
     - Music
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c028a39a673529145b343b4759699d3f
+    m_Address: mvz2:kraken_eyes
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c05fe6d7322c4ca4893c859973615f67
+    m_Address: mvz2:talk/dialog_dong
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c0655f7eda371c24089f99668e480771
     m_Address: mvz2:armor/EXPAND_armor/NetheriteHelmet
     m_ReadOnly: 0
@@ -15403,6 +16271,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c101e038c6933884ba46b093beaafa76
+    m_Address: mvz2:effect/frozen_shards
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c10d5cdc8afb68b48a2e80b9dae85b0f
     m_Address: mvz2:bash
@@ -15579,6 +16454,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c33ac363acb8a8c4880d6010ec060ab0
+    m_Address: mvz2:entity/boss/kraken_eye_blue
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c3528ccc027f8fa4eb5e9c88b946e4ec
     m_Address: mvz2:icon/CorropoisonParticles
     m_ReadOnly: 0
@@ -15697,6 +16579,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c5150f205c1c6e9449ff556aef025772
+    m_Address: mvz2:effect/kraken_land_tentacle
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c5167c16588c16a4b8dbc189e1b255b6
     m_Address: mvz2:enemy/EXPAND/LGBTMage
@@ -15838,6 +16727,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c72f28152d4661448a12bf4e6dd5f319
+    m_Address: mvz2:arcade/iz/puzzle_im_in_charge_now
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c739a0e8065c7794eab33b1e0e3f511f
     m_Address: mvz2:mobile_blueprint/KingSkeleton
     m_ReadOnly: 0
@@ -15886,6 +16782,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c809229c55a81fc44aef503393a05467
+    m_Address: mvz2:ui/level/progress_bar/kraken_foreground
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c82886228e56ce84d8d101bb2e34ab8d
     m_Address: mvz2:armor/reflective_barrier
@@ -15942,6 +16845,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c88cae2b803e4044da6496756af7679e
+    m_Address: mvz2:entity/boss/kraken_eyelid_right
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c88dad8213774ad48b823b141be673dc
     m_Address: mvz2:ui/almanac/placement_tags_upgrade_new
@@ -16076,6 +16986,13 @@ MonoBehaviour:
     - Main
     - Sound
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c9d19f5411337a243beed27052d79af6
+    m_Address: mvz2:chapter_transition/title_mountain
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c9f12aabd02fce54b9b5287418b50d8b
     m_Address: mvz2:entity/EXPAND_Enemy/NetherVanguard
     m_ReadOnly: 0
@@ -16188,6 +17105,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cad4a017e4796ce438f3f3a952553710
+    m_Address: mvz2:cave_ambience
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: cae291a26fe838c4491591b3de78b60f
     m_Address: mvz2:ui/almanac/EXPAND_Tag/Contraption_C0
     m_ReadOnly: 0
@@ -16224,7 +17148,14 @@ MonoBehaviour:
     - Sound
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: cb9206e7898044c42b1f727f243a7140
-    m_Address: mvz2:entity/contraption/CopperDropper
+    m_Address: mvz2:entity/contraption/EXPAND_Contraption/CopperDropper
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cbaafa442f23ad146b1ebdae6a6ec378
+    m_Address: mvz2:misc/kraken_broken
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -16266,11 +17197,18 @@ MonoBehaviour:
     - Model
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: cc21ce47179fe4b49abbeea41fa19aac
-    m_Address: mvz2:enemy/EXPAND/RandomMutant
+    m_Address: mvz2:enemy/Random/RandomMutant
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cc48b9528f68b20458956276aed0c2e9
+    m_Address: mvz2:mobile_blueprint/HeavyWeaponContraptionSwap
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: cc6b3e7a91e2c864fb023c7055695568
     m_Address: mvz2:level/grids/broken_tile_slope
@@ -16566,6 +17504,13 @@ MonoBehaviour:
     - Main
     - Sound
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cf506c317725f7e4fb2b1623a0aedadf
+    m_Address: mvz2:entity/EXPAND_Enemy/endermite_death
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: cf5b6c4d9b2f72044be7bef083dec0dc
     m_Address: mvz2:pickup/starshards/mountain
     m_ReadOnly: 0
@@ -16607,6 +17552,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cfec3fbf52a48584eb64d7f307e7ea2e
+    m_Address: mvz2:entity/effect/ice_pillar
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: cff194d91b96447408745e2c876346ba
     m_Address: mvz2:mobile_blueprint/ImpMannequin
@@ -16965,6 +17917,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d4329f3886884fe4cb949dcdd8ec8e10
+    m_Address: mvz2:level/dream/EXPAND/DreamNightGround
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: d43314d709d29c443ba83fc45b0067b0
     m_Address: mvz2:entity/mummy/mummy_death
     m_ReadOnly: 0
@@ -17112,6 +18071,13 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d5f69c91b35367c409d432fcb781653a
+    m_Address: mvz2:entity/armor/EXPAND_shield/IronDoor
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: d6598510d1ea3de4aac158689e0dd22d
     m_Address: mvz2:tesla_attack
     m_ReadOnly: 0
@@ -17121,6 +18087,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: d666b54ec2852694a99c839ab3cea3b6
     m_Address: mvz2:entity/boss/the_giant_pacman
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d66d84e359546d04eaddcc22eeff9431
+    m_Address: mvz2:entity/boss/kraken_cannon
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -17205,6 +18178,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: d78d9022ea6d2f9439a7e3aa0b525246
     m_Address: mvz2:artifacts/extending_arm
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d79738f9c32550d43bda5b5aa5eeafbd
+    m_Address: mvz2:entity/contraption/time_bomb_number
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -17484,7 +18464,7 @@ MonoBehaviour:
     - Model
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: dbad33881065c2d468c0a476c164b85d
-    m_Address: mvz2:enemy/EXPAND/RandomEnemy
+    m_Address: mvz2:enemy/Random/RandomEnemy
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -17693,6 +18673,13 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: deb495fd1d3e94049b97f37eb1ad8db4
+    m_Address: mvz2:characters/nitori
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: deb74e74f1a1e1c47912a17f544cfcee
     m_Address: mvz2:units/humanoid/humanoid
     m_ReadOnly: 0
@@ -17849,6 +18836,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: e0c7697228ff843469a11a3a633766bb
     m_Address: mvz2:ui/gear
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e0dc55bc6d3f63e48b8469ea7687839a
+    m_Address: mvz2:level/dream/EXPAND/NightmareNightGround
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -18050,13 +19044,6 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: e3c74e05995ec5f47a3c0173025c6c78
-    m_Address: mvz2:enemy/EXPAND/RandomMannequin
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Main
-    - Model
-    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: e3d0bf369d5ed8e4cbffc7768e07ed35
     m_Address: mvz2:entity/projectile/iwanna_spike
     m_ReadOnly: 0
@@ -18084,6 +19071,20 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e3fe9b61a70a9ab4bb7d31587c942d33
+    m_Address: mvz2:killed
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e41236a6967813e4ab29d3ff8f9adcc7
+    m_Address: mvz2:entity/boss/kraken_charge_spot
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: e42bc5d20b830a14881649237e6f6723
     m_Address: mvz2:enemy/palace/rolling_hay_bale
@@ -18281,6 +19282,13 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e6e1cb37a3ce65d4da721fb510fcb246
+    m_Address: mvz2:entity/effect/nightmare_portal_frame_pandora
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: e6e320f9df0a37c49a0d6f38ffae7cdc
     m_Address: mvz2:entity/EXPAND_Enemy/RandomEnemy/RandomSpider
     m_ReadOnly: 0
@@ -18316,6 +19324,13 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e730faf94d12d364892e6bd4e9e54d49
+    m_Address: mvz2:misc/misty_lake
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: e732382db38cd764888b963c49cc59c5
     m_Address: mvz2:note/dream
     m_ReadOnly: 0
@@ -18350,6 +19365,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e7e3e3ce1446ec845a9bdbe0320f999e
+    m_Address: mvz2:characters/reimu
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: e7e70c8e0d9cf5e439933ce8deae4f1f
     m_Address: mvz2:entity/HeavyWeapon/t_flashbang02
@@ -18428,6 +19450,13 @@ MonoBehaviour:
     - Main
     - Sound
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e8b2d9622f2b83c45ad6bb5621657d79
+    m_Address: mvz2:time_bomb_tick
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: e90a610262d11394bac4d441f4aa728d
     m_Address: mvz2:mobile_blueprint/IronMonkZombie
     m_ReadOnly: 0
@@ -18484,6 +19513,13 @@ MonoBehaviour:
     - Main
     - Sound
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e9a3032d16dcc19458bd14cfcdb98c90
+    m_Address: mvz2:arcade/InfinityRedDragon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: e9a93317158617c46a1be0f06c198735
     m_Address: mvz2:products/EXPANDGiftPack
     m_ReadOnly: 0
@@ -18493,6 +19529,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: e9ab803f0d271bd48b365bc8766feb6b
     m_Address: mvz2:map/gensokyo/map
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e9c2bf7fd23752840a85d59c5bc659eb
+    m_Address: mvz2:entity/effect/miracle_mallet_minion
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -18735,6 +19778,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ec528ff67a6e9334bb92cb1644714112
+    m_Address: mvz2:entity/contraption/giant_ice
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: ec5ff71ab8787124f871adc517ed1852
     m_Address: mvz2:level/halloween/halloween_house_cover
     m_ReadOnly: 0
@@ -18825,6 +19875,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ed8c345a10a1aab46863da3a86fc5857
+    m_Address: mvz2:entity/Silverfish/Silverfish_say1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: edbf8d7615f557542ba5d6015f37ebf0
     m_Address: mvz2:entity/EXPAND_Enemy/ReverserBody0
@@ -18987,8 +20044,22 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eff83f4b92807d34aa8a6930548d2f54
+    m_Address: mvz2:entity/contraption/small_dispenser
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: f0125c799657eb041aea02f63549e0a0
     m_Address: mvz2:level/dream/nightmare_sky
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f018b21b00230354680e60dfedb54de6
+    m_Address: mvz2:entity/boss/kraken_eyeball_red
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -19316,6 +20387,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f323863dc4a7d3d409736848c3a1773c
+    m_Address: mvz2:characters/aya
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: f32e04f547babbf47bf4fc44801f9e22
     m_Address: mvz2:spawns
     m_ReadOnly: 0
@@ -19472,6 +20550,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: f50672681eeea164bb9d49a49dc9e5e7
     m_Address: mvz2:entity/armor/EXPAND_armor/DiamondHelmet
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f51e605779f2951469683e6e88f6c210
+    m_Address: mvz2:icons/frozen
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -19807,7 +20892,7 @@ MonoBehaviour:
     - Model
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: f91aa05739c7db1439b005f2b5a4f981
-    m_Address: mvz2:enemy/EXPAND/RandomKingSkeleton
+    m_Address: mvz2:enemy/Random/RandomKingSkeleton
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -19952,6 +21037,13 @@ MonoBehaviour:
     - Main
     - Sound
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fb247d0a2aa14b8459e51b9d2d077ee6
+    m_Address: mvz2:misc/kappa_base
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: fb49bf03d7a39f74493d7f10e7512dfc
     m_Address: mvz2:ui/level/progress_bar/the_giant_background
     m_ReadOnly: 0
@@ -19979,6 +21071,20 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fb894f09f771fb848bd8954d4dc470ea
+    m_Address: mvz2:kraken_hatch_open
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fb8c64466349e53458c02d90fbd0af9b
+    m_Address: mvz2:entity/contraption/EXPANDispenser/EXPANDispenser_Drivenser
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: fb8d1a996398fc349b3d0ef7daaba903
     m_Address: mvz2:projectile/seija_magic_bomb
@@ -20014,6 +21120,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fc64b68d2d2e38d4cbd9aba0ed6561f8
+    m_Address: mvz2:ui/almanac/EXPAND_Tag/EXPANDTagBackgrounds
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: fc7453eba6c52d340834cd81aef0fc98
     m_Address: mvz2:morse_code_reverse
@@ -20092,6 +21205,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fd6b648c3ace4054eba0eaec5b127edc
+    m_Address: mvz2:enemy/mountain/drowned_base
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: fd81cc50c2effc04687a0f7feb588738
     m_Address: mvz2:enemy/dream/parasite_terror
     m_ReadOnly: 0
@@ -20169,6 +21289,13 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fe61435b2f5f991449ea687a333363e7
+    m_Address: mvz2:effect/kraken_death_ray
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: fe6913d3412e73740ad2ce7d1cea2624
     m_Address: mvz2:contraption/mountain/teleporter
     m_ReadOnly: 0
@@ -20225,6 +21352,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fee0eb032707cc4459eed6057bd29175
+    m_Address: mvz2:kraken_pain
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: fee9b43affcd8f447aa2989b0c0abee5
     m_Address: mvz2:arcade/iz/puzzle_fire_in_the_hole
     m_ReadOnly: 0
@@ -20245,6 +21379,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ff0adb57a3638a248a03ce203da2c8e3
+    m_Address: mvz2:units/kraken_land_tentacle_weapon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: ff1139cf5b4ce3e408ba7ca6e7fd9ab0
     m_Address: mvz2:castle_level
