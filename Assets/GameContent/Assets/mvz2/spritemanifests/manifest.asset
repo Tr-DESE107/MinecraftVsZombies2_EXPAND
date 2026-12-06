@@ -3223,101 +3223,20 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/Akuah
     texture: {fileID: 2800000, guid: de2fbe9526d795e44bf696299627c57d, type: 3}
     tags: []
-  - name: entity/EXPAND_Enemy/AngryGhast
-    texture: {fileID: 2800000, guid: e155d02fcd88b6d47b6c40b7c64e9aae, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/AngryReverser
-    texture: {fileID: 2800000, guid: 374395b45140e824b8e4b9e06c1b75dd, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Anubiskull
-    texture: {fileID: 2800000, guid: 73294a588306fae4da404780c0acc3e3, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/AquaticSpider
-    texture: {fileID: 2800000, guid: 40917e5514d4e964aa4edfccefa8c53f, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/AquaticSpider_death
-    texture: {fileID: 2800000, guid: 6b23736b521bd0440b674f16a0460be6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Bedserker
-    texture: {fileID: 2800000, guid: a6559072dba7fa4468fa5b18eec1f3ce, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Berserker
-    texture: {fileID: 2800000, guid: 01bed07da808e93428d93f2323c74c6a, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Berserker_clothing
-    texture: {fileID: 2800000, guid: 40bc86920be37bc4cb2b15d875a1b62c, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/BloodlustHostZombie
-    texture: {fileID: 2800000, guid: 5da060fd0c18d944a99a8898f32280b2, type: 3}
-    tags: []
   - name: entity/EXPAND_Enemy/BruteZombie
     texture: {fileID: 2800000, guid: dfb8cb068f506d8459456dcf3e07d38b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/ChiefCannoneerZombie
-    texture: {fileID: 2800000, guid: fd527d0a29c8d2c46b18fdc2709c22d4, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/Cobblestone
     texture: {fileID: 2800000, guid: febc336ac09c358449eedd782617acf6, type: 3}
     tags: []
-  - name: entity/EXPAND_Enemy/DrunkardMonkZombie
-    texture: {fileID: 2800000, guid: 933250d176c80344e81129e139acc3cd, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/dullahan
-    texture: {fileID: 2800000, guid: f9f585d00bd0e1d4aadd7940c664f912, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/endermite
-    texture: {fileID: 2800000, guid: 62946c4ec1c56824b9e5ae35201dc267, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/endermite_death
-    texture: {fileID: 2800000, guid: cf506c317725f7e4fb2b1623a0aedadf, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/EnragedHostZombie
-    texture: {fileID: 2800000, guid: 75610e8daf86e8c41ad89c76cd4e7e17, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/evil_mage
-    texture: {fileID: 2800000, guid: f54f9459361d9c341858ca8a6962f5a3, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/FlagbearerZombie
-    texture: {fileID: 2800000, guid: 4370147feee335f4f85f01b22b96cbd2, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/FlyingPot
-    texture: {fileID: 2800000, guid: 92e7e7f767cea1e419eb3e8f2c03015e, type: 3}
-    tags: []
   - name: entity/EXPAND_Enemy/Heads_EXPAND
     texture: {fileID: 2800000, guid: 99922579875e5484a9060a6a44afba78, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HeavyGutant
-    texture: {fileID: 2800000, guid: 4d302cd3c2b446b43995be19e002dc43, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/Hemperor
     texture: {fileID: 2800000, guid: 2a4207e3942d55b42bc64e450611fc1c, type: 3}
     tags: []
-  - name: entity/EXPAND_Enemy/HostMutant
-    texture: {fileID: 2800000, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HostMutant2
-    texture: {fileID: 2800000, guid: 58c6512707afe544a8fe8f1c6738e909, type: 3}
-    tags: []
   - name: entity/EXPAND_Enemy/Husk
     texture: {fileID: 2800000, guid: 726a4f9a95e028c4fbdf2f52183acded, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/JollyRoger
-    texture: {fileID: 2800000, guid: 144bf53f477c34746a32038fa074cc0c, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/JollyRogerZombie
-    texture: {fileID: 2800000, guid: f260093dfccad914bbfc6362ce0f6872, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KingofReverser
-    texture: {fileID: 2800000, guid: 2a199a01abf97e24799713ea789db115, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KingofReverserWand
-    texture: {fileID: 2800000, guid: 2ef3025eca7007943b1a959a47ba8c6e, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KingSkeleton
-    texture: {fileID: 2800000, guid: 4f7522d4b371a4c4c9601192a52d26fa, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KogasaZombie
-    texture: {fileID: 2800000, guid: 12086666cd792fe46b418bbd1c7340b8, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/LEOLau
     texture: {fileID: 2800000, guid: fd9ad7c66df138e4089d9de9d50b3639, type: 3}
@@ -3325,14 +3244,8 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/LGBTMage
     texture: {fileID: 2800000, guid: c0e02c96206b419449d126677178c74e, type: 3}
     tags: []
-  - name: entity/EXPAND_Enemy/MannequinTNT
-    texture: {fileID: 2800000, guid: 954cc06df5e669a43bf9d336ccf19910, type: 3}
-    tags: []
   - name: entity/EXPAND_Enemy/MegaMutantVillager
     texture: {fileID: 2800000, guid: ada278ae5ff1fa840b8dd74240dc2c13, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/MegaZombie
-    texture: {fileID: 2800000, guid: 948c5ad7c0a10bc4fad381b36a5d60d7, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/mega_mutant_zombie
     texture: {fileID: 2800000, guid: 31a2ed62f5e848b4ba2a5fe086f96e72, type: 3}
@@ -3343,125 +3256,14 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/MindElite
     texture: {fileID: 2800000, guid: c2e96058c96b6ec44a4ef62502b72388, type: 3}
     tags: []
-  - name: entity/EXPAND_Enemy/MonkZombie
-    texture: {fileID: 2800000, guid: 9994cdef8f77dc64c8b87ec562fcc3cb, type: 3}
-    tags: []
   - name: entity/EXPAND_Enemy/Murasame
     texture: {fileID: 2800000, guid: 6f001492ba9cbb04ba86c462ba404049, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/MusketeerZombie
-    texture: {fileID: 2800000, guid: 8a4d031a7b9504044ade6c6e1f8abbbb, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/MutantVillager
     texture: {fileID: 2800000, guid: 912d19169545f9c4abbd98e6ac62753a, type: 3}
     tags: []
-  - name: entity/EXPAND_Enemy/necromancerhead
-    texture: {fileID: 2800000, guid: acfb07ddb9ad00744b4b7b50233231da, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherArcher
-    texture: {fileID: 2800000, guid: 92a790a86f5d19946a5dc8efe8b47c38, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherBrickShield
-    texture: {fileID: 2800000, guid: 7c30cefcf1eacb64faa09f604493cdd4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherCourier
-    texture: {fileID: 2800000, guid: 4daa8f763112e754083924f9d3d29e04, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherFlag
-    texture: {fileID: 2800000, guid: f01e3579eb453fa4ca9d2f45afcb7291, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherTroopCarrier
-    texture: {fileID: 2800000, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherVanguard
-    texture: {fileID: 2800000, guid: c9f12aabd02fce54b9b5287418b50d8b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherVanguardShield
-    texture: {fileID: 2800000, guid: 9d4afc3347e4ab74cbee8a8770deddac, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherWarrior
-    texture: {fileID: 2800000, guid: 70bddf2f49c9f784ab16859628feafb6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherWarriorShield
-    texture: {fileID: 2800000, guid: 5fd32a3960b8edd4d89fcd70dcb87ff3, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/nether_vanguard_shield
-    texture: {fileID: 2800000, guid: 98be614d3bbda5a499685b92f54d26d8, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NightmareDisciple
-    texture: {fileID: 2800000, guid: c2aa38fe12afc8b408156c23b53f38b4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PhaseSpider
-    texture: {fileID: 2800000, guid: bcd84c9f2a5e9694798c2f077f298a5d, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PhaseSpider_death
-    texture: {fileID: 2800000, guid: f681e55e70c51fb4497ea6393646387a, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PirateBomb
-    texture: {fileID: 2800000, guid: 017e46206dc60f9449621afd595a4d77, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PirateIMP
-    texture: {fileID: 2800000, guid: 6376a807c8042aa4d97898d399a3886c, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PirateSkeleton
-    texture: {fileID: 2800000, guid: 820a7750be8b8464da332e609acb1646, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PirateZombie
-    texture: {fileID: 2800000, guid: 1f962bc3215f7e844ba8e93afb3398ec, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RaiderSkull
-    texture: {fileID: 2800000, guid: e50630d78a2fedb438493ddc59a2208d, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomEnemy
-    texture: {fileID: 2800000, guid: 0aa5ccb57de84d941aef1205bb1219a9, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomKingSkeleton
-    texture: {fileID: 2800000, guid: b13c3fbc306a24341911cb0231949ec1, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomMannequin
-    texture: {fileID: 2800000, guid: ff9eff07fe22a764e83ed19a25169123, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomMutant
-    texture: {fileID: 2800000, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomSkeleton
-    texture: {fileID: 2800000, guid: d8452731205578b4e9b7c59890255ce2, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomZombie
-    texture: {fileID: 2800000, guid: e5a2b51b04d7cb341aca110547a3ec0b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomZombieWall
-    texture: {fileID: 2800000, guid: e318019ce39b4634c928b30fcef9d747, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Red_MonkZombie
-    texture: {fileID: 2800000, guid: 4440268da916c7441be04ae4200cb5e4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Reverser
-    texture: {fileID: 2800000, guid: 4402b5e26c8f49d48b2b77d6938f95bb, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/ReverserArm
-    texture: {fileID: 2800000, guid: 19367036b5ca6424f82e919a1c6d205d, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/ReverserBody0
-    texture: {fileID: 2800000, guid: edbf8d7615f557542ba5d6015f37ebf0, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/ReverserBody1
-    texture: {fileID: 2800000, guid: f93254b2bdb08be49a7e75dd050b27ed, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SailorZombie
-    texture: {fileID: 2800000, guid: e1789c706b5a8914b913bb0e0fd8f330, type: 3}
-    tags: []
   - name: entity/EXPAND_Enemy/SamuraiZombie
     texture: {fileID: 2800000, guid: 0092d96c8f3c343468247995cf274e1d, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SixQiZombie
-    texture: {fileID: 2800000, guid: 00dd0018d6bd193489043b82463cc7c3, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SkeletonHead
-    texture: {fileID: 2800000, guid: 8c5ca34c05e942546b33c8461e020be1, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/skeleton_mage
-    texture: {fileID: 2800000, guid: b36ea7fdb66d26c45a6624502763ca81, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/SpiderQueen
     texture: {fileID: 2800000, guid: 4d44ee70be474aa42a441d61c0ad08f7, type: 3}
@@ -3469,20 +3271,8 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/SpiderQueen_death
     texture: {fileID: 2800000, guid: f8d557de66232d649822b444bbc0dc09, type: 3}
     tags: []
-  - name: entity/EXPAND_Enemy/SquidDrowned
-    texture: {fileID: 2800000, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
-    tags: []
   - name: entity/EXPAND_Enemy/TeslaTrooper
     texture: {fileID: 2800000, guid: 5864d688036366a4189ccc01ce7e060d, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/TorchKongfuZombie
-    texture: {fileID: 2800000, guid: 165a945045c255843b5681f8fa31c975, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/TorchKongfuZombie_qianxu
-    texture: {fileID: 2800000, guid: 03795254d93bb494ab75f39799726b7b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/TyrantBedserker
-    texture: {fileID: 2800000, guid: bdd43ff2f7e3bcc47ad9202d737d70fd, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/Vampire
     texture: {fileID: 2800000, guid: b59de1a585020644590d514251641b14, type: 3}
@@ -3493,23 +3283,8 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/VillagerGhast
     texture: {fileID: 2800000, guid: 6fa12b075469f014a80ae6de1b91a3aa, type: 3}
     tags: []
-  - name: entity/EXPAND_Enemy/WintherHeadwear
-    texture: {fileID: 2800000, guid: 814e7d18a782a814082fba56dfa17f38, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/WintherMage
-    texture: {fileID: 2800000, guid: 6cd4f38f05c55804dbfef3281bf43251, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/WitherSkeletonHorse
-    texture: {fileID: 2800000, guid: 7e8eb47bed3d1b741b1db0ad5acb7e8b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/wither_bone_wall
-    texture: {fileID: 2800000, guid: 8e37a38233db98d43831108933ff5930, type: 3}
-    tags: []
   - name: entity/EXPAND_Enemy/XCarrierMutant
     texture: {fileID: 2800000, guid: b4023026b7e35b34cb5b9364eb3c3238, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/YinYangFlag
-    texture: {fileID: 2800000, guid: 087a7911e7c5bfc4b869372e8a1d0e2d, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/ZalatClone
     texture: {fileID: 2800000, guid: 4b5e3ee846ba9404896b4aa729309dad, type: 3}
@@ -4579,6 +4354,189 @@ MonoBehaviour:
   - name: entity/effect/EXPAND_Effects/WarriorResistanceShield
     texture: {fileID: 2800000, guid: 852fa113f9164b840861b767b6a8529e, type: 3}
     tags: []
+  - name: entity/EXPAND_Enemy/C1/evil_mage
+    texture: {fileID: 2800000, guid: f54f9459361d9c341858ca8a6962f5a3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C1/KingSkeleton
+    texture: {fileID: 2800000, guid: 4f7522d4b371a4c4c9601192a52d26fa, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C1/MegaZombie
+    texture: {fileID: 2800000, guid: 948c5ad7c0a10bc4fad381b36a5d60d7, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C1/wither_bone_wall
+    texture: {fileID: 2800000, guid: 8e37a38233db98d43831108933ff5930, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/AngryGhast
+    texture: {fileID: 2800000, guid: e155d02fcd88b6d47b6c40b7c64e9aae, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/AquaticSpider
+    texture: {fileID: 2800000, guid: 40917e5514d4e964aa4edfccefa8c53f, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/AquaticSpider_death
+    texture: {fileID: 2800000, guid: 6b23736b521bd0440b674f16a0460be6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/BloodlustHostZombie
+    texture: {fileID: 2800000, guid: 5da060fd0c18d944a99a8898f32280b2, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/EnragedHostZombie
+    texture: {fileID: 2800000, guid: 75610e8daf86e8c41ad89c76cd4e7e17, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/HostMutant
+    texture: {fileID: 2800000, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/HostMutant2
+    texture: {fileID: 2800000, guid: 58c6512707afe544a8fe8f1c6738e909, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/NightmareDisciple
+    texture: {fileID: 2800000, guid: c2aa38fe12afc8b408156c23b53f38b4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/PhaseSpider
+    texture: {fileID: 2800000, guid: bcd84c9f2a5e9694798c2f077f298a5d, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/PhaseSpider_death
+    texture: {fileID: 2800000, guid: f681e55e70c51fb4497ea6393646387a, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/AngryReverser
+    texture: {fileID: 2800000, guid: 374395b45140e824b8e4b9e06c1b75dd, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/Anubiskull
+    texture: {fileID: 2800000, guid: 73294a588306fae4da404780c0acc3e3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/Bedserker
+    texture: {fileID: 2800000, guid: a6559072dba7fa4468fa5b18eec1f3ce, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/Berserker
+    texture: {fileID: 2800000, guid: 01bed07da808e93428d93f2323c74c6a, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/dullahan
+    texture: {fileID: 2800000, guid: f9f585d00bd0e1d4aadd7940c664f912, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/KingofReverser
+    texture: {fileID: 2800000, guid: 2a199a01abf97e24799713ea789db115, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/KingofReverserWand
+    texture: {fileID: 2800000, guid: 2ef3025eca7007943b1a959a47ba8c6e, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/necromancerhead
+    texture: {fileID: 2800000, guid: acfb07ddb9ad00744b4b7b50233231da, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherArcher
+    texture: {fileID: 2800000, guid: 92a790a86f5d19946a5dc8efe8b47c38, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherBrickShield
+    texture: {fileID: 2800000, guid: 7c30cefcf1eacb64faa09f604493cdd4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherCourier
+    texture: {fileID: 2800000, guid: 4daa8f763112e754083924f9d3d29e04, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherFlag
+    texture: {fileID: 2800000, guid: f01e3579eb453fa4ca9d2f45afcb7291, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherTroopCarrier
+    texture: {fileID: 2800000, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherVanguard
+    texture: {fileID: 2800000, guid: c9f12aabd02fce54b9b5287418b50d8b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherVanguardShield
+    texture: {fileID: 2800000, guid: 9d4afc3347e4ab74cbee8a8770deddac, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherWarrior
+    texture: {fileID: 2800000, guid: 70bddf2f49c9f784ab16859628feafb6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherWarriorShield
+    texture: {fileID: 2800000, guid: 5fd32a3960b8edd4d89fcd70dcb87ff3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/nether_vanguard_shield
+    texture: {fileID: 2800000, guid: 98be614d3bbda5a499685b92f54d26d8, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/RaiderSkull
+    texture: {fileID: 2800000, guid: e50630d78a2fedb438493ddc59a2208d, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/Reverser
+    texture: {fileID: 2800000, guid: 4402b5e26c8f49d48b2b77d6938f95bb, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/TyrantBedserker
+    texture: {fileID: 2800000, guid: bdd43ff2f7e3bcc47ad9202d737d70fd, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/WintherHeadwear
+    texture: {fileID: 2800000, guid: 814e7d18a782a814082fba56dfa17f38, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/WintherMage
+    texture: {fileID: 2800000, guid: 6cd4f38f05c55804dbfef3281bf43251, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/WitherSkeletonHorse
+    texture: {fileID: 2800000, guid: 7e8eb47bed3d1b741b1db0ad5acb7e8b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/DrunkardMonkZombie
+    texture: {fileID: 2800000, guid: 933250d176c80344e81129e139acc3cd, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/FlagbearerZombie
+    texture: {fileID: 2800000, guid: 4370147feee335f4f85f01b22b96cbd2, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/FlyingPot
+    texture: {fileID: 2800000, guid: 92e7e7f767cea1e419eb3e8f2c03015e, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/MonkZombie
+    texture: {fileID: 2800000, guid: 9994cdef8f77dc64c8b87ec562fcc3cb, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/Red_MonkZombie
+    texture: {fileID: 2800000, guid: 4440268da916c7441be04ae4200cb5e4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/SixQiZombie
+    texture: {fileID: 2800000, guid: 00dd0018d6bd193489043b82463cc7c3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/skeleton_mage
+    texture: {fileID: 2800000, guid: b36ea7fdb66d26c45a6624502763ca81, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/TorchKongfuZombie
+    texture: {fileID: 2800000, guid: 165a945045c255843b5681f8fa31c975, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/TorchKongfuZombie_qianxu
+    texture: {fileID: 2800000, guid: 03795254d93bb494ab75f39799726b7b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/YinYangFlag
+    texture: {fileID: 2800000, guid: 087a7911e7c5bfc4b869372e8a1d0e2d, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/ChiefCannoneerZombie
+    texture: {fileID: 2800000, guid: fd527d0a29c8d2c46b18fdc2709c22d4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/endermite
+    texture: {fileID: 2800000, guid: 62946c4ec1c56824b9e5ae35201dc267, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/endermite_death
+    texture: {fileID: 2800000, guid: cf506c317725f7e4fb2b1623a0aedadf, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/HeavyGutant
+    texture: {fileID: 2800000, guid: 4d302cd3c2b446b43995be19e002dc43, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/JollyRoger
+    texture: {fileID: 2800000, guid: 144bf53f477c34746a32038fa074cc0c, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/JollyRogerZombie
+    texture: {fileID: 2800000, guid: f260093dfccad914bbfc6362ce0f6872, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/KogasaZombie
+    texture: {fileID: 2800000, guid: 12086666cd792fe46b418bbd1c7340b8, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/MusketeerZombie
+    texture: {fileID: 2800000, guid: 8a4d031a7b9504044ade6c6e1f8abbbb, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/PirateBomb
+    texture: {fileID: 2800000, guid: 017e46206dc60f9449621afd595a4d77, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/PirateIMP
+    texture: {fileID: 2800000, guid: 6376a807c8042aa4d97898d399a3886c, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/PirateSkeleton
+    texture: {fileID: 2800000, guid: 820a7750be8b8464da332e609acb1646, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/PirateZombie
+    texture: {fileID: 2800000, guid: 1f962bc3215f7e844ba8e93afb3398ec, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/SailorZombie
+    texture: {fileID: 2800000, guid: e1789c706b5a8914b913bb0e0fd8f330, type: 3}
+    tags: []
   - name: entity/EXPAND_Enemy/C6/AncientGhost
     texture: {fileID: 2800000, guid: b61c5078162e1274e8a13b8e115a4c33, type: 3}
     tags: []
@@ -4606,6 +4564,24 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/C6/WraithWarrior
     texture: {fileID: 2800000, guid: 0b65bbdc14d04884da554c22c439bb55, type: 3}
     tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaMutantDrowned
+    texture: {fileID: 2800000, guid: 4f37f60ef652ef742bfa0f7929a94fe9, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/Nautilus
+    texture: {fileID: 2800000, guid: b53fd7377e052e643bb83d48dc8e4f5b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/Siren
+    texture: {fileID: 2800000, guid: 61bba4a36f9bb144891b62ebedb7161a, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SirenDrowned
+    texture: {fileID: 2800000, guid: 022947fb86228bd4db8ef65bae27f19e, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SquidDrowned
+    texture: {fileID: 2800000, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/ZombieNautilus
+    texture: {fileID: 2800000, guid: 944177445aaa80345b9d2f749fe34d78, type: 3}
+    tags: []
   - name: entity/EXPAND_Enemy/Host/AberrantHostZombie
     texture: {fileID: 2800000, guid: a6a4e37a98e19de4f8c76ac4b2ad5e2c, type: 3}
     tags: []
@@ -4627,6 +4603,9 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/Mannequin/HerobrineSuit
     texture: {fileID: 2800000, guid: 4036976acf82622429e22bb5619bad51, type: 3}
     tags: []
+  - name: entity/EXPAND_Enemy/Mannequin/MannequinTNT
+    texture: {fileID: 2800000, guid: 954cc06df5e669a43bf9d336ccf19910, type: 3}
+    tags: []
   - name: entity/EXPAND_Enemy/Mannequin/MutantDESE107
     texture: {fileID: 2800000, guid: 7bcc33aabbd2bdf4b88f38a476c86f34, type: 3}
     tags: []
@@ -4642,8 +4621,29 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/Mannequin/WickedHermitMannequin
     texture: {fileID: 2800000, guid: 662ad73b6df279841bdbeb127460cf96, type: 3}
     tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomEnemy
+    texture: {fileID: 2800000, guid: 0aa5ccb57de84d941aef1205bb1219a9, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomKingSkeleton
+    texture: {fileID: 2800000, guid: b13c3fbc306a24341911cb0231949ec1, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomMannequin
+    texture: {fileID: 2800000, guid: ff9eff07fe22a764e83ed19a25169123, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomMutant
+    texture: {fileID: 2800000, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomSkeleton
+    texture: {fileID: 2800000, guid: d8452731205578b4e9b7c59890255ce2, type: 3}
+    tags: []
   - name: entity/EXPAND_Enemy/RandomEnemy/RandomSpider
     texture: {fileID: 2800000, guid: e6e320f9df0a37c49a0d6f38ffae7cdc, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomZombie
+    texture: {fileID: 2800000, guid: e5a2b51b04d7cb341aca110547a3ec0b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomZombieWall
+    texture: {fileID: 2800000, guid: e318019ce39b4634c928b30fcef9d747, type: 3}
     tags: []
   - name: entity/projectile/EXPAND_projectiles/AndesiteAlloySpike
     texture: {fileID: 2800000, guid: 63bfb0648a3690647862ded6613bbead, type: 3}
@@ -13079,186 +13079,6 @@ MonoBehaviour:
     index: 4
     sprite: {fileID: -1212583474, guid: de2fbe9526d795e44bf696299627c57d, type: 3}
     tags: []
-  - name: entity/EXPAND_Enemy/AngryGhast
-    index: 0
-    sprite: {fileID: 64811970, guid: e155d02fcd88b6d47b6c40b7c64e9aae, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/AngryGhast
-    index: 1
-    sprite: {fileID: 809851686, guid: e155d02fcd88b6d47b6c40b7c64e9aae, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/AngryGhast
-    index: 2
-    sprite: {fileID: 423444056, guid: e155d02fcd88b6d47b6c40b7c64e9aae, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/AngryReverser
-    index: 0
-    sprite: {fileID: 1845857506, guid: 374395b45140e824b8e4b9e06c1b75dd, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/AngryReverser
-    index: 1
-    sprite: {fileID: 1461832065, guid: 374395b45140e824b8e4b9e06c1b75dd, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/AngryReverser
-    index: 2
-    sprite: {fileID: 1205679468, guid: 374395b45140e824b8e4b9e06c1b75dd, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/AngryReverser
-    index: 3
-    sprite: {fileID: 195996433, guid: 374395b45140e824b8e4b9e06c1b75dd, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/AngryReverser
-    index: 4
-    sprite: {fileID: -804860303, guid: 374395b45140e824b8e4b9e06c1b75dd, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/AngryReverser
-    index: 5
-    sprite: {fileID: 862771601, guid: 374395b45140e824b8e4b9e06c1b75dd, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Anubiskull
-    index: 0
-    sprite: {fileID: 1241274539, guid: 73294a588306fae4da404780c0acc3e3, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Anubiskull
-    index: 1
-    sprite: {fileID: 1969525468, guid: 73294a588306fae4da404780c0acc3e3, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Anubiskull
-    index: 2
-    sprite: {fileID: -1724481462, guid: 73294a588306fae4da404780c0acc3e3, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Anubiskull
-    index: 3
-    sprite: {fileID: -1598104868, guid: 73294a588306fae4da404780c0acc3e3, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Anubiskull
-    index: 4
-    sprite: {fileID: -320826552, guid: 73294a588306fae4da404780c0acc3e3, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Anubiskull
-    index: 5
-    sprite: {fileID: -1374216230, guid: 73294a588306fae4da404780c0acc3e3, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Anubiskull
-    index: 6
-    sprite: {fileID: 1694946562, guid: 73294a588306fae4da404780c0acc3e3, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Anubiskull
-    index: 7
-    sprite: {fileID: 1273587342, guid: 73294a588306fae4da404780c0acc3e3, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Anubiskull
-    index: 8
-    sprite: {fileID: -89958863, guid: 73294a588306fae4da404780c0acc3e3, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/AquaticSpider
-    index: 0
-    sprite: {fileID: 2005272663, guid: 40917e5514d4e964aa4edfccefa8c53f, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/AquaticSpider
-    index: 1
-    sprite: {fileID: -1601187460, guid: 40917e5514d4e964aa4edfccefa8c53f, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/AquaticSpider
-    index: 2
-    sprite: {fileID: 1550055559, guid: 40917e5514d4e964aa4edfccefa8c53f, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/AquaticSpider
-    index: 3
-    sprite: {fileID: -1435546099, guid: 40917e5514d4e964aa4edfccefa8c53f, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/AquaticSpider
-    index: 4
-    sprite: {fileID: 1293688760, guid: 40917e5514d4e964aa4edfccefa8c53f, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/AquaticSpider_death
-    index: 0
-    sprite: {fileID: 1101437062, guid: 6b23736b521bd0440b674f16a0460be6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/AquaticSpider_death
-    index: 1
-    sprite: {fileID: 1260698952, guid: 6b23736b521bd0440b674f16a0460be6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/AquaticSpider_death
-    index: 2
-    sprite: {fileID: 523747295, guid: 6b23736b521bd0440b674f16a0460be6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/AquaticSpider_death
-    index: 3
-    sprite: {fileID: 1877517199, guid: 6b23736b521bd0440b674f16a0460be6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Bedserker
-    index: 0
-    sprite: {fileID: -2016930561, guid: a6559072dba7fa4468fa5b18eec1f3ce, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Bedserker
-    index: 1
-    sprite: {fileID: -1889888790, guid: a6559072dba7fa4468fa5b18eec1f3ce, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Bedserker
-    index: 2
-    sprite: {fileID: -1463710757, guid: a6559072dba7fa4468fa5b18eec1f3ce, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Bedserker
-    index: 3
-    sprite: {fileID: 2131408130, guid: a6559072dba7fa4468fa5b18eec1f3ce, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Bedserker
-    index: 4
-    sprite: {fileID: 1411964412, guid: a6559072dba7fa4468fa5b18eec1f3ce, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Berserker
-    index: 0
-    sprite: {fileID: 103022094, guid: 01bed07da808e93428d93f2323c74c6a, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Berserker
-    index: 1
-    sprite: {fileID: -1826993731, guid: 01bed07da808e93428d93f2323c74c6a, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Berserker
-    index: 2
-    sprite: {fileID: -1499003850, guid: 01bed07da808e93428d93f2323c74c6a, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Berserker
-    index: 3
-    sprite: {fileID: 1022218844, guid: 01bed07da808e93428d93f2323c74c6a, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Berserker
-    index: 4
-    sprite: {fileID: -1414588138, guid: 01bed07da808e93428d93f2323c74c6a, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Berserker_clothing
-    index: 0
-    sprite: {fileID: 174426161, guid: 40bc86920be37bc4cb2b15d875a1b62c, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Berserker_clothing
-    index: 1
-    sprite: {fileID: -760182462, guid: 40bc86920be37bc4cb2b15d875a1b62c, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Berserker_clothing
-    index: 2
-    sprite: {fileID: -2122488040, guid: 40bc86920be37bc4cb2b15d875a1b62c, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/BloodlustHostZombie
-    index: 0
-    sprite: {fileID: -1378508140, guid: 5da060fd0c18d944a99a8898f32280b2, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/BloodlustHostZombie
-    index: 1
-    sprite: {fileID: -344575301, guid: 5da060fd0c18d944a99a8898f32280b2, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/BloodlustHostZombie
-    index: 2
-    sprite: {fileID: -603466652, guid: 5da060fd0c18d944a99a8898f32280b2, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/BloodlustHostZombie
-    index: 3
-    sprite: {fileID: -458630725, guid: 5da060fd0c18d944a99a8898f32280b2, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/BloodlustHostZombie
-    index: 4
-    sprite: {fileID: 1231807659, guid: 5da060fd0c18d944a99a8898f32280b2, type: 3}
-    tags: []
   - name: entity/EXPAND_Enemy/BruteZombie
     index: 0
     sprite: {fileID: -481261004, guid: dfb8cb068f506d8459456dcf3e07d38b, type: 3}
@@ -13278,26 +13098,6 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/BruteZombie
     index: 4
     sprite: {fileID: 578030354, guid: dfb8cb068f506d8459456dcf3e07d38b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/ChiefCannoneerZombie
-    index: 0
-    sprite: {fileID: 2058068227, guid: fd527d0a29c8d2c46b18fdc2709c22d4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/ChiefCannoneerZombie
-    index: 1
-    sprite: {fileID: -1656223774, guid: fd527d0a29c8d2c46b18fdc2709c22d4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/ChiefCannoneerZombie
-    index: 2
-    sprite: {fileID: 79111158, guid: fd527d0a29c8d2c46b18fdc2709c22d4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/ChiefCannoneerZombie
-    index: 3
-    sprite: {fileID: -1085377205, guid: fd527d0a29c8d2c46b18fdc2709c22d4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/ChiefCannoneerZombie
-    index: 4
-    sprite: {fileID: 467352533, guid: fd527d0a29c8d2c46b18fdc2709c22d4, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/Cobblestone
     index: 0
@@ -13322,198 +13122,6 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/Cobblestone
     index: 5
     sprite: {fileID: 825940752, guid: febc336ac09c358449eedd782617acf6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/DrunkardMonkZombie
-    index: 0
-    sprite: {fileID: -1000115360, guid: 933250d176c80344e81129e139acc3cd, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/DrunkardMonkZombie
-    index: 1
-    sprite: {fileID: -2062917739, guid: 933250d176c80344e81129e139acc3cd, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/DrunkardMonkZombie
-    index: 2
-    sprite: {fileID: -1545978876, guid: 933250d176c80344e81129e139acc3cd, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/DrunkardMonkZombie
-    index: 3
-    sprite: {fileID: -963583016, guid: 933250d176c80344e81129e139acc3cd, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/DrunkardMonkZombie
-    index: 4
-    sprite: {fileID: -1230088440, guid: 933250d176c80344e81129e139acc3cd, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/DrunkardMonkZombie
-    index: 5
-    sprite: {fileID: -346521355, guid: 933250d176c80344e81129e139acc3cd, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/DrunkardMonkZombie
-    index: 6
-    sprite: {fileID: 622527520, guid: 933250d176c80344e81129e139acc3cd, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/DrunkardMonkZombie
-    index: 7
-    sprite: {fileID: -264404787, guid: 933250d176c80344e81129e139acc3cd, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/DrunkardMonkZombie
-    index: 8
-    sprite: {fileID: -1340100964, guid: 933250d176c80344e81129e139acc3cd, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/dullahan
-    index: 0
-    sprite: {fileID: -2107956296, guid: f9f585d00bd0e1d4aadd7940c664f912, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/dullahan
-    index: 1
-    sprite: {fileID: -345992927, guid: f9f585d00bd0e1d4aadd7940c664f912, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/dullahan
-    index: 2
-    sprite: {fileID: 1298352251, guid: f9f585d00bd0e1d4aadd7940c664f912, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/dullahan
-    index: 3
-    sprite: {fileID: 1873733335, guid: f9f585d00bd0e1d4aadd7940c664f912, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/dullahan
-    index: 4
-    sprite: {fileID: -1641065907, guid: f9f585d00bd0e1d4aadd7940c664f912, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/dullahan
-    index: 5
-    sprite: {fileID: 1353732996, guid: f9f585d00bd0e1d4aadd7940c664f912, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/endermite
-    index: 0
-    sprite: {fileID: -1671935934, guid: 62946c4ec1c56824b9e5ae35201dc267, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/endermite
-    index: 1
-    sprite: {fileID: -1040180927, guid: 62946c4ec1c56824b9e5ae35201dc267, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/endermite
-    index: 2
-    sprite: {fileID: -263609429, guid: 62946c4ec1c56824b9e5ae35201dc267, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/endermite
-    index: 3
-    sprite: {fileID: 928952648, guid: 62946c4ec1c56824b9e5ae35201dc267, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/endermite
-    index: 4
-    sprite: {fileID: -2111104782, guid: 62946c4ec1c56824b9e5ae35201dc267, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/endermite
-    index: 5
-    sprite: {fileID: -1719395835, guid: 62946c4ec1c56824b9e5ae35201dc267, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/endermite_death
-    index: 0
-    sprite: {fileID: -1849566280, guid: cf506c317725f7e4fb2b1623a0aedadf, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/endermite_death
-    index: 1
-    sprite: {fileID: -757196219, guid: cf506c317725f7e4fb2b1623a0aedadf, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/endermite_death
-    index: 2
-    sprite: {fileID: -886826685, guid: cf506c317725f7e4fb2b1623a0aedadf, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/endermite_death
-    index: 3
-    sprite: {fileID: 1038854137, guid: cf506c317725f7e4fb2b1623a0aedadf, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/EnragedHostZombie
-    index: 0
-    sprite: {fileID: 303600107, guid: 75610e8daf86e8c41ad89c76cd4e7e17, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/EnragedHostZombie
-    index: 1
-    sprite: {fileID: 1805045787, guid: 75610e8daf86e8c41ad89c76cd4e7e17, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/EnragedHostZombie
-    index: 2
-    sprite: {fileID: -1711733211, guid: 75610e8daf86e8c41ad89c76cd4e7e17, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/EnragedHostZombie
-    index: 3
-    sprite: {fileID: 792431162, guid: 75610e8daf86e8c41ad89c76cd4e7e17, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/EnragedHostZombie
-    index: 4
-    sprite: {fileID: 136721130, guid: 75610e8daf86e8c41ad89c76cd4e7e17, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/evil_mage
-    index: 0
-    sprite: {fileID: 1447938660, guid: f54f9459361d9c341858ca8a6962f5a3, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/evil_mage
-    index: 1
-    sprite: {fileID: -2022835186, guid: f54f9459361d9c341858ca8a6962f5a3, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/evil_mage
-    index: 2
-    sprite: {fileID: 1300666056, guid: f54f9459361d9c341858ca8a6962f5a3, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/evil_mage
-    index: 3
-    sprite: {fileID: -1969322706, guid: f54f9459361d9c341858ca8a6962f5a3, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/evil_mage
-    index: 4
-    sprite: {fileID: 460221355, guid: f54f9459361d9c341858ca8a6962f5a3, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/evil_mage
-    index: 5
-    sprite: {fileID: 563106308, guid: f54f9459361d9c341858ca8a6962f5a3, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/evil_mage
-    index: 6
-    sprite: {fileID: 826205950, guid: f54f9459361d9c341858ca8a6962f5a3, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/FlagbearerZombie
-    index: 0
-    sprite: {fileID: 1656361575, guid: 4370147feee335f4f85f01b22b96cbd2, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/FlagbearerZombie
-    index: 1
-    sprite: {fileID: -1312324678, guid: 4370147feee335f4f85f01b22b96cbd2, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/FlagbearerZombie
-    index: 2
-    sprite: {fileID: -1268852344, guid: 4370147feee335f4f85f01b22b96cbd2, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/FlagbearerZombie
-    index: 3
-    sprite: {fileID: 1398318127, guid: 4370147feee335f4f85f01b22b96cbd2, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/FlagbearerZombie
-    index: 4
-    sprite: {fileID: 135434029, guid: 4370147feee335f4f85f01b22b96cbd2, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/FlagbearerZombie
-    index: 5
-    sprite: {fileID: 2083271564, guid: 4370147feee335f4f85f01b22b96cbd2, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/FlagbearerZombie
-    index: 6
-    sprite: {fileID: -1791694275, guid: 4370147feee335f4f85f01b22b96cbd2, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/FlagbearerZombie
-    index: 7
-    sprite: {fileID: 1821630306, guid: 4370147feee335f4f85f01b22b96cbd2, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/FlyingPot
-    index: 0
-    sprite: {fileID: 1763013184, guid: 92e7e7f767cea1e419eb3e8f2c03015e, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/FlyingPot
-    index: 1
-    sprite: {fileID: 460608297, guid: 92e7e7f767cea1e419eb3e8f2c03015e, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/FlyingPot
-    index: 2
-    sprite: {fileID: -1327853964, guid: 92e7e7f767cea1e419eb3e8f2c03015e, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/Heads_EXPAND
     index: 0
@@ -13563,54 +13171,6 @@ MonoBehaviour:
     index: 11
     sprite: {fileID: -1474655904, guid: 99922579875e5484a9060a6a44afba78, type: 3}
     tags: []
-  - name: entity/EXPAND_Enemy/HeavyGutant
-    index: 0
-    sprite: {fileID: 1168458850, guid: 4d302cd3c2b446b43995be19e002dc43, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HeavyGutant
-    index: 1
-    sprite: {fileID: 1274952917, guid: 4d302cd3c2b446b43995be19e002dc43, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HeavyGutant
-    index: 2
-    sprite: {fileID: 89892261, guid: 4d302cd3c2b446b43995be19e002dc43, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HeavyGutant
-    index: 3
-    sprite: {fileID: -1370641569, guid: 4d302cd3c2b446b43995be19e002dc43, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HeavyGutant
-    index: 4
-    sprite: {fileID: 2045948289, guid: 4d302cd3c2b446b43995be19e002dc43, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HeavyGutant
-    index: 5
-    sprite: {fileID: 879226822, guid: 4d302cd3c2b446b43995be19e002dc43, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HeavyGutant
-    index: 6
-    sprite: {fileID: -638294919, guid: 4d302cd3c2b446b43995be19e002dc43, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HeavyGutant
-    index: 7
-    sprite: {fileID: -51753828, guid: 4d302cd3c2b446b43995be19e002dc43, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HeavyGutant
-    index: 8
-    sprite: {fileID: -881795639, guid: 4d302cd3c2b446b43995be19e002dc43, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HeavyGutant
-    index: 9
-    sprite: {fileID: -451129089, guid: 4d302cd3c2b446b43995be19e002dc43, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HeavyGutant
-    index: 10
-    sprite: {fileID: -1036678, guid: 4d302cd3c2b446b43995be19e002dc43, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HeavyGutant
-    index: 11
-    sprite: {fileID: -617781846, guid: 4d302cd3c2b446b43995be19e002dc43, type: 3}
-    tags: []
   - name: entity/EXPAND_Enemy/Hemperor
     index: 0
     sprite: {fileID: -546650442, guid: 2a4207e3942d55b42bc64e450611fc1c, type: 3}
@@ -13643,82 +13203,6 @@ MonoBehaviour:
     index: 7
     sprite: {fileID: -1773254207, guid: 2a4207e3942d55b42bc64e450611fc1c, type: 3}
     tags: []
-  - name: entity/EXPAND_Enemy/HostMutant
-    index: 0
-    sprite: {fileID: 1954274013, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HostMutant
-    index: 1
-    sprite: {fileID: -576353305, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HostMutant
-    index: 2
-    sprite: {fileID: -1592700679, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HostMutant
-    index: 3
-    sprite: {fileID: 1382881645, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HostMutant
-    index: 4
-    sprite: {fileID: 1827107668, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HostMutant
-    index: 5
-    sprite: {fileID: -1669461082, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HostMutant
-    index: 6
-    sprite: {fileID: 984855509, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HostMutant
-    index: 7
-    sprite: {fileID: -266353420, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HostMutant
-    index: 8
-    sprite: {fileID: -871291460, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HostMutant
-    index: 9
-    sprite: {fileID: 1766098522, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HostMutant
-    index: 10
-    sprite: {fileID: -971178084, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HostMutant
-    index: 11
-    sprite: {fileID: -1173104429, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HostMutant
-    index: 12
-    sprite: {fileID: -489567102, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HostMutant
-    index: 13
-    sprite: {fileID: -2130796412, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HostMutant
-    index: 14
-    sprite: {fileID: 2296462, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HostMutant
-    index: 15
-    sprite: {fileID: -659174282, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HostMutant
-    index: 16
-    sprite: {fileID: -687468427, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HostMutant2
-    index: 0
-    sprite: {fileID: 264445295, guid: 58c6512707afe544a8fe8f1c6738e909, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/HostMutant2
-    index: 1
-    sprite: {fileID: -625061782, guid: 58c6512707afe544a8fe8f1c6738e909, type: 3}
-    tags: []
   - name: entity/EXPAND_Enemy/Husk
     index: 0
     sprite: {fileID: -598811263, guid: 726a4f9a95e028c4fbdf2f52183acded, type: 3}
@@ -13738,114 +13222,6 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/Husk
     index: 4
     sprite: {fileID: -381921186, guid: 726a4f9a95e028c4fbdf2f52183acded, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/JollyRoger
-    index: 0
-    sprite: {fileID: 1288127457, guid: 144bf53f477c34746a32038fa074cc0c, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/JollyRoger
-    index: 1
-    sprite: {fileID: 1709418916, guid: 144bf53f477c34746a32038fa074cc0c, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/JollyRogerZombie
-    index: 0
-    sprite: {fileID: 72274300, guid: f260093dfccad914bbfc6362ce0f6872, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/JollyRogerZombie
-    index: 1
-    sprite: {fileID: 173487887, guid: f260093dfccad914bbfc6362ce0f6872, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/JollyRogerZombie
-    index: 2
-    sprite: {fileID: 676499692, guid: f260093dfccad914bbfc6362ce0f6872, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/JollyRogerZombie
-    index: 3
-    sprite: {fileID: -545926707, guid: f260093dfccad914bbfc6362ce0f6872, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/JollyRogerZombie
-    index: 4
-    sprite: {fileID: -946667705, guid: f260093dfccad914bbfc6362ce0f6872, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KingofReverser
-    index: 0
-    sprite: {fileID: 1764816815, guid: 2a199a01abf97e24799713ea789db115, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KingofReverser
-    index: 1
-    sprite: {fileID: -1441241689, guid: 2a199a01abf97e24799713ea789db115, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KingofReverser
-    index: 2
-    sprite: {fileID: 854717448, guid: 2a199a01abf97e24799713ea789db115, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KingofReverser
-    index: 3
-    sprite: {fileID: 2046352019, guid: 2a199a01abf97e24799713ea789db115, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KingofReverser
-    index: 4
-    sprite: {fileID: 539093106, guid: 2a199a01abf97e24799713ea789db115, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KingofReverser
-    index: 5
-    sprite: {fileID: 1826828161, guid: 2a199a01abf97e24799713ea789db115, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KingofReverserWand
-    index: 0
-    sprite: {fileID: 21300000, guid: 2ef3025eca7007943b1a959a47ba8c6e, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KingSkeleton
-    index: 0
-    sprite: {fileID: 1602015279, guid: 4f7522d4b371a4c4c9601192a52d26fa, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KingSkeleton
-    index: 1
-    sprite: {fileID: -855846050, guid: 4f7522d4b371a4c4c9601192a52d26fa, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KingSkeleton
-    index: 2
-    sprite: {fileID: 1151918187, guid: 4f7522d4b371a4c4c9601192a52d26fa, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KingSkeleton
-    index: 3
-    sprite: {fileID: -1080875017, guid: 4f7522d4b371a4c4c9601192a52d26fa, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KingSkeleton
-    index: 4
-    sprite: {fileID: 950147321, guid: 4f7522d4b371a4c4c9601192a52d26fa, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KingSkeleton
-    index: 5
-    sprite: {fileID: 1781986370, guid: 4f7522d4b371a4c4c9601192a52d26fa, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KingSkeleton
-    index: 6
-    sprite: {fileID: 269002808, guid: 4f7522d4b371a4c4c9601192a52d26fa, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KogasaZombie
-    index: 0
-    sprite: {fileID: -1815941701, guid: 12086666cd792fe46b418bbd1c7340b8, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KogasaZombie
-    index: 1
-    sprite: {fileID: 1888855462, guid: 12086666cd792fe46b418bbd1c7340b8, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KogasaZombie
-    index: 2
-    sprite: {fileID: 1479539347, guid: 12086666cd792fe46b418bbd1c7340b8, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KogasaZombie
-    index: 3
-    sprite: {fileID: -585815378, guid: 12086666cd792fe46b418bbd1c7340b8, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KogasaZombie
-    index: 4
-    sprite: {fileID: 1470687961, guid: 12086666cd792fe46b418bbd1c7340b8, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KogasaZombie
-    index: 5
-    sprite: {fileID: -1157297119, guid: 12086666cd792fe46b418bbd1c7340b8, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/LEOLau
     index: 0
@@ -13894,10 +13270,6 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/LGBTMage
     index: 6
     sprite: {fileID: 488333908, guid: c0e02c96206b419449d126677178c74e, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/MannequinTNT
-    index: 0
-    sprite: {fileID: 21300000, guid: 954cc06df5e669a43bf9d336ccf19910, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/MegaMutantVillager
     index: 0
@@ -13958,22 +13330,6 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/MegaMutantVillager
     index: 14
     sprite: {fileID: 1264209895, guid: ada278ae5ff1fa840b8dd74240dc2c13, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/MegaZombie
-    index: 0
-    sprite: {fileID: -1468793151, guid: 948c5ad7c0a10bc4fad381b36a5d60d7, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/MegaZombie
-    index: 1
-    sprite: {fileID: -994561436, guid: 948c5ad7c0a10bc4fad381b36a5d60d7, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/MegaZombie
-    index: 2
-    sprite: {fileID: -1694732556, guid: 948c5ad7c0a10bc4fad381b36a5d60d7, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/MegaZombie
-    index: 3
-    sprite: {fileID: 527946774, guid: 948c5ad7c0a10bc4fad381b36a5d60d7, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/mega_mutant_zombie
     index: 0
@@ -14083,26 +13439,6 @@ MonoBehaviour:
     index: 4
     sprite: {fileID: 1320882283, guid: c2e96058c96b6ec44a4ef62502b72388, type: 3}
     tags: []
-  - name: entity/EXPAND_Enemy/MonkZombie
-    index: 0
-    sprite: {fileID: -2077321725, guid: 9994cdef8f77dc64c8b87ec562fcc3cb, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/MonkZombie
-    index: 1
-    sprite: {fileID: 624386317, guid: 9994cdef8f77dc64c8b87ec562fcc3cb, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/MonkZombie
-    index: 2
-    sprite: {fileID: 1232102315, guid: 9994cdef8f77dc64c8b87ec562fcc3cb, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/MonkZombie
-    index: 3
-    sprite: {fileID: 1656571575, guid: 9994cdef8f77dc64c8b87ec562fcc3cb, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/MonkZombie
-    index: 4
-    sprite: {fileID: 1770381877, guid: 9994cdef8f77dc64c8b87ec562fcc3cb, type: 3}
-    tags: []
   - name: entity/EXPAND_Enemy/Murasame
     index: 0
     sprite: {fileID: 2032054368, guid: 6f001492ba9cbb04ba86c462ba404049, type: 3}
@@ -14118,26 +13454,6 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/Murasame
     index: 3
     sprite: {fileID: -1519332053, guid: 6f001492ba9cbb04ba86c462ba404049, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/MusketeerZombie
-    index: 0
-    sprite: {fileID: -1102968922, guid: 8a4d031a7b9504044ade6c6e1f8abbbb, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/MusketeerZombie
-    index: 1
-    sprite: {fileID: -148507663, guid: 8a4d031a7b9504044ade6c6e1f8abbbb, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/MusketeerZombie
-    index: 2
-    sprite: {fileID: -168768756, guid: 8a4d031a7b9504044ade6c6e1f8abbbb, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/MusketeerZombie
-    index: 3
-    sprite: {fileID: -1082140172, guid: 8a4d031a7b9504044ade6c6e1f8abbbb, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/MusketeerZombie
-    index: 4
-    sprite: {fileID: -210768420, guid: 8a4d031a7b9504044ade6c6e1f8abbbb, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/MutantVillager
     index: 0
@@ -14199,622 +13515,6 @@ MonoBehaviour:
     index: 14
     sprite: {fileID: -189355057, guid: 912d19169545f9c4abbd98e6ac62753a, type: 3}
     tags: []
-  - name: entity/EXPAND_Enemy/necromancerhead
-    index: 0
-    sprite: {fileID: 21300000, guid: acfb07ddb9ad00744b4b7b50233231da, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherArcher
-    index: 0
-    sprite: {fileID: -1127412069, guid: 92a790a86f5d19946a5dc8efe8b47c38, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherArcher
-    index: 1
-    sprite: {fileID: 2434349, guid: 92a790a86f5d19946a5dc8efe8b47c38, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherArcher
-    index: 2
-    sprite: {fileID: -1269400402, guid: 92a790a86f5d19946a5dc8efe8b47c38, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherArcher
-    index: 3
-    sprite: {fileID: -832162633, guid: 92a790a86f5d19946a5dc8efe8b47c38, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherArcher
-    index: 4
-    sprite: {fileID: -1087018440, guid: 92a790a86f5d19946a5dc8efe8b47c38, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherBrickShield
-    index: 0
-    sprite: {fileID: 21300000, guid: 7c30cefcf1eacb64faa09f604493cdd4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherCourier
-    index: 0
-    sprite: {fileID: 965502163, guid: 4daa8f763112e754083924f9d3d29e04, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherCourier
-    index: 1
-    sprite: {fileID: 292446991, guid: 4daa8f763112e754083924f9d3d29e04, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherCourier
-    index: 2
-    sprite: {fileID: 1502118152, guid: 4daa8f763112e754083924f9d3d29e04, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherCourier
-    index: 3
-    sprite: {fileID: 1975423029, guid: 4daa8f763112e754083924f9d3d29e04, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherCourier
-    index: 4
-    sprite: {fileID: 58453656, guid: 4daa8f763112e754083924f9d3d29e04, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherFlag
-    index: 0
-    sprite: {fileID: 1907976018, guid: f01e3579eb453fa4ca9d2f45afcb7291, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherFlag
-    index: 1
-    sprite: {fileID: 315500922, guid: f01e3579eb453fa4ca9d2f45afcb7291, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherTroopCarrier
-    index: 0
-    sprite: {fileID: 1118078179, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherTroopCarrier
-    index: 1
-    sprite: {fileID: -938091766, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherTroopCarrier
-    index: 2
-    sprite: {fileID: 1478713533, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherTroopCarrier
-    index: 3
-    sprite: {fileID: -251746682, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherTroopCarrier
-    index: 4
-    sprite: {fileID: -790040289, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherTroopCarrier
-    index: 5
-    sprite: {fileID: 1253072847, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherTroopCarrier
-    index: 6
-    sprite: {fileID: -1094068129, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherTroopCarrier
-    index: 7
-    sprite: {fileID: -1101389898, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherTroopCarrier
-    index: 8
-    sprite: {fileID: -2128824013, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherTroopCarrier
-    index: 9
-    sprite: {fileID: -1188052246, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherTroopCarrier
-    index: 10
-    sprite: {fileID: 464215519, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherTroopCarrier
-    index: 11
-    sprite: {fileID: -1745557601, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherTroopCarrier
-    index: 12
-    sprite: {fileID: -533749678, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherTroopCarrier
-    index: 13
-    sprite: {fileID: -768854715, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherTroopCarrier
-    index: 14
-    sprite: {fileID: 1058423239, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherTroopCarrier
-    index: 15
-    sprite: {fileID: 1557119757, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherTroopCarrier
-    index: 16
-    sprite: {fileID: -2132962032, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherTroopCarrier
-    index: 17
-    sprite: {fileID: -164244448, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherTroopCarrier
-    index: 18
-    sprite: {fileID: -364319688, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherTroopCarrier
-    index: 19
-    sprite: {fileID: -1401783576, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherTroopCarrier
-    index: 20
-    sprite: {fileID: -2003033369, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherTroopCarrier
-    index: 21
-    sprite: {fileID: 1555235540, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherTroopCarrier
-    index: 22
-    sprite: {fileID: -1982833564, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherTroopCarrier
-    index: 23
-    sprite: {fileID: -773116313, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherTroopCarrier
-    index: 24
-    sprite: {fileID: -1532742466, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherTroopCarrier
-    index: 25
-    sprite: {fileID: -37555541, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherVanguard
-    index: 0
-    sprite: {fileID: 2070811768, guid: c9f12aabd02fce54b9b5287418b50d8b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherVanguard
-    index: 1
-    sprite: {fileID: 2054211541, guid: c9f12aabd02fce54b9b5287418b50d8b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherVanguard
-    index: 2
-    sprite: {fileID: 56546038, guid: c9f12aabd02fce54b9b5287418b50d8b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherVanguard
-    index: 3
-    sprite: {fileID: 175646590, guid: c9f12aabd02fce54b9b5287418b50d8b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherVanguard
-    index: 4
-    sprite: {fileID: -1616175643, guid: c9f12aabd02fce54b9b5287418b50d8b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherVanguardShield
-    index: 0
-    sprite: {fileID: 21300000, guid: 9d4afc3347e4ab74cbee8a8770deddac, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherWarrior
-    index: 0
-    sprite: {fileID: -1568959676, guid: 70bddf2f49c9f784ab16859628feafb6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherWarrior
-    index: 1
-    sprite: {fileID: -124353358, guid: 70bddf2f49c9f784ab16859628feafb6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherWarrior
-    index: 2
-    sprite: {fileID: 581941778, guid: 70bddf2f49c9f784ab16859628feafb6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherWarrior
-    index: 3
-    sprite: {fileID: 1667340038, guid: 70bddf2f49c9f784ab16859628feafb6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherWarrior
-    index: 4
-    sprite: {fileID: -1788139634, guid: 70bddf2f49c9f784ab16859628feafb6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NetherWarriorShield
-    index: 0
-    sprite: {fileID: 21300000, guid: 5fd32a3960b8edd4d89fcd70dcb87ff3, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/nether_vanguard_shield
-    index: 0
-    sprite: {fileID: 708459659, guid: 98be614d3bbda5a499685b92f54d26d8, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NightmareDisciple
-    index: 0
-    sprite: {fileID: -1059939155, guid: c2aa38fe12afc8b408156c23b53f38b4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NightmareDisciple
-    index: 1
-    sprite: {fileID: -2074614293, guid: c2aa38fe12afc8b408156c23b53f38b4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NightmareDisciple
-    index: 2
-    sprite: {fileID: 1422328863, guid: c2aa38fe12afc8b408156c23b53f38b4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NightmareDisciple
-    index: 3
-    sprite: {fileID: 1287447575, guid: c2aa38fe12afc8b408156c23b53f38b4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NightmareDisciple
-    index: 4
-    sprite: {fileID: 1599127427, guid: c2aa38fe12afc8b408156c23b53f38b4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/NightmareDisciple
-    index: 5
-    sprite: {fileID: -462450946, guid: c2aa38fe12afc8b408156c23b53f38b4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PhaseSpider
-    index: 0
-    sprite: {fileID: -216073948, guid: bcd84c9f2a5e9694798c2f077f298a5d, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PhaseSpider
-    index: 1
-    sprite: {fileID: -1031733927, guid: bcd84c9f2a5e9694798c2f077f298a5d, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PhaseSpider
-    index: 2
-    sprite: {fileID: -1339357647, guid: bcd84c9f2a5e9694798c2f077f298a5d, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PhaseSpider
-    index: 3
-    sprite: {fileID: 1336777607, guid: bcd84c9f2a5e9694798c2f077f298a5d, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PhaseSpider_death
-    index: 0
-    sprite: {fileID: -1095959534, guid: f681e55e70c51fb4497ea6393646387a, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PhaseSpider_death
-    index: 1
-    sprite: {fileID: -1539263756, guid: f681e55e70c51fb4497ea6393646387a, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PhaseSpider_death
-    index: 2
-    sprite: {fileID: -42161522, guid: f681e55e70c51fb4497ea6393646387a, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PhaseSpider_death
-    index: 3
-    sprite: {fileID: 2130875584, guid: f681e55e70c51fb4497ea6393646387a, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PirateBomb
-    index: 0
-    sprite: {fileID: 21300000, guid: 017e46206dc60f9449621afd595a4d77, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PirateIMP
-    index: 0
-    sprite: {fileID: -1193626472, guid: 6376a807c8042aa4d97898d399a3886c, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PirateIMP
-    index: 1
-    sprite: {fileID: -728381366, guid: 6376a807c8042aa4d97898d399a3886c, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PirateIMP
-    index: 2
-    sprite: {fileID: 747214165, guid: 6376a807c8042aa4d97898d399a3886c, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PirateIMP
-    index: 3
-    sprite: {fileID: 708007959, guid: 6376a807c8042aa4d97898d399a3886c, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PirateIMP
-    index: 4
-    sprite: {fileID: -175355847, guid: 6376a807c8042aa4d97898d399a3886c, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PirateIMP
-    index: 5
-    sprite: {fileID: -421605466, guid: 6376a807c8042aa4d97898d399a3886c, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PirateSkeleton
-    index: 0
-    sprite: {fileID: -1469949163, guid: 820a7750be8b8464da332e609acb1646, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PirateSkeleton
-    index: 1
-    sprite: {fileID: 280442074, guid: 820a7750be8b8464da332e609acb1646, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PirateSkeleton
-    index: 2
-    sprite: {fileID: -278715299, guid: 820a7750be8b8464da332e609acb1646, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PirateSkeleton
-    index: 3
-    sprite: {fileID: 612383179, guid: 820a7750be8b8464da332e609acb1646, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PirateSkeleton
-    index: 4
-    sprite: {fileID: -478888425, guid: 820a7750be8b8464da332e609acb1646, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PirateZombie
-    index: 0
-    sprite: {fileID: 1791057829, guid: 1f962bc3215f7e844ba8e93afb3398ec, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PirateZombie
-    index: 1
-    sprite: {fileID: -415785849, guid: 1f962bc3215f7e844ba8e93afb3398ec, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PirateZombie
-    index: 2
-    sprite: {fileID: -286690645, guid: 1f962bc3215f7e844ba8e93afb3398ec, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PirateZombie
-    index: 3
-    sprite: {fileID: -1924134376, guid: 1f962bc3215f7e844ba8e93afb3398ec, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PirateZombie
-    index: 4
-    sprite: {fileID: -284892374, guid: 1f962bc3215f7e844ba8e93afb3398ec, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/PirateZombie
-    index: 5
-    sprite: {fileID: -1457860715, guid: 1f962bc3215f7e844ba8e93afb3398ec, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RaiderSkull
-    index: 0
-    sprite: {fileID: 163012262, guid: e50630d78a2fedb438493ddc59a2208d, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RaiderSkull
-    index: 1
-    sprite: {fileID: 519991784, guid: e50630d78a2fedb438493ddc59a2208d, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomEnemy
-    index: 0
-    sprite: {fileID: -43616129, guid: 0aa5ccb57de84d941aef1205bb1219a9, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomEnemy
-    index: 1
-    sprite: {fileID: 949578878, guid: 0aa5ccb57de84d941aef1205bb1219a9, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomEnemy
-    index: 2
-    sprite: {fileID: 671159186, guid: 0aa5ccb57de84d941aef1205bb1219a9, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomEnemy
-    index: 3
-    sprite: {fileID: 767703132, guid: 0aa5ccb57de84d941aef1205bb1219a9, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomEnemy
-    index: 4
-    sprite: {fileID: -973009431, guid: 0aa5ccb57de84d941aef1205bb1219a9, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomKingSkeleton
-    index: 0
-    sprite: {fileID: -799078810, guid: b13c3fbc306a24341911cb0231949ec1, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomKingSkeleton
-    index: 1
-    sprite: {fileID: -2001294688, guid: b13c3fbc306a24341911cb0231949ec1, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomKingSkeleton
-    index: 2
-    sprite: {fileID: 1469487010, guid: b13c3fbc306a24341911cb0231949ec1, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomKingSkeleton
-    index: 3
-    sprite: {fileID: 2086491129, guid: b13c3fbc306a24341911cb0231949ec1, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomKingSkeleton
-    index: 4
-    sprite: {fileID: 421935428, guid: b13c3fbc306a24341911cb0231949ec1, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomKingSkeleton
-    index: 5
-    sprite: {fileID: 1665180377, guid: b13c3fbc306a24341911cb0231949ec1, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomMannequin
-    index: 0
-    sprite: {fileID: -419588637, guid: ff9eff07fe22a764e83ed19a25169123, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomMannequin
-    index: 1
-    sprite: {fileID: 1892821882, guid: ff9eff07fe22a764e83ed19a25169123, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomMannequin
-    index: 2
-    sprite: {fileID: -1027238215, guid: ff9eff07fe22a764e83ed19a25169123, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomMannequin
-    index: 3
-    sprite: {fileID: 1889940336, guid: ff9eff07fe22a764e83ed19a25169123, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomMannequin
-    index: 4
-    sprite: {fileID: -1511962442, guid: ff9eff07fe22a764e83ed19a25169123, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomMannequin
-    index: 5
-    sprite: {fileID: -1719721106, guid: ff9eff07fe22a764e83ed19a25169123, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomMutant
-    index: 0
-    sprite: {fileID: 902493777, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomMutant
-    index: 1
-    sprite: {fileID: -819644353, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomMutant
-    index: 2
-    sprite: {fileID: 212280287, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomMutant
-    index: 3
-    sprite: {fileID: -1858074650, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomMutant
-    index: 4
-    sprite: {fileID: 1602344208, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomMutant
-    index: 5
-    sprite: {fileID: 1693714459, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomMutant
-    index: 6
-    sprite: {fileID: 329225981, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomMutant
-    index: 7
-    sprite: {fileID: 1454977949, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomMutant
-    index: 8
-    sprite: {fileID: -869516133, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomMutant
-    index: 9
-    sprite: {fileID: -190654101, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomMutant
-    index: 10
-    sprite: {fileID: 406344173, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomMutant
-    index: 11
-    sprite: {fileID: 1338618253, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomMutant
-    index: 12
-    sprite: {fileID: 151330136, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomMutant
-    index: 13
-    sprite: {fileID: -2009862353, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomMutant
-    index: 14
-    sprite: {fileID: 900264884, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomMutant
-    index: 15
-    sprite: {fileID: -668233637, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomMutant
-    index: 16
-    sprite: {fileID: 2013098618, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomSkeleton
-    index: 0
-    sprite: {fileID: 1872116702, guid: d8452731205578b4e9b7c59890255ce2, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomSkeleton
-    index: 1
-    sprite: {fileID: -78282287, guid: d8452731205578b4e9b7c59890255ce2, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomSkeleton
-    index: 2
-    sprite: {fileID: -1692796025, guid: d8452731205578b4e9b7c59890255ce2, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomSkeleton
-    index: 3
-    sprite: {fileID: -1229316516, guid: d8452731205578b4e9b7c59890255ce2, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomSkeleton
-    index: 4
-    sprite: {fileID: 92772649, guid: d8452731205578b4e9b7c59890255ce2, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomZombie
-    index: 0
-    sprite: {fileID: 2048448230, guid: e5a2b51b04d7cb341aca110547a3ec0b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomZombie
-    index: 1
-    sprite: {fileID: 392794379, guid: e5a2b51b04d7cb341aca110547a3ec0b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomZombie
-    index: 2
-    sprite: {fileID: 997239492, guid: e5a2b51b04d7cb341aca110547a3ec0b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomZombie
-    index: 3
-    sprite: {fileID: 1095864368, guid: e5a2b51b04d7cb341aca110547a3ec0b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomZombie
-    index: 4
-    sprite: {fileID: 1109530632, guid: e5a2b51b04d7cb341aca110547a3ec0b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomZombie
-    index: 5
-    sprite: {fileID: 754787779, guid: e5a2b51b04d7cb341aca110547a3ec0b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomZombieWall
-    index: 0
-    sprite: {fileID: -1921457546, guid: e318019ce39b4634c928b30fcef9d747, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/RandomZombieWall
-    index: 1
-    sprite: {fileID: -247396512, guid: e318019ce39b4634c928b30fcef9d747, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Red_MonkZombie
-    index: 0
-    sprite: {fileID: 195686219, guid: 4440268da916c7441be04ae4200cb5e4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Red_MonkZombie
-    index: 1
-    sprite: {fileID: -925382698, guid: 4440268da916c7441be04ae4200cb5e4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Red_MonkZombie
-    index: 2
-    sprite: {fileID: -1265149394, guid: 4440268da916c7441be04ae4200cb5e4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Red_MonkZombie
-    index: 3
-    sprite: {fileID: -1935018447, guid: 4440268da916c7441be04ae4200cb5e4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Red_MonkZombie
-    index: 4
-    sprite: {fileID: -2092059575, guid: 4440268da916c7441be04ae4200cb5e4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Reverser
-    index: 0
-    sprite: {fileID: 1691163263, guid: 4402b5e26c8f49d48b2b77d6938f95bb, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Reverser
-    index: 1
-    sprite: {fileID: 1888116896, guid: 4402b5e26c8f49d48b2b77d6938f95bb, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Reverser
-    index: 2
-    sprite: {fileID: -1049059330, guid: 4402b5e26c8f49d48b2b77d6938f95bb, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Reverser
-    index: 3
-    sprite: {fileID: 199549966, guid: 4402b5e26c8f49d48b2b77d6938f95bb, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/Reverser
-    index: 4
-    sprite: {fileID: 874952477, guid: 4402b5e26c8f49d48b2b77d6938f95bb, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/ReverserArm
-    index: 0
-    sprite: {fileID: 21300000, guid: 19367036b5ca6424f82e919a1c6d205d, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/ReverserBody0
-    index: 0
-    sprite: {fileID: 21300000, guid: edbf8d7615f557542ba5d6015f37ebf0, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/ReverserBody1
-    index: 0
-    sprite: {fileID: 21300000, guid: f93254b2bdb08be49a7e75dd050b27ed, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SailorZombie
-    index: 0
-    sprite: {fileID: -45798241, guid: e1789c706b5a8914b913bb0e0fd8f330, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SailorZombie
-    index: 1
-    sprite: {fileID: -1514616942, guid: e1789c706b5a8914b913bb0e0fd8f330, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SailorZombie
-    index: 2
-    sprite: {fileID: -1290352348, guid: e1789c706b5a8914b913bb0e0fd8f330, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SailorZombie
-    index: 3
-    sprite: {fileID: 1358595008, guid: e1789c706b5a8914b913bb0e0fd8f330, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SailorZombie
-    index: 4
-    sprite: {fileID: -219392885, guid: e1789c706b5a8914b913bb0e0fd8f330, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SailorZombie
-    index: 5
-    sprite: {fileID: 2050018614, guid: e1789c706b5a8914b913bb0e0fd8f330, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SailorZombie
-    index: 6
-    sprite: {fileID: 1178082360, guid: e1789c706b5a8914b913bb0e0fd8f330, type: 3}
-    tags: []
   - name: entity/EXPAND_Enemy/SamuraiZombie
     index: 0
     sprite: {fileID: 1265487418, guid: 0092d96c8f3c343468247995cf274e1d, type: 3}
@@ -14834,54 +13534,6 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/SamuraiZombie
     index: 4
     sprite: {fileID: -1808796182, guid: 0092d96c8f3c343468247995cf274e1d, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SixQiZombie
-    index: 0
-    sprite: {fileID: -175526964, guid: 00dd0018d6bd193489043b82463cc7c3, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SixQiZombie
-    index: 1
-    sprite: {fileID: -1441665567, guid: 00dd0018d6bd193489043b82463cc7c3, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SixQiZombie
-    index: 2
-    sprite: {fileID: 2036900443, guid: 00dd0018d6bd193489043b82463cc7c3, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SixQiZombie
-    index: 3
-    sprite: {fileID: -1867215260, guid: 00dd0018d6bd193489043b82463cc7c3, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SixQiZombie
-    index: 4
-    sprite: {fileID: 639538879, guid: 00dd0018d6bd193489043b82463cc7c3, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SkeletonHead
-    index: 0
-    sprite: {fileID: 21300000, guid: 8c5ca34c05e942546b33c8461e020be1, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/skeleton_mage
-    index: 0
-    sprite: {fileID: 157796363, guid: b36ea7fdb66d26c45a6624502763ca81, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/skeleton_mage
-    index: 1
-    sprite: {fileID: 194869581, guid: b36ea7fdb66d26c45a6624502763ca81, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/skeleton_mage
-    index: 2
-    sprite: {fileID: -460567298, guid: b36ea7fdb66d26c45a6624502763ca81, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/skeleton_mage
-    index: 3
-    sprite: {fileID: 140940971, guid: b36ea7fdb66d26c45a6624502763ca81, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/skeleton_mage
-    index: 4
-    sprite: {fileID: 1884364012, guid: b36ea7fdb66d26c45a6624502763ca81, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/skeleton_mage
-    index: 5
-    sprite: {fileID: 121262016, guid: b36ea7fdb66d26c45a6624502763ca81, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/SpiderQueen
     index: 0
@@ -14919,66 +13571,6 @@ MonoBehaviour:
     index: 3
     sprite: {fileID: 1934972767, guid: f8d557de66232d649822b444bbc0dc09, type: 3}
     tags: []
-  - name: entity/EXPAND_Enemy/SquidDrowned
-    index: 0
-    sprite: {fileID: 433256462, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SquidDrowned
-    index: 1
-    sprite: {fileID: -1018736239, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SquidDrowned
-    index: 2
-    sprite: {fileID: 545991851, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SquidDrowned
-    index: 3
-    sprite: {fileID: -1687316652, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SquidDrowned
-    index: 4
-    sprite: {fileID: 856964128, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SquidDrowned
-    index: 5
-    sprite: {fileID: -963064653, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SquidDrowned
-    index: 6
-    sprite: {fileID: -571047026, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SquidDrowned
-    index: 7
-    sprite: {fileID: -1925137788, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SquidDrowned
-    index: 8
-    sprite: {fileID: 1048941935, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SquidDrowned
-    index: 9
-    sprite: {fileID: 1484056997, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SquidDrowned
-    index: 10
-    sprite: {fileID: 1014519022, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SquidDrowned
-    index: 11
-    sprite: {fileID: -870186681, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SquidDrowned
-    index: 12
-    sprite: {fileID: 2067870144, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SquidDrowned
-    index: 13
-    sprite: {fileID: -312646039, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SquidDrowned
-    index: 14
-    sprite: {fileID: 583347677, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
-    tags: []
   - name: entity/EXPAND_Enemy/TeslaTrooper
     index: 0
     sprite: {fileID: 208453340, guid: 5864d688036366a4189ccc01ce7e060d, type: 3}
@@ -15002,78 +13594,6 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/TeslaTrooper
     index: 5
     sprite: {fileID: -1676316945, guid: 5864d688036366a4189ccc01ce7e060d, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/TorchKongfuZombie
-    index: 0
-    sprite: {fileID: -651146863, guid: 165a945045c255843b5681f8fa31c975, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/TorchKongfuZombie
-    index: 1
-    sprite: {fileID: -2053833057, guid: 165a945045c255843b5681f8fa31c975, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/TorchKongfuZombie
-    index: 2
-    sprite: {fileID: 1378123998, guid: 165a945045c255843b5681f8fa31c975, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/TorchKongfuZombie
-    index: 3
-    sprite: {fileID: -2058827774, guid: 165a945045c255843b5681f8fa31c975, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/TorchKongfuZombie
-    index: 4
-    sprite: {fileID: 1815249819, guid: 165a945045c255843b5681f8fa31c975, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/TorchKongfuZombie
-    index: 5
-    sprite: {fileID: 1480556233, guid: 165a945045c255843b5681f8fa31c975, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/TorchKongfuZombie
-    index: 6
-    sprite: {fileID: -131879777, guid: 165a945045c255843b5681f8fa31c975, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/TorchKongfuZombie
-    index: 7
-    sprite: {fileID: 1413923665, guid: 165a945045c255843b5681f8fa31c975, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/TorchKongfuZombie
-    index: 8
-    sprite: {fileID: -2031143005, guid: 165a945045c255843b5681f8fa31c975, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/TorchKongfuZombie
-    index: 9
-    sprite: {fileID: -312856044, guid: 165a945045c255843b5681f8fa31c975, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/TorchKongfuZombie_qianxu
-    index: 0
-    sprite: {fileID: 21300000, guid: 03795254d93bb494ab75f39799726b7b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/TyrantBedserker
-    index: 0
-    sprite: {fileID: 1231249821, guid: bdd43ff2f7e3bcc47ad9202d737d70fd, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/TyrantBedserker
-    index: 1
-    sprite: {fileID: 400421293, guid: bdd43ff2f7e3bcc47ad9202d737d70fd, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/TyrantBedserker
-    index: 2
-    sprite: {fileID: 606511193, guid: bdd43ff2f7e3bcc47ad9202d737d70fd, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/TyrantBedserker
-    index: 3
-    sprite: {fileID: 266468118, guid: bdd43ff2f7e3bcc47ad9202d737d70fd, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/TyrantBedserker
-    index: 4
-    sprite: {fileID: -1897262663, guid: bdd43ff2f7e3bcc47ad9202d737d70fd, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/TyrantBedserker
-    index: 5
-    sprite: {fileID: -186537985, guid: bdd43ff2f7e3bcc47ad9202d737d70fd, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/TyrantBedserker
-    index: 6
-    sprite: {fileID: 959559250, guid: bdd43ff2f7e3bcc47ad9202d737d70fd, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/Vampire
     index: 0
@@ -15147,74 +13667,6 @@ MonoBehaviour:
     index: 3
     sprite: {fileID: -1620906378, guid: 6fa12b075469f014a80ae6de1b91a3aa, type: 3}
     tags: []
-  - name: entity/EXPAND_Enemy/WintherHeadwear
-    index: 0
-    sprite: {fileID: 21300000, guid: 814e7d18a782a814082fba56dfa17f38, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/WintherMage
-    index: 0
-    sprite: {fileID: 1602134340, guid: 6cd4f38f05c55804dbfef3281bf43251, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/WintherMage
-    index: 1
-    sprite: {fileID: -1948636670, guid: 6cd4f38f05c55804dbfef3281bf43251, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/WintherMage
-    index: 2
-    sprite: {fileID: 46283492, guid: 6cd4f38f05c55804dbfef3281bf43251, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/WintherMage
-    index: 3
-    sprite: {fileID: -1395769867, guid: 6cd4f38f05c55804dbfef3281bf43251, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/WintherMage
-    index: 4
-    sprite: {fileID: -543750870, guid: 6cd4f38f05c55804dbfef3281bf43251, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/WitherSkeletonHorse
-    index: 0
-    sprite: {fileID: 626937010, guid: 7e8eb47bed3d1b741b1db0ad5acb7e8b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/WitherSkeletonHorse
-    index: 1
-    sprite: {fileID: -1436026082, guid: 7e8eb47bed3d1b741b1db0ad5acb7e8b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/WitherSkeletonHorse
-    index: 2
-    sprite: {fileID: -364872308, guid: 7e8eb47bed3d1b741b1db0ad5acb7e8b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/WitherSkeletonHorse
-    index: 3
-    sprite: {fileID: 461413957, guid: 7e8eb47bed3d1b741b1db0ad5acb7e8b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/WitherSkeletonHorse
-    index: 4
-    sprite: {fileID: 800789481, guid: 7e8eb47bed3d1b741b1db0ad5acb7e8b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/WitherSkeletonHorse
-    index: 5
-    sprite: {fileID: -933671578, guid: 7e8eb47bed3d1b741b1db0ad5acb7e8b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/WitherSkeletonHorse
-    index: 6
-    sprite: {fileID: -2118539743, guid: 7e8eb47bed3d1b741b1db0ad5acb7e8b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/WitherSkeletonHorse
-    index: 7
-    sprite: {fileID: 2072566570, guid: 7e8eb47bed3d1b741b1db0ad5acb7e8b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/WitherSkeletonHorse
-    index: 8
-    sprite: {fileID: -826328922, guid: 7e8eb47bed3d1b741b1db0ad5acb7e8b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/wither_bone_wall
-    index: 0
-    sprite: {fileID: 582393831, guid: 8e37a38233db98d43831108933ff5930, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/wither_bone_wall
-    index: 1
-    sprite: {fileID: -1676758547, guid: 8e37a38233db98d43831108933ff5930, type: 3}
-    tags: []
   - name: entity/EXPAND_Enemy/XCarrierMutant
     index: 0
     sprite: {fileID: -503077080, guid: b4023026b7e35b34cb5b9364eb3c3238, type: 3}
@@ -15282,14 +13734,6 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/XCarrierMutant
     index: 16
     sprite: {fileID: -55030632, guid: b4023026b7e35b34cb5b9364eb3c3238, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/YinYangFlag
-    index: 0
-    sprite: {fileID: -606013584, guid: 087a7911e7c5bfc4b869372e8a1d0e2d, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/YinYangFlag
-    index: 1
-    sprite: {fileID: 1411090224, guid: 087a7911e7c5bfc4b869372e8a1d0e2d, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/ZalatClone
     index: 0
@@ -18622,6 +17066,1282 @@ MonoBehaviour:
     index: 0
     sprite: {fileID: 21300000, guid: 852fa113f9164b840861b767b6a8529e, type: 3}
     tags: []
+  - name: entity/EXPAND_Enemy/C1/evil_mage
+    index: 0
+    sprite: {fileID: 1447938660, guid: f54f9459361d9c341858ca8a6962f5a3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C1/evil_mage
+    index: 1
+    sprite: {fileID: -2022835186, guid: f54f9459361d9c341858ca8a6962f5a3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C1/evil_mage
+    index: 2
+    sprite: {fileID: 1300666056, guid: f54f9459361d9c341858ca8a6962f5a3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C1/evil_mage
+    index: 3
+    sprite: {fileID: -1969322706, guid: f54f9459361d9c341858ca8a6962f5a3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C1/evil_mage
+    index: 4
+    sprite: {fileID: 460221355, guid: f54f9459361d9c341858ca8a6962f5a3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C1/evil_mage
+    index: 5
+    sprite: {fileID: 563106308, guid: f54f9459361d9c341858ca8a6962f5a3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C1/evil_mage
+    index: 6
+    sprite: {fileID: 826205950, guid: f54f9459361d9c341858ca8a6962f5a3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C1/KingSkeleton
+    index: 0
+    sprite: {fileID: 1602015279, guid: 4f7522d4b371a4c4c9601192a52d26fa, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C1/KingSkeleton
+    index: 1
+    sprite: {fileID: -855846050, guid: 4f7522d4b371a4c4c9601192a52d26fa, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C1/KingSkeleton
+    index: 2
+    sprite: {fileID: 1151918187, guid: 4f7522d4b371a4c4c9601192a52d26fa, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C1/KingSkeleton
+    index: 3
+    sprite: {fileID: -1080875017, guid: 4f7522d4b371a4c4c9601192a52d26fa, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C1/KingSkeleton
+    index: 4
+    sprite: {fileID: 950147321, guid: 4f7522d4b371a4c4c9601192a52d26fa, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C1/KingSkeleton
+    index: 5
+    sprite: {fileID: 1781986370, guid: 4f7522d4b371a4c4c9601192a52d26fa, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C1/KingSkeleton
+    index: 6
+    sprite: {fileID: 269002808, guid: 4f7522d4b371a4c4c9601192a52d26fa, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C1/MegaZombie
+    index: 0
+    sprite: {fileID: -1468793151, guid: 948c5ad7c0a10bc4fad381b36a5d60d7, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C1/MegaZombie
+    index: 1
+    sprite: {fileID: -994561436, guid: 948c5ad7c0a10bc4fad381b36a5d60d7, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C1/MegaZombie
+    index: 2
+    sprite: {fileID: -1694732556, guid: 948c5ad7c0a10bc4fad381b36a5d60d7, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C1/MegaZombie
+    index: 3
+    sprite: {fileID: 527946774, guid: 948c5ad7c0a10bc4fad381b36a5d60d7, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C1/wither_bone_wall
+    index: 0
+    sprite: {fileID: 582393831, guid: 8e37a38233db98d43831108933ff5930, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C1/wither_bone_wall
+    index: 1
+    sprite: {fileID: -1676758547, guid: 8e37a38233db98d43831108933ff5930, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/AngryGhast
+    index: 0
+    sprite: {fileID: 64811970, guid: e155d02fcd88b6d47b6c40b7c64e9aae, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/AngryGhast
+    index: 1
+    sprite: {fileID: 809851686, guid: e155d02fcd88b6d47b6c40b7c64e9aae, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/AngryGhast
+    index: 2
+    sprite: {fileID: 423444056, guid: e155d02fcd88b6d47b6c40b7c64e9aae, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/AquaticSpider
+    index: 0
+    sprite: {fileID: 2005272663, guid: 40917e5514d4e964aa4edfccefa8c53f, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/AquaticSpider
+    index: 1
+    sprite: {fileID: -1601187460, guid: 40917e5514d4e964aa4edfccefa8c53f, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/AquaticSpider
+    index: 2
+    sprite: {fileID: 1550055559, guid: 40917e5514d4e964aa4edfccefa8c53f, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/AquaticSpider
+    index: 3
+    sprite: {fileID: -1435546099, guid: 40917e5514d4e964aa4edfccefa8c53f, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/AquaticSpider
+    index: 4
+    sprite: {fileID: 1293688760, guid: 40917e5514d4e964aa4edfccefa8c53f, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/AquaticSpider_death
+    index: 0
+    sprite: {fileID: 1101437062, guid: 6b23736b521bd0440b674f16a0460be6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/AquaticSpider_death
+    index: 1
+    sprite: {fileID: 1260698952, guid: 6b23736b521bd0440b674f16a0460be6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/AquaticSpider_death
+    index: 2
+    sprite: {fileID: 523747295, guid: 6b23736b521bd0440b674f16a0460be6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/AquaticSpider_death
+    index: 3
+    sprite: {fileID: 1877517199, guid: 6b23736b521bd0440b674f16a0460be6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/BloodlustHostZombie
+    index: 0
+    sprite: {fileID: -1378508140, guid: 5da060fd0c18d944a99a8898f32280b2, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/BloodlustHostZombie
+    index: 1
+    sprite: {fileID: -344575301, guid: 5da060fd0c18d944a99a8898f32280b2, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/BloodlustHostZombie
+    index: 2
+    sprite: {fileID: -603466652, guid: 5da060fd0c18d944a99a8898f32280b2, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/BloodlustHostZombie
+    index: 3
+    sprite: {fileID: -458630725, guid: 5da060fd0c18d944a99a8898f32280b2, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/BloodlustHostZombie
+    index: 4
+    sprite: {fileID: 1231807659, guid: 5da060fd0c18d944a99a8898f32280b2, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/EnragedHostZombie
+    index: 0
+    sprite: {fileID: 303600107, guid: 75610e8daf86e8c41ad89c76cd4e7e17, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/EnragedHostZombie
+    index: 1
+    sprite: {fileID: 1805045787, guid: 75610e8daf86e8c41ad89c76cd4e7e17, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/EnragedHostZombie
+    index: 2
+    sprite: {fileID: -1711733211, guid: 75610e8daf86e8c41ad89c76cd4e7e17, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/EnragedHostZombie
+    index: 3
+    sprite: {fileID: 792431162, guid: 75610e8daf86e8c41ad89c76cd4e7e17, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/EnragedHostZombie
+    index: 4
+    sprite: {fileID: 136721130, guid: 75610e8daf86e8c41ad89c76cd4e7e17, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/HostMutant
+    index: 0
+    sprite: {fileID: 1954274013, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/HostMutant
+    index: 1
+    sprite: {fileID: -576353305, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/HostMutant
+    index: 2
+    sprite: {fileID: -1592700679, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/HostMutant
+    index: 3
+    sprite: {fileID: 1382881645, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/HostMutant
+    index: 4
+    sprite: {fileID: 1827107668, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/HostMutant
+    index: 5
+    sprite: {fileID: -1669461082, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/HostMutant
+    index: 6
+    sprite: {fileID: 984855509, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/HostMutant
+    index: 7
+    sprite: {fileID: -266353420, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/HostMutant
+    index: 8
+    sprite: {fileID: -871291460, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/HostMutant
+    index: 9
+    sprite: {fileID: 1766098522, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/HostMutant
+    index: 10
+    sprite: {fileID: -971178084, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/HostMutant
+    index: 11
+    sprite: {fileID: -1173104429, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/HostMutant
+    index: 12
+    sprite: {fileID: -489567102, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/HostMutant
+    index: 13
+    sprite: {fileID: -2130796412, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/HostMutant
+    index: 14
+    sprite: {fileID: 2296462, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/HostMutant
+    index: 15
+    sprite: {fileID: -659174282, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/HostMutant
+    index: 16
+    sprite: {fileID: -687468427, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/HostMutant2
+    index: 0
+    sprite: {fileID: 264445295, guid: 58c6512707afe544a8fe8f1c6738e909, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/HostMutant2
+    index: 1
+    sprite: {fileID: -625061782, guid: 58c6512707afe544a8fe8f1c6738e909, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/NightmareDisciple
+    index: 0
+    sprite: {fileID: -1059939155, guid: c2aa38fe12afc8b408156c23b53f38b4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/NightmareDisciple
+    index: 1
+    sprite: {fileID: -2074614293, guid: c2aa38fe12afc8b408156c23b53f38b4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/NightmareDisciple
+    index: 2
+    sprite: {fileID: 1422328863, guid: c2aa38fe12afc8b408156c23b53f38b4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/NightmareDisciple
+    index: 3
+    sprite: {fileID: 1287447575, guid: c2aa38fe12afc8b408156c23b53f38b4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/NightmareDisciple
+    index: 4
+    sprite: {fileID: 1599127427, guid: c2aa38fe12afc8b408156c23b53f38b4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/NightmareDisciple
+    index: 5
+    sprite: {fileID: -462450946, guid: c2aa38fe12afc8b408156c23b53f38b4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/PhaseSpider
+    index: 0
+    sprite: {fileID: -216073948, guid: bcd84c9f2a5e9694798c2f077f298a5d, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/PhaseSpider
+    index: 1
+    sprite: {fileID: -1031733927, guid: bcd84c9f2a5e9694798c2f077f298a5d, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/PhaseSpider
+    index: 2
+    sprite: {fileID: -1339357647, guid: bcd84c9f2a5e9694798c2f077f298a5d, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/PhaseSpider
+    index: 3
+    sprite: {fileID: 1336777607, guid: bcd84c9f2a5e9694798c2f077f298a5d, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/PhaseSpider_death
+    index: 0
+    sprite: {fileID: -1095959534, guid: f681e55e70c51fb4497ea6393646387a, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/PhaseSpider_death
+    index: 1
+    sprite: {fileID: -1539263756, guid: f681e55e70c51fb4497ea6393646387a, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/PhaseSpider_death
+    index: 2
+    sprite: {fileID: -42161522, guid: f681e55e70c51fb4497ea6393646387a, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C2/PhaseSpider_death
+    index: 3
+    sprite: {fileID: 2130875584, guid: f681e55e70c51fb4497ea6393646387a, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/AngryReverser
+    index: 0
+    sprite: {fileID: 1845857506, guid: 374395b45140e824b8e4b9e06c1b75dd, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/AngryReverser
+    index: 1
+    sprite: {fileID: 1461832065, guid: 374395b45140e824b8e4b9e06c1b75dd, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/AngryReverser
+    index: 2
+    sprite: {fileID: 1205679468, guid: 374395b45140e824b8e4b9e06c1b75dd, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/AngryReverser
+    index: 3
+    sprite: {fileID: 195996433, guid: 374395b45140e824b8e4b9e06c1b75dd, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/AngryReverser
+    index: 4
+    sprite: {fileID: -804860303, guid: 374395b45140e824b8e4b9e06c1b75dd, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/AngryReverser
+    index: 5
+    sprite: {fileID: 862771601, guid: 374395b45140e824b8e4b9e06c1b75dd, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/Anubiskull
+    index: 0
+    sprite: {fileID: 1241274539, guid: 73294a588306fae4da404780c0acc3e3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/Anubiskull
+    index: 1
+    sprite: {fileID: 1969525468, guid: 73294a588306fae4da404780c0acc3e3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/Anubiskull
+    index: 2
+    sprite: {fileID: -1724481462, guid: 73294a588306fae4da404780c0acc3e3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/Anubiskull
+    index: 3
+    sprite: {fileID: -1598104868, guid: 73294a588306fae4da404780c0acc3e3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/Anubiskull
+    index: 4
+    sprite: {fileID: -320826552, guid: 73294a588306fae4da404780c0acc3e3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/Anubiskull
+    index: 5
+    sprite: {fileID: -1374216230, guid: 73294a588306fae4da404780c0acc3e3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/Anubiskull
+    index: 6
+    sprite: {fileID: 1694946562, guid: 73294a588306fae4da404780c0acc3e3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/Anubiskull
+    index: 7
+    sprite: {fileID: 1273587342, guid: 73294a588306fae4da404780c0acc3e3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/Anubiskull
+    index: 8
+    sprite: {fileID: -89958863, guid: 73294a588306fae4da404780c0acc3e3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/Bedserker
+    index: 0
+    sprite: {fileID: -2016930561, guid: a6559072dba7fa4468fa5b18eec1f3ce, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/Bedserker
+    index: 1
+    sprite: {fileID: -1889888790, guid: a6559072dba7fa4468fa5b18eec1f3ce, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/Bedserker
+    index: 2
+    sprite: {fileID: -1463710757, guid: a6559072dba7fa4468fa5b18eec1f3ce, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/Bedserker
+    index: 3
+    sprite: {fileID: 2131408130, guid: a6559072dba7fa4468fa5b18eec1f3ce, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/Bedserker
+    index: 4
+    sprite: {fileID: 1411964412, guid: a6559072dba7fa4468fa5b18eec1f3ce, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/Berserker
+    index: 0
+    sprite: {fileID: 103022094, guid: 01bed07da808e93428d93f2323c74c6a, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/Berserker
+    index: 1
+    sprite: {fileID: -1826993731, guid: 01bed07da808e93428d93f2323c74c6a, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/Berserker
+    index: 2
+    sprite: {fileID: -1499003850, guid: 01bed07da808e93428d93f2323c74c6a, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/Berserker
+    index: 3
+    sprite: {fileID: 1022218844, guid: 01bed07da808e93428d93f2323c74c6a, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/Berserker
+    index: 4
+    sprite: {fileID: -1414588138, guid: 01bed07da808e93428d93f2323c74c6a, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/dullahan
+    index: 0
+    sprite: {fileID: -2107956296, guid: f9f585d00bd0e1d4aadd7940c664f912, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/dullahan
+    index: 1
+    sprite: {fileID: -345992927, guid: f9f585d00bd0e1d4aadd7940c664f912, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/dullahan
+    index: 2
+    sprite: {fileID: 1298352251, guid: f9f585d00bd0e1d4aadd7940c664f912, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/dullahan
+    index: 3
+    sprite: {fileID: 1873733335, guid: f9f585d00bd0e1d4aadd7940c664f912, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/dullahan
+    index: 4
+    sprite: {fileID: -1641065907, guid: f9f585d00bd0e1d4aadd7940c664f912, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/dullahan
+    index: 5
+    sprite: {fileID: 1353732996, guid: f9f585d00bd0e1d4aadd7940c664f912, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/KingofReverser
+    index: 0
+    sprite: {fileID: 1764816815, guid: 2a199a01abf97e24799713ea789db115, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/KingofReverser
+    index: 1
+    sprite: {fileID: -1441241689, guid: 2a199a01abf97e24799713ea789db115, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/KingofReverser
+    index: 2
+    sprite: {fileID: 854717448, guid: 2a199a01abf97e24799713ea789db115, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/KingofReverser
+    index: 3
+    sprite: {fileID: 2046352019, guid: 2a199a01abf97e24799713ea789db115, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/KingofReverser
+    index: 4
+    sprite: {fileID: 539093106, guid: 2a199a01abf97e24799713ea789db115, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/KingofReverser
+    index: 5
+    sprite: {fileID: 1826828161, guid: 2a199a01abf97e24799713ea789db115, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/KingofReverserWand
+    index: 0
+    sprite: {fileID: 21300000, guid: 2ef3025eca7007943b1a959a47ba8c6e, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/necromancerhead
+    index: 0
+    sprite: {fileID: 21300000, guid: acfb07ddb9ad00744b4b7b50233231da, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherArcher
+    index: 0
+    sprite: {fileID: -1127412069, guid: 92a790a86f5d19946a5dc8efe8b47c38, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherArcher
+    index: 1
+    sprite: {fileID: 2434349, guid: 92a790a86f5d19946a5dc8efe8b47c38, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherArcher
+    index: 2
+    sprite: {fileID: -1269400402, guid: 92a790a86f5d19946a5dc8efe8b47c38, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherArcher
+    index: 3
+    sprite: {fileID: -832162633, guid: 92a790a86f5d19946a5dc8efe8b47c38, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherArcher
+    index: 4
+    sprite: {fileID: -1087018440, guid: 92a790a86f5d19946a5dc8efe8b47c38, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherBrickShield
+    index: 0
+    sprite: {fileID: 21300000, guid: 7c30cefcf1eacb64faa09f604493cdd4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherCourier
+    index: 0
+    sprite: {fileID: 965502163, guid: 4daa8f763112e754083924f9d3d29e04, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherCourier
+    index: 1
+    sprite: {fileID: 292446991, guid: 4daa8f763112e754083924f9d3d29e04, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherCourier
+    index: 2
+    sprite: {fileID: 1502118152, guid: 4daa8f763112e754083924f9d3d29e04, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherCourier
+    index: 3
+    sprite: {fileID: 1975423029, guid: 4daa8f763112e754083924f9d3d29e04, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherCourier
+    index: 4
+    sprite: {fileID: 58453656, guid: 4daa8f763112e754083924f9d3d29e04, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherFlag
+    index: 0
+    sprite: {fileID: 1907976018, guid: f01e3579eb453fa4ca9d2f45afcb7291, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherFlag
+    index: 1
+    sprite: {fileID: 315500922, guid: f01e3579eb453fa4ca9d2f45afcb7291, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherTroopCarrier
+    index: 0
+    sprite: {fileID: 1118078179, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherTroopCarrier
+    index: 1
+    sprite: {fileID: -938091766, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherTroopCarrier
+    index: 2
+    sprite: {fileID: 1478713533, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherTroopCarrier
+    index: 3
+    sprite: {fileID: -251746682, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherTroopCarrier
+    index: 4
+    sprite: {fileID: -790040289, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherTroopCarrier
+    index: 5
+    sprite: {fileID: 1253072847, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherTroopCarrier
+    index: 6
+    sprite: {fileID: -1094068129, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherTroopCarrier
+    index: 7
+    sprite: {fileID: -1101389898, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherTroopCarrier
+    index: 8
+    sprite: {fileID: -2128824013, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherTroopCarrier
+    index: 9
+    sprite: {fileID: -1188052246, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherTroopCarrier
+    index: 10
+    sprite: {fileID: 464215519, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherTroopCarrier
+    index: 11
+    sprite: {fileID: -1745557601, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherTroopCarrier
+    index: 12
+    sprite: {fileID: -533749678, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherTroopCarrier
+    index: 13
+    sprite: {fileID: -768854715, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherTroopCarrier
+    index: 14
+    sprite: {fileID: 1058423239, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherTroopCarrier
+    index: 15
+    sprite: {fileID: 1557119757, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherTroopCarrier
+    index: 16
+    sprite: {fileID: -2132962032, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherTroopCarrier
+    index: 17
+    sprite: {fileID: -164244448, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherTroopCarrier
+    index: 18
+    sprite: {fileID: -364319688, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherTroopCarrier
+    index: 19
+    sprite: {fileID: -1401783576, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherTroopCarrier
+    index: 20
+    sprite: {fileID: -2003033369, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherTroopCarrier
+    index: 21
+    sprite: {fileID: 1555235540, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherTroopCarrier
+    index: 22
+    sprite: {fileID: -1982833564, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherTroopCarrier
+    index: 23
+    sprite: {fileID: -773116313, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherTroopCarrier
+    index: 24
+    sprite: {fileID: -1532742466, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherTroopCarrier
+    index: 25
+    sprite: {fileID: -37555541, guid: b0d9f0ab5921b454fa6c717e1c7e0737, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherVanguard
+    index: 0
+    sprite: {fileID: 2070811768, guid: c9f12aabd02fce54b9b5287418b50d8b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherVanguard
+    index: 1
+    sprite: {fileID: 2054211541, guid: c9f12aabd02fce54b9b5287418b50d8b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherVanguard
+    index: 2
+    sprite: {fileID: 56546038, guid: c9f12aabd02fce54b9b5287418b50d8b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherVanguard
+    index: 3
+    sprite: {fileID: 175646590, guid: c9f12aabd02fce54b9b5287418b50d8b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherVanguard
+    index: 4
+    sprite: {fileID: -1616175643, guid: c9f12aabd02fce54b9b5287418b50d8b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherVanguardShield
+    index: 0
+    sprite: {fileID: 21300000, guid: 9d4afc3347e4ab74cbee8a8770deddac, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherWarrior
+    index: 0
+    sprite: {fileID: -1568959676, guid: 70bddf2f49c9f784ab16859628feafb6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherWarrior
+    index: 1
+    sprite: {fileID: -124353358, guid: 70bddf2f49c9f784ab16859628feafb6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherWarrior
+    index: 2
+    sprite: {fileID: 581941778, guid: 70bddf2f49c9f784ab16859628feafb6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherWarrior
+    index: 3
+    sprite: {fileID: 1667340038, guid: 70bddf2f49c9f784ab16859628feafb6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherWarrior
+    index: 4
+    sprite: {fileID: -1788139634, guid: 70bddf2f49c9f784ab16859628feafb6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/NetherWarriorShield
+    index: 0
+    sprite: {fileID: 21300000, guid: 5fd32a3960b8edd4d89fcd70dcb87ff3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/nether_vanguard_shield
+    index: 0
+    sprite: {fileID: 708459659, guid: 98be614d3bbda5a499685b92f54d26d8, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/RaiderSkull
+    index: 0
+    sprite: {fileID: 163012262, guid: e50630d78a2fedb438493ddc59a2208d, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/RaiderSkull
+    index: 1
+    sprite: {fileID: 519991784, guid: e50630d78a2fedb438493ddc59a2208d, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/Reverser
+    index: 0
+    sprite: {fileID: 1691163263, guid: 4402b5e26c8f49d48b2b77d6938f95bb, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/Reverser
+    index: 1
+    sprite: {fileID: 1888116896, guid: 4402b5e26c8f49d48b2b77d6938f95bb, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/Reverser
+    index: 2
+    sprite: {fileID: -1049059330, guid: 4402b5e26c8f49d48b2b77d6938f95bb, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/Reverser
+    index: 3
+    sprite: {fileID: 199549966, guid: 4402b5e26c8f49d48b2b77d6938f95bb, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/Reverser
+    index: 4
+    sprite: {fileID: 874952477, guid: 4402b5e26c8f49d48b2b77d6938f95bb, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/TyrantBedserker
+    index: 0
+    sprite: {fileID: 1231249821, guid: bdd43ff2f7e3bcc47ad9202d737d70fd, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/TyrantBedserker
+    index: 1
+    sprite: {fileID: 400421293, guid: bdd43ff2f7e3bcc47ad9202d737d70fd, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/TyrantBedserker
+    index: 2
+    sprite: {fileID: 606511193, guid: bdd43ff2f7e3bcc47ad9202d737d70fd, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/TyrantBedserker
+    index: 3
+    sprite: {fileID: 266468118, guid: bdd43ff2f7e3bcc47ad9202d737d70fd, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/TyrantBedserker
+    index: 4
+    sprite: {fileID: -1897262663, guid: bdd43ff2f7e3bcc47ad9202d737d70fd, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/TyrantBedserker
+    index: 5
+    sprite: {fileID: -186537985, guid: bdd43ff2f7e3bcc47ad9202d737d70fd, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/TyrantBedserker
+    index: 6
+    sprite: {fileID: 959559250, guid: bdd43ff2f7e3bcc47ad9202d737d70fd, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/WintherHeadwear
+    index: 0
+    sprite: {fileID: 21300000, guid: 814e7d18a782a814082fba56dfa17f38, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/WintherMage
+    index: 0
+    sprite: {fileID: 1602134340, guid: 6cd4f38f05c55804dbfef3281bf43251, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/WintherMage
+    index: 1
+    sprite: {fileID: -1948636670, guid: 6cd4f38f05c55804dbfef3281bf43251, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/WintherMage
+    index: 2
+    sprite: {fileID: 46283492, guid: 6cd4f38f05c55804dbfef3281bf43251, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/WintherMage
+    index: 3
+    sprite: {fileID: -1395769867, guid: 6cd4f38f05c55804dbfef3281bf43251, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/WintherMage
+    index: 4
+    sprite: {fileID: -543750870, guid: 6cd4f38f05c55804dbfef3281bf43251, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/WitherSkeletonHorse
+    index: 0
+    sprite: {fileID: 626937010, guid: 7e8eb47bed3d1b741b1db0ad5acb7e8b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/WitherSkeletonHorse
+    index: 1
+    sprite: {fileID: -1436026082, guid: 7e8eb47bed3d1b741b1db0ad5acb7e8b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/WitherSkeletonHorse
+    index: 2
+    sprite: {fileID: -364872308, guid: 7e8eb47bed3d1b741b1db0ad5acb7e8b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/WitherSkeletonHorse
+    index: 3
+    sprite: {fileID: 461413957, guid: 7e8eb47bed3d1b741b1db0ad5acb7e8b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/WitherSkeletonHorse
+    index: 4
+    sprite: {fileID: 800789481, guid: 7e8eb47bed3d1b741b1db0ad5acb7e8b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/WitherSkeletonHorse
+    index: 5
+    sprite: {fileID: -933671578, guid: 7e8eb47bed3d1b741b1db0ad5acb7e8b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/WitherSkeletonHorse
+    index: 6
+    sprite: {fileID: -2118539743, guid: 7e8eb47bed3d1b741b1db0ad5acb7e8b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/WitherSkeletonHorse
+    index: 7
+    sprite: {fileID: 2072566570, guid: 7e8eb47bed3d1b741b1db0ad5acb7e8b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C3/WitherSkeletonHorse
+    index: 8
+    sprite: {fileID: -826328922, guid: 7e8eb47bed3d1b741b1db0ad5acb7e8b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/DrunkardMonkZombie
+    index: 0
+    sprite: {fileID: -1000115360, guid: 933250d176c80344e81129e139acc3cd, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/DrunkardMonkZombie
+    index: 1
+    sprite: {fileID: -2062917739, guid: 933250d176c80344e81129e139acc3cd, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/DrunkardMonkZombie
+    index: 2
+    sprite: {fileID: -1545978876, guid: 933250d176c80344e81129e139acc3cd, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/DrunkardMonkZombie
+    index: 3
+    sprite: {fileID: -963583016, guid: 933250d176c80344e81129e139acc3cd, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/DrunkardMonkZombie
+    index: 4
+    sprite: {fileID: -1230088440, guid: 933250d176c80344e81129e139acc3cd, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/DrunkardMonkZombie
+    index: 5
+    sprite: {fileID: -346521355, guid: 933250d176c80344e81129e139acc3cd, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/DrunkardMonkZombie
+    index: 6
+    sprite: {fileID: 622527520, guid: 933250d176c80344e81129e139acc3cd, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/DrunkardMonkZombie
+    index: 7
+    sprite: {fileID: -264404787, guid: 933250d176c80344e81129e139acc3cd, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/DrunkardMonkZombie
+    index: 8
+    sprite: {fileID: -1340100964, guid: 933250d176c80344e81129e139acc3cd, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/FlagbearerZombie
+    index: 0
+    sprite: {fileID: 1656361575, guid: 4370147feee335f4f85f01b22b96cbd2, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/FlagbearerZombie
+    index: 1
+    sprite: {fileID: -1312324678, guid: 4370147feee335f4f85f01b22b96cbd2, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/FlagbearerZombie
+    index: 2
+    sprite: {fileID: -1268852344, guid: 4370147feee335f4f85f01b22b96cbd2, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/FlagbearerZombie
+    index: 3
+    sprite: {fileID: 1398318127, guid: 4370147feee335f4f85f01b22b96cbd2, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/FlagbearerZombie
+    index: 4
+    sprite: {fileID: 135434029, guid: 4370147feee335f4f85f01b22b96cbd2, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/FlagbearerZombie
+    index: 5
+    sprite: {fileID: 2083271564, guid: 4370147feee335f4f85f01b22b96cbd2, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/FlagbearerZombie
+    index: 6
+    sprite: {fileID: -1791694275, guid: 4370147feee335f4f85f01b22b96cbd2, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/FlagbearerZombie
+    index: 7
+    sprite: {fileID: 1821630306, guid: 4370147feee335f4f85f01b22b96cbd2, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/FlyingPot
+    index: 0
+    sprite: {fileID: 1763013184, guid: 92e7e7f767cea1e419eb3e8f2c03015e, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/FlyingPot
+    index: 1
+    sprite: {fileID: 460608297, guid: 92e7e7f767cea1e419eb3e8f2c03015e, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/FlyingPot
+    index: 2
+    sprite: {fileID: -1327853964, guid: 92e7e7f767cea1e419eb3e8f2c03015e, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/MonkZombie
+    index: 0
+    sprite: {fileID: -2077321725, guid: 9994cdef8f77dc64c8b87ec562fcc3cb, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/MonkZombie
+    index: 1
+    sprite: {fileID: 624386317, guid: 9994cdef8f77dc64c8b87ec562fcc3cb, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/MonkZombie
+    index: 2
+    sprite: {fileID: 1232102315, guid: 9994cdef8f77dc64c8b87ec562fcc3cb, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/MonkZombie
+    index: 3
+    sprite: {fileID: 1656571575, guid: 9994cdef8f77dc64c8b87ec562fcc3cb, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/MonkZombie
+    index: 4
+    sprite: {fileID: 1770381877, guid: 9994cdef8f77dc64c8b87ec562fcc3cb, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/Red_MonkZombie
+    index: 0
+    sprite: {fileID: 195686219, guid: 4440268da916c7441be04ae4200cb5e4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/Red_MonkZombie
+    index: 1
+    sprite: {fileID: -925382698, guid: 4440268da916c7441be04ae4200cb5e4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/Red_MonkZombie
+    index: 2
+    sprite: {fileID: -1265149394, guid: 4440268da916c7441be04ae4200cb5e4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/Red_MonkZombie
+    index: 3
+    sprite: {fileID: -1935018447, guid: 4440268da916c7441be04ae4200cb5e4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/Red_MonkZombie
+    index: 4
+    sprite: {fileID: -2092059575, guid: 4440268da916c7441be04ae4200cb5e4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/SixQiZombie
+    index: 0
+    sprite: {fileID: -175526964, guid: 00dd0018d6bd193489043b82463cc7c3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/SixQiZombie
+    index: 1
+    sprite: {fileID: -1441665567, guid: 00dd0018d6bd193489043b82463cc7c3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/SixQiZombie
+    index: 2
+    sprite: {fileID: 2036900443, guid: 00dd0018d6bd193489043b82463cc7c3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/SixQiZombie
+    index: 3
+    sprite: {fileID: -1867215260, guid: 00dd0018d6bd193489043b82463cc7c3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/SixQiZombie
+    index: 4
+    sprite: {fileID: 639538879, guid: 00dd0018d6bd193489043b82463cc7c3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/skeleton_mage
+    index: 0
+    sprite: {fileID: 157796363, guid: b36ea7fdb66d26c45a6624502763ca81, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/skeleton_mage
+    index: 1
+    sprite: {fileID: 194869581, guid: b36ea7fdb66d26c45a6624502763ca81, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/skeleton_mage
+    index: 2
+    sprite: {fileID: -460567298, guid: b36ea7fdb66d26c45a6624502763ca81, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/skeleton_mage
+    index: 3
+    sprite: {fileID: 140940971, guid: b36ea7fdb66d26c45a6624502763ca81, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/skeleton_mage
+    index: 4
+    sprite: {fileID: 1884364012, guid: b36ea7fdb66d26c45a6624502763ca81, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/skeleton_mage
+    index: 5
+    sprite: {fileID: 121262016, guid: b36ea7fdb66d26c45a6624502763ca81, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/TorchKongfuZombie
+    index: 0
+    sprite: {fileID: -651146863, guid: 165a945045c255843b5681f8fa31c975, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/TorchKongfuZombie
+    index: 1
+    sprite: {fileID: -2053833057, guid: 165a945045c255843b5681f8fa31c975, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/TorchKongfuZombie
+    index: 2
+    sprite: {fileID: 1378123998, guid: 165a945045c255843b5681f8fa31c975, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/TorchKongfuZombie
+    index: 3
+    sprite: {fileID: -2058827774, guid: 165a945045c255843b5681f8fa31c975, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/TorchKongfuZombie
+    index: 4
+    sprite: {fileID: 1815249819, guid: 165a945045c255843b5681f8fa31c975, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/TorchKongfuZombie
+    index: 5
+    sprite: {fileID: 1480556233, guid: 165a945045c255843b5681f8fa31c975, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/TorchKongfuZombie
+    index: 6
+    sprite: {fileID: -131879777, guid: 165a945045c255843b5681f8fa31c975, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/TorchKongfuZombie
+    index: 7
+    sprite: {fileID: 1413923665, guid: 165a945045c255843b5681f8fa31c975, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/TorchKongfuZombie
+    index: 8
+    sprite: {fileID: -2031143005, guid: 165a945045c255843b5681f8fa31c975, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/TorchKongfuZombie
+    index: 9
+    sprite: {fileID: -312856044, guid: 165a945045c255843b5681f8fa31c975, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/TorchKongfuZombie_qianxu
+    index: 0
+    sprite: {fileID: 21300000, guid: 03795254d93bb494ab75f39799726b7b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/YinYangFlag
+    index: 0
+    sprite: {fileID: -606013584, guid: 087a7911e7c5bfc4b869372e8a1d0e2d, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C4/YinYangFlag
+    index: 1
+    sprite: {fileID: 1411090224, guid: 087a7911e7c5bfc4b869372e8a1d0e2d, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/ChiefCannoneerZombie
+    index: 0
+    sprite: {fileID: 2058068227, guid: fd527d0a29c8d2c46b18fdc2709c22d4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/ChiefCannoneerZombie
+    index: 1
+    sprite: {fileID: -1656223774, guid: fd527d0a29c8d2c46b18fdc2709c22d4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/ChiefCannoneerZombie
+    index: 2
+    sprite: {fileID: 79111158, guid: fd527d0a29c8d2c46b18fdc2709c22d4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/ChiefCannoneerZombie
+    index: 3
+    sprite: {fileID: -1085377205, guid: fd527d0a29c8d2c46b18fdc2709c22d4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/ChiefCannoneerZombie
+    index: 4
+    sprite: {fileID: 467352533, guid: fd527d0a29c8d2c46b18fdc2709c22d4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/endermite
+    index: 0
+    sprite: {fileID: -1671935934, guid: 62946c4ec1c56824b9e5ae35201dc267, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/endermite
+    index: 1
+    sprite: {fileID: -1040180927, guid: 62946c4ec1c56824b9e5ae35201dc267, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/endermite
+    index: 2
+    sprite: {fileID: -263609429, guid: 62946c4ec1c56824b9e5ae35201dc267, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/endermite
+    index: 3
+    sprite: {fileID: 928952648, guid: 62946c4ec1c56824b9e5ae35201dc267, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/endermite
+    index: 4
+    sprite: {fileID: -2111104782, guid: 62946c4ec1c56824b9e5ae35201dc267, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/endermite
+    index: 5
+    sprite: {fileID: -1719395835, guid: 62946c4ec1c56824b9e5ae35201dc267, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/endermite_death
+    index: 0
+    sprite: {fileID: -1849566280, guid: cf506c317725f7e4fb2b1623a0aedadf, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/endermite_death
+    index: 1
+    sprite: {fileID: -757196219, guid: cf506c317725f7e4fb2b1623a0aedadf, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/endermite_death
+    index: 2
+    sprite: {fileID: -886826685, guid: cf506c317725f7e4fb2b1623a0aedadf, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/endermite_death
+    index: 3
+    sprite: {fileID: 1038854137, guid: cf506c317725f7e4fb2b1623a0aedadf, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/HeavyGutant
+    index: 0
+    sprite: {fileID: 1168458850, guid: 4d302cd3c2b446b43995be19e002dc43, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/HeavyGutant
+    index: 1
+    sprite: {fileID: 1274952917, guid: 4d302cd3c2b446b43995be19e002dc43, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/HeavyGutant
+    index: 2
+    sprite: {fileID: 89892261, guid: 4d302cd3c2b446b43995be19e002dc43, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/HeavyGutant
+    index: 3
+    sprite: {fileID: -1370641569, guid: 4d302cd3c2b446b43995be19e002dc43, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/HeavyGutant
+    index: 4
+    sprite: {fileID: 2045948289, guid: 4d302cd3c2b446b43995be19e002dc43, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/HeavyGutant
+    index: 5
+    sprite: {fileID: 879226822, guid: 4d302cd3c2b446b43995be19e002dc43, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/HeavyGutant
+    index: 6
+    sprite: {fileID: -638294919, guid: 4d302cd3c2b446b43995be19e002dc43, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/HeavyGutant
+    index: 7
+    sprite: {fileID: -51753828, guid: 4d302cd3c2b446b43995be19e002dc43, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/HeavyGutant
+    index: 8
+    sprite: {fileID: -881795639, guid: 4d302cd3c2b446b43995be19e002dc43, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/HeavyGutant
+    index: 9
+    sprite: {fileID: -451129089, guid: 4d302cd3c2b446b43995be19e002dc43, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/HeavyGutant
+    index: 10
+    sprite: {fileID: -1036678, guid: 4d302cd3c2b446b43995be19e002dc43, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/HeavyGutant
+    index: 11
+    sprite: {fileID: -617781846, guid: 4d302cd3c2b446b43995be19e002dc43, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/JollyRoger
+    index: 0
+    sprite: {fileID: 1288127457, guid: 144bf53f477c34746a32038fa074cc0c, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/JollyRoger
+    index: 1
+    sprite: {fileID: 1709418916, guid: 144bf53f477c34746a32038fa074cc0c, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/JollyRogerZombie
+    index: 0
+    sprite: {fileID: 72274300, guid: f260093dfccad914bbfc6362ce0f6872, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/JollyRogerZombie
+    index: 1
+    sprite: {fileID: 173487887, guid: f260093dfccad914bbfc6362ce0f6872, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/JollyRogerZombie
+    index: 2
+    sprite: {fileID: 676499692, guid: f260093dfccad914bbfc6362ce0f6872, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/JollyRogerZombie
+    index: 3
+    sprite: {fileID: -545926707, guid: f260093dfccad914bbfc6362ce0f6872, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/JollyRogerZombie
+    index: 4
+    sprite: {fileID: -946667705, guid: f260093dfccad914bbfc6362ce0f6872, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/KogasaZombie
+    index: 0
+    sprite: {fileID: -1815941701, guid: 12086666cd792fe46b418bbd1c7340b8, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/KogasaZombie
+    index: 1
+    sprite: {fileID: 1888855462, guid: 12086666cd792fe46b418bbd1c7340b8, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/KogasaZombie
+    index: 2
+    sprite: {fileID: 1479539347, guid: 12086666cd792fe46b418bbd1c7340b8, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/KogasaZombie
+    index: 3
+    sprite: {fileID: -585815378, guid: 12086666cd792fe46b418bbd1c7340b8, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/KogasaZombie
+    index: 4
+    sprite: {fileID: 1470687961, guid: 12086666cd792fe46b418bbd1c7340b8, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/KogasaZombie
+    index: 5
+    sprite: {fileID: -1157297119, guid: 12086666cd792fe46b418bbd1c7340b8, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/MusketeerZombie
+    index: 0
+    sprite: {fileID: -1102968922, guid: 8a4d031a7b9504044ade6c6e1f8abbbb, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/MusketeerZombie
+    index: 1
+    sprite: {fileID: -148507663, guid: 8a4d031a7b9504044ade6c6e1f8abbbb, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/MusketeerZombie
+    index: 2
+    sprite: {fileID: -168768756, guid: 8a4d031a7b9504044ade6c6e1f8abbbb, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/MusketeerZombie
+    index: 3
+    sprite: {fileID: -1082140172, guid: 8a4d031a7b9504044ade6c6e1f8abbbb, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/MusketeerZombie
+    index: 4
+    sprite: {fileID: -210768420, guid: 8a4d031a7b9504044ade6c6e1f8abbbb, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/PirateBomb
+    index: 0
+    sprite: {fileID: 21300000, guid: 017e46206dc60f9449621afd595a4d77, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/PirateIMP
+    index: 0
+    sprite: {fileID: -1193626472, guid: 6376a807c8042aa4d97898d399a3886c, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/PirateIMP
+    index: 1
+    sprite: {fileID: -728381366, guid: 6376a807c8042aa4d97898d399a3886c, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/PirateIMP
+    index: 2
+    sprite: {fileID: 747214165, guid: 6376a807c8042aa4d97898d399a3886c, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/PirateIMP
+    index: 3
+    sprite: {fileID: 708007959, guid: 6376a807c8042aa4d97898d399a3886c, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/PirateIMP
+    index: 4
+    sprite: {fileID: -175355847, guid: 6376a807c8042aa4d97898d399a3886c, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/PirateIMP
+    index: 5
+    sprite: {fileID: -421605466, guid: 6376a807c8042aa4d97898d399a3886c, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/PirateSkeleton
+    index: 0
+    sprite: {fileID: -1469949163, guid: 820a7750be8b8464da332e609acb1646, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/PirateSkeleton
+    index: 1
+    sprite: {fileID: 280442074, guid: 820a7750be8b8464da332e609acb1646, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/PirateSkeleton
+    index: 2
+    sprite: {fileID: -278715299, guid: 820a7750be8b8464da332e609acb1646, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/PirateSkeleton
+    index: 3
+    sprite: {fileID: 612383179, guid: 820a7750be8b8464da332e609acb1646, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/PirateSkeleton
+    index: 4
+    sprite: {fileID: -478888425, guid: 820a7750be8b8464da332e609acb1646, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/PirateZombie
+    index: 0
+    sprite: {fileID: 1791057829, guid: 1f962bc3215f7e844ba8e93afb3398ec, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/PirateZombie
+    index: 1
+    sprite: {fileID: -415785849, guid: 1f962bc3215f7e844ba8e93afb3398ec, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/PirateZombie
+    index: 2
+    sprite: {fileID: -286690645, guid: 1f962bc3215f7e844ba8e93afb3398ec, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/PirateZombie
+    index: 3
+    sprite: {fileID: -1924134376, guid: 1f962bc3215f7e844ba8e93afb3398ec, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/PirateZombie
+    index: 4
+    sprite: {fileID: -284892374, guid: 1f962bc3215f7e844ba8e93afb3398ec, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/PirateZombie
+    index: 5
+    sprite: {fileID: -1457860715, guid: 1f962bc3215f7e844ba8e93afb3398ec, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/SailorZombie
+    index: 0
+    sprite: {fileID: -45798241, guid: e1789c706b5a8914b913bb0e0fd8f330, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/SailorZombie
+    index: 1
+    sprite: {fileID: -1514616942, guid: e1789c706b5a8914b913bb0e0fd8f330, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/SailorZombie
+    index: 2
+    sprite: {fileID: -1290352348, guid: e1789c706b5a8914b913bb0e0fd8f330, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/SailorZombie
+    index: 3
+    sprite: {fileID: 1358595008, guid: e1789c706b5a8914b913bb0e0fd8f330, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/SailorZombie
+    index: 4
+    sprite: {fileID: -219392885, guid: e1789c706b5a8914b913bb0e0fd8f330, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/SailorZombie
+    index: 5
+    sprite: {fileID: 2050018614, guid: e1789c706b5a8914b913bb0e0fd8f330, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C5/SailorZombie
+    index: 6
+    sprite: {fileID: 1178082360, guid: e1789c706b5a8914b913bb0e0fd8f330, type: 3}
+    tags: []
   - name: entity/EXPAND_Enemy/C6/AncientGhost
     index: 0
     sprite: {fileID: 757235650, guid: b61c5078162e1274e8a13b8e115a4c33, type: 3}
@@ -18838,6 +18558,114 @@ MonoBehaviour:
     index: 5
     sprite: {fileID: -2098664701, guid: 0b65bbdc14d04884da554c22c439bb55, type: 3}
     tags: []
+  - name: entity/EXPAND_Enemy/C7/Siren
+    index: 0
+    sprite: {fileID: 1026497273, guid: 61bba4a36f9bb144891b62ebedb7161a, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/Siren
+    index: 1
+    sprite: {fileID: -1199603722, guid: 61bba4a36f9bb144891b62ebedb7161a, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/Siren
+    index: 2
+    sprite: {fileID: -316520343, guid: 61bba4a36f9bb144891b62ebedb7161a, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/Siren
+    index: 3
+    sprite: {fileID: 1225808513, guid: 61bba4a36f9bb144891b62ebedb7161a, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/Siren
+    index: 4
+    sprite: {fileID: -1472515116, guid: 61bba4a36f9bb144891b62ebedb7161a, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/Siren
+    index: 5
+    sprite: {fileID: 167680198, guid: 61bba4a36f9bb144891b62ebedb7161a, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SirenDrowned
+    index: 0
+    sprite: {fileID: -1313719022, guid: 022947fb86228bd4db8ef65bae27f19e, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SirenDrowned
+    index: 1
+    sprite: {fileID: -597480269, guid: 022947fb86228bd4db8ef65bae27f19e, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SirenDrowned
+    index: 2
+    sprite: {fileID: 692979023, guid: 022947fb86228bd4db8ef65bae27f19e, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SirenDrowned
+    index: 3
+    sprite: {fileID: -2136967788, guid: 022947fb86228bd4db8ef65bae27f19e, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SirenDrowned
+    index: 4
+    sprite: {fileID: -1001860305, guid: 022947fb86228bd4db8ef65bae27f19e, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SirenDrowned
+    index: 5
+    sprite: {fileID: 695569442, guid: 022947fb86228bd4db8ef65bae27f19e, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SquidDrowned
+    index: 0
+    sprite: {fileID: 433256462, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SquidDrowned
+    index: 1
+    sprite: {fileID: -1018736239, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SquidDrowned
+    index: 2
+    sprite: {fileID: 545991851, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SquidDrowned
+    index: 3
+    sprite: {fileID: -1687316652, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SquidDrowned
+    index: 4
+    sprite: {fileID: 856964128, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SquidDrowned
+    index: 5
+    sprite: {fileID: -963064653, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SquidDrowned
+    index: 6
+    sprite: {fileID: -571047026, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SquidDrowned
+    index: 7
+    sprite: {fileID: -1925137788, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SquidDrowned
+    index: 8
+    sprite: {fileID: 1048941935, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SquidDrowned
+    index: 9
+    sprite: {fileID: 1484056997, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SquidDrowned
+    index: 10
+    sprite: {fileID: 1014519022, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SquidDrowned
+    index: 11
+    sprite: {fileID: -870186681, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SquidDrowned
+    index: 12
+    sprite: {fileID: 2067870144, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SquidDrowned
+    index: 13
+    sprite: {fileID: -312646039, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SquidDrowned
+    index: 14
+    sprite: {fileID: 583347677, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
+    tags: []
   - name: entity/EXPAND_Enemy/Host/AberrantHostZombie
     index: 0
     sprite: {fileID: 21300000, guid: a6a4e37a98e19de4f8c76ac4b2ad5e2c, type: 3}
@@ -18925,6 +18753,10 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/Mannequin/HerobrineSuit
     index: 4
     sprite: {fileID: 135264619, guid: 4036976acf82622429e22bb5619bad51, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/Mannequin/MannequinTNT
+    index: 0
+    sprite: {fileID: 21300000, guid: 954cc06df5e669a43bf9d336ccf19910, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/Mannequin/MutantDESE107
     index: 0
@@ -19094,6 +18926,162 @@ MonoBehaviour:
     index: 8
     sprite: {fileID: 140620868, guid: 662ad73b6df279841bdbeb127460cf96, type: 3}
     tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomEnemy
+    index: 0
+    sprite: {fileID: -43616129, guid: 0aa5ccb57de84d941aef1205bb1219a9, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomEnemy
+    index: 1
+    sprite: {fileID: 949578878, guid: 0aa5ccb57de84d941aef1205bb1219a9, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomEnemy
+    index: 2
+    sprite: {fileID: 671159186, guid: 0aa5ccb57de84d941aef1205bb1219a9, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomEnemy
+    index: 3
+    sprite: {fileID: 767703132, guid: 0aa5ccb57de84d941aef1205bb1219a9, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomEnemy
+    index: 4
+    sprite: {fileID: -973009431, guid: 0aa5ccb57de84d941aef1205bb1219a9, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomKingSkeleton
+    index: 0
+    sprite: {fileID: -799078810, guid: b13c3fbc306a24341911cb0231949ec1, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomKingSkeleton
+    index: 1
+    sprite: {fileID: -2001294688, guid: b13c3fbc306a24341911cb0231949ec1, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomKingSkeleton
+    index: 2
+    sprite: {fileID: 1469487010, guid: b13c3fbc306a24341911cb0231949ec1, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomKingSkeleton
+    index: 3
+    sprite: {fileID: 2086491129, guid: b13c3fbc306a24341911cb0231949ec1, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomKingSkeleton
+    index: 4
+    sprite: {fileID: 421935428, guid: b13c3fbc306a24341911cb0231949ec1, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomKingSkeleton
+    index: 5
+    sprite: {fileID: 1665180377, guid: b13c3fbc306a24341911cb0231949ec1, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomMannequin
+    index: 0
+    sprite: {fileID: -419588637, guid: ff9eff07fe22a764e83ed19a25169123, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomMannequin
+    index: 1
+    sprite: {fileID: 1892821882, guid: ff9eff07fe22a764e83ed19a25169123, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomMannequin
+    index: 2
+    sprite: {fileID: -1027238215, guid: ff9eff07fe22a764e83ed19a25169123, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomMannequin
+    index: 3
+    sprite: {fileID: 1889940336, guid: ff9eff07fe22a764e83ed19a25169123, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomMannequin
+    index: 4
+    sprite: {fileID: -1511962442, guid: ff9eff07fe22a764e83ed19a25169123, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomMannequin
+    index: 5
+    sprite: {fileID: -1719721106, guid: ff9eff07fe22a764e83ed19a25169123, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomMutant
+    index: 0
+    sprite: {fileID: 902493777, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomMutant
+    index: 1
+    sprite: {fileID: -819644353, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomMutant
+    index: 2
+    sprite: {fileID: 212280287, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomMutant
+    index: 3
+    sprite: {fileID: -1858074650, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomMutant
+    index: 4
+    sprite: {fileID: 1602344208, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomMutant
+    index: 5
+    sprite: {fileID: 1693714459, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomMutant
+    index: 6
+    sprite: {fileID: 329225981, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomMutant
+    index: 7
+    sprite: {fileID: 1454977949, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomMutant
+    index: 8
+    sprite: {fileID: -869516133, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomMutant
+    index: 9
+    sprite: {fileID: -190654101, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomMutant
+    index: 10
+    sprite: {fileID: 406344173, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomMutant
+    index: 11
+    sprite: {fileID: 1338618253, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomMutant
+    index: 12
+    sprite: {fileID: 151330136, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomMutant
+    index: 13
+    sprite: {fileID: -2009862353, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomMutant
+    index: 14
+    sprite: {fileID: 900264884, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomMutant
+    index: 15
+    sprite: {fileID: -668233637, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomMutant
+    index: 16
+    sprite: {fileID: 2013098618, guid: 2857c107e1a215140972a6e8ef1341e6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomSkeleton
+    index: 0
+    sprite: {fileID: 1872116702, guid: d8452731205578b4e9b7c59890255ce2, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomSkeleton
+    index: 1
+    sprite: {fileID: -78282287, guid: d8452731205578b4e9b7c59890255ce2, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomSkeleton
+    index: 2
+    sprite: {fileID: -1692796025, guid: d8452731205578b4e9b7c59890255ce2, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomSkeleton
+    index: 3
+    sprite: {fileID: -1229316516, guid: d8452731205578b4e9b7c59890255ce2, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomSkeleton
+    index: 4
+    sprite: {fileID: 92772649, guid: d8452731205578b4e9b7c59890255ce2, type: 3}
+    tags: []
   - name: entity/EXPAND_Enemy/RandomEnemy/RandomSpider
     index: 0
     sprite: {fileID: 558172448, guid: e6e320f9df0a37c49a0d6f38ffae7cdc, type: 3}
@@ -19113,6 +19101,38 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/RandomEnemy/RandomSpider
     index: 4
     sprite: {fileID: -1504816246, guid: e6e320f9df0a37c49a0d6f38ffae7cdc, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomZombie
+    index: 0
+    sprite: {fileID: 2048448230, guid: e5a2b51b04d7cb341aca110547a3ec0b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomZombie
+    index: 1
+    sprite: {fileID: 392794379, guid: e5a2b51b04d7cb341aca110547a3ec0b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomZombie
+    index: 2
+    sprite: {fileID: 997239492, guid: e5a2b51b04d7cb341aca110547a3ec0b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomZombie
+    index: 3
+    sprite: {fileID: 1095864368, guid: e5a2b51b04d7cb341aca110547a3ec0b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomZombie
+    index: 4
+    sprite: {fileID: 1109530632, guid: e5a2b51b04d7cb341aca110547a3ec0b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomZombie
+    index: 5
+    sprite: {fileID: 754787779, guid: e5a2b51b04d7cb341aca110547a3ec0b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomZombieWall
+    index: 0
+    sprite: {fileID: -1921457546, guid: e318019ce39b4634c928b30fcef9d747, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/RandomEnemy/RandomZombieWall
+    index: 1
+    sprite: {fileID: -247396512, guid: e318019ce39b4634c928b30fcef9d747, type: 3}
     tags: []
   - name: entity/projectile/EXPAND_projectiles/AndesiteAlloySpike
     index: 0

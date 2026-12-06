@@ -781,21 +781,41 @@ PrefabInstance:
       value: bone
       objectReference: {fileID: 0}
     - target: {fileID: 185854852402863367, guid: 7ffd1cb9090e03640a99c54a18de2d01, type: 3}
+      propertyPath: m_Size.x
+      value: 0.39
+      objectReference: {fileID: 0}
+    - target: {fileID: 185854852402863367, guid: 7ffd1cb9090e03640a99c54a18de2d01, type: 3}
+      propertyPath: m_Size.y
+      value: 0.12
+      objectReference: {fileID: 0}
+    - target: {fileID: 185854852402863367, guid: 7ffd1cb9090e03640a99c54a18de2d01, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -2122488040, guid: 40bc86920be37bc4cb2b15d875a1b62c, type: 3}
+      objectReference: {fileID: -1414588138, guid: 01bed07da808e93428d93f2323c74c6a, type: 3}
+    - target: {fileID: 185854852402863367, guid: 7ffd1cb9090e03640a99c54a18de2d01, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 744654406394552226, guid: 7ffd1cb9090e03640a99c54a18de2d01, type: 3}
+      propertyPath: m_Size.y
+      value: 0.35
+      objectReference: {fileID: 0}
     - target: {fileID: 744654406394552226, guid: 7ffd1cb9090e03640a99c54a18de2d01, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -760182462, guid: 40bc86920be37bc4cb2b15d875a1b62c, type: 3}
+      objectReference: {fileID: -1826993731, guid: 01bed07da808e93428d93f2323c74c6a, type: 3}
+    - target: {fileID: 744654406394552226, guid: 7ffd1cb9090e03640a99c54a18de2d01, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1735853608790412312, guid: 7ffd1cb9090e03640a99c54a18de2d01, type: 3}
       propertyPath: sprites.Array.data[0]
       value: 
-      objectReference: {fileID: -760182462, guid: 40bc86920be37bc4cb2b15d875a1b62c, type: 3}
+      objectReference: {fileID: -1826993731, guid: 01bed07da808e93428d93f2323c74c6a, type: 3}
     - target: {fileID: 1735853608790412312, guid: 7ffd1cb9090e03640a99c54a18de2d01, type: 3}
       propertyPath: sprites.Array.data[1]
       value: 
-      objectReference: {fileID: 174426161, guid: 40bc86920be37bc4cb2b15d875a1b62c, type: 3}
+      objectReference: {fileID: -1499003850, guid: 01bed07da808e93428d93f2323c74c6a, type: 3}
     - target: {fileID: 1894441461397295313, guid: 7ffd1cb9090e03640a99c54a18de2d01, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -813,9 +833,21 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1022218844, guid: 01bed07da808e93428d93f2323c74c6a, type: 3}
     - target: {fileID: 4400813902707072146, guid: 7ffd1cb9090e03640a99c54a18de2d01, type: 3}
+      propertyPath: m_Size.x
+      value: 0.39
+      objectReference: {fileID: 0}
+    - target: {fileID: 4400813902707072146, guid: 7ffd1cb9090e03640a99c54a18de2d01, type: 3}
+      propertyPath: m_Size.y
+      value: 0.12
+      objectReference: {fileID: 0}
+    - target: {fileID: 4400813902707072146, guid: 7ffd1cb9090e03640a99c54a18de2d01, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -2122488040, guid: 40bc86920be37bc4cb2b15d875a1b62c, type: 3}
+      objectReference: {fileID: -1414588138, guid: 01bed07da808e93428d93f2323c74c6a, type: 3}
+    - target: {fileID: 4400813902707072146, guid: 7ffd1cb9090e03640a99c54a18de2d01, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6038125707339530982, guid: 7ffd1cb9090e03640a99c54a18de2d01, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -863,7 +895,7 @@ PrefabInstance:
     - target: {fileID: 7689994042112037068, guid: 7ffd1cb9090e03640a99c54a18de2d01, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 21300000, guid: f5471f5e7879eec41accb98281bd3d2c, type: 3}
+      objectReference: {fileID: 103022094, guid: 01bed07da808e93428d93f2323c74c6a, type: 3}
     - target: {fileID: 8340313329280367573, guid: 7ffd1cb9090e03640a99c54a18de2d01, type: 3}
       propertyPath: m_LocalPosition.y
       value: 0.44
