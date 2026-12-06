@@ -5171,6 +5171,19 @@
                 <int name="mvz2:cost" value="150" />
             </properties>
         </entity>
+        
+        <!-- EXPAND Enemies C7 -->
+        <entity template="enemy" id="ZombieNautilus" name="僵尸鹦鹉螺" deathMessage="我顶死你">
+            <unlock>
+                <condition required="mvz2:level.ship_11" />
+            </unlock>
+            <behaviours>
+                <behaviour operator="remove" id="mvz2:enemy_melee" />
+            </behaviours>
+            <properties>
+                <int name="mvz2:waterInteraction" value="3" />
+            </properties>
+        </entity>
 
         <!-- EXPAND Enemies Villager -->
         <entity template="Villager_Exp" id="VillagerGhast" name="村民恶魂" deathMessage="好多钱钱钱钱钱钱钱！">

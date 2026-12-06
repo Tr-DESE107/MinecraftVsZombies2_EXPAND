@@ -121,7 +121,364 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
-    sprites: []
+    sprites:
+    - serializedVersion: 2
+      name: MegaMutantDrowned_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 188
+        width: 55
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7906ada044800b14b95af38af888b065
+      internalID: -1988498217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaMutantDrowned_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 168
+        width: 35
+        height: 67
+      alignment: 9
+      pivot: {x: 0.5, y: 0.9}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c023c2c7d2d1fb14b85f2e95c815aeae
+      internalID: 1290211058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaMutantDrowned_2
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 168
+        width: 34
+        height: 65
+      alignment: 9
+      pivot: {x: 0.5, y: 0.91}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07ca6f2eb2b46254c9bec2fa9069cc14
+      internalID: 860188014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaMutantDrowned_3
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 183
+        width: 47
+        height: 45
+      alignment: 9
+      pivot: {x: 0.355, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2f0c6b4f961bb34a878d04bfc3614ba
+      internalID: -698289539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaMutantDrowned_4
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 179
+        width: 40
+        height: 49
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac745dec003f7014b8722b1b27cf4d9a
+      internalID: -1300418961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaMutantDrowned_5
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 179
+        width: 40
+        height: 49
+      alignment: 2
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da0d6c610564dcc4abc407608dd9445d
+      internalID: -1175571157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaMutantDrowned_6
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 198
+        width: 53
+        height: 31
+      alignment: 9
+      pivot: {x: 0.46, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 995f78eadebfa8f4982c8a70fec82dda
+      internalID: 494104674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaMutantDrowned_7
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 137
+        width: 61
+        height: 97
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8aee9de785354445b1153bcf10d8923
+      internalID: 1759087954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaMutantDrowned_8
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 137
+        width: 61
+        height: 97
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b6e31959075ffb498b1a506e47905e9
+      internalID: 611433799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaMutantDrowned_9
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 137
+        width: 61
+        height: 97
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77acac841a5d72f46a96ce22a61a70f8
+      internalID: -1757768482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaMutantDrowned_10
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 161
+        width: 46
+        height: 31
+      alignment: 9
+      pivot: {x: 0.485, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 627062c4b09354d4bb95b43d853b30b8
+      internalID: 1174818698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaMutantDrowned_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 103
+        width: 98
+        height: 33
+      alignment: 5
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d621494260c8744fbfd0bae68a1dd03
+      internalID: 1594394999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaMutantDrowned_12
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 65
+        width: 172
+        height: 71
+      alignment: 5
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80991d45d921808449227090b45d2288
+      internalID: 1513425386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaMutantDrowned_13
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 89
+        width: 165
+        height: 46
+      alignment: 5
+      pivot: {x: 1, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1356f0e99f09cd049bd1ff4571d11b61
+      internalID: 1484931262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaMutantDrowned_14
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 113
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 676c71d8ce86d39418056d9d26f022f7
+      internalID: -296808563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaMutantDrowned_15
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 0
+        width: 66
+        height: 60
+      alignment: 9
+      pivot: {x: 1, y: 0.365}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53f80fdbd559e6e4eae54fa732f867af
+      internalID: -1643813495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MegaMutantDrowned_16
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 0
+        width: 64
+        height: 51
+      alignment: 9
+      pivot: {x: 1, y: 0.42}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81481d633f66d414192336d91e8e57ab
+      internalID: 1416367143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     physicsShape: []
     bones: []
@@ -132,7 +489,24 @@ TextureImporter:
     edges: []
     weights: []
     secondaryTextures: []
-    nameFileIdTable: {}
+    nameFileIdTable:
+      MegaMutantDrowned_0: -1988498217
+      MegaMutantDrowned_1: 1290211058
+      MegaMutantDrowned_10: 1174818698
+      MegaMutantDrowned_11: 1594394999
+      MegaMutantDrowned_12: 1513425386
+      MegaMutantDrowned_13: 1484931262
+      MegaMutantDrowned_14: -296808563
+      MegaMutantDrowned_15: -1643813495
+      MegaMutantDrowned_16: 1416367143
+      MegaMutantDrowned_2: 860188014
+      MegaMutantDrowned_3: -698289539
+      MegaMutantDrowned_4: -1300418961
+      MegaMutantDrowned_5: -1175571157
+      MegaMutantDrowned_6: 494104674
+      MegaMutantDrowned_7: 1759087954
+      MegaMutantDrowned_8: 611433799
+      MegaMutantDrowned_9: -1757768482
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
