@@ -173,6 +173,7 @@ namespace MVZ2.GameContent.Enemies
 
         //EXPAND_C7
         public const string ZombieNautilus = "ZombieNautilus";
+        public const string Siren = "Siren";
 
         //EXPAND_Villager
         public const string MegaMutantVillager = "MegaMutantVillager";
@@ -377,6 +378,7 @@ namespace MVZ2.GameContent.Enemies
 
         //EXPAND_C7
         public static readonly NamespaceID ZombieNautilus = Get(VanillaEnemyNames.ZombieNautilus);
+        public static readonly NamespaceID Siren = Get(VanillaEnemyNames.Siren);
 
         //EXPAND_Villager
         public static readonly NamespaceID MegaMutantVillager = Get(VanillaEnemyNames.MegaMutantVillager);

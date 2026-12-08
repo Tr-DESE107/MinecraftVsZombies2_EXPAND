@@ -10982,6 +10982,13 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 807d86ca65d38a342a0e79c379076533
+    m_Address: mvz2:enemy/mountain/Siren
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 809e4de12be7bbe449af3c985df50630
     m_Address: mvz2:gravitation
     m_ReadOnly: 0
@@ -19794,6 +19801,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: ec212abe3448fae468e8a869c194bb7c
     m_Address: mvz2:entity/contraption/totenser
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ec300954d52b22742a3903fcbdf897b7
+    m_Address: mvz2:entity/EXPAND_Enemy/C7/MutantDrowned
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main

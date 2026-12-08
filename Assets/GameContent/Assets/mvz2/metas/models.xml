@@ -643,6 +643,7 @@
     </model>
 
     <model name="ZombieNautilus" type="entity" path="mvz2:enemy/mountain/ZombieNautilus" width="32" height="22" xOffset="0" yOffset="-11" />
+    <model name="Siren" type="entity" path="mvz2:enemy/mountain/Siren" width="32" height="22" xOffset="0" yOffset="-11" />
 
     <!--EXPAND Enemies Villager-->
     <model name="MegaMutantVillager" type="entity" path="mvz2:enemy/EXPAND/MegaMutantVillager" width="200" height="180" xOffset="0" yOffset="-90" />
