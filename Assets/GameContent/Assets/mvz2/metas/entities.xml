@@ -26,6 +26,7 @@
                 <int name="mvz2:cost" value="0" />
                 <int name="mvz2:triggerCost" value="0" />
                 <id name="mvz2:rechargeId" value="mvz2:none" />
+                <float name="mvz2:WaterFloatThreshold" value="0.33333" />
             </properties>
         </entity>
         <contraption type="1" parent="entity">
@@ -5182,6 +5183,20 @@
             </behaviours>
             <properties>
                 <int name="mvz2:waterInteraction" value="3" />
+                <float name="mvz2:WaterFloatThreshold" value="0.18" />
+            </properties>
+        </entity>
+        
+        <entity template="enemy" id="Siren" name="塞壬" deathMessage="看人不能只看脸">
+            <unlock>
+                <condition required="mvz2:level.ship_11" />
+            </unlock>
+            <behaviours>
+                <behaviour operator="remove" id="mvz2:enemy_melee" />
+            </behaviours>
+            <properties>
+                <int name="mvz2:waterInteraction" value="3" />
+                <float name="mvz2:WaterFloatThreshold" value="0.18" />
             </properties>
         </entity>
 

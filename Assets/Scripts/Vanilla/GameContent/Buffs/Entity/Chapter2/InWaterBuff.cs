@@ -49,7 +49,7 @@ namespace MVZ2.GameContent.Buffs.Entities
                 bool willSink = entity.IsDead || entity.GetWaterInteraction() == WaterInteraction.DROWN;
 
                 float height = entity.GetScaledSize().y;
-                float thresold = 0.33333f;
+                float thresold = entity.GetWaterFloatThreshold();
                 float thresoldHeight = thresold * height;
                 float sinkPercentage = (groundY - entity.Position.y) / height;
 

@@ -171,6 +171,22 @@ namespace MVZ2.Vanilla.Entities
         }
         #endregion
 
+        #region 沉没漂浮阈值
+        public static readonly PropertyMeta<float> WATER_FLOAT_THRESHOLD = Get<float>("WaterFloatThreshold", 0.33333f);
+        public static float GetWaterFloatThreshold(this EntityDefinition entityDef)
+        {
+            return entityDef.GetProperty<float>(WATER_FLOAT_THRESHOLD);
+        }
+        public static float GetWaterFloatThreshold(this Entity entity)
+        {
+            return entity.GetProperty<float>(WATER_FLOAT_THRESHOLD);
+        }
+        public static void SetWaterFloatThreshold(this Entity entity, float value)
+        {
+            entity.SetProperty(WATER_FLOAT_THRESHOLD, value);
+        }
+        #endregion
+
         #region 沉没（空中）
         public static readonly PropertyMeta<int> AIR_INTERACTION = Get<int>("airInteraction");
         public static int GetAirInteraction(this EntityDefinition entityDef)
