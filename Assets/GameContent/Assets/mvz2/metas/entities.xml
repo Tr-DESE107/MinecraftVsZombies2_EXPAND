@@ -5200,6 +5200,19 @@
             </properties>
         </entity>
 
+        <entity template="imp" id="ImpMermaidDrowned" name="美人鱼小鬼溺尸" deathMessage="电死你！">
+            <unlock>
+                <condition requiredGroups="mvz2:enemy.bubble_gun_gurgle" />
+            </unlock>
+            <properties>
+                <float name="mvz2:fallResistance" value="18" />
+                <int name="mvz2:cost" value="50" />
+                <id name="mvz2:crySound" value="mvz2:drowned_cry" />
+                <id name="mvz2:deathSound" value="mvz2:drowned_death" />
+                <int name="mvz2:waterInteraction" value="3" />
+            </properties>
+        </entity>
+
         <!-- EXPAND Enemies Villager -->
         <entity template="Villager_Exp" id="VillagerGhast" name="村民恶魂" deathMessage="好多钱钱钱钱钱钱钱！">
             <unlock>
