@@ -72,7 +72,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 0
+    textureCompression: 1
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -101,18 +101,18 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 43
-        width: 39
-        height: 34
+        y: 52
+        width: 40
+        height: 26
       alignment: 9
-      pivot: {x: 0.5, y: 0}
+      pivot: {x: 0.5, y: 0.1}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f83fb6797d823df43b81569d506c91d6
-      internalID: 1388008654
+      spriteID: 4afaaf5c4c36ecf4a80b698ce72cf6b8
+      internalID: -251116180
       vertices: []
       indices: 
       edges: []
@@ -121,19 +121,19 @@ TextureImporter:
       name: SatoriSkeleton_1
       rect:
         serializedVersion: 2
-        x: 44
-        y: 31
-        width: 33
-        height: 42
+        x: 46
+        y: 52
+        width: 39
+        height: 20
       alignment: 9
-      pivot: {x: 0.5, y: 0.1}
+      pivot: {x: 0.85, y: 0.8}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 4a3612584dcd6a24598aa781f35c6986
-      internalID: -539729234
+      spriteID: c395a112949f8b541bfed6246c4bda24
+      internalID: -1146960586
       vertices: []
       indices: 
       edges: []
@@ -142,19 +142,19 @@ TextureImporter:
       name: SatoriSkeleton_2
       rect:
         serializedVersion: 2
-        x: 77
-        y: 31
-        width: 34
-        height: 42
+        x: 87
+        y: 52
+        width: 39
+        height: 20
       alignment: 9
-      pivot: {x: 0.5, y: 0.1}
+      pivot: {x: 0.85, y: 0.8}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 323c9e49bf0b1ce4db1ffe3f9d5a8453
-      internalID: -554114780
+      spriteID: 98788d98cf83e474fa1d17cb4afe126f
+      internalID: 2080753590
       vertices: []
       indices: 
       edges: []
@@ -163,19 +163,19 @@ TextureImporter:
       name: SatoriSkeleton_3
       rect:
         serializedVersion: 2
-        x: 81
-        y: 3
-        width: 40
-        height: 20
+        x: 2
+        y: 0
+        width: 34
+        height: 47
       alignment: 9
-      pivot: {x: 0.92, y: 0.75}
+      pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 7b9235dc66d9b1f4e8910fa6ce71eb45
-      internalID: -2013689993
+      spriteID: 3fb17908e7b84e24d8bce15778794e3d
+      internalID: -552761537
       vertices: []
       indices: 
       edges: []
@@ -184,19 +184,19 @@ TextureImporter:
       name: SatoriSkeleton_4
       rect:
         serializedVersion: 2
-        x: 40
-        y: 3
-        width: 39
-        height: 21
+        x: 38
+        y: 2
+        width: 33
+        height: 45
       alignment: 9
-      pivot: {x: 0.92, y: 0.75}
+      pivot: {x: 0.5, y: 0.3}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: aecfad3e1bf44c042ab0c67013d5fb9c
-      internalID: -1310577760
+      spriteID: 3ddf3bce07625a24199bc14886f7fdb5
+      internalID: -2027460502
       vertices: []
       indices: 
       edges: []
@@ -205,19 +205,19 @@ TextureImporter:
       name: SatoriSkeleton_5
       rect:
         serializedVersion: 2
-        x: 12
-        y: 2
-        width: 18
-        height: 39
+        x: 77
+        y: 5
+        width: 15
+        height: 41
       alignment: 9
-      pivot: {x: 0.65, y: 0.81}
+      pivot: {x: 0.7, y: 1}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: c13780253f361184cb6276b41ead426c
-      internalID: -832302334
+      spriteID: ddca4db0a5387274ca546e4bd3d28bf9
+      internalID: 1618086930
       vertices: []
       indices: 
       edges: []
@@ -233,12 +233,12 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      SatoriSkeleton_0: 1388008654
-      SatoriSkeleton_1: -539729234
-      SatoriSkeleton_2: -554114780
-      SatoriSkeleton_3: -2013689993
-      SatoriSkeleton_4: -1310577760
-      SatoriSkeleton_5: -832302334
+      SatoriSkeleton_0: -251116180
+      SatoriSkeleton_1: -1146960586
+      SatoriSkeleton_2: 2080753590
+      SatoriSkeleton_3: -552761537
+      SatoriSkeleton_4: -2027460502
+      SatoriSkeleton_5: 1618086930
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

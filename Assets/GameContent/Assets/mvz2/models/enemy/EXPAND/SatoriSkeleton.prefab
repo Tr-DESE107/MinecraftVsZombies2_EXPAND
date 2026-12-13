@@ -125,7 +125,7 @@ PrefabInstance:
     - target: {fileID: 1071947238367511846, guid: 6f3e5c2859c6f054e8a645a5a27e25a2, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 1388008654, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
+      objectReference: {fileID: -251116180, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
     - target: {fileID: 4004740022502594316, guid: 6f3e5c2859c6f054e8a645a5a27e25a2, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -169,15 +169,15 @@ PrefabInstance:
     - target: {fileID: 4958486644677027248, guid: 6f3e5c2859c6f054e8a645a5a27e25a2, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -832302334, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
+      objectReference: {fileID: 1618086930, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
     - target: {fileID: 5666698174578522141, guid: 6f3e5c2859c6f054e8a645a5a27e25a2, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -832302334, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
+      objectReference: {fileID: 1618086930, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
     - target: {fileID: 6434199583514593656, guid: 6f3e5c2859c6f054e8a645a5a27e25a2, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -2013689993, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
+      objectReference: {fileID: 2080753590, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
     - target: {fileID: 7380826109713851140, guid: 6f3e5c2859c6f054e8a645a5a27e25a2, type: 3}
       propertyPath: m_Name
       value: bone
@@ -185,19 +185,19 @@ PrefabInstance:
     - target: {fileID: 7407366418862131437, guid: 6f3e5c2859c6f054e8a645a5a27e25a2, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -1310577760, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
+      objectReference: {fileID: -1146960586, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
     - target: {fileID: 7930137177310988872, guid: 6f3e5c2859c6f054e8a645a5a27e25a2, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -539729234, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
+      objectReference: {fileID: -552761537, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
     - target: {fileID: 8957368472843999730, guid: 6f3e5c2859c6f054e8a645a5a27e25a2, type: 3}
       propertyPath: sprites.Array.data[0]
       value: 
-      objectReference: {fileID: -539729234, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
+      objectReference: {fileID: -552761537, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
     - target: {fileID: 8957368472843999730, guid: 6f3e5c2859c6f054e8a645a5a27e25a2, type: 3}
       propertyPath: sprites.Array.data[1]
       value: 
-      objectReference: {fileID: -554114780, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
+      objectReference: {fileID: -2027460502, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -853,7 +853,7 @@ PrefabInstance:
       objectReference: {fileID: 661566092296485273}
     - target: {fileID: 5134337979047610562, guid: ac946405a2f0e214793398af6e8e9112, type: 3}
       propertyPath: m_Name
-      value: SatoriSkeleton
+      value: KoishiiSkeleton
       objectReference: {fileID: 0}
     - target: {fileID: 6999929167464410214, guid: ac946405a2f0e214793398af6e8e9112, type: 3}
       propertyPath: m_LocalPosition.x
