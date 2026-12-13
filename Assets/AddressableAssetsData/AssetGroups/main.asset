@@ -3908,6 +3908,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2d8619fd1fe4ac24a977d248810108eb
+    m_Address: Assets/GameContent/Assets/mvz2/models/enemy/EXPAND/SatoriSkeleton.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 2d8cc2e256684364897cd68a561a74bf
     m_Address: mvz2:entity/effect/mine_debris
     m_ReadOnly: 0
@@ -9331,6 +9338,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6cf8c928638c1434a97d96d876bd954f
+    m_Address: Assets/GameContent/Assets/mvz2/sprites/entity/EXPAND_Enemy/KoishiSkeletonHat.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 6d01441df27a4cc499a69f30ae8c8c45
     m_Address: mvz2:freeze
     m_ReadOnly: 0
@@ -14740,6 +14754,13 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ad875f64944dc81439800ab623ed2615
+    m_Address: Assets/GameContent/Assets/mvz2/models/enemy/EXPAND/KoishiSkeleton.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: ad9e7909a6ed17048a163d4868bc1308
     m_Address: mvz2:ui/almanac/EXPAND_Tag/Contraption_ALL
     m_ReadOnly: 0
@@ -17189,6 +17210,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cbd4f29898b205f43bef46c9ab11a615
+    m_Address: Assets/GameContent/Assets/mvz2/models/armor/KoishiSkeletonHat.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: cbe2117cde68d914493afb8f0aaa9bb0
     m_Address: mvz2:map/dream/nightmare@censored
     m_ReadOnly: 0
@@ -18848,6 +18876,13 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e014b668f4b084a4982b0dd4c9053824
+    m_Address: Assets/GameContent/Assets/mvz2/sprites/entity/enemy/KoishiSkeletonknife.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: e0957be7d04f36d4588796e5d2440ccc
     m_Address: mvz2:entity/locked_chest/cough
     m_ReadOnly: 0
@@ -19715,6 +19750,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: eb4d7b275c641bc418eeaaa83a405416
+    m_Address: Assets/GameContent/Assets/mvz2/sprites/entity/EXPAND_Enemy/KoishiSkeleton.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: eb5396e8d49b71b4b899a73dae8c9ce9
     m_Address: mvz2:mobile_blueprint/glowstone
     m_ReadOnly: 0
@@ -20484,6 +20526,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f45535bda8b2e7348a82a266e2027951
+    m_Address: Assets/GameContent/Assets/mvz2/sprites/entity/EXPAND_Enemy/SatoriSkeleton.png
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: f45a057d7f3b72d4883d7d18d28ea03a
     m_Address: mvz2:ui/level/card_command_block_mobile
