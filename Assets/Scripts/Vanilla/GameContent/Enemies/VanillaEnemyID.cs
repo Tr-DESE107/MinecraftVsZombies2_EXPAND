@@ -213,6 +213,10 @@ namespace MVZ2.GameContent.Enemies
         public const string LEOLau = "LEOLau";
         public const string Akuah = "Akuah";
 
+        //EXPAND Touhou
+        public const string SatoriSkeleton = "SatoriSkeleton";
+        public const string KoishiSkeleton = "KoishiSkeleton";
+
     }
     public static class VanillaEnemyID
     {
@@ -420,6 +424,10 @@ namespace MVZ2.GameContent.Enemies
         public static readonly NamespaceID Akuah = Get(VanillaEnemyNames.Akuah);
 
         public static readonly NamespaceID SquidDrowned = Get(VanillaEnemyNames.SquidDrowned);
+
+        //EXPAND Touhou
+        public static readonly NamespaceID SatoriSkeleton = Get(VanillaEnemyNames.SatoriSkeleton);
+        public static readonly NamespaceID KoishiSkeleton = Get(VanillaEnemyNames.KoishiSkeleton);
 
         private static NamespaceID Get(string name)
         {

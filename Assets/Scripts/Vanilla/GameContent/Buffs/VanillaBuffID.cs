@@ -377,6 +377,7 @@ namespace MVZ2.GameContent.Buffs
             public const string SoulFreeze = "SoulFreeze";
             public const string WraithBuff = "WraithBuff";
             public const string AncientGhostBuff = "AncientGhostBuff";
+            public const string koishiInvisible = "koishi_invisible";
             public const string AmethystPylonGlowing = "AmethystPylonGlowing";
 
         }
@@ -819,6 +820,7 @@ namespace MVZ2.GameContent.Buffs
             public static readonly NamespaceID SoulFreeze = Get(VanillaBuffNames.Enemy.SoulFreeze);
             public static readonly NamespaceID WraithBuff = Get(VanillaBuffNames.Enemy.WraithBuff);
             public static readonly NamespaceID AncientGhostBuff = Get(VanillaBuffNames.Enemy.AncientGhostBuff);
+            public static readonly NamespaceID koishiInvisible = Get(VanillaBuffNames.Enemy.koishiInvisible);
             public static readonly NamespaceID AmethystPylonGlowing = Get(VanillaBuffNames.Enemy.AmethystPylonGlowing);
 
 

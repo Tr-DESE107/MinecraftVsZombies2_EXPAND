@@ -46,6 +46,9 @@ namespace MVZ2.GameContent.Armors
         public const string SantaHat = "SantaHat";
         public const string MannequinCannon = "MannequinCannon";
 
+        //EXPAND Touhou
+        public const string KoishiSkeletonHat = "KoishiSkeletonHat";
+
     }
     public static class VanillaArmorID
     {
@@ -87,6 +90,9 @@ namespace MVZ2.GameContent.Armors
 
         public static readonly NamespaceID SantaHat = Get(VanillaArmorNames.SantaHat);
         public static readonly NamespaceID MannequinCannon = Get(VanillaArmorNames.MannequinCannon);
+
+        //EXPAND Touhou
+        public static readonly NamespaceID KoishiSkeletonHat = Get(VanillaArmorNames.KoishiSkeletonHat);
 
         private static NamespaceID Get(string name)
         {

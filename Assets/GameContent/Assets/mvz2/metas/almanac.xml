@@ -4553,6 +4553,46 @@
             </flavor>
         </entry>
 
+        <!-- EXPAND Touhou -->
+        <entry id="mvz2:KoishiSkeleton">
+            <unlock>
+                <condition required="mvz2:level.palace_10" />
+            </unlock>
+            <header>
+                <p>古明地恋骷髅入场后会完全隐身地穿行一段时间，随后才逐渐显形。</p>
+            </header>
+            <properties>
+                <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" />+<var id="armor_hp" /></color>]]></p>
+                <p>速度：<![CDATA[<color=red><var id="mvz2:entity_speed" /></color>]]></p>
+                <p>特点：<![CDATA[<color=red>入场后完全隐身 2 秒：任何光照都无法让它显形，免疫冻结与晕眩，并且会穿过器械。随后用 1.25 秒淡入显形。显形后处于「无意识状态」，器械不会主动索敌，只有它被冻结或晕眩时才会被重新锁定。</color>]]></p>
+            </properties>
+            <flavor>
+                <p>一个穿上古明地恋衣服的骷髅，所作所为皆如同那个封闭了内心的觉妖怪一般。封闭了内心之后，他只留下操纵无意识的力量。</p>
+                <p>他对一切都漫不经心，甚至不觉得自己正在拆解防线——可刚摆好的器械，确实正一件件地倒下去。</p>
+            </flavor>
+        </entry>
+        <entry id="mvz2:SatoriSkeleton">
+            <unlock>
+                <condition required="mvz2:level.palace_5" />
+            </unlock>
+            <header>
+                <p>古明地觉骷髅会在蓄力片刻后，持续发射5秒的随机子弹。</p>
+            </header>
+            <properties>
+                <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" /></color>]]></p>
+                <p>速度：<![CDATA[<color=red><var id="mvz2:entity_speed" /></color>]]></p>
+                <p>伤害：<![CDATA[<color=red><var id="mvz2:entity_damage" /></color>]]></p>
+                <p>特殊：<![CDATA[<color=red>蓄力3秒后持续射击5秒；前方没有目标时不会开火；近身时会直接破坏器械</color>]]></p>
+            </properties>
+            <flavor>
+                <p>……你的心思，我全都听得见。</p>
+                <p />
+                <p>这个骷髅是个古明地觉厨，而不知为何，他弄到了一件古明地觉的衣服。更奇怪的是，他甚至还会模仿其他怪物和器械的技能。</p>
+                <p />
+                <p>如果在他面前想“这里没有器械”，他会不会真以为没有，然后继续往前走？</p>
+            </flavor>
+        </entry>
+
     </enemies>
     <artifacts>
         <entry id="mvz2:almanac">

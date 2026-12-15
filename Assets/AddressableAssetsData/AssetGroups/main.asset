@@ -3909,7 +3909,7 @@ MonoBehaviour:
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 2d8619fd1fe4ac24a977d248810108eb
-    m_Address: Assets/GameContent/Assets/mvz2/models/enemy/EXPAND/SatoriSkeleton.prefab
+    m_Address: mvz2:enemy/EXPAND/SatoriSkeleton
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -6644,6 +6644,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4bbe9ce5a4d4f0447afffcc22dee9609
+    m_Address: mvz2:entity/EXPAND_Enemy/C7/Lyre
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 4bc6ce89adce4a6418ff0875e511fd9b
     m_Address: mvz2:mobile_blueprint/mutant_zombie
     m_ReadOnly: 0
@@ -7666,6 +7673,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5832bd8ec2066dd4f91a39162e9ac69b
+    m_Address: mvz2:entity/EXPAND_Enemy/C7/MegaZombieNautilus
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 5859370b9183b04458753312682a75a8
     m_Address: mvz2:effect/spirit_universe
     m_ReadOnly: 0
@@ -7878,6 +7892,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 5a887b75643f0234094fdd97781c272e
     m_Address: mvz2:entity/EXPAND_Enemy/C6/WraithDullhan
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5ac2c9cac75cfc54194aed503cb3c949
+    m_Address: mvz2:entity/EXPAND_Enemy/C7/ImpMermaidDrowned
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -9339,11 +9360,11 @@ MonoBehaviour:
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 6cf8c928638c1434a97d96d876bd954f
-    m_Address: Assets/GameContent/Assets/mvz2/sprites/entity/EXPAND_Enemy/KoishiSkeletonHat.png
+    m_Address: mvz2:entity/EXPAND_Enemy/KoishiSkeletonHat
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
-    - Model
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 6d01441df27a4cc499a69f30ae8c8c45
     m_Address: mvz2:freeze
@@ -9988,6 +10009,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 75e3ecd132d54444ba4656784094f377
+    m_Address: mvz2:entity/satori_skeleton/satori_cast
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 76002873be7e1314c8853b5a35e273ec
     m_Address: mvz2:ui/map/map_back_button_highlighted
@@ -11079,6 +11107,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Music
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 814990edabcfe1f429be536e8283d16c
+    m_Address: mvz2:entity/EXPAND_Enemy/C7/StunGun
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 814e7d18a782a814082fba56dfa17f38
     m_Address: mvz2:entity/EXPAND_Enemy/C3/WintherHeadwear
@@ -14755,7 +14790,7 @@ MonoBehaviour:
     - Model
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: ad875f64944dc81439800ab623ed2615
-    m_Address: Assets/GameContent/Assets/mvz2/models/enemy/EXPAND/KoishiSkeleton.prefab
+    m_Address: mvz2:enemy/EXPAND/KoishiSkeleton
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -16244,6 +16279,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bfbf19687c9f55347a07595572fa06bc
+    m_Address: mvz2:entity/satori_skeleton/satori_charge
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: bfcbc3d149d9689478585a3c4990657b
     m_Address: mvz2:cart/minecart
     m_ReadOnly: 0
@@ -17211,7 +17253,7 @@ MonoBehaviour:
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: cbd4f29898b205f43bef46c9ab11a615
-    m_Address: Assets/GameContent/Assets/mvz2/models/armor/KoishiSkeletonHat.prefab
+    m_Address: mvz2:armor/KoishiSkeletonHat
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -18877,11 +18919,11 @@ MonoBehaviour:
     - Model
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: e014b668f4b084a4982b0dd4c9053824
-    m_Address: Assets/GameContent/Assets/mvz2/sprites/entity/enemy/KoishiSkeletonknife.png
+    m_Address: mvz2:entity/enemy/KoishiSkeletonknife
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
-    - Model
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: e0957be7d04f36d4588796e5d2440ccc
     m_Address: mvz2:entity/locked_chest/cough
@@ -18973,6 +19015,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sound
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e205bfc8ad3102e498797d81f37e4c29
+    m_Address: mvz2:enemy/mountain/ImpMermaidDrowned
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: e2156299c9ad6a149827e1ee60c23f79
     m_Address: mvz2:ui/level/progress_bar/level_progress_bar
@@ -19751,11 +19800,11 @@ MonoBehaviour:
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: eb4d7b275c641bc418eeaaa83a405416
-    m_Address: Assets/GameContent/Assets/mvz2/sprites/entity/EXPAND_Enemy/KoishiSkeleton.png
+    m_Address: mvz2:entity/EXPAND_Enemy/KoishiSkeleton
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
-    - Model
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: eb5396e8d49b71b4b899a73dae8c9ce9
     m_Address: mvz2:mobile_blueprint/glowstone
@@ -20528,11 +20577,11 @@ MonoBehaviour:
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: f45535bda8b2e7348a82a266e2027951
-    m_Address: Assets/GameContent/Assets/mvz2/sprites/entity/EXPAND_Enemy/SatoriSkeleton.png
+    m_Address: mvz2:entity/EXPAND_Enemy/SatoriSkeleton
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
-    - Model
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: f45a057d7f3b72d4883d7d18d28ea03a
     m_Address: mvz2:ui/level/card_command_block_mobile
@@ -20981,6 +21030,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f95ba9c57a4acea4a859d569e7ea8b28
+    m_Address: mvz2:entity/EXPAND_Enemy/C7/StunGun_Magic
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: f97cb6aea9cf76f4da9e38c15f3d7647
     m_Address: mvz2:artifacts/krakens_tentacle

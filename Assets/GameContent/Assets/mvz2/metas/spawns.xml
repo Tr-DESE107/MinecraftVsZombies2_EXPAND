@@ -663,4 +663,14 @@
         <weight base="2000" />
     </entry>
 
+    <!--EXPAND Touhou-->
+    <entry id="SatoriSkeleton" entity="mvz2:SatoriSkeleton">
+        <spawn level="5" minWave="3" />
+        <weight base="2500" />
+    </entry>
+    <entry id="KoishiSkeleton" entity="mvz2:KoishiSkeleton">
+        <spawn level="5" minWave="3" />
+        <weight base="2500" />
+    </entry>
+
 </spawns>

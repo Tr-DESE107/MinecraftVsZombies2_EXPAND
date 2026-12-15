@@ -5213,6 +5213,54 @@
             </properties>
         </entity>
 
+        <!-- EXPAND Enemies Touhou -->
+        <entity template="Skeleton_Exp" id="SatoriSkeleton" name="古明地觉骷髅" deathMessage="你的心中所想，我全部都听得见……">
+            <unlock>
+                <condition required="mvz2:level.palace_5" />
+            </unlock>
+            <behaviours>
+                <behaviour operator="add" id="mvz2:boated_enemy" />
+            </behaviours>
+            <properties>
+                <float name="mvz2:maxHealth" value="1500" />
+                <float name="mvz2:speed" value="0.75" />
+                <float name="mvz2:damage" value="100" />
+                <float name="mvz2:range" value="800" />
+                <float name="mvz2:mass" value="2" />
+                <float name="mvz2:attackSpeed" value="1" />
+                <vector3 name="mvz2:shotOffset" x="10" y="50" z="0" />
+                <vector3 name="mvz2:shotVelocity" x="12" y="0" z="0" />
+                <id name="mvz2:projectileId" value="mvz2:bullet" />
+                <int name="mvz2:cost" value="200" />
+                <int name="mvz2:waterInteraction" value="1" />
+                <int name="mvz2:airInteraction" value="2" />
+            </properties>
+        </entity>
+
+        <entity template="Skeleton_Exp" id="KoishiSkeleton" name="古明地恋骷髅" deathMessage="好危险呐，哪天从这个世界的深处掉下去也说不定呢。">
+            <unlock>
+                <condition required="mvz2:level.palace_10" />
+            </unlock>
+            <behaviours>
+                <behaviour operator="add" id="mvz2:boated_enemy" />
+            </behaviours>
+            <properties>
+                <float name="mvz2:maxHealth" value="800" />
+                <float name="mvz2:speed" value="1.5" />
+                <float name="mvz2:damage" value="100" />
+                <float name="mvz2:range" value="800" />
+                <float name="mvz2:mass" value="2" />
+                <float name="mvz2:attackSpeed" value="1" />
+                <vector3 name="mvz2:shotOffset" x="10" y="50" z="0" />
+                <vector3 name="mvz2:shotVelocity" x="12" y="0" z="0" />
+                <id name="mvz2:projectileId" value="mvz2:bullet" />
+                <id name="mvz2:starting_armor" value="mvz2:KoishiSkeletonHat" />
+                <int name="mvz2:cost" value="200" />
+                <int name="mvz2:waterInteraction" value="1" />
+                <int name="mvz2:airInteraction" value="2" />
+            </properties>
+        </entity>
+
         <!-- EXPAND Enemies Villager -->
         <entity template="Villager_Exp" id="VillagerGhast" name="村民恶魂" deathMessage="好多钱钱钱钱钱钱钱！">
             <unlock>

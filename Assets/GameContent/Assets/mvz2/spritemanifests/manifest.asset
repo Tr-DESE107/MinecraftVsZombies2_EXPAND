@@ -3070,6 +3070,9 @@ MonoBehaviour:
   - name: entity/enemy/iron_shovel
     texture: {fileID: 2800000, guid: 414519a6962fb994b855ea73bd0d44e9, type: 3}
     tags: []
+  - name: entity/enemy/KoishiSkeletonknife
+    texture: {fileID: 2800000, guid: e014b668f4b084a4982b0dd4c9053824, type: 3}
+    tags: []
   - name: entity/enemy/mesmerizer_head
     texture: {fileID: 2800000, guid: 580a757d547930b41a026df31631b7c9, type: 3}
     tags: []
@@ -3238,6 +3241,12 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/Husk
     texture: {fileID: 2800000, guid: 726a4f9a95e028c4fbdf2f52183acded, type: 3}
     tags: []
+  - name: entity/EXPAND_Enemy/KoishiSkeleton
+    texture: {fileID: 2800000, guid: eb4d7b275c641bc418eeaaa83a405416, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/KoishiSkeletonHat
+    texture: {fileID: 2800000, guid: 6cf8c928638c1434a97d96d876bd954f, type: 3}
+    tags: []
   - name: entity/EXPAND_Enemy/LEOLau
     texture: {fileID: 2800000, guid: fd9ad7c66df138e4089d9de9d50b3639, type: 3}
     tags: []
@@ -3264,6 +3273,9 @@ MonoBehaviour:
     tags: []
   - name: entity/EXPAND_Enemy/SamuraiZombie
     texture: {fileID: 2800000, guid: 0092d96c8f3c343468247995cf274e1d, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/SatoriSkeleton
+    texture: {fileID: 2800000, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/SpiderQueen
     texture: {fileID: 2800000, guid: 4d44ee70be474aa42a441d61c0ad08f7, type: 3}
@@ -4564,8 +4576,20 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/C6/WraithWarrior
     texture: {fileID: 2800000, guid: 0b65bbdc14d04884da554c22c439bb55, type: 3}
     tags: []
+  - name: entity/EXPAND_Enemy/C7/ImpMermaidDrowned
+    texture: {fileID: 2800000, guid: 5ac2c9cac75cfc54194aed503cb3c949, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/Lyre
+    texture: {fileID: 2800000, guid: 4bbe9ce5a4d4f0447afffcc22dee9609, type: 3}
+    tags: []
   - name: entity/EXPAND_Enemy/C7/MegaMutantDrowned
     texture: {fileID: 2800000, guid: 4f37f60ef652ef742bfa0f7929a94fe9, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaZombieNautilus
+    texture: {fileID: 2800000, guid: 5832bd8ec2066dd4f91a39162e9ac69b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MutantDrowned
+    texture: {fileID: 2800000, guid: ec300954d52b22742a3903fcbdf897b7, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/C7/Nautilus
     texture: {fileID: 2800000, guid: b53fd7377e052e643bb83d48dc8e4f5b, type: 3}
@@ -4578,6 +4602,12 @@ MonoBehaviour:
     tags: []
   - name: entity/EXPAND_Enemy/C7/SquidDrowned
     texture: {fileID: 2800000, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/StunGun
+    texture: {fileID: 2800000, guid: 814990edabcfe1f429be536e8283d16c, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/StunGun_Magic
+    texture: {fileID: 2800000, guid: f95ba9c57a4acea4a859d569e7ea8b28, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/C7/ZombieNautilus
     texture: {fileID: 2800000, guid: 944177445aaa80345b9d2f749fe34d78, type: 3}
@@ -12191,6 +12221,10 @@ MonoBehaviour:
     index: 0
     sprite: {fileID: 21300000, guid: 414519a6962fb994b855ea73bd0d44e9, type: 3}
     tags: []
+  - name: entity/enemy/KoishiSkeletonknife
+    index: 0
+    sprite: {fileID: 21300000, guid: e014b668f4b084a4982b0dd4c9053824, type: 3}
+    tags: []
   - name: entity/enemy/mesmerizer_head
     index: 0
     sprite: {fileID: 21300000, guid: 580a757d547930b41a026df31631b7c9, type: 3}
@@ -13223,6 +13257,38 @@ MonoBehaviour:
     index: 4
     sprite: {fileID: -381921186, guid: 726a4f9a95e028c4fbdf2f52183acded, type: 3}
     tags: []
+  - name: entity/EXPAND_Enemy/KoishiSkeleton
+    index: 0
+    sprite: {fileID: -1733577368, guid: eb4d7b275c641bc418eeaaa83a405416, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/KoishiSkeleton
+    index: 1
+    sprite: {fileID: -1660606203, guid: eb4d7b275c641bc418eeaaa83a405416, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/KoishiSkeleton
+    index: 2
+    sprite: {fileID: -621698746, guid: eb4d7b275c641bc418eeaaa83a405416, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/KoishiSkeleton
+    index: 3
+    sprite: {fileID: 850538711, guid: eb4d7b275c641bc418eeaaa83a405416, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/KoishiSkeleton
+    index: 4
+    sprite: {fileID: 1635641871, guid: eb4d7b275c641bc418eeaaa83a405416, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/KoishiSkeleton
+    index: 5
+    sprite: {fileID: 1128175431, guid: eb4d7b275c641bc418eeaaa83a405416, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/KoishiSkeletonHat
+    index: 0
+    sprite: {fileID: 86213355, guid: 6cf8c928638c1434a97d96d876bd954f, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/KoishiSkeletonHat
+    index: 1
+    sprite: {fileID: -961003405, guid: 6cf8c928638c1434a97d96d876bd954f, type: 3}
+    tags: []
   - name: entity/EXPAND_Enemy/LEOLau
     index: 0
     sprite: {fileID: 1949722429, guid: fd9ad7c66df138e4089d9de9d50b3639, type: 3}
@@ -13534,6 +13600,30 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/SamuraiZombie
     index: 4
     sprite: {fileID: -1808796182, guid: 0092d96c8f3c343468247995cf274e1d, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/SatoriSkeleton
+    index: 0
+    sprite: {fileID: -251116180, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/SatoriSkeleton
+    index: 1
+    sprite: {fileID: -1146960586, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/SatoriSkeleton
+    index: 2
+    sprite: {fileID: 2080753590, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/SatoriSkeleton
+    index: 3
+    sprite: {fileID: -552761537, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/SatoriSkeleton
+    index: 4
+    sprite: {fileID: -2027460502, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/SatoriSkeleton
+    index: 5
+    sprite: {fileID: 1618086930, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/SpiderQueen
     index: 0
@@ -18558,6 +18648,126 @@ MonoBehaviour:
     index: 5
     sprite: {fileID: -2098664701, guid: 0b65bbdc14d04884da554c22c439bb55, type: 3}
     tags: []
+  - name: entity/EXPAND_Enemy/C7/ImpMermaidDrowned
+    index: 0
+    sprite: {fileID: 1962117452, guid: 5ac2c9cac75cfc54194aed503cb3c949, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/ImpMermaidDrowned
+    index: 1
+    sprite: {fileID: -1830315326, guid: 5ac2c9cac75cfc54194aed503cb3c949, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/ImpMermaidDrowned
+    index: 2
+    sprite: {fileID: -1547999111, guid: 5ac2c9cac75cfc54194aed503cb3c949, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/ImpMermaidDrowned
+    index: 3
+    sprite: {fileID: 1014014493, guid: 5ac2c9cac75cfc54194aed503cb3c949, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/ImpMermaidDrowned
+    index: 4
+    sprite: {fileID: 1428046553, guid: 5ac2c9cac75cfc54194aed503cb3c949, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/ImpMermaidDrowned
+    index: 5
+    sprite: {fileID: -1346248278, guid: 5ac2c9cac75cfc54194aed503cb3c949, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/ImpMermaidDrowned
+    index: 6
+    sprite: {fileID: -1349723008, guid: 5ac2c9cac75cfc54194aed503cb3c949, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/Lyre
+    index: 0
+    sprite: {fileID: 21300000, guid: 4bbe9ce5a4d4f0447afffcc22dee9609, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaMutantDrowned
+    index: 0
+    sprite: {fileID: -1988498217, guid: 4f37f60ef652ef742bfa0f7929a94fe9, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaMutantDrowned
+    index: 1
+    sprite: {fileID: 1290211058, guid: 4f37f60ef652ef742bfa0f7929a94fe9, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaMutantDrowned
+    index: 2
+    sprite: {fileID: 860188014, guid: 4f37f60ef652ef742bfa0f7929a94fe9, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaMutantDrowned
+    index: 3
+    sprite: {fileID: -698289539, guid: 4f37f60ef652ef742bfa0f7929a94fe9, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaMutantDrowned
+    index: 4
+    sprite: {fileID: -1300418961, guid: 4f37f60ef652ef742bfa0f7929a94fe9, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaMutantDrowned
+    index: 5
+    sprite: {fileID: -1175571157, guid: 4f37f60ef652ef742bfa0f7929a94fe9, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaMutantDrowned
+    index: 6
+    sprite: {fileID: 494104674, guid: 4f37f60ef652ef742bfa0f7929a94fe9, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaMutantDrowned
+    index: 7
+    sprite: {fileID: 1759087954, guid: 4f37f60ef652ef742bfa0f7929a94fe9, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaMutantDrowned
+    index: 8
+    sprite: {fileID: 611433799, guid: 4f37f60ef652ef742bfa0f7929a94fe9, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaMutantDrowned
+    index: 9
+    sprite: {fileID: -1757768482, guid: 4f37f60ef652ef742bfa0f7929a94fe9, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaMutantDrowned
+    index: 10
+    sprite: {fileID: 1174818698, guid: 4f37f60ef652ef742bfa0f7929a94fe9, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaMutantDrowned
+    index: 11
+    sprite: {fileID: 1594394999, guid: 4f37f60ef652ef742bfa0f7929a94fe9, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaMutantDrowned
+    index: 12
+    sprite: {fileID: 1513425386, guid: 4f37f60ef652ef742bfa0f7929a94fe9, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaMutantDrowned
+    index: 13
+    sprite: {fileID: 1484931262, guid: 4f37f60ef652ef742bfa0f7929a94fe9, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaMutantDrowned
+    index: 14
+    sprite: {fileID: -296808563, guid: 4f37f60ef652ef742bfa0f7929a94fe9, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaMutantDrowned
+    index: 15
+    sprite: {fileID: -1643813495, guid: 4f37f60ef652ef742bfa0f7929a94fe9, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaMutantDrowned
+    index: 16
+    sprite: {fileID: 1416367143, guid: 4f37f60ef652ef742bfa0f7929a94fe9, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaZombieNautilus
+    index: 0
+    sprite: {fileID: -1644203372, guid: 5832bd8ec2066dd4f91a39162e9ac69b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaZombieNautilus
+    index: 1
+    sprite: {fileID: 213613435, guid: 5832bd8ec2066dd4f91a39162e9ac69b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaZombieNautilus
+    index: 2
+    sprite: {fileID: 608774246, guid: 5832bd8ec2066dd4f91a39162e9ac69b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaZombieNautilus
+    index: 3
+    sprite: {fileID: -592864516, guid: 5832bd8ec2066dd4f91a39162e9ac69b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MutantDrowned
+    index: 0
+    sprite: {fileID: 21300000, guid: ec300954d52b22742a3903fcbdf897b7, type: 3}
+    tags: []
   - name: entity/EXPAND_Enemy/C7/Siren
     index: 0
     sprite: {fileID: 1026497273, guid: 61bba4a36f9bb144891b62ebedb7161a, type: 3}
@@ -18665,6 +18875,30 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/C7/SquidDrowned
     index: 14
     sprite: {fileID: 583347677, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/StunGun
+    index: 0
+    sprite: {fileID: 21300000, guid: 814990edabcfe1f429be536e8283d16c, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/StunGun_Magic
+    index: 0
+    sprite: {fileID: 21300000, guid: f95ba9c57a4acea4a859d569e7ea8b28, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/ZombieNautilus
+    index: 0
+    sprite: {fileID: -18086441, guid: 944177445aaa80345b9d2f749fe34d78, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/ZombieNautilus
+    index: 1
+    sprite: {fileID: -1083316359, guid: 944177445aaa80345b9d2f749fe34d78, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/ZombieNautilus
+    index: 2
+    sprite: {fileID: -861587975, guid: 944177445aaa80345b9d2f749fe34d78, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/ZombieNautilus
+    index: 3
+    sprite: {fileID: -1554113825, guid: 944177445aaa80345b9d2f749fe34d78, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/Host/AberrantHostZombie
     index: 0

@@ -1407,4 +1407,11 @@
         <sample path="mvz2:entity/Silverfish/Silverfish_say3" weight="1" />
         <sample path="mvz2:entity/Silverfish/Silverfish_say4" weight="1" />
     </sound>
+    <!--EXPAND Touhou-->
+    <sound name="satori_charge">
+        <sample path="mvz2:entity/satori_skeleton/satori_charge" weight="1" />
+    </sound>
+    <sound name="satori_cast">
+        <sample path="mvz2:entity/satori_skeleton/satori_cast" weight="1" />
+    </sound>
 </sounds>

@@ -121,6 +121,8 @@ GameObject:
   m_Component:
   - component: {fileID: 31048581168654086}
   - component: {fileID: 6180020743011500944}
+  - component: {fileID: 3320900365693237666}
+  - component: {fileID: 8226793797762785825}
   m_Layer: 0
   m_Name: Lyre
   m_TagString: Untagged
@@ -195,6 +197,31 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &3320900365693237666
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7413488123597290412}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 542a3a604eb16834987915159430bc02, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &8226793797762785825
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7413488123597290412}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47ce2b2a42b33624081ebb4fff663cf7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  excludedInGroup: 0
 --- !u!1001 &4699784458904323836
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -223,6 +250,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Siren
       objectReference: {fileID: 0}
+    - target: {fileID: 1316730933008394048, guid: fd6b648c3ace4054eba0eaec5b127edc, type: 3}
+      propertyPath: renderers.Array.size
+      value: 13
+      objectReference: {fileID: 0}
+    - target: {fileID: 1316730933008394048, guid: fd6b648c3ace4054eba0eaec5b127edc, type: 3}
+      propertyPath: renderers.Array.data[11]
+      value: 
+      objectReference: {fileID: 6698454428282805871}
+    - target: {fileID: 1316730933008394048, guid: fd6b648c3ace4054eba0eaec5b127edc, type: 3}
+      propertyPath: renderers.Array.data[12]
+      value: 
+      objectReference: {fileID: 8226793797762785825}
     - target: {fileID: 2105145056679441916, guid: fd6b648c3ace4054eba0eaec5b127edc, type: 3}
       propertyPath: m_Sprite
       value: 

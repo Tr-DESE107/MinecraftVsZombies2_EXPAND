@@ -334,6 +334,10 @@ namespace MVZ2.Vanilla.Audios
         public readonly static NamespaceID Silverfish_death = Get("Silverfish_death");
         public readonly static NamespaceID Silverfish_cry = Get("Silverfish_cry");
 
+        //EXPAND Touhou
+        public readonly static NamespaceID satoriCharge = Get("satori_charge");
+        public readonly static NamespaceID satoriCast = Get("satori_cast");
+
         private static NamespaceID Get(string name)
         {
             return new NamespaceID(VanillaMod.spaceName, name);
