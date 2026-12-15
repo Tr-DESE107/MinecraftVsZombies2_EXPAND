@@ -5199,6 +5199,17 @@
                 <float name="mvz2:WaterFloatThreshold" value="0.18" />
             </properties>
         </entity>
+        
+        <entity template="zombie" id="SnorkelZombie" name="潜水僵尸" deathMessage="咕噜咕噜咕噜">
+            <unlock>
+                <condition required="mvz2:level.ship_11" />
+            </unlock>
+            <properties>
+                <int name="mvz2:waterInteraction" value="3" />
+                <float name="mvz2:WaterFloatThreshold" value="0.9" />
+                <float name="mvz2:maxAttackHeight" value="80" />
+            </properties>
+        </entity>
 
         <entity template="imp" id="ImpMermaidDrowned" name="美人鱼小鬼溺尸" deathMessage="电死你！">
             <unlock>

@@ -4600,6 +4600,9 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/C7/SirenDrowned
     texture: {fileID: 2800000, guid: 022947fb86228bd4db8ef65bae27f19e, type: 3}
     tags: []
+  - name: entity/EXPAND_Enemy/C7/SnorkelZombie
+    texture: {fileID: 2800000, guid: 7af64587a24633e4bba609954526c216, type: 3}
+    tags: []
   - name: entity/EXPAND_Enemy/C7/SquidDrowned
     texture: {fileID: 2800000, guid: 6291263cfe308e9468b19e0e773f72a4, type: 3}
     tags: []
@@ -18815,6 +18818,34 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/C7/SirenDrowned
     index: 5
     sprite: {fileID: 695569442, guid: 022947fb86228bd4db8ef65bae27f19e, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SnorkelZombie
+    index: 0
+    sprite: {fileID: -1730767952, guid: 7af64587a24633e4bba609954526c216, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SnorkelZombie
+    index: 1
+    sprite: {fileID: 1203104059, guid: 7af64587a24633e4bba609954526c216, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SnorkelZombie
+    index: 2
+    sprite: {fileID: -849295381, guid: 7af64587a24633e4bba609954526c216, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SnorkelZombie
+    index: 3
+    sprite: {fileID: -2084213349, guid: 7af64587a24633e4bba609954526c216, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SnorkelZombie
+    index: 4
+    sprite: {fileID: -149224281, guid: 7af64587a24633e4bba609954526c216, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SnorkelZombie
+    index: 5
+    sprite: {fileID: -339215445, guid: 7af64587a24633e4bba609954526c216, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SnorkelZombie
+    index: 6
+    sprite: {fileID: 197754928, guid: 7af64587a24633e4bba609954526c216, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/C7/SquidDrowned
     index: 0

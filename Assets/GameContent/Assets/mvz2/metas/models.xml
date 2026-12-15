@@ -644,6 +644,10 @@
 
     <model name="ZombieNautilus" type="entity" path="mvz2:enemy/mountain/ZombieNautilus" width="32" height="22" xOffset="0" yOffset="-11" />
     <model name="Siren" type="entity" path="mvz2:enemy/mountain/Siren" width="32" height="22" xOffset="0" yOffset="-11" />
+    <model name="SnorkelZombie" type="entity" path="mvz2:enemy/mountain/SnorkelZombie" width="64" height="96" xOffset="10" yOffset="-44">
+        <armorconfig>mvz2:humanoid</armorconfig>
+    </model>
+    <model name="MegaMutantDrowned" type="entity" path="mvz2:enemy/mountain/MegaMutantDrowned" width="200" height="180" xOffset="0" yOffset="-90" />
 
     <!--EXPAND Enemies Villager-->
     <model name="MegaMutantVillager" type="entity" path="mvz2:enemy/EXPAND/MegaMutantVillager" width="200" height="180" xOffset="0" yOffset="-90" />

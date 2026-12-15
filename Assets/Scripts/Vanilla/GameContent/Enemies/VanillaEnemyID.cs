@@ -174,6 +174,9 @@ namespace MVZ2.GameContent.Enemies
         //EXPAND_C7
         public const string ZombieNautilus = "ZombieNautilus";
         public const string Siren = "Siren";
+        public const string SnorkelZombie = "SnorkelZombie";
+        public const string MegaMutantDrowned = "MegaMutantDrowned";
+        public const string ImpMermaidDrowned = "ImpMermaidDrowned";
 
         //EXPAND_Villager
         public const string MegaMutantVillager = "MegaMutantVillager";
@@ -383,6 +386,9 @@ namespace MVZ2.GameContent.Enemies
         //EXPAND_C7
         public static readonly NamespaceID ZombieNautilus = Get(VanillaEnemyNames.ZombieNautilus);
         public static readonly NamespaceID Siren = Get(VanillaEnemyNames.Siren);
+        public static readonly NamespaceID SnorkelZombie = Get(VanillaEnemyNames.SnorkelZombie);
+        public static readonly NamespaceID MegaMutantDrowned = Get(VanillaEnemyNames.MegaMutantDrowned);
+        public static readonly NamespaceID ImpMermaidDrowned = Get(VanillaEnemyNames.ImpMermaidDrowned);
 
         //EXPAND_Villager
         public static readonly NamespaceID MegaMutantVillager = Get(VanillaEnemyNames.MegaMutantVillager);
