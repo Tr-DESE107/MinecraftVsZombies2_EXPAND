@@ -338,6 +338,14 @@ namespace MVZ2.Vanilla.Audios
         public readonly static NamespaceID satoriCharge = Get("satori_charge");
         public readonly static NamespaceID satoriCast = Get("satori_cast");
 
+        //EXPAND ZombieNautilus
+        public readonly static NamespaceID ZombieNautilus_Dash = Get("ZombieNautilus_Dash");
+        public readonly static NamespaceID ZombieNautilus_Dash_Land = Get("ZombieNautilus_Dash_Land");
+        public readonly static NamespaceID ZombieNautilus_Dash_Ready = Get("ZombieNautilus_Dash_Ready");
+        public readonly static NamespaceID ZombieNautilus_Dash_Ready_Land = Get("ZombieNautilus_Dash_Ready_Land");
+        public readonly static NamespaceID ZombieNautilus_Ambient = Get("ZombieNautilus_Ambient");
+        public readonly static NamespaceID ZombieNautilus_Death = Get("ZombieNautilus_Death");
+
         private static NamespaceID Get(string name)
         {
             return new NamespaceID(VanillaMod.spaceName, name);

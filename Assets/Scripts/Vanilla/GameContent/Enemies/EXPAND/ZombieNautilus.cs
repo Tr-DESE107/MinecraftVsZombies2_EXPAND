@@ -188,6 +188,8 @@ namespace MVZ2.GameContent.Enemies
             }
             // 水中跳跃补偿水的阻力：力度和前向速度都比陆地更大。
             var inWater = entity.IsInWater();
+            // 准备跳跃：播放预备音效。
+            entity.PlaySound(inWater ? VanillaSoundID.ZombieNautilus_Dash_Ready : VanillaSoundID.ZombieNautilus_Dash_Ready_Land);
             var vel = entity.Velocity;
             vel.x = entity.GetFacingX() * (inWater ? JUMP_WATER_FORWARD_SPEED : JUMP_FORWARD_SPEED);
             vel.y = inWater ? JUMP_WATER_VELOCITY : JUMP_VELOCITY;
@@ -200,6 +202,8 @@ namespace MVZ2.GameContent.Enemies
         {
             SetChargeTimer(entity, new FrameTimer(CHARGE_TIME));
             entity.SetCasting(true);
+            // 瞄准目标准备冲撞：水中/陆地播放对应的预备音效。
+            entity.PlaySound(entity.IsInWater() ? VanillaSoundID.ZombieNautilus_Dash_Ready : VanillaSoundID.ZombieNautilus_Dash_Ready_Land);
         }
         private void UpdateStateCharge(Entity entity)
         {
@@ -233,6 +237,9 @@ namespace MVZ2.GameContent.Enemies
             CancelCharge(entity);
             SetDashTimer(entity, new FrameTimer(DASH_TIMEOUT));
             // 起撞初速：之后不再强制恒速，冲撞速度受阻力自然衰减（水中额外叠加 InWaterBuff 的摩擦）。
+            var inWater = entity.IsInWater();
+            // 冲撞启动：播放水中/陆地对应的冲撞音效。
+            entity.PlaySound(inWater ? VanillaSoundID.ZombieNautilus_Dash : VanillaSoundID.ZombieNautilus_Dash_Land);
             var vel = entity.Velocity;
             vel.x = entity.GetFacingX() * DASH_SPEED;
             entity.Velocity = vel;

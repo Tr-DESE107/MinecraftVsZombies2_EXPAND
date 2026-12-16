@@ -1414,4 +1414,40 @@
     <sound name="satori_cast">
         <sample path="mvz2:entity/satori_skeleton/satori_cast" weight="1" />
     </sound>
+
+    <!-- ZombieNautilus 僵尸鹦鹉螺 -->
+    <sound name="ZombieNautilus_Dash">
+        <sample path="mvz2:entity/ZombieNautilus/Zombienautilus_Dash1" weight="1" />
+        <sample path="mvz2:entity/ZombieNautilus/Zombienautilus_Dash2" weight="1" />
+        <sample path="mvz2:entity/ZombieNautilus/Zombienautilus_Dash3" weight="1" />
+        <sample path="mvz2:entity/ZombieNautilus/Zombienautilus_Dash4" weight="1" />
+    </sound>
+    <sound name="ZombieNautilus_Dash_Land">
+        <sample path="mvz2:entity/ZombieNautilus/Zombienautilus_Dash_Land1" weight="1" />
+        <sample path="mvz2:entity/ZombieNautilus/Zombienautilus_Dash_Land2" weight="1" />
+        <sample path="mvz2:entity/ZombieNautilus/Zombienautilus_Dash_Land3" weight="1" />
+        <sample path="mvz2:entity/ZombieNautilus/Zombienautilus_Dash_Land4" weight="1" />
+    </sound>
+    <sound name="ZombieNautilus_Dash_Ready">
+        <sample path="mvz2:entity/ZombieNautilus/Zombienautilus_Dash_Ready1" weight="1" />
+        <sample path="mvz2:entity/ZombieNautilus/Zombienautilus_Dash_Ready2" weight="1" />
+        <sample path="mvz2:entity/ZombieNautilus/Zombienautilus_Dash_Ready3" weight="1" />
+    </sound>
+    <sound name="ZombieNautilus_Dash_Ready_Land">
+        <sample path="mvz2:entity/ZombieNautilus/Zombienautilus_Dash_Ready_Land1" weight="1" />
+        <sample path="mvz2:entity/ZombieNautilus/Zombienautilus_Dash_Ready_Land2" weight="1" />
+        <sample path="mvz2:entity/ZombieNautilus/Zombienautilus_Dash_Ready_Land3" weight="1" />
+        <sample path="mvz2:entity/ZombieNautilus/Zombienautilus_Dash_Ready_Land4" weight="1" />
+    </sound>
+    <sound name="ZombieNautilus_Ambient">
+        <sample path="mvz2:entity/ZombieNautilus/Zombienautilus_Ambient_Land1" weight="1" />
+        <sample path="mvz2:entity/ZombieNautilus/Zombienautilus_Ambient_Land2" weight="1" />
+        <sample path="mvz2:entity/ZombieNautilus/Zombienautilus_Ambient_Land3" weight="1" />
+        <sample path="mvz2:entity/ZombieNautilus/Zombienautilus_Ambient_Land4" weight="1" />
+        <sample path="mvz2:entity/ZombieNautilus/Zombienautilus_Ambient_Land5" weight="1" />
+        <sample path="mvz2:entity/ZombieNautilus/Zombienautilus_Ambient_Land6" weight="1" />
+    </sound>
+    <sound name="ZombieNautilus_Death">
+        <sample path="mvz2:entity/ZombieNautilus/Zombienautilus_Death" weight="1" />
+    </sound>
 </sounds>
