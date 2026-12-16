@@ -642,7 +642,8 @@
         <armorconfig>mvz2:humanoid</armorconfig>
     </model>
 
-    <model name="ZombieNautilus" type="entity" path="mvz2:enemy/mountain/ZombieNautilus" width="32" height="22" xOffset="0" yOffset="-11" />
+    <model name="ZombieNautilus" type="entity" path="mvz2:enemy/mountain/ZombieNautilus" width="75" height="48" xOffset="0" yOffset="-11" />
+    <model name="AncientZombieNautilus" type="entity" path="mvz2:enemy/mountain/AncientZombieNautilus" width="75" height="48" xOffset="0" yOffset="-11" />
     <model name="Siren" type="entity" path="mvz2:enemy/mountain/Siren" width="32" height="22" xOffset="0" yOffset="-11" />
     <model name="SnorkelZombie" type="entity" path="mvz2:enemy/mountain/SnorkelZombie" width="64" height="96" xOffset="10" yOffset="-44">
         <armorconfig>mvz2:humanoid</armorconfig>
