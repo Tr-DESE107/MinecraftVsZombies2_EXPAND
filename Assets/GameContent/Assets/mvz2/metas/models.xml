@@ -731,7 +731,7 @@
     <model name="RandomEnemy" type="entity" path="mvz2:enemy/Random/RandomEnemy" width="64" height="96" xOffset="10" yOffset="-44">
         <armorconfig>mvz2:humanoid</armorconfig>
     </model>
-    <model name="RandomMannequin" type="entity" path="mvz2:enemy/Random/RandomMannequin" width="64" height="96" xOffset="10" yOffset="-44">
+    <model name="RandomMannequin" type="entity" path="mvz2:enemy/Random/RandomMannequin" width="64" height="114" xOffset="5" yOffset="-52">
         <armorconfig>mvz2:humanoid</armorconfig>
     </model>
     <model name="RandomSpider" type="entity" path="mvz2:enemy/Random/RandomSpider" width="108" height="108" xOffset="0" yOffset="-48" />

@@ -38,10 +38,7 @@ namespace MVZ2.Editor
 
             int exportedCount = 0;
 
-            // 使用反射访问私有字段 categories    
-            var categoriesField = typeof(GeneratedResourceManifest)
-                .GetField("categories", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance);
-            var categories = categoriesField.GetValue(manifest) as System.Collections.IList;
+            var categories = manifest.categories;
 
             if (categories == null || categories.Count == 0)
             {
@@ -49,34 +46,31 @@ namespace MVZ2.Editor
                 return;
             }
 
-            // 遍历所有分类    
-            foreach (var categoryObj in categories)
+            // 遍历所有分类
+            foreach (var category in categories)
             {
-                var categoryType = categoryObj.GetType();
-                var categoryName = categoryType.GetField("name").GetValue(categoryObj) as string;
+                var categoryName = category.name;
 
-                // 创建分类子目录    
+                // 创建分类子目录
                 string categoryPath = Path.Combine(folderPath, SanitizeFileName(categoryName));
                 Directory.CreateDirectory(categoryPath);
 
-                // 获取该分类下的所有精灵图    
-                var spritesField = categoryType.GetField("sprites", System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance);
-                var sprites = spritesField.GetValue(categoryObj) as System.Collections.IList;
+                // 获取该分类下的所有精灵图
+                var sprites = category.sprites;
 
                 if (sprites == null)
                     continue;
 
-                // 导出每个精灵图    
-                foreach (var spritePreviewObj in sprites)
+                // 导出每个精灵图
+                foreach (var generatedSprite in sprites)
                 {
-                    var previewType = spritePreviewObj.GetType();
-                    var sprite = previewType.GetField("sprite").GetValue(spritePreviewObj) as Sprite;
-                    var name = previewType.GetField("name").GetValue(spritePreviewObj) as string;
+                    var sprite = generatedSprite.sprite;
+                    var name = generatedSprite.name;
 
                     if (sprite == null || string.IsNullOrEmpty(name))
                         continue;
 
-                    // 导出PNG    
+                    // 导出PNG
                     string fileName = SanitizeFileName(name) + ".png";
                     string filePath = Path.Combine(categoryPath, fileName);
 
