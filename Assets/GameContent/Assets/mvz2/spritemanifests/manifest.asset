@@ -3967,6 +3967,9 @@ MonoBehaviour:
   - name: ui/level/lose
     texture: {fileID: 2800000, guid: 3c0108de01484784fa9b10b13d99aed0, type: 3}
     tags: []
+  - name: ui/level/Mannequin_vs_zombinator_
+    texture: {fileID: 2800000, guid: e31d4e6f86b6e864083480fea9497fe0, type: 3}
+    tags: []
   - name: ui/level/mind_swap_blackhole
     texture: {fileID: 2800000, guid: 4c4c1d5c3108f034bbb656243270b2fd, type: 3}
     tags: []
@@ -4122,6 +4125,9 @@ MonoBehaviour:
     tags: []
   - name: entity/armor/EXPAND_armor/DiamondWarriorHelmet
     texture: {fileID: 2800000, guid: dce8c78b648570445a527e76fd595339, type: 3}
+    tags: []
+  - name: entity/armor/EXPAND_armor/DrownedJockeyHelmet
+    texture: {fileID: 2800000, guid: caf46dc44e4d1ad4da351c4e6a996512, type: 3}
     tags: []
   - name: entity/armor/EXPAND_armor/GoldenHelmet
     texture: {fileID: 2800000, guid: 9e9e1ca0468eacb4c8a7f5a7275539ce, type: 3}
@@ -4576,6 +4582,12 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/C6/WraithWarrior
     texture: {fileID: 2800000, guid: 0b65bbdc14d04884da554c22c439bb55, type: 3}
     tags: []
+  - name: entity/EXPAND_Enemy/C7/AncientDrowned
+    texture: {fileID: 2800000, guid: 24d19e60f4d810342aca31560880cac3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/AncientZombieNautilus
+    texture: {fileID: 2800000, guid: 5832bd8ec2066dd4f91a39162e9ac69b, type: 3}
+    tags: []
   - name: entity/EXPAND_Enemy/C7/DrownedJockey
     texture: {fileID: 2800000, guid: 52dec79613f63e54bb082a26f5f699b0, type: 3}
     tags: []
@@ -4587,9 +4599,6 @@ MonoBehaviour:
     tags: []
   - name: entity/EXPAND_Enemy/C7/MegaMutantDrowned
     texture: {fileID: 2800000, guid: 4f37f60ef652ef742bfa0f7929a94fe9, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/C7/MegaZombieNautilus
-    texture: {fileID: 2800000, guid: 5832bd8ec2066dd4f91a39162e9ac69b, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/C7/MutantDrowned
     texture: {fileID: 2800000, guid: ec300954d52b22742a3903fcbdf897b7, type: 3}
@@ -15438,6 +15447,10 @@ MonoBehaviour:
     index: 0
     sprite: {fileID: 21300000, guid: 3c0108de01484784fa9b10b13d99aed0, type: 3}
     tags: []
+  - name: ui/level/Mannequin_vs_zombinator_
+    index: 0
+    sprite: {fileID: 21300000, guid: e31d4e6f86b6e864083480fea9497fe0, type: 3}
+    tags: []
   - name: ui/level/mind_swap_blackhole
     index: 0
     sprite: {fileID: 21300000, guid: 4c4c1d5c3108f034bbb656243270b2fd, type: 3}
@@ -15837,6 +15850,18 @@ MonoBehaviour:
   - name: entity/armor/EXPAND_armor/DiamondWarriorHelmet
     index: 2
     sprite: {fileID: -1413692403, guid: dce8c78b648570445a527e76fd595339, type: 3}
+    tags: []
+  - name: entity/armor/EXPAND_armor/DrownedJockeyHelmet
+    index: 0
+    sprite: {fileID: 847733411, guid: caf46dc44e4d1ad4da351c4e6a996512, type: 3}
+    tags: []
+  - name: entity/armor/EXPAND_armor/DrownedJockeyHelmet
+    index: 1
+    sprite: {fileID: -1333346431, guid: caf46dc44e4d1ad4da351c4e6a996512, type: 3}
+    tags: []
+  - name: entity/armor/EXPAND_armor/DrownedJockeyHelmet
+    index: 2
+    sprite: {fileID: -119236699, guid: caf46dc44e4d1ad4da351c4e6a996512, type: 3}
     tags: []
   - name: entity/armor/EXPAND_armor/GoldenHelmet
     index: 0
@@ -18654,6 +18679,42 @@ MonoBehaviour:
     index: 5
     sprite: {fileID: -2098664701, guid: 0b65bbdc14d04884da554c22c439bb55, type: 3}
     tags: []
+  - name: entity/EXPAND_Enemy/C7/AncientDrowned
+    index: 0
+    sprite: {fileID: 350907966, guid: 24d19e60f4d810342aca31560880cac3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/AncientDrowned
+    index: 1
+    sprite: {fileID: 1231442666, guid: 24d19e60f4d810342aca31560880cac3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/AncientDrowned
+    index: 2
+    sprite: {fileID: -2034944491, guid: 24d19e60f4d810342aca31560880cac3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/AncientDrowned
+    index: 3
+    sprite: {fileID: -2033284172, guid: 24d19e60f4d810342aca31560880cac3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/AncientDrowned
+    index: 4
+    sprite: {fileID: -1143327074, guid: 24d19e60f4d810342aca31560880cac3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/AncientZombieNautilus
+    index: 0
+    sprite: {fileID: -1644203372, guid: 5832bd8ec2066dd4f91a39162e9ac69b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/AncientZombieNautilus
+    index: 1
+    sprite: {fileID: 213613435, guid: 5832bd8ec2066dd4f91a39162e9ac69b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/AncientZombieNautilus
+    index: 2
+    sprite: {fileID: 608774246, guid: 5832bd8ec2066dd4f91a39162e9ac69b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/AncientZombieNautilus
+    index: 3
+    sprite: {fileID: -592864516, guid: 5832bd8ec2066dd4f91a39162e9ac69b, type: 3}
+    tags: []
   - name: entity/EXPAND_Enemy/C7/DrownedJockey
     index: 0
     sprite: {fileID: -998453108, guid: 52dec79613f63e54bb082a26f5f699b0, type: 3}
@@ -18773,22 +18834,6 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/C7/MegaMutantDrowned
     index: 16
     sprite: {fileID: 1416367143, guid: 4f37f60ef652ef742bfa0f7929a94fe9, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/C7/MegaZombieNautilus
-    index: 0
-    sprite: {fileID: -1644203372, guid: 5832bd8ec2066dd4f91a39162e9ac69b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/C7/MegaZombieNautilus
-    index: 1
-    sprite: {fileID: 213613435, guid: 5832bd8ec2066dd4f91a39162e9ac69b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/C7/MegaZombieNautilus
-    index: 2
-    sprite: {fileID: 608774246, guid: 5832bd8ec2066dd4f91a39162e9ac69b, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/C7/MegaZombieNautilus
-    index: 3
-    sprite: {fileID: -592864516, guid: 5832bd8ec2066dd4f91a39162e9ac69b, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/C7/MutantDrowned
     index: 0

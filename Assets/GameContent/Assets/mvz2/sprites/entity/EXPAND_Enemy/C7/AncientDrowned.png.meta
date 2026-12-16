@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 5832bd8ec2066dd4f91a39162e9ac69b
+guid: 24d19e60f4d810342aca31560880cac3
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -123,85 +123,106 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: MegaZombieNautilus_0
+      name: AncientDrowned_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 59
-        width: 62
-        height: 57
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        y: 40
+        width: 32
+        height: 22
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 913cb72125cd27f4cadeead6fc1472dc
-      internalID: -1644203372
+      spriteID: b14cc1b659a19fb4fb36ce8a7e972638
+      internalID: 350907966
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: MegaZombieNautilus_1
+      name: AncientDrowned_1
       rect:
         serializedVersion: 2
-        x: 69
-        y: 55
-        width: 49
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 33
+        y: 48
+        width: 42
+        height: 14
+      alignment: 9
+      pivot: {x: 0.85, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: e7c24a771746144429d953cbe101bcd3
-      internalID: 213613435
+      spriteID: a6ca2c7e4bf213046ae995752f89cc5a
+      internalID: 1231442666
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: MegaZombieNautilus_2
+      name: AncientDrowned_2
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 62
-        height: 57
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 16
+        height: 39
+      alignment: 9
+      pivot: {x: 0.5, y: 0.87}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5a2680087424e874eb67837d6f86c6b9
-      internalID: 608774246
+      spriteID: 921086f92d0317645990425a325cbbc9
+      internalID: -2034944491
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: MegaZombieNautilus_3
+      name: AncientDrowned_3
       rect:
         serializedVersion: 2
-        x: 69
-        y: 25
-        width: 49
-        height: 29
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        x: 37
+        y: 3
+        width: 19
+        height: 36
+      alignment: 9
+      pivot: {x: 0.47, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8148732f3e0af92409b796affb4ad15d
-      internalID: -592864516
+      spriteID: c18bdf2f4ed80a447a892fd8731c9aec
+      internalID: -2033284172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: AncientDrowned_4
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 3
+        width: 19
+        height: 36
+      alignment: 9
+      pivot: {x: 0.47, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42dc2dfd55c51bb42a5b837adfa8a3ab
+      internalID: -1143327074
       vertices: []
       indices: 
       edges: []
@@ -217,10 +238,11 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      MegaZombieNautilus_0: -1644203372
-      MegaZombieNautilus_1: 213613435
-      MegaZombieNautilus_2: 608774246
-      MegaZombieNautilus_3: -592864516
+      AncientDrowned_0: 350907966
+      AncientDrowned_1: 1231442666
+      AncientDrowned_2: -2034944491
+      AncientDrowned_3: -2033284172
+      AncientDrowned_4: -1143327074
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

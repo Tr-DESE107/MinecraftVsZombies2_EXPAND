@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 24d19e60f4d810342aca31560880cac3
+guid: 5832bd8ec2066dd4f91a39162e9ac69b
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -123,106 +123,85 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: MegaDrowned_0
+      name: AncientZombieNautilus_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 40
-        width: 32
-        height: 22
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        y: 59
+        width: 62
+        height: 57
+      alignment: 9
+      pivot: {x: 0.525, y: 0.43}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 272a22a94386cea4187961dc4cedc118
-      internalID: -617013889
+      spriteID: 913cb72125cd27f4cadeead6fc1472dc
+      internalID: -1644203372
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: MegaDrowned_1
+      name: AncientZombieNautilus_1
       rect:
         serializedVersion: 2
-        x: 33
-        y: 48
-        width: 42
-        height: 14
+        x: 69
+        y: 55
+        width: 49
+        height: 29
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 858106e345d0625428e4dbe8cbb80cbd
-      internalID: -1783486950
+      spriteID: e7c24a771746144429d953cbe101bcd3
+      internalID: 213613435
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: MegaDrowned_2
+      name: AncientZombieNautilus_2
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 16
-        height: 39
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 62
+        height: 57
+      alignment: 9
+      pivot: {x: 0.525, y: 0.43}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 8e51dcc7d84c4784a92fbdc2ea495741
-      internalID: -1217223183
+      spriteID: 5a2680087424e874eb67837d6f86c6b9
+      internalID: 608774246
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: MegaDrowned_3
+      name: AncientZombieNautilus_3
       rect:
         serializedVersion: 2
-        x: 37
-        y: 3
-        width: 19
-        height: 36
+        x: 69
+        y: 25
+        width: 49
+        height: 29
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 52a236ce44228444287b7361543733c5
-      internalID: 24331842
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: MegaDrowned_4
-      rect:
-        serializedVersion: 2
-        x: 17
-        y: 3
-        width: 19
-        height: 36
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: adb8f2ed6df1b084d8db8ee0d9d99b3a
-      internalID: 138796600
+      spriteID: 8148732f3e0af92409b796affb4ad15d
+      internalID: -592864516
       vertices: []
       indices: 
       edges: []
@@ -238,11 +217,10 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      MegaDrowned_0: -617013889
-      MegaDrowned_1: -1783486950
-      MegaDrowned_2: -1217223183
-      MegaDrowned_3: 24331842
-      MegaDrowned_4: 138796600
+      MegaZombieNautilus_0: -1644203372
+      MegaZombieNautilus_1: 213613435
+      MegaZombieNautilus_2: 608774246
+      MegaZombieNautilus_3: -592864516
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

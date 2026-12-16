@@ -1165,6 +1165,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0d7088e32eb29dd46b9186d130bee585
+    m_Address: mvz2:enemy/mountain/AncientZombieNautilus
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 0d763afc8cc9cb644953bb63087e098a
     m_Address: mvz2:level/ship/ship_back
     m_ReadOnly: 0
@@ -3230,6 +3237,13 @@ MonoBehaviour:
     - Main
     - Music
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 24d19e60f4d810342aca31560880cac3
+    m_Address: mvz2:entity/EXPAND_Enemy/C7/AncientDrowned
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 24d902c61d41892478d085a513cc421a
     m_Address: mvz2:ui/level/progress_bar/level_progress_icon
     m_ReadOnly: 0
@@ -3652,6 +3666,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 2a4a88ad06c6a634894c0f96fdc9673e
     m_Address: mvz2:effect/burning_gas
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2a604cb44d21dd14a92fe5f0d3f6dbfa
+    m_Address: mvz2:armor/EXPAND_armor/DrownedJockeyHelmet
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -7688,7 +7709,7 @@ MonoBehaviour:
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 5832bd8ec2066dd4f91a39162e9ac69b
-    m_Address: mvz2:entity/EXPAND_Enemy/C7/MegaZombieNautilus
+    m_Address: mvz2:entity/EXPAND_Enemy/C7/AncientZombieNautilus
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -9883,6 +9904,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 744f68e5f7bf1cb41998726e1676d674
+    m_Address: mvz2:enemy/mountain/AncientDrowned
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 745188df3d02ed44e92b2101700416b2
     m_Address: mvz2:contraption/prologue/obsidian
@@ -17245,6 +17273,13 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: caf46dc44e4d1ad4da351c4e6a996512
+    m_Address: mvz2:entity/armor/EXPAND_armor/DrownedJockeyHelmet
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: cb1bd0411514e1b44930fce30cfcd8c5
     m_Address: mvz2:pickaxe
     m_ReadOnly: 0
@@ -19151,6 +19186,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: e318019ce39b4634c928b30fcef9d747
     m_Address: mvz2:entity/EXPAND_Enemy/RandomEnemy/RandomZombieWall
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e31d4e6f86b6e864083480fea9497fe0
+    m_Address: mvz2:ui/level/Mannequin_vs_zombinator_
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
