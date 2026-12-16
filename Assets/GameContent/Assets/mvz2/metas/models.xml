@@ -648,6 +648,12 @@
         <armorconfig>mvz2:humanoid</armorconfig>
     </model>
     <model name="MegaMutantDrowned" type="entity" path="mvz2:enemy/mountain/MegaMutantDrowned" width="200" height="180" xOffset="0" yOffset="-90" />
+    <model name="ZombieNautilusJockey" type="entity" path="mvz2:enemy/mountain/ZombieNautilusJockey" width="96" height="120" xOffset="10" yOffset="-64">
+        <armorconfig>mvz2:humanoid</armorconfig>
+    </model>
+    <model name="DrownedJockey" type="entity" path="mvz2:enemy/mountain/DrownedJockey" width="96" height="108" xOffset="12" yOffset="-54">
+        <armorconfig>mvz2:humanoid</armorconfig>
+    </model>
 
     <!--EXPAND Enemies Villager-->
     <model name="MegaMutantVillager" type="entity" path="mvz2:enemy/EXPAND/MegaMutantVillager" width="200" height="180" xOffset="0" yOffset="-90" />

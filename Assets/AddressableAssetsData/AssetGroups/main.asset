@@ -1809,6 +1809,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 154153ca303503d449a42cf9b5e7ab55
+    m_Address: mvz2:enemy/mountain/DrownedJockey
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 1546c0185bf83ea42991ba610bc03cd9
     m_Address: mvz2:decrepify
     m_ReadOnly: 0
@@ -7234,6 +7241,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 52dd30b9122fbb9419354452c8af0a1f
     m_Address: mvz2:entity/contraption/elastic_cloud
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 52dec79613f63e54bb082a26f5f699b0
+    m_Address: mvz2:entity/EXPAND_Enemy/C7/DrownedJockey
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -14319,6 +14333,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sound
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a7a7bd61133d6c04ebe8b349a966645c
+    m_Address: mvz2:enemy/mountain/ZombieNautilusJockey
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: a7b657bef639dc54dba8f816b2a7510e
     m_Address: mvz2:mobile_blueprint/Zalat

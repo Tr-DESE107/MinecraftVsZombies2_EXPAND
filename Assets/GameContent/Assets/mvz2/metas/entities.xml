@@ -5186,6 +5186,22 @@
                 <int name="mvz2:waterInteraction" value="3" />
                 <float name="mvz2:WaterFloatThreshold" value="0.18" />
                 <float name="mvz2:WaterDragMultiplier" value="0.6" />
+                <float name="mvz2:maxHealth" value="400" />
+                <vector3 name="mvz2:passengerOffset" x="0" y="18" z="0" />
+            </properties>
+        </entity>
+
+        <entity template="drowned" id="ZombieNautilusJockey" name="鹦鹉螺溺尸骑士" deathMessage="沉入海底">
+            <unlock>
+                <condition required="mvz2:level.ship_11" />
+            </unlock>
+            <behaviours>
+                <behaviour operator="replace" source="mvz2:enemy_state" id="mvz2:zombie_nautilus_jockey/state" />
+            </behaviours>
+            <properties>
+                <int name="mvz2:cost" value="125" />
+                <float name="mvz2:maxHealth" value="400" />
+                <int name="mvz2:teleporter_cost" value="-50" />
             </properties>
         </entity>
 
@@ -5198,6 +5214,7 @@
             </behaviours>
             <properties>
                 <int name="mvz2:waterInteraction" value="3" />
+                <float name="mvz2:maxHealth" value="800" />
                 <float name="mvz2:WaterFloatThreshold" value="0.18" />
             </properties>
         </entity>
@@ -5210,6 +5227,7 @@
                 <int name="mvz2:waterInteraction" value="3" />
                 <float name="mvz2:WaterFloatThreshold" value="0.9" />
                 <float name="mvz2:maxAttackHeight" value="80" />
+                <float name="mvz2:maxHealth" value="400" />
             </properties>
         </entity>
 
@@ -5223,6 +5241,7 @@
                 <id name="mvz2:crySound" value="mvz2:drowned_cry" />
                 <id name="mvz2:deathSound" value="mvz2:drowned_death" />
                 <int name="mvz2:waterInteraction" value="3" />
+                <float name="mvz2:maxHealth" value="165" />
             </properties>
         </entity>
 

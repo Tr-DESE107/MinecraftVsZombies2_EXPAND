@@ -4576,6 +4576,9 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/C6/WraithWarrior
     texture: {fileID: 2800000, guid: 0b65bbdc14d04884da554c22c439bb55, type: 3}
     tags: []
+  - name: entity/EXPAND_Enemy/C7/DrownedJockey
+    texture: {fileID: 2800000, guid: 52dec79613f63e54bb082a26f5f699b0, type: 3}
+    tags: []
   - name: entity/EXPAND_Enemy/C7/ImpMermaidDrowned
     texture: {fileID: 2800000, guid: 5ac2c9cac75cfc54194aed503cb3c949, type: 3}
     tags: []
@@ -18650,6 +18653,26 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/C6/WraithWarrior
     index: 5
     sprite: {fileID: -2098664701, guid: 0b65bbdc14d04884da554c22c439bb55, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/DrownedJockey
+    index: 0
+    sprite: {fileID: -998453108, guid: 52dec79613f63e54bb082a26f5f699b0, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/DrownedJockey
+    index: 1
+    sprite: {fileID: -1065901873, guid: 52dec79613f63e54bb082a26f5f699b0, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/DrownedJockey
+    index: 2
+    sprite: {fileID: -1998479713, guid: 52dec79613f63e54bb082a26f5f699b0, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/DrownedJockey
+    index: 3
+    sprite: {fileID: -247369947, guid: 52dec79613f63e54bb082a26f5f699b0, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/DrownedJockey
+    index: 4
+    sprite: {fileID: 789467617, guid: 52dec79613f63e54bb082a26f5f699b0, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/C7/ImpMermaidDrowned
     index: 0
