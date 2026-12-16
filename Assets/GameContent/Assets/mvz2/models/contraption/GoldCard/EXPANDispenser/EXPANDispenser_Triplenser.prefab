@@ -203,7 +203,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 869df0aaae665414cb6229f9edee93f1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  lightRenderer: {fileID: 9001291613657446923}
+  lightRenderer: {fileID: 7026674826383032660}
   shakeRange: 0.02
 --- !u!1 &1743365706334849058
 GameObject:
@@ -474,7 +474,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 869df0aaae665414cb6229f9edee93f1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  lightRenderer: {fileID: 6880527452111425988}
+  lightRenderer: {fileID: 1682623426895475508}
   shakeRange: 0.02
 --- !u!1 &2845700045402492629
 GameObject:
@@ -696,7 +696,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 869df0aaae665414cb6229f9edee93f1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  lightRenderer: {fileID: 2924257248462920257}
+  lightRenderer: {fileID: 1093674268594707441}
   shakeRange: 0.02
 --- !u!1 &3029982830365480350
 GameObject:

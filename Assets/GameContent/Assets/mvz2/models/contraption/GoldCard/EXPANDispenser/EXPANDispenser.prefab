@@ -573,7 +573,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 869df0aaae665414cb6229f9edee93f1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  lightRenderer: {fileID: 6043751144846079129}
+  lightRenderer: {fileID: 6381164263324654224}
   shakeRange: 0.02
 --- !u!1 &3292452412314836692
 GameObject:
