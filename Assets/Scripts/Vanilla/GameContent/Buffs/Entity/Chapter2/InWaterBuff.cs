@@ -21,7 +21,7 @@ namespace MVZ2.GameContent.Buffs.Entities
         public InWaterBuff(string nsp, string name) : base(nsp, name)
         {
             AddModifier(new FloatModifier(EngineEntityProps.GRAVITY, NumberOperator.AddMultiple, PROP_GRAVITY_ADDITION, VanillaModifierPriorities.WATER_GRAVITY));
-            AddModifier(new FloatModifier(EngineEntityProps.FRICTION, NumberOperator.Add, 0.15f));
+            AddModifier(new FloatModifier(EngineEntityProps.FRICTION, NumberOperator.Add, PROP_FRICTION_ADDITION));
             AddModifier(new FloatModifier(EngineEntityProps.GROUND_LIMIT_OFFSET, NumberOperator.Add, PROP_GROUND_LIMIT_OFFSET));
             AddModifier(new FloatModifier(VanillaEntityProps.BLOW_MASS_OFFSET, NumberOperator.Add, 1));
         }
@@ -32,6 +32,7 @@ namespace MVZ2.GameContent.Buffs.Entities
             if (entity == null)
                 return;
             buff.SetProperty(PROP_GROUND_LIMIT_OFFSET, entity.GetWaterGroundLimitOffset());
+            buff.SetProperty(PROP_FRICTION_ADDITION, WATER_FRICTION * entity.GetWaterDragMultiplier());
         }
         public override void PostUpdate(Buff buff)
         {
@@ -41,6 +42,9 @@ namespace MVZ2.GameContent.Buffs.Entities
                 return;
 
             buff.SetProperty(PROP_GROUND_LIMIT_OFFSET, entity.GetWaterGroundLimitOffset());
+            // 水中阻力倍率：同时缩放水平摩擦与垂直阻尼，默认 1（普通水阻）。
+            var dragMultiplier = entity.GetWaterDragMultiplier();
+            buff.SetProperty(PROP_FRICTION_ADDITION, WATER_FRICTION * dragMultiplier);
 
             var groundY = entity.GetGroundY();
             float gravityAddition = 0;
@@ -64,7 +68,9 @@ namespace MVZ2.GameContent.Buffs.Entities
                         entity.Die(new DamageEffectList(VanillaDamageEffects.DROWN, VanillaDamageEffects.NO_DEATH_EFFECTS, VanillaDamageEffects.NO_REVIVAL), entity, null);
                     }
                 }
-                float verticalFriction = Mathf.Lerp(1, 0.5f, sinkPercentage / thresold);
+                // 垂直阻尼：倍率越小阻力越小（0.6 表示只受默认 60% 的阻力）。
+                float drag = Mathf.Lerp(1, 0.5f, sinkPercentage / thresold);
+                float verticalFriction = 1f - (1f - drag) * dragMultiplier;
 
                 var velocity = entity.Velocity;
                 velocity.y *= verticalFriction;
@@ -74,5 +80,8 @@ namespace MVZ2.GameContent.Buffs.Entities
         }
         public static readonly VanillaBuffPropertyMeta<float> PROP_GRAVITY_ADDITION = new VanillaBuffPropertyMeta<float>("GravityAddition");
         public static readonly VanillaBuffPropertyMeta<float> PROP_GROUND_LIMIT_OFFSET = new VanillaBuffPropertyMeta<float>("ground_limit_offset", -100f);
+        public static readonly VanillaBuffPropertyMeta<float> PROP_FRICTION_ADDITION = new VanillaBuffPropertyMeta<float>("FrictionAddition", WATER_FRICTION);
+        // 默认水中水平摩擦增量。
+        public const float WATER_FRICTION = 0.15f;
     }
 }

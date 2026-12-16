@@ -135,6 +135,7 @@ namespace MVZ2.Vanilla.Entities
         //EXPAND
         public const string NightmareDisciple_State = "NightmareDisciple_State";
         public const string ExplodeOnRadiationDeath = "ExplodeOnRadiationDeath";
+        public const string zombieNautilus_State = "zombie_nautilus/state";
 
         #region Obstacles
         public const string obstacleCommon = "obstacle_common";

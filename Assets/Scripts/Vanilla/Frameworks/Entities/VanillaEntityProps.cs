@@ -187,6 +187,23 @@ namespace MVZ2.Vanilla.Entities
         }
         #endregion
 
+        #region 水中阻力倍率
+        // 水中阻力倍率：1 为默认水阻，0.6 表示只受默认 60% 的水阻（水平摩擦与垂直阻尼同时缩放）。
+        public static readonly PropertyMeta<float> WATER_DRAG_MULTIPLIER = Get<float>("WaterDragMultiplier", 1f);
+        public static float GetWaterDragMultiplier(this EntityDefinition entityDef)
+        {
+            return entityDef.GetProperty<float>(WATER_DRAG_MULTIPLIER);
+        }
+        public static float GetWaterDragMultiplier(this Entity entity)
+        {
+            return entity.GetProperty<float>(WATER_DRAG_MULTIPLIER);
+        }
+        public static void SetWaterDragMultiplier(this Entity entity, float value)
+        {
+            entity.SetProperty(WATER_DRAG_MULTIPLIER, value);
+        }
+        #endregion
+
         #region 沉没（空中）
         public static readonly PropertyMeta<int> AIR_INTERACTION = Get<int>("airInteraction");
         public static int GetAirInteraction(this EntityDefinition entityDef)

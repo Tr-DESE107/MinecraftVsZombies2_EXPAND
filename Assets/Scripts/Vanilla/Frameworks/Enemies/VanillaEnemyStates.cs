@@ -30,6 +30,10 @@ namespace MVZ2.Vanilla.Enemies
         public const int AXOLOTL_SUIT_EMPTY = PRIVATE_NUMBER + 0;
         public const int AXOLOTL_SUIT_BEING_ENTERED = PRIVATE_NUMBER + 1;
 
+        public const int ZOMBIE_NAUTILUS_JUMP = PRIVATE_NUMBER + 0;
+        public const int ZOMBIE_NAUTILUS_CHARGE = PRIVATE_NUMBER + 1;
+        public const int ZOMBIE_NAUTILUS_DASH = PRIVATE_NUMBER + 2;
+
         private const int PRIVATE_NUMBER = 10000;
     }
 }

@@ -55,6 +55,10 @@ namespace MVZ2.GameContent.Difficulties
         public static readonly VanillaDifficultyPropertyMeta<float> ZOMBIE_CAT_EVADE_CHANCE = Get<float>("zombieCatEvadeChance", 0.5f);
         public static float GetZombieCatEvadeChance(this LevelEngine level) => level.GetProperty<float>(ZOMBIE_CAT_EVADE_CHANCE);
 
+        // 僵尸鹦鹉螺可跳跃越过器械的次数（简单-1，困难+1，lunatic+1）。
+        public static readonly VanillaDifficultyPropertyMeta<int> ZOMBIE_NAUTILUS_JUMP_TIMES = Get<int>("zombieNautilusJumpTimes", 1);
+        public static int GetZombieNautilusJumpTimes(this LevelEngine level) => level.GetProperty<int>(ZOMBIE_NAUTILUS_JUMP_TIMES);
+
         // 弓箭手类敌人（骷髅/随机骷髅/下界弓箭手/幽灵弓箭手）箭矢伤害乘数。
         // 默认 1；lunatic(EXPAND) 难度下 1.5（基础伤害 100 → 150）。
         public static readonly VanillaDifficultyPropertyMeta<float> ARCHER_DAMAGE_MULTIPLIER = Get<float>("archerDamageMultiplier", 1f);
