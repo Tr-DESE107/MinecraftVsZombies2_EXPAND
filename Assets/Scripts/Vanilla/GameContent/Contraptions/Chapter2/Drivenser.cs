@@ -145,7 +145,8 @@ namespace MVZ2.GameContent.Contraptions
             }
             else
             {
-                int count = baseLevel * 2 + 2;
+                // 每个挡位多发 2 箭，第一档固定 1 发：1 3 5 7 9
+                int count = baseLevel * 2 + 1;
                 SetRepeatCount(entity, count);
             }
 
