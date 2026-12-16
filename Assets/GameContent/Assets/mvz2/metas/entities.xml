@@ -5200,8 +5200,8 @@
             </behaviours>
             <properties>
                 <int name="mvz2:cost" value="125" />
-                <float name="mvz2:maxHealth" value="400" />
-                <int name="mvz2:teleporter_cost" value="-50" />
+                <float name="mvz2:maxHealth" value="250" />
+                <id name="mvz2:starting_armor" value="mvz2:DrownedJockeyHelmet" />
             </properties>
         </entity>
 

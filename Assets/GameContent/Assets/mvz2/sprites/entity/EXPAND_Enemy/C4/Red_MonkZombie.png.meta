@@ -148,7 +148,7 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 33
-        y: 45
+        y: 48
         width: 42
         height: 14
       alignment: 9
@@ -168,7 +168,7 @@ TextureImporter:
       name: Red_MonkZombie_2
       rect:
         serializedVersion: 2
-        x: 6
+        x: 0
         y: 0
         width: 16
         height: 39
@@ -189,7 +189,7 @@ TextureImporter:
       name: Red_MonkZombie_3
       rect:
         serializedVersion: 2
-        x: 28
+        x: 19
         y: 3
         width: 19
         height: 36
@@ -210,7 +210,7 @@ TextureImporter:
       name: Red_MonkZombie_4
       rect:
         serializedVersion: 2
-        x: 49
+        x: 39
         y: 3
         width: 19
         height: 36

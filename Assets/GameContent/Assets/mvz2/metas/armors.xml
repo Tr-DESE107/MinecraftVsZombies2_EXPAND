@@ -86,6 +86,15 @@
                 <float name="mvz2:maxHealth" value="50" />
             </props>
         </entry>
+        <entry id="mountaineering_helmet" type="mvz2:helmet">
+            <behaviours>
+                <behaviour id="mvz2:damage_state_3" />
+            </behaviours>
+            <props>
+                <id name="mvz2:shell" value="mvz2:leather" />
+                <float name="mvz2:maxHealth" value="740" />
+            </props>
+        </entry>
         
         <!--EXPAND Helmet-->
         <entry id="SandstoneHelmet">
@@ -330,7 +339,15 @@
                 <float name="mvz2:maxHealth" value="400" />
             </props>
         </entry>
-        <!--EXPAND Touhou-->
+        <entry id="DrownedJockeyHelmet">
+            <behaviours>
+                <behaviour id="mvz2:damage_state_3" />
+            </behaviours>
+            <props>
+                <id name="mvz2:shell" value="mvz2:metal" />
+                <float name="mvz2:maxHealth" value="200" />
+            </props>
+        </entry>
         <entry id="KoishiSkeletonHat" type="mvz2:helmet" ignored="true">
             <behaviours>
                 <behaviour id="mvz2:destroy_after_half_hp" />
@@ -473,15 +490,6 @@
                 <bool name="mvz2:noDiscard" value="true" />
                 <id name="mvz2:shell" value="mvz2:metal" />
                 <float name="mvz2:maxHealth" value="1500" />
-            </props>
-        </entry>
-        <entry id="mountaineering_helmet" type="mvz2:helmet">
-            <behaviours>
-                <behaviour id="mvz2:damage_state_3" />
-            </behaviours>
-            <props>
-                <id name="mvz2:shell" value="mvz2:leather" />
-                <float name="mvz2:maxHealth" value="740" />
             </props>
         </entry>
     </entries>

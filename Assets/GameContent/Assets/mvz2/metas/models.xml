@@ -1129,6 +1129,7 @@
     <model name="ChiefCannon" type="armor" path="mvz2:armor/EXPAND_armor/ChiefCannon" width="64" height="48" xOffset="5" yOffset="7" />
     <model name="ChiefCap" type="armor" path="mvz2:armor/EXPAND_armor/ChiefCap" width="52" height="30" xOffset="0" yOffset="-8" />
     <model name="SailorHat" type="armor" path="mvz2:armor/EXPAND_armor/SailorHat" width="36" height="14" xOffset="0" yOffset="0" />
+    <model name="DrownedJockeyHelmet" type="armor" path="mvz2:armor/EXPAND_armor/DrownedJockeyHelmet" width="36" height="26" xOffset="0" yOffset="2" />
 
     <!--EXPAND Touhou-->
     <model name="KoishiSkeletonHat" type="armor" path="mvz2:armor/KoishiSkeletonHat" width="35" height="14" xOffset="0" yOffset="-10" />
