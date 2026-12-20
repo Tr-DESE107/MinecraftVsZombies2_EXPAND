@@ -38,6 +38,8 @@ namespace MVZ2.GameContent.Buffs
             public const string NightmareMaskCurse = "NightmareMaskCurse";
             public const string WitherHeartShieldCurse = "WitherHeartShieldCurse";
             public const string ShadowCellCoreCurse = "ShadowCellCoreCurse";
+            public const string RedDragonsSeveredWingCurse = "RedDragonsSeveredWingCurse";
+            
             public const string HerobrineSkullCurse = "HerobrineSkullCurse";
             public const string LeftHandBowCurse = "LeftHandBowCurse";
             public const string LightBlockCurse = "LightBlockCurse";

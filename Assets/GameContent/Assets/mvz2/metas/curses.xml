@@ -88,6 +88,14 @@
             <condition requiredGroups="mvz2:curse.ShadowCellCore"/>
         </unlock>
     </curse>
+    <curse id="RedDragonsSeveredWing">
+        <texts name="&lt;color=red&gt;红龙的断翼&lt;/color&gt;" tooltip="全体敌怪持续缓慢向左移动，原本进入玩家家中不会导致失败的无害怪物也会导致失败"/>
+        <sprite id="mvz2:curses/EXPAND_Curse/RedDragonsSeveredWing"/>
+        <buff id="mvz2:RedDragonsSeveredWingCurse"/>
+        <unlock>
+            <condition requiredGroups="mvz2:curse.RedDragonsSeveredWing"/>
+        </unlock>
+    </curse>
     <curse id="LeftHandBow">
         <texts name="&lt;color=red&gt;左弓&lt;/color&gt;" tooltip="&lt;color=red&gt;使得怪物拥有难以置信的攻击速度&lt;/color&gt;"/>
         <sprite id="mvz2:curses/EXPAND_Curse/LeftHandBow"/>
