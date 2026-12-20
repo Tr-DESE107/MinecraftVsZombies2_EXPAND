@@ -3967,9 +3967,6 @@ MonoBehaviour:
   - name: ui/level/lose
     texture: {fileID: 2800000, guid: 3c0108de01484784fa9b10b13d99aed0, type: 3}
     tags: []
-  - name: ui/level/Mannequin_vs_zombinator_
-    texture: {fileID: 2800000, guid: e31d4e6f86b6e864083480fea9497fe0, type: 3}
-    tags: []
   - name: ui/level/mind_swap_blackhole
     texture: {fileID: 2800000, guid: 4c4c1d5c3108f034bbb656243270b2fd, type: 3}
     tags: []
@@ -4818,6 +4815,18 @@ MonoBehaviour:
     tags: []
   - name: ui/almanac/EXPAND_Tag/lightLevel
     texture: {fileID: 2800000, guid: 45fa75a2fd2faf34298c3a83332f9035, type: 3}
+    tags: []
+  - name: ui/level/EXPAND_PauseImage/EXPANDPauseImage0
+    texture: {fileID: 2800000, guid: 7f6692805b0446d42b6bb91044e05b77, type: 3}
+    tags: []
+  - name: ui/level/EXPAND_PauseImage/JoinTheArmy
+    texture: {fileID: 2800000, guid: ee354ef5768f8144caca60b71d7579f6, type: 3}
+    tags: []
+  - name: "ui/level/EXPAND_PauseImage/L\u2019UltimaCena"
+    texture: {fileID: 2800000, guid: 4b074017463b17f4e907ae8fd113ae21, type: 3}
+    tags: []
+  - name: ui/level/EXPAND_PauseImage/Mannequin_vs_zombinator_
+    texture: {fileID: 2800000, guid: e31d4e6f86b6e864083480fea9497fe0, type: 3}
     tags: []
   - name: ui/level/mobile/card_curtain
     texture: {fileID: 2800000, guid: 47f64bb4f9829ae49a99df91e2c19d03, type: 3}
@@ -15447,10 +15456,6 @@ MonoBehaviour:
     index: 0
     sprite: {fileID: 21300000, guid: 3c0108de01484784fa9b10b13d99aed0, type: 3}
     tags: []
-  - name: ui/level/Mannequin_vs_zombinator_
-    index: 0
-    sprite: {fileID: 21300000, guid: e31d4e6f86b6e864083480fea9497fe0, type: 3}
-    tags: []
   - name: ui/level/mind_swap_blackhole
     index: 0
     sprite: {fileID: 21300000, guid: 4c4c1d5c3108f034bbb656243270b2fd, type: 3}
@@ -20118,6 +20123,22 @@ MonoBehaviour:
   - name: ui/almanac/EXPAND_Tag/lightLevel
     index: 7
     sprite: {fileID: -109626047, guid: 45fa75a2fd2faf34298c3a83332f9035, type: 3}
+    tags: []
+  - name: ui/level/EXPAND_PauseImage/EXPANDPauseImage0
+    index: 0
+    sprite: {fileID: 21300000, guid: 7f6692805b0446d42b6bb91044e05b77, type: 3}
+    tags: []
+  - name: ui/level/EXPAND_PauseImage/JoinTheArmy
+    index: 0
+    sprite: {fileID: 21300000, guid: ee354ef5768f8144caca60b71d7579f6, type: 3}
+    tags: []
+  - name: "ui/level/EXPAND_PauseImage/L\u2019UltimaCena"
+    index: 0
+    sprite: {fileID: 21300000, guid: 4b074017463b17f4e907ae8fd113ae21, type: 3}
+    tags: []
+  - name: ui/level/EXPAND_PauseImage/Mannequin_vs_zombinator_
+    index: 0
+    sprite: {fileID: 21300000, guid: e31d4e6f86b6e864083480fea9497fe0, type: 3}
     tags: []
   - name: ui/level/mobile/card_curtain
     index: 0

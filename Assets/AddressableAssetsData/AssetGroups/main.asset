@@ -2292,6 +2292,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1a49ef4f52d9a2541a91c60659a18fef
+    m_Address: mvz2:entity/ZombieNautilus/Zombienautilus_Dash_Ready3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 1a62ec6260923674096be59047f89949
     m_Address: mvz2:artifacts/dark_matter
     m_ReadOnly: 0
@@ -2434,6 +2441,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 1c2391ce9dd341b408db7b8b1af68796
     m_Address: mvz2:random/candle/break3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1c2982c7af19fe84f933a4ee7ee69917
+    m_Address: mvz2:entity/ZombieNautilus/Zombienautilus_Dash2
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -2656,6 +2670,13 @@ MonoBehaviour:
     - Main
     - Sound
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1ed844f7c5f88cb44aa76e99a837948e
+    m_Address: mvz2:enemy/mountain/AncientZombieNautilusJockey
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 1ee8150da861dd84b850d645ca19c458
     m_Address: mvz2:entity/contraption/amethyst_pylon
     m_ReadOnly: 0
@@ -2753,6 +2774,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1fc7ce92cd782c9418a5bbf787f877a7
+    m_Address: mvz2:entity/ZombieNautilus/Zombienautilus_Dash_Ready2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 1fdd1aee6ca886c41b183fc28073dae0
     m_Address: mvz2:entity/creaking/death
@@ -4223,6 +4251,13 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 30be427eaf768934a9cfd48fed84b3c5
+    m_Address: mvz2:entity/ZombieNautilus/Zombienautilus_Dash_Ready_Land4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 30beb36a0adec5443b340f638e3e518f
     m_Address: mvz2:entity/contraption/EXPANDispenser/EXPANDispenser_PistenserTop
     m_ReadOnly: 0
@@ -4852,6 +4887,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 38208d50867ab634c9c946655bdc32b2
+    m_Address: mvz2:entity/ZombieNautilus/Zombienautilus_Dash3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 38321ae00bfd2c647a4a0e221e08ce9a
     m_Address: mvz2:entity/enemy/muskets
     m_ReadOnly: 0
@@ -5243,6 +5285,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3ca72d7715df51c4d9873bbb2d506097
+    m_Address: mvz2:entity/ZombieNautilus/Zombienautilus_Dash_Ready_Land3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 3caa078eabe7e0743a332e1e3b8fe35d
     m_Address: mvz2:minigame
@@ -5747,6 +5796,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 41eedafd101388344ab0e03459b9b6da
+    m_Address: mvz2:entity/ZombieNautilus/Zombienautilus_Ambient_Land3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 42226c15cb218274b8576006d9f58dc6
     m_Address: mvz2:ui/effect/crushing_wall_left@censored
@@ -8470,6 +8526,13 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 606be6c2d42a5fe45bb6b508fac2640e
+    m_Address: mvz2:entity/ZombieNautilus/Zombienautilus_Dash_Ready_Land1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 608e9f9ca6e3ad84ba7dd90b0a3b6831
     m_Address: mvz2:contraption/EXPAND/LuckyBlock
     m_ReadOnly: 0
@@ -9527,6 +9590,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6e805edeed1c5a54ab6cd8ce5e28d953
+    m_Address: mvz2:entity/ZombieNautilus/Zombienautilus_Ambient_Land4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 6ea26757df2a2c3429baac2c389eed4c
     m_Address: mvz2:arcade/ContraptionDevourer_2
     m_ReadOnly: 0
@@ -9596,6 +9666,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6f6a3557daf738b46b296573a9650856
+    m_Address: mvz2:entity/ZombieNautilus/Zombienautilus_Ambient_Land5
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 6f6eb6d6c17bc334c92fc44eb01e11d9
     m_Address: mvz2:contraption/ship/wooden_fan
@@ -10561,6 +10638,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7b88805029218a14a83f6ca596565bca
+    m_Address: mvz2:entity/ZombieNautilus/Zombienautilus_Dash_Land3
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 7bb8171db9a35d847a0d278960512921
     m_Address: mvz2:ui/map/map_drag_arrow
@@ -13970,6 +14054,13 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a2f56125e2ad57848a12b947acc355ba
+    m_Address: mvz2:entity/ZombieNautilus/Zombienautilus_Dash_Land2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: a3186b48658bcbe458396f03e2f38590
     m_Address: mvz2:entity/contraption/diamond_spikes
     m_ReadOnly: 0
@@ -14606,6 +14697,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: aaa7eaba8ca320342b18f999d40b91bd
+    m_Address: mvz2:entity/ZombieNautilus/Zombienautilus_Ambient_Land6
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: aad19d3d7617e834f8cccff23f786aa5
     m_Address: mvz2:entity/pickup/map_pickup
@@ -15944,6 +16042,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ba5569aa2b21ead42b54d07cfc0631f7
+    m_Address: mvz2:entity/ZombieNautilus/Zombienautilus_Dash_Land1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: ba5959cbb21e70e46930dced2270fecb
     m_Address: mvz2:entity/contraption/pistenser
     m_ReadOnly: 0
@@ -16680,6 +16785,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c441f1dea3a808540af8bd025f6b481c
     m_Address: mvz2:entity/Enderman/EndermanTeleport2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c4703d9cd6b2a2649b848186bb0d8412
+    m_Address: mvz2:entity/ZombieNautilus/Zombienautilus_Ambient_Land2
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -17517,6 +17629,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: cdc7ceae07d4b7447b63b28d5fb2741d
+    m_Address: mvz2:entity/ZombieNautilus/Zombienautilus_Dash4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: cddac52a1a0cac942b3be561994d0041
     m_Address: mvz2:grid/placeholder
@@ -18379,6 +18498,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d807bcdee630ab047af3c7e138f9251e
+    m_Address: mvz2:entity/ZombieNautilus/Zombienautilus_Dash_Ready_Land2
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: d8130bf7140daa14a9605dddcd5bd851
     m_Address: mvz2:entity/contraption/infectenser
     m_ReadOnly: 0
@@ -18757,6 +18883,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dd8903e112953be4593ede4d380ae7dd
+    m_Address: mvz2:entity/ZombieNautilus/Zombienautilus_Dash1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: dd8c6ce9188411b4fb4dd3430ef1cb94
     m_Address: mvz2:entity/ghast/ghast3
     m_ReadOnly: 0
@@ -18771,6 +18904,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ddbc478ae456cf64cb54f1cb24e4ac88
+    m_Address: mvz2:entity/ZombieNautilus/Zombienautilus_Dash_Ready1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: ddecb2750e06a86449911b2ad608969f
     m_Address: mvz2:ui/musicroom/frame
     m_ReadOnly: 0
@@ -18784,6 +18924,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - MapModel
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: de28deb48df82c347b124735e828f462
+    m_Address: mvz2:entity/ZombieNautilus/Zombienautilus_Ambient_Land1
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: de297cfa423d4064ba27277d2746f079
     m_Address: mvz2:starshards/ship
@@ -19358,6 +19505,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e56b7b99ef392394fbffcd40bc82599c
+    m_Address: mvz2:entity/ZombieNautilus/Zombienautilus_Death
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: e58665a25470bdf438fd493d170f6cc4
     m_Address: mvz2:ui/level/energy_gear
@@ -20512,6 +20666,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f1f1813305af1894fa80cf8c42e5d4aa
+    m_Address: mvz2:entity/ZombieNautilus/Zombienautilus_Dash_Land4
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sound
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: f202003830d899b47b368733dd65980d
     m_Address: mvz2:projectile/CopperOreBall
