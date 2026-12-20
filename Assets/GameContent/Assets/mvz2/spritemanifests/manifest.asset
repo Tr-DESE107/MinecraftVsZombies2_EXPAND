@@ -4939,6 +4939,30 @@ MonoBehaviour:
   - name: entity/contraption/EXPAND_Contraption/AmethystPylon/AmethystPylon_Yellow
     texture: {fileID: 2800000, guid: a22c752a8ead65744b02080c29d6ee7a, type: 3}
     tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Blue
+    texture: {fileID: 2800000, guid: c2f8a30fb60a81549914f1889b1a4a55, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Cyan
+    texture: {fileID: 2800000, guid: b3366aa269391134684c3de37e5ba67a, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Green
+    texture: {fileID: 2800000, guid: 407f8e012496e324d95641ffe3eb6d4c, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Orange
+    texture: {fileID: 2800000, guid: bba78380d94fb5845aed5a29da648bfb, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Purple
+    texture: {fileID: 2800000, guid: 7550983c2cf890c45a0b58f03c403cad, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Red
+    texture: {fileID: 2800000, guid: b2e2dad328d2d8345884fd614add642d, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_White
+    texture: {fileID: 2800000, guid: 49e186253a002284abaec2610896c25f, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Yellow
+    texture: {fileID: 2800000, guid: 5513a511e0819054f96d5ff1a5043b60, type: 3}
+    tags: []
   spriteEntries:
   - name: map_button
     index: 0
@@ -20479,4 +20503,228 @@ MonoBehaviour:
   - name: entity/contraption/EXPAND_Contraption/AmethystPylon/AmethystPylon_Yellow
     index: 6
     sprite: {fileID: -491235039, guid: a22c752a8ead65744b02080c29d6ee7a, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Blue
+    index: 0
+    sprite: {fileID: 1826382995, guid: c2f8a30fb60a81549914f1889b1a4a55, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Blue
+    index: 1
+    sprite: {fileID: -2075880681, guid: c2f8a30fb60a81549914f1889b1a4a55, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Blue
+    index: 2
+    sprite: {fileID: 1550009222, guid: c2f8a30fb60a81549914f1889b1a4a55, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Blue
+    index: 3
+    sprite: {fileID: 1843478043, guid: c2f8a30fb60a81549914f1889b1a4a55, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Blue
+    index: 4
+    sprite: {fileID: -1082107047, guid: c2f8a30fb60a81549914f1889b1a4a55, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Blue
+    index: 5
+    sprite: {fileID: 1213994445, guid: c2f8a30fb60a81549914f1889b1a4a55, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Blue
+    index: 6
+    sprite: {fileID: -73381055, guid: c2f8a30fb60a81549914f1889b1a4a55, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Cyan
+    index: 0
+    sprite: {fileID: -1202712389, guid: b3366aa269391134684c3de37e5ba67a, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Cyan
+    index: 1
+    sprite: {fileID: 1786256997, guid: b3366aa269391134684c3de37e5ba67a, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Cyan
+    index: 2
+    sprite: {fileID: 1323485323, guid: b3366aa269391134684c3de37e5ba67a, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Cyan
+    index: 3
+    sprite: {fileID: 1205601524, guid: b3366aa269391134684c3de37e5ba67a, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Cyan
+    index: 4
+    sprite: {fileID: -14620996, guid: b3366aa269391134684c3de37e5ba67a, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Cyan
+    index: 5
+    sprite: {fileID: 539240167, guid: b3366aa269391134684c3de37e5ba67a, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Cyan
+    index: 6
+    sprite: {fileID: -1408177111, guid: b3366aa269391134684c3de37e5ba67a, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Green
+    index: 0
+    sprite: {fileID: -379364334, guid: 407f8e012496e324d95641ffe3eb6d4c, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Green
+    index: 1
+    sprite: {fileID: -1016524981, guid: 407f8e012496e324d95641ffe3eb6d4c, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Green
+    index: 2
+    sprite: {fileID: -1526835238, guid: 407f8e012496e324d95641ffe3eb6d4c, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Green
+    index: 3
+    sprite: {fileID: 689057758, guid: 407f8e012496e324d95641ffe3eb6d4c, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Green
+    index: 4
+    sprite: {fileID: -122018867, guid: 407f8e012496e324d95641ffe3eb6d4c, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Green
+    index: 5
+    sprite: {fileID: -1008508857, guid: 407f8e012496e324d95641ffe3eb6d4c, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Green
+    index: 6
+    sprite: {fileID: 95707018, guid: 407f8e012496e324d95641ffe3eb6d4c, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Orange
+    index: 0
+    sprite: {fileID: 1722763024, guid: bba78380d94fb5845aed5a29da648bfb, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Orange
+    index: 1
+    sprite: {fileID: 506128586, guid: bba78380d94fb5845aed5a29da648bfb, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Orange
+    index: 2
+    sprite: {fileID: 1475403278, guid: bba78380d94fb5845aed5a29da648bfb, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Orange
+    index: 3
+    sprite: {fileID: -1187470667, guid: bba78380d94fb5845aed5a29da648bfb, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Orange
+    index: 4
+    sprite: {fileID: 953421063, guid: bba78380d94fb5845aed5a29da648bfb, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Orange
+    index: 5
+    sprite: {fileID: 1898400795, guid: bba78380d94fb5845aed5a29da648bfb, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Orange
+    index: 6
+    sprite: {fileID: 984724884, guid: bba78380d94fb5845aed5a29da648bfb, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Purple
+    index: 0
+    sprite: {fileID: -1166406430, guid: 7550983c2cf890c45a0b58f03c403cad, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Purple
+    index: 1
+    sprite: {fileID: 1443140587, guid: 7550983c2cf890c45a0b58f03c403cad, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Purple
+    index: 2
+    sprite: {fileID: -1781774343, guid: 7550983c2cf890c45a0b58f03c403cad, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Purple
+    index: 3
+    sprite: {fileID: 44024445, guid: 7550983c2cf890c45a0b58f03c403cad, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Purple
+    index: 4
+    sprite: {fileID: -131816124, guid: 7550983c2cf890c45a0b58f03c403cad, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Purple
+    index: 5
+    sprite: {fileID: -699014717, guid: 7550983c2cf890c45a0b58f03c403cad, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Purple
+    index: 6
+    sprite: {fileID: -2058733956, guid: 7550983c2cf890c45a0b58f03c403cad, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Red
+    index: 0
+    sprite: {fileID: 1710641159, guid: b2e2dad328d2d8345884fd614add642d, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Red
+    index: 1
+    sprite: {fileID: 2023917202, guid: b2e2dad328d2d8345884fd614add642d, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Red
+    index: 2
+    sprite: {fileID: -1405985960, guid: b2e2dad328d2d8345884fd614add642d, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Red
+    index: 3
+    sprite: {fileID: -615704385, guid: b2e2dad328d2d8345884fd614add642d, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Red
+    index: 4
+    sprite: {fileID: 882374623, guid: b2e2dad328d2d8345884fd614add642d, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Red
+    index: 5
+    sprite: {fileID: -93190633, guid: b2e2dad328d2d8345884fd614add642d, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Red
+    index: 6
+    sprite: {fileID: 126203202, guid: b2e2dad328d2d8345884fd614add642d, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_White
+    index: 0
+    sprite: {fileID: -1750078334, guid: 49e186253a002284abaec2610896c25f, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_White
+    index: 1
+    sprite: {fileID: -1446292246, guid: 49e186253a002284abaec2610896c25f, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_White
+    index: 2
+    sprite: {fileID: -1373906223, guid: 49e186253a002284abaec2610896c25f, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_White
+    index: 3
+    sprite: {fileID: 137013835, guid: 49e186253a002284abaec2610896c25f, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_White
+    index: 4
+    sprite: {fileID: -1533711018, guid: 49e186253a002284abaec2610896c25f, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_White
+    index: 5
+    sprite: {fileID: 1387640714, guid: 49e186253a002284abaec2610896c25f, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_White
+    index: 6
+    sprite: {fileID: 381747361, guid: 49e186253a002284abaec2610896c25f, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Yellow
+    index: 0
+    sprite: {fileID: -347947516, guid: 5513a511e0819054f96d5ff1a5043b60, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Yellow
+    index: 1
+    sprite: {fileID: 1902144173, guid: 5513a511e0819054f96d5ff1a5043b60, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Yellow
+    index: 2
+    sprite: {fileID: 2118253330, guid: 5513a511e0819054f96d5ff1a5043b60, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Yellow
+    index: 3
+    sprite: {fileID: -1098502594, guid: 5513a511e0819054f96d5ff1a5043b60, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Yellow
+    index: 4
+    sprite: {fileID: 146807613, guid: 5513a511e0819054f96d5ff1a5043b60, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Yellow
+    index: 5
+    sprite: {fileID: -1608990706, guid: 5513a511e0819054f96d5ff1a5043b60, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Yellow
+    index: 6
+    sprite: {fileID: 1228685627, guid: 5513a511e0819054f96d5ff1a5043b60, type: 3}
     tags: []

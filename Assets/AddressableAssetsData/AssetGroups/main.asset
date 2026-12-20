@@ -6644,6 +6644,13 @@ MonoBehaviour:
     - Main
     - Music
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 4b074017463b17f4e907ae8fd113ae21
+    m_Address: "mvz2:ui/level/EXPAND_PauseImage/L\u2019UltimaCena"
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 4b231be250a3cbf49a9bb3175eeca43c
     m_Address: mvz2:level/light
     m_ReadOnly: 0
@@ -11061,6 +11068,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 7f65243c614e7c64abc683911c4ad91c
     m_Address: mvz2:entity/enemy/parasite_terror_death
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7f6692805b0446d42b6bb91044e05b77
+    m_Address: mvz2:ui/level/EXPAND_PauseImage/EXPANDPauseImage0
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -19339,7 +19353,7 @@ MonoBehaviour:
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: e31d4e6f86b6e864083480fea9497fe0
-    m_Address: mvz2:ui/level/Mannequin_vs_zombinator_
+    m_Address: mvz2:ui/level/EXPAND_PauseImage/Mannequin_vs_zombinator_
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -20274,6 +20288,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ee354ef5768f8144caca60b71d7579f6
+    m_Address: mvz2:ui/level/EXPAND_PauseImage/JoinTheArmy
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: ee5bd16036d662849b423ed4c594401d
     m_Address: mvz2:mobile_blueprint/AssaultDullahan
