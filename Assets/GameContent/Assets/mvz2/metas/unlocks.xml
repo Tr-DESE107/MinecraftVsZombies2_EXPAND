@@ -246,4 +246,14 @@
             <condition requiredGroups="mvz2:curse.krakens_backplate" />
         </conditions>
     </group>
+
+    <!-- EXPAND Curses -->
+    <group id="curse.FrankensteinBrain"><conditions><condition required="mvz2:level.halloween_15" /></conditions></group>
+    <group id="curse.NightmareMask"><conditions><condition required="mvz2:level.dream_12" /></conditions></group>
+    <group id="curse.WitherHeartShield"><conditions><condition required="mvz2:level.castle_15" /></conditions></group>
+    <group id="curse.ShadowCellCore"><conditions><condition required="mvz2:level.mausoleum_11" /></conditions></group>
+    <group id="curse.LeftHandBow"><conditions><condition requiredGroups="mvz2:EXPAND_Completed" required="mvz2:goods.EXPAND_Completed" /></conditions></group>
+    <group id="curse.HerobrineSkull"><conditions><condition requiredGroups="mvz2:EXPAND_Completed" required="mvz2:goods.EXPAND_Completed" /></conditions></group>
+    <group id="curse.LightBlock"><conditions><condition requiredGroups="mvz2:EXPAND_Completed" required="mvz2:goods.EXPAND_Completed" /></conditions></group>
+
 </unlocks>

@@ -331,9 +331,6 @@ MonoBehaviour:
   - name: artifacts/eye_of_the_giant
     texture: {fileID: 2800000, guid: 8e09eb5034d8901409cccb88e3f86633, type: 3}
     tags: []
-  - name: artifacts/FrankensteinBrain
-    texture: {fileID: 2800000, guid: 626129598a5199844bd0251fa586c2bd, type: 3}
-    tags: []
   - name: artifacts/gale_leaf
     texture: {fileID: 2800000, guid: 91938c425563a744faf4e12546946d27, type: 3}
     tags: []
@@ -342,9 +339,6 @@ MonoBehaviour:
     tags: []
   - name: artifacts/greedy_vacuum
     texture: {fileID: 2800000, guid: 0b687cc971691aa4786964a361a0d14c, type: 3}
-    tags: []
-  - name: artifacts/HerobrineSkull
-    texture: {fileID: 2800000, guid: 96d9f9a0702cc4b48a3cad9a65a5ccda, type: 3}
     tags: []
   - name: artifacts/hoe
     texture: {fileID: 2800000, guid: 3099084e873c11d4084a10707cd96120, type: 3}
@@ -360,12 +354,6 @@ MonoBehaviour:
     tags: []
   - name: artifacts/krakens_tentacle
     texture: {fileID: 2800000, guid: f97cb6aea9cf76f4da9e38c15f3d7647, type: 3}
-    tags: []
-  - name: artifacts/LeftHandBow
-    texture: {fileID: 2800000, guid: ae60b10c0b93bd04f99aa332fd81bfab, type: 3}
-    tags: []
-  - name: artifacts/LightBlock
-    texture: {fileID: 2800000, guid: 0abf572c5d76bbb4fbdb78c8bb4646ad, type: 3}
     tags: []
   - name: artifacts/lightbomb
     texture: {fileID: 2800000, guid: 36eda47ce4c8f0e40ab52622c040d37d, type: 3}
@@ -385,20 +373,11 @@ MonoBehaviour:
   - name: artifacts/nether_star
     texture: {fileID: 2800000, guid: 58b00e65f2d3cf54e95b866108f55a09, type: 3}
     tags: []
-  - name: artifacts/NightmareMask
-    texture: {fileID: 2800000, guid: 8f3ef6c96e58e2642b44b12c151a1062, type: 3}
-    tags: []
   - name: artifacts/pagoda_branch
     texture: {fileID: 2800000, guid: 48d03b03b358d9948863f3eb0517933a, type: 3}
     tags: []
   - name: artifacts/PbCore
     texture: {fileID: 2800000, guid: f223c42af047cf14e9ccc111954c8ae0, type: 3}
-    tags: []
-  - name: artifacts/RedDragonsSeveredWing
-    texture: {fileID: 2800000, guid: a34840612bb83fe439ed967b044a553a, type: 3}
-    tags: []
-  - name: artifacts/ShadowCellCore
-    texture: {fileID: 2800000, guid: 641f2ef95c0d9684eaa734109a643d9a, type: 3}
     tags: []
   - name: artifacts/ShrunkenHead
     texture: {fileID: 2800000, guid: 19f48e6df4da76a4e8ed8c7eb4086f50, type: 3}
@@ -417,9 +396,6 @@ MonoBehaviour:
     tags: []
   - name: artifacts/ufo_toy
     texture: {fileID: 2800000, guid: 839decadd93608a458dfa0676ac6ce7f, type: 3}
-    tags: []
-  - name: artifacts/WitherHeartShield
-    texture: {fileID: 2800000, guid: e4ff65582e1e99d4aa26218e03930405, type: 3}
     tags: []
   - name: chapter_transition/chapter_title_end
     texture: {fileID: 2800000, guid: 132beb45039de2d47a6cff39a62a56b3, type: 3}
@@ -2106,6 +2082,30 @@ MonoBehaviour:
     tags: []
   - name: characters/EXPAND_Characters/CrazyVillager_Miner
     texture: {fileID: 2800000, guid: ae7c216a6376c9e4e9ca2443933e00c9, type: 3}
+    tags: []
+  - name: curses/EXPAND_Curse/FrankensteinBrain
+    texture: {fileID: 2800000, guid: 020720984bfa2524988207b5d9153337, type: 3}
+    tags: []
+  - name: curses/EXPAND_Curse/HerobrineSkull
+    texture: {fileID: 2800000, guid: 5c24a05334f57014bb0729ffba8b3fe1, type: 3}
+    tags: []
+  - name: curses/EXPAND_Curse/LeftHandBow
+    texture: {fileID: 2800000, guid: d95e48e9f039e7c47a47aee206be07a7, type: 3}
+    tags: []
+  - name: curses/EXPAND_Curse/LightBlock
+    texture: {fileID: 2800000, guid: c57d853dcd9ef934dad10f288176741a, type: 3}
+    tags: []
+  - name: curses/EXPAND_Curse/NightmareMask
+    texture: {fileID: 2800000, guid: bef4df40c7c4b7a4cb21bf2fa6fee51b, type: 3}
+    tags: []
+  - name: curses/EXPAND_Curse/RedDragonsSeveredWing
+    texture: {fileID: 2800000, guid: 7e807231e3e7d824aa3dbc278d931948, type: 3}
+    tags: []
+  - name: curses/EXPAND_Curse/ShadowCellCore
+    texture: {fileID: 2800000, guid: d04d2afd770bda24382f697ba0bb4617, type: 3}
+    tags: []
+  - name: curses/EXPAND_Curse/WitherHeartShield
+    texture: {fileID: 2800000, guid: bdd3e025e15c71e4c85f11f8de1cd040, type: 3}
     tags: []
   - name: entity/armor/bedserker_helmet
     texture: {fileID: 2800000, guid: e44b0e9757080bf4dbf0ae5b2420e15c, type: 3}
@@ -5564,10 +5564,6 @@ MonoBehaviour:
     index: 0
     sprite: {fileID: 21300000, guid: 8e09eb5034d8901409cccb88e3f86633, type: 3}
     tags: []
-  - name: artifacts/FrankensteinBrain
-    index: 0
-    sprite: {fileID: 21300000, guid: 626129598a5199844bd0251fa586c2bd, type: 3}
-    tags: []
   - name: artifacts/gale_leaf
     index: 0
     sprite: {fileID: 21300000, guid: 91938c425563a744faf4e12546946d27, type: 3}
@@ -5579,10 +5575,6 @@ MonoBehaviour:
   - name: artifacts/greedy_vacuum
     index: 0
     sprite: {fileID: 21300000, guid: 0b687cc971691aa4786964a361a0d14c, type: 3}
-    tags: []
-  - name: artifacts/HerobrineSkull
-    index: 0
-    sprite: {fileID: 21300000, guid: 96d9f9a0702cc4b48a3cad9a65a5ccda, type: 3}
     tags: []
   - name: artifacts/hoe
     index: 0
@@ -5603,14 +5595,6 @@ MonoBehaviour:
   - name: artifacts/krakens_tentacle
     index: 0
     sprite: {fileID: 21300000, guid: f97cb6aea9cf76f4da9e38c15f3d7647, type: 3}
-    tags: []
-  - name: artifacts/LeftHandBow
-    index: 0
-    sprite: {fileID: 21300000, guid: ae60b10c0b93bd04f99aa332fd81bfab, type: 3}
-    tags: []
-  - name: artifacts/LightBlock
-    index: 0
-    sprite: {fileID: 21300000, guid: 0abf572c5d76bbb4fbdb78c8bb4646ad, type: 3}
     tags: []
   - name: artifacts/lightbomb
     index: 0
@@ -5636,10 +5620,6 @@ MonoBehaviour:
     index: 0
     sprite: {fileID: 21300000, guid: 58b00e65f2d3cf54e95b866108f55a09, type: 3}
     tags: []
-  - name: artifacts/NightmareMask
-    index: 0
-    sprite: {fileID: 21300000, guid: 8f3ef6c96e58e2642b44b12c151a1062, type: 3}
-    tags: []
   - name: artifacts/pagoda_branch
     index: 0
     sprite: {fileID: 21300000, guid: 48d03b03b358d9948863f3eb0517933a, type: 3}
@@ -5647,14 +5627,6 @@ MonoBehaviour:
   - name: artifacts/PbCore
     index: 0
     sprite: {fileID: 21300000, guid: f223c42af047cf14e9ccc111954c8ae0, type: 3}
-    tags: []
-  - name: artifacts/RedDragonsSeveredWing
-    index: 0
-    sprite: {fileID: 21300000, guid: a34840612bb83fe439ed967b044a553a, type: 3}
-    tags: []
-  - name: artifacts/ShadowCellCore
-    index: 0
-    sprite: {fileID: 21300000, guid: 641f2ef95c0d9684eaa734109a643d9a, type: 3}
     tags: []
   - name: artifacts/ShrunkenHead
     index: 0
@@ -5679,10 +5651,6 @@ MonoBehaviour:
   - name: artifacts/ufo_toy
     index: 0
     sprite: {fileID: 21300000, guid: 839decadd93608a458dfa0676ac6ce7f, type: 3}
-    tags: []
-  - name: artifacts/WitherHeartShield
-    index: 0
-    sprite: {fileID: 21300000, guid: e4ff65582e1e99d4aa26218e03930405, type: 3}
     tags: []
   - name: chapter_transition/chapter_title_end
     index: 0
@@ -8778,6 +8746,38 @@ MonoBehaviour:
   - name: characters/EXPAND_Characters/CrazyVillager_Miner
     index: 0
     sprite: {fileID: 21300000, guid: ae7c216a6376c9e4e9ca2443933e00c9, type: 3}
+    tags: []
+  - name: curses/EXPAND_Curse/FrankensteinBrain
+    index: 0
+    sprite: {fileID: 21300000, guid: 020720984bfa2524988207b5d9153337, type: 3}
+    tags: []
+  - name: curses/EXPAND_Curse/HerobrineSkull
+    index: 0
+    sprite: {fileID: 21300000, guid: 5c24a05334f57014bb0729ffba8b3fe1, type: 3}
+    tags: []
+  - name: curses/EXPAND_Curse/LeftHandBow
+    index: 0
+    sprite: {fileID: 21300000, guid: d95e48e9f039e7c47a47aee206be07a7, type: 3}
+    tags: []
+  - name: curses/EXPAND_Curse/LightBlock
+    index: 0
+    sprite: {fileID: 21300000, guid: c57d853dcd9ef934dad10f288176741a, type: 3}
+    tags: []
+  - name: curses/EXPAND_Curse/NightmareMask
+    index: 0
+    sprite: {fileID: 21300000, guid: bef4df40c7c4b7a4cb21bf2fa6fee51b, type: 3}
+    tags: []
+  - name: curses/EXPAND_Curse/RedDragonsSeveredWing
+    index: 0
+    sprite: {fileID: 21300000, guid: 7e807231e3e7d824aa3dbc278d931948, type: 3}
+    tags: []
+  - name: curses/EXPAND_Curse/ShadowCellCore
+    index: 0
+    sprite: {fileID: 21300000, guid: d04d2afd770bda24382f697ba0bb4617, type: 3}
+    tags: []
+  - name: curses/EXPAND_Curse/WitherHeartShield
+    index: 0
+    sprite: {fileID: 21300000, guid: bdd3e025e15c71e4c85f11f8de1cd040, type: 3}
     tags: []
   - name: entity/armor/bedserker_helmet
     index: 0

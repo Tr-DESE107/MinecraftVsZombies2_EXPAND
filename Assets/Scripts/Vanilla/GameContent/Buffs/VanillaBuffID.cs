@@ -33,6 +33,15 @@ namespace MVZ2.GameContent.Buffs
             public const string lockedChestsChains = "locked_chests_chains";
             public const string krakensBackplate = "krakens_backplate";
 
+            // EXPAND Curses
+            public const string FrankensteinBrainCurse = "FrankensteinBrainCurse";
+            public const string NightmareMaskCurse = "NightmareMaskCurse";
+            public const string WitherHeartShieldCurse = "WitherHeartShieldCurse";
+            public const string ShadowCellCoreCurse = "ShadowCellCoreCurse";
+            public const string HerobrineSkullCurse = "HerobrineSkullCurse";
+            public const string LeftHandBowCurse = "LeftHandBowCurse";
+            public const string LightBlockCurse = "LightBlockCurse";
+
             // Tutorial
             public const string tutorialPickaxeDisable = "tutorial_pickaxe_disable";
             public const string tutorialTriggerDisable = "tutorial_trigger_disable";
@@ -479,6 +488,7 @@ namespace MVZ2.GameContent.Buffs
 
             // Chapter 1
             public const string theCreaturesHeartReduceCost = "the_creatures_heart_reduce_cost";
+            public const string FrankensteinBrainIncreaseCost = "FrankensteinBrainIncreaseCost";
 
             // Chapter 2
             public const string slendermanMindSwap = "slenderman_mind_swap";
@@ -929,6 +939,7 @@ namespace MVZ2.GameContent.Buffs
             public static readonly NamespaceID temperanceCostReduction = Get(VanillaBuffNames.SeedPack.temperanceCostReduction);
             //EXPAND
             public static readonly NamespaceID FrankensteinBrainBuff = Get(VanillaBuffNames.SeedPack.FrankensteinBrainBuff);
+            public static readonly NamespaceID FrankensteinBrainIncreaseCost = Get(VanillaBuffNames.SeedPack.FrankensteinBrainIncreaseCost);
             public static readonly NamespaceID ChippedWitherSkeletonSkullReduceCost = Get(VanillaBuffNames.SeedPack.ChippedWitherSkeletonSkullReduceCost);
         }
     }

@@ -5657,6 +5657,13 @@ MonoBehaviour:
     - Main
     - Sound
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 407f8e012496e324d95641ffe3eb6d4c
+    m_Address: mvz2:entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Green
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 407fad964d6763c4485f90c8ab1d907a
     m_Address: mvz2:entity/contraption/drivenser_gears
     m_ReadOnly: 0
@@ -6527,6 +6534,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 49ce9f6fb80015c47ae81c9411d9d103
     m_Address: mvz2:entity/contraption/golden_dropper
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 49e186253a002284abaec2610896c25f
+    m_Address: mvz2:entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_White
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -7528,6 +7542,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 55037d64f0af86040a2923f34593dc94
     m_Address: mvz2:mobile_blueprint/WraithVanguard
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5513a511e0819054f96d5ff1a5043b60
+    m_Address: mvz2:entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Yellow
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -10093,6 +10114,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7550983c2cf890c45a0b58f03c403cad
+    m_Address: mvz2:entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Purple
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 75610e8daf86e8c41ad89c76cd4e7e17
     m_Address: mvz2:entity/EXPAND_Enemy/C2/EnragedHostZombie
@@ -15349,6 +15377,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b2e2dad328d2d8345884fd614add642d
+    m_Address: mvz2:entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Red
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: b2e7ce43aa269844fb7ad1df34213bbf
     m_Address: mvz2:arcade/InfinityGiant
     m_ReadOnly: 0
@@ -15372,6 +15407,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: b33024c345002ad49ae6387d3b1fc9de
     m_Address: mvz2:note/background_ship
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b3366aa269391134684c3de37e5ba67a
+    m_Address: mvz2:entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Cyan
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -16160,6 +16202,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bba78380d94fb5845aed5a29da648bfb
+    m_Address: mvz2:entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Orange
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: bbbfd6a4e3820bb4c9fafefc9a604b80
     m_Address: mvz2:icons/divine_shield
     m_ReadOnly: 0
@@ -16524,6 +16573,13 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c08bda56cf056774ea266ace7dabe96d
+    m_Address: mvz2:contraption/upgrade/PrismaticPylon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c0c01de9a3a039d44b91dde68e814643
     m_Address: mvz2:entity/armor/EXPAND_armor/ChiefCannon
     m_ReadOnly: 0
@@ -16694,6 +16750,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c2e96058c96b6ec44a4ef62502b72388
     m_Address: mvz2:entity/EXPAND_Enemy/MindElite
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c2f8a30fb60a81549914f1889b1a4a55
+    m_Address: mvz2:entity/contraption/EXPAND_Contraption/PrismaticPylon/PrismaticPylon_Blue
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main

@@ -55,4 +55,61 @@
             <condition requiredGroups="mvz2:curse.krakens_backplate"/>
         </unlock>
     </curse>
+    <!-- EXPAND Curses -->
+    <curse id="FrankensteinBrain">
+        <texts name="&lt;color=red&gt;科学怪人之脑&lt;/color&gt;" tooltip="场上每有一个同类器械，该器械的能量消耗增加10；所有器械的冷却时间+33%，最大血量+25%"/>
+        <sprite id="mvz2:curses/EXPAND_Curse/FrankensteinBrain"/>
+        <buff id="mvz2:FrankensteinBrainCurse"/>
+        <unlock>
+            <condition requiredGroups="mvz2:curse.FrankensteinBrain"/>
+        </unlock>
+    </curse>
+    <curse id="NightmareMask">
+        <texts name="&lt;color=red&gt;梦魇之面&lt;/color&gt;" tooltip="敌人的攻击速度下降20%，但有33%概率不受到本次伤害"/>
+        <sprite id="mvz2:curses/EXPAND_Curse/NightmareMask"/>
+        <buff id="mvz2:NightmareMaskCurse"/>
+        <unlock>
+            <condition requiredGroups="mvz2:curse.NightmareMask"/>
+        </unlock>
+    </curse>
+    <curse id="WitherHeartShield">
+        <texts name="&lt;color=red&gt;凋灵护心盾&lt;/color&gt;" tooltip="使敌方怪物常态减伤，攻击时额外受到伤害，并使我方怪物常态额外受到伤害"/>
+        <sprite id="mvz2:curses/EXPAND_Curse/WitherHeartShield"/>
+        <buff id="mvz2:WitherHeartShieldCurse"/>
+        <unlock>
+            <condition requiredGroups="mvz2:curse.WitherHeartShield"/>
+        </unlock>
+    </curse>
+    <curse id="ShadowCellCore">
+        <texts name="&lt;color=red&gt;暗影细胞核心&lt;/color&gt;" tooltip="敌人死亡时会生成各种各样的头颅"/>
+        <sprite id="mvz2:curses/EXPAND_Curse/ShadowCellCore"/>
+        <buff id="mvz2:ShadowCellCoreCurse"/>
+        <unlock>
+            <condition requiredGroups="mvz2:curse.ShadowCellCore"/>
+        </unlock>
+    </curse>
+    <curse id="LeftHandBow">
+        <texts name="&lt;color=red&gt;左弓&lt;/color&gt;" tooltip="&lt;color=red&gt;使得怪物拥有难以置信的攻击速度&lt;/color&gt;"/>
+        <sprite id="mvz2:curses/EXPAND_Curse/LeftHandBow"/>
+        <buff id="mvz2:LeftHandBowCurse"/>
+        <unlock>
+            <condition requiredGroups="mvz2:curse.LeftHandBow"/>
+        </unlock>
+    </curse>
+    <curse id="LightBlock">
+        <texts name="&lt;color=red&gt;光源方块&lt;/color&gt;" tooltip="&lt;color=red&gt;让场地变得黑暗&lt;/color&gt;"/>
+        <sprite id="mvz2:curses/EXPAND_Curse/LightBlock"/>
+        <buff id="mvz2:LightBlockCurse"/>
+        <unlock>
+            <condition requiredGroups="mvz2:curse.LightBlock"/>
+        </unlock>
+    </curse>
+    <curse id="HerobrineSkull">
+        <texts name="&lt;color=red&gt;邪神头颅&lt;/color&gt;" tooltip="&lt;color=red&gt;面对我&lt;/color&gt;"/>
+        <sprite id="mvz2:curses/EXPAND_Curse/HerobrineSkull"/>
+        <buff id="mvz2:HerobrineSkullCurse"/>
+        <unlock>
+            <condition requiredGroups="mvz2:curse.HerobrineSkull"/>
+        </unlock>
+    </curse>
 </curses>

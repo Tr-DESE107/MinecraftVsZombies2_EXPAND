@@ -1,11 +1,15 @@
 #nullable enable // 自动生成
 
 using System.Collections.Generic;
+using MVZ2.Vanilla.Audios;
 using MVZ2.Vanilla.Callbacks;
 using MVZ2.Vanilla.Entities;
+using MVZ2.Vanilla.Properties;
+using MVZ2Logic.Entities;
 using PVZEngine.Buffs;
 using PVZEngine.Callbacks;
 using PVZEngine.Definitions;
+using PVZEngine.Entities;
 using PVZEngine.Modifiers;
 
 namespace MVZ2.GameContent.Buffs.Enemies
@@ -47,11 +51,28 @@ namespace MVZ2.GameContent.Buffs.Enemies
             if (entity.RNG.Next(3) == 0 && hostile)
             {
                 damageInfo.Multiply(0f);
+                PlayEvadeSound(entity);
                 return;
             }
         }
 
+        // 闪避音效：每个实体有最小触发间隔，避免高频伤害下连续闪避时刷屏。
+        private static void PlayEvadeSound(Entity entity)
+        {
+            var level = entity.Level;
+            long now = level.GetLevelTime();
+            long last = entity.GetProperty<long>(PROP_LAST_EVADE_SOUND_FRAME);
+            if (now - last < SOUND_COOLDOWN)
+                return;
+            entity.SetProperty(PROP_LAST_EVADE_SOUND_FRAME, now);
+            entity.PlaySound(VanillaSoundID.errorXP);
+        }
+
         // 缓冲区列表，避免每次分配，用于缓存
         private List<Buff> buffBuffer = new List<Buff>();
+
+        public static readonly VanillaEntityPropertyMeta<long> PROP_LAST_EVADE_SOUND_FRAME = new VanillaEntityPropertyMeta<long>("lastEvadeSoundFrame");
+
+        public const long SOUND_COOLDOWN = 30;
     }
 }

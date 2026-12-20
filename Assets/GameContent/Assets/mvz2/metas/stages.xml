@@ -414,7 +414,6 @@
             <entry id="mvz2:silvenser" count="8" />
             <entry id="mvz2:magichest" count="3" />
         </conveyor>
-        <clear pickupModel="mvz2:entity.artifact_pickup" pickupContentID="mvz2:FrankensteinBrain" />
         <spawns flags="2" firstWaveTime="30" pointsMultiplier="3">
             <spawn id="mvz2:zombie" />
             <spawn id="mvz2:ZombieHead" />
@@ -711,7 +710,6 @@
         <unlock>
             <condition required="mvz2:level.dream_11" />
         </unlock>
-        <clear pickupModel="mvz2:entity.artifact_pickup" pickupContentID="mvz2:NightmareMask" />
         <spawns flags="2" pointsMultiplier="3">
             <spawn id="mvz2:zombie" />
             <spawn id="mvz2:leather_capped_zombie" />
@@ -1119,7 +1117,6 @@
             <entry id="mvz2:DispenShield" count="6" />
             <entry id="mvz2:CopperDropper" count="1" />
         </conveyor>
-        <clear pickupModel="mvz2:entity.artifact_pickup" pickupContentID="mvz2:WitherHeartShield" />
         <spawns flags="2" firstWaveTime="30" pointsMultiplier="3">
             <spawn id="mvz2:WitherSkeleton" />
             <spawn id="mvz2:LeatherWitherSkeleton" />
@@ -2041,9 +2038,9 @@
         </talks>
         <clear pickupModel="mvz2:entity.blueprint_pickup" pickupContentID="mvz2:maplewheel" />
         <spawns flags="1" pointsPower="1.02">
-            <spawn id="mvz2:zombie" />
-            <spawn id="mvz2:leather_capped_zombie" />
-            <spawn id="mvz2:iron_helmetted_zombie" />
+            <spawn id="mvz2:drowned" />
+            <spawn id="mvz2:leather_capped_drowned" />
+            <spawn id="mvz2:iron_helmetted_drowned" />
         </spawns>
     </stage>
     <stage id="mountain_2" name="妖怪之山" dayNumber="2">
@@ -2057,8 +2054,8 @@
         </talks>
         <clear pickupModel="mvz2:entity.blueprint_pickup" pickupContentID="mvz2:ejector" />
         <spawns flags="2" pointsPower="1.02">
-            <spawn id="mvz2:zombie" />
-            <spawn id="mvz2:leather_capped_zombie" />
+            <spawn id="mvz2:drowned" />
+            <spawn id="mvz2:leather_capped_drowned" />
             <spawn id="mvz2:mummy" />
             <spawn id="mvz2:pop_captain" />
             <spawn id="mvz2:zombie_cat" />
@@ -2076,9 +2073,9 @@
         </talks>
         <clear pickupModel="mvz2:entity.blueprint_pickup" pickupContentID="mvz2:teleporter" />
         <spawns flags="2" pointsPower="1.02">
-            <spawn id="mvz2:zombie" />
-            <spawn id="mvz2:leather_capped_zombie" />
-            <spawn id="mvz2:iron_helmetted_zombie" />
+            <spawn id="mvz2:drowned" />
+            <spawn id="mvz2:leather_capped_drowned" />
+            <spawn id="mvz2:iron_helmetted_drowned" />
             <spawn id="mvz2:necromancer" />
             <spawn id="mvz2:hacker" />
             <spawn id="mvz2:bubble_gun_gurgle" />
@@ -2095,9 +2092,9 @@
         </talks>
         <clear pickupModel="mvz2:entity.blueprint_pickup" pickupContentID="mvz2:onbashira" />
         <spawns flags="2" pointsPower="1.02">
-            <spawn id="mvz2:zombie" />
-            <spawn id="mvz2:leather_capped_zombie" />
-            <spawn id="mvz2:iron_helmetted_zombie" />
+            <spawn id="mvz2:drowned" />
+            <spawn id="mvz2:leather_capped_drowned" />
+            <spawn id="mvz2:iron_helmetted_drowned" />
             <spawn id="mvz2:diamond_helmetted_zombie" />
             <spawn id="mvz2:cave_spider" />
             <spawn id="mvz2:ghast" />
@@ -2116,9 +2113,9 @@
         </talks>
         <clear pickupModel="mvz2:entity.blueprint_pickup" pickupContentID="mvz2:cat_tl_mk_ii" />
         <spawns flags="3" pointsPower="1.02">
-            <spawn id="mvz2:zombie" />
-            <spawn id="mvz2:leather_capped_zombie" />
-            <spawn id="mvz2:iron_helmetted_zombie" />
+            <spawn id="mvz2:drowned" />
+            <spawn id="mvz2:leather_capped_drowned" />
+            <spawn id="mvz2:iron_helmetted_drowned" />
             <spawn id="mvz2:diamond_helmetted_zombie" />
             <spawn id="mvz2:dullahan" />
             <spawn id="mvz2:zombie_cloud" />
@@ -2142,9 +2139,9 @@
         </conveyor>
         <clear pickupModel="mvz2:entity.blueprint_pickup" pickupContentID="mvz2:freezenser" />
         <spawns flags="2">
-            <spawn id="mvz2:zombie" />
-            <spawn id="mvz2:leather_capped_zombie" />
-            <spawn id="mvz2:iron_helmetted_zombie" />
+            <spawn id="mvz2:drowned" />
+            <spawn id="mvz2:leather_capped_drowned" />
+            <spawn id="mvz2:iron_helmetted_drowned" />
             <spawn id="mvz2:diamond_helmetted_zombie" />
         </spawns>
         <time firstWave="1" />
@@ -2165,8 +2162,8 @@
         </talks>
         <clear pickupModel="mvz2:entity.blueprint_pickup" pickupContentID="mvz2:autotrap" />
         <spawns flags="2" pointsPower="1.02">
-            <spawn id="mvz2:zombie" />
-            <spawn id="mvz2:leather_capped_zombie" />
+            <spawn id="mvz2:drowned" />
+            <spawn id="mvz2:leather_capped_drowned" />
             <spawn id="mvz2:bubble_gun_gurgle" />
             <spawn id="mvz2:zombinator" />
             <fixedSpawn id="mvz2:zombinator" wave="6" count="1" />
@@ -2183,9 +2180,9 @@
         </talks>
         <clear pickupModel="mvz2:entity.blueprint_pickup" pickupContentID="mvz2:nesting_tnt" />
         <spawns flags="3" pointsPower="1.02">
-            <spawn id="mvz2:zombie" />
-            <spawn id="mvz2:leather_capped_zombie" />
-            <spawn id="mvz2:iron_helmetted_zombie" />
+            <spawn id="mvz2:drowned" />
+            <spawn id="mvz2:leather_capped_drowned" />
+            <spawn id="mvz2:iron_helmetted_drowned" />
             <spawn id="mvz2:diamond_helmetted_zombie" />
             <spawn id="mvz2:cave_spider" />
             <spawn id="mvz2:skeleton_statue" />
@@ -2203,8 +2200,8 @@
         </talks>
         <clear pickupModel="mvz2:entity.blueprint_pickup" pickupContentID="mvz2:loan_sign" />
         <spawns flags="2" pointsPower="1.02">
-            <spawn id="mvz2:zombie" />
-            <spawn id="mvz2:iron_helmetted_zombie" />
+            <spawn id="mvz2:drowned" />
+            <spawn id="mvz2:iron_helmetted_drowned" />
             <spawn id="mvz2:diamond_helmetted_zombie" />
             <spawn id="mvz2:cannoneer_zombie" />
             <spawn id="mvz2:shikaisen_zombie" />
@@ -2225,9 +2222,9 @@
         </talks>
         <clear pickupModel="mvz2:entity.map_pickup" note="mvz2:mountain" />
         <spawns flags="3" pointsPower="1.02">
-            <spawn id="mvz2:zombie" />
-            <spawn id="mvz2:leather_capped_zombie" />
-            <spawn id="mvz2:iron_helmetted_zombie" />
+            <spawn id="mvz2:drowned" />
+            <spawn id="mvz2:leather_capped_drowned" />
+            <spawn id="mvz2:iron_helmetted_drowned" />
             <spawn id="mvz2:diamond_helmetted_zombie" />
             <spawn id="mvz2:bubble_gun_gurgle" />
             <spawn id="mvz2:hookshot_drowned" />
@@ -2256,9 +2253,9 @@
         </conveyor>
         <clear pickupModel="mvz2:entity.money_chest" />
         <spawns flags="2" pointsMultiplier="3">
-            <spawn id="mvz2:zombie" />
-            <spawn id="mvz2:leather_capped_zombie" />
-            <spawn id="mvz2:iron_helmetted_zombie" />
+            <spawn id="mvz2:drowned" />
+            <spawn id="mvz2:leather_capped_drowned" />
+            <spawn id="mvz2:iron_helmetted_drowned" />
             <spawn id="mvz2:diamond_helmetted_zombie" />
             <spawn id="mvz2:bubble_gun_gurgle" />
             <spawn id="mvz2:hookshot_drowned" />
