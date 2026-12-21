@@ -1600,6 +1600,9 @@
             </properties>
             <flavor>
                 <p>寒冰发射器最大的愿望是退伍——不是因为它当兵（冰）太久了，而是因为这里的器械都听不懂它讲的冷笑话。</p>
+                <p/>
+                <p>听起来可能有点凡尔赛，但是寒冰发射器其实并不想这么早的打赢复活赛，这么冷的天他想窝在expg的温暖老家里，那里有红温的<![CDATA[<ref=[contraptions]mvz2:Snipenser>狙击发射器</ref>]]>和<![CDATA[<ref=[enemies]mvz2:Werewolf>狼人</ref>]]>，以及各色各样牢论画饼说要带到expu的其他器械和怪物，有他们在整个冬天都暖洋洋的。</p>
+                <p>好吧，不能和他们久待，不然自己就要化掉了。</p>
             </flavor>
         </entry>
         <entry id="mvz2:autotrap">
@@ -2179,20 +2182,6 @@
             </flavor>
         </entry>
 
-        <entry id="mvz2:Freezenser">
-            <header>
-                <p>寒冰发射器能发射减速敌人的冰锥。</p>
-            </header>
-            <properties>
-                <p>伤害：<![CDATA[<color=red>普通冰锥<var id="mvz2:entity_damage" />，冻结冰锥30</color>]]></p>
-                <p>特点：<![CDATA[<color=red>每次发射时，有1/4概率发射能够冻结敌人150帧的冰锥。</color>]]></p>
-                <p>技能：<![CDATA[<color=red>快速发射60支冰锥</color>]]></p>
-            </properties>
-            <flavor>
-                <p>听起来可能有点凡尔赛，但是寒冰发射器其实并不想这么早的打赢复活赛，这么冷的天他想窝在expg的温暖老家里，那里有红温的<![CDATA[<ref=[contraptions]mvz2:Snipenser>狙击发射器</ref>]]>和<![CDATA[<ref=[enemies]mvz2:Werewolf>狼人</ref>]]>，以及各色各样牢论画饼说要带到expu的其他器械和怪物，有他们在整个冬天都暖洋洋的。</p>
-                <p>好吧，不能和他们久待，不然自己就要化掉了。</p>
-            </flavor>
-        </entry>
         <entry id="mvz2:PermanentIce">
             <header>
                 <p>永冻冰驱动后能够冰冻全场敌人。</p>

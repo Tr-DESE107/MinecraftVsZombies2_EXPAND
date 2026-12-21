@@ -112,7 +112,6 @@ namespace MVZ2.GameContent.Contraptions
         public const string Eviltombstone = "Eviltombstone";
         public const string CopperDropper = "CopperDropper";
         public const string AntiGravityPad = "AntiGravityPad";
-        public const string Freezenser = "Freezenser";
         public const string PermanentIce = "PermanentIce";
         public const string Randombstone = "Randombstone";
         public const string SuperFireworkDispenser = "SuperFireworkDispenser";
@@ -262,7 +261,6 @@ namespace MVZ2.GameContent.Contraptions
         public static readonly NamespaceID CopperDropper = Get(VanillaContraptionNames.CopperDropper);
         public static readonly NamespaceID Eradicator = Get(VanillaContraptionNames.Eradicator);
         public static readonly NamespaceID AntiGravityPad = Get(VanillaContraptionNames.AntiGravityPad);
-        public static readonly NamespaceID Freezenser = Get(VanillaContraptionNames.Freezenser);
         public static readonly NamespaceID PermanentIce = Get(VanillaContraptionNames.PermanentIce);
         public static readonly NamespaceID Randombstone = Get(VanillaContraptionNames.Randombstone);
         public static readonly NamespaceID SuperFireworkDispenser = Get(VanillaContraptionNames.SuperFireworkDispenser);

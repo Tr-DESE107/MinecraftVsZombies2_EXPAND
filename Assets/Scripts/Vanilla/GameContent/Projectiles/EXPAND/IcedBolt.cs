@@ -38,7 +38,7 @@ namespace MVZ2.GameContent.Projectiles
             var enemy = hitResult.Other;
             if (enemy.Type != EntityTypes.ENEMY)
                 return;
-            enemy.SoulFreeze(150);
+            enemy.InflictFrozen(150, new EntitySourceReference(projectile));
         }
     }
 }

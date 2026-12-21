@@ -99,7 +99,7 @@
     <model name="ejector" type="entity" path="mvz2:contraption/mountain/ejector" width="80" height="80" xOffset="0" yOffset="-28" />
     <model name="teleporter" type="entity" path="mvz2:contraption/mountain/teleporter" width="64" height="64" xOffset="0" yOffset="-28" />
     <model name="onbashira" type="entity" path="mvz2:contraption/mountain/onbashira" width="64" height="128" xOffset="0" yOffset="-60" />
-    <model name="freezenser" type="entity" path="mvz2:contraption/mountain/freezenser" width="64" height="64" xOffset="0" yOffset="-28" />
+    <model name="freezenser" type="entity" path="mvz2:contraption/EXPAND/Freezenser" width="64" height="64" xOffset="0" yOffset="-28" />
     <model name="autotrap" type="entity" path="mvz2:contraption/mountain/autotrap" width="64" height="64" xOffset="0" yOffset="-28" />
     <model name="nesting_tnt" type="entity" path="mvz2:contraption/mountain/nesting_tnt" width="64" height="64" xOffset="0" yOffset="-28" />
     <model name="nesting_tnt_medium" type="entity" path="mvz2:contraption/mountain/nesting_tnt" width="64" height="64" xOffset="0" yOffset="-28">
@@ -144,7 +144,7 @@
     <model name="DiamondOre" type="entity" path="mvz2:contraption/EXPAND/DiamondOre" width="64" height="64" xOffset="0" yOffset="-28" />
     <model name="DispenShield" type="entity" path="mvz2:contraption/EXPAND/DispenShield" width="80" height="64" xOffset="0" yOffset="-28" />
     <model name="Eradicator" type="entity" path="mvz2:contraption/EXPAND/Eradicator" width="64" height="64" xOffset="0" yOffset="-28" />
-    <model name="Freezenser" type="entity" path="mvz2:contraption/EXPAND/Freezenser" width="64" height="64" xOffset="0" yOffset="-28" />
+    
     <model name="PermanentIce" type="entity" path="mvz2:contraption/EXPAND/PermanentIce" width="64" height="64" xOffset="0" yOffset="-28" />
     <model name="BlueIce" type="entity" path="mvz2:contraption/EXPAND/BlueIce" width="64" height="64" xOffset="0" yOffset="-28" />
     <model name="Snipenser" type="entity" path="mvz2:contraption/EXPAND/Snipenser" width="64" height="64" xOffset="0" yOffset="-28" />

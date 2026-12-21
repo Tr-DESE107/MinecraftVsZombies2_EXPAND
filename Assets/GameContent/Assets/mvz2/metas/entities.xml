@@ -1822,11 +1822,16 @@
                 <condition requiredGroups="mvz2:contraption.freezenser" />
             </unlock>
             <properties>
+                <bool name="mvz2:triggerActive" value="true" />
                 <id name="mvz2:shell" value="mvz2:ice" />
                 <id name="mvz2:deathSound" value="mvz2:glass_break" />
                 <bool name="mvz2:is_frost" value="true" />
 
-                <int name="mvz2:cost" value="175" />
+                <int name="mvz2:cost" value="150" />
+                <int name="mvz2:triggerCost" value="75" />
+                <float name="mvz2:damage" value="15" />
+                <id name="mvz2:projectileId" value="mvz2:ice_bolt" />
+                <id name="mvz2:rechargeId" value="mvz2:short" />
             </properties>
         </entity>
         <entity template="contraption" id="autotrap" name="自动兽夹" tooltip="夹住怪物并撕扯">
@@ -2424,20 +2429,6 @@
             </properties>
         </entity>
         
-        <entity template="dispenser" id="Freezenser" name="寒冰发射器" tooltip="射出能够减速和冻结敌人的冰锥">
-            <unlock>
-                <condition requiredGroups="mvz2:EXPAND_Completed" required="mvz2:goods.EXPAND_Completed"/>
-            </unlock>
-            <properties>
-                <float name="mvz2:damage" value="15" />
-                <id name="mvz2:projectileId" value="mvz2:ice_bolt" />
-                <id name="mvz2:fragmentId" value="mvz2:PermanentIce" />
-                <id name="mvz2:shell" value="mvz2:ice" />
-
-                <int name="mvz2:cost" value="175" />
-                <id name="mvz2:rechargeId" value="mvz2:short" />
-            </properties>
-        </entity>
         <entity template="contraption" id="PermanentIce" name="永冻冰" tooltip="触发后冰冻全场敌人">
             <unlock>
                 <condition requiredGroups="mvz2:EXPAND_Completed" required="mvz2:goods.EXPAND_Completed"/>

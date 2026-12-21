@@ -927,13 +927,6 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 0abf572c5d76bbb4fbdb78c8bb4646ad
-    m_Address: mvz2:artifacts/LightBlock
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Main
-    - Sprite
-    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 0ac0d0aadfe8308469fcb082ff0052a3
     m_Address: mvz2:entity/zombie_cow/say3
     m_ReadOnly: 0
@@ -8694,13 +8687,6 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 626129598a5199844bd0251fa586c2bd
-    m_Address: mvz2:artifacts/FrankensteinBrain
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Main
-    - Sprite
-    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 6291263cfe308e9468b19e0e773f72a4
     m_Address: mvz2:entity/EXPAND_Enemy/C7/SquidDrowned
     m_ReadOnly: 0
@@ -8826,13 +8812,6 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 641f2ef95c0d9684eaa734109a643d9a
-    m_Address: mvz2:artifacts/ShadowCellCore
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Main
-    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 6423a491a15f75342ad5caf161cf634d
     m_Address: mvz2:mobile_blueprint/skeleton_horse
@@ -12396,13 +12375,6 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 8f3ef6c96e58e2642b44b12c151a1062
-    m_Address: mvz2:artifacts/NightmareMask
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Main
-    - Sprite
-    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 8f4a25505be15d244b85ae394574d811
     m_Address: mvz2:entity/armor/skeleton_warrior_helmet
     m_ReadOnly: 0
@@ -13069,13 +13041,6 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 96c070c484796114fa82d278e609fca9
     m_Address: mvz2:level/hp_bar_background
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Main
-    - Sprite
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 96d9f9a0702cc4b48a3cad9a65a5ccda
-    m_Address: mvz2:artifacts/HerobrineSkull
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -14138,13 +14103,6 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: a34840612bb83fe439ed967b044a553a
-    m_Address: mvz2:artifacts/RedDragonsSeveredWing
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Main
-    - Sprite
-    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: a352f6d9e2e0b4847a4098f315cd2802
     m_Address: mvz2:level/grids/golden_grid_slope
     m_ReadOnly: 0
@@ -15068,13 +15026,6 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sound
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: ae60b10c0b93bd04f99aa332fd81bfab
-    m_Address: mvz2:artifacts/LeftHandBow
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Main
-    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: ae760a3d6ee757e4e90c0f9da62cee9a
     m_Address: mvz2:giant_spike
@@ -19554,13 +19505,6 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
-    FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: e4ff65582e1e99d4aa26218e03930405
-    m_Address: mvz2:artifacts/WitherHeartShield
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Main
-    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: e50630d78a2fedb438493ddc59a2208d
     m_Address: mvz2:entity/EXPAND_Enemy/C3/RaiderSkull
