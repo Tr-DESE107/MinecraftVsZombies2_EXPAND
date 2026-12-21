@@ -16,7 +16,7 @@ namespace MVZ2.GameContent.Buffs.Enemies
     {
         public AntiGravityPadBuff(string nsp, string name) : base(nsp, name)
         {
-            AddModifier(new FloatModifier(EngineEntityProps.GRAVITY, NumberOperator.Add, -1, VanillaModifierPriorities.GRAVITY_PAD));
+            AddModifier(new FloatModifier(EngineEntityProps.GRAVITY, NumberOperator.Add, -1.25f, VanillaModifierPriorities.GRAVITY_PAD));
             AddModifier(new FloatModifier(VanillaEntityProps.BLOW_MASS_OFFSET, NumberOperator.Add, -2));
             AddModifier(new FloatModifier(VanillaEnemyProps.SPEED, NumberOperator.Multiply, 1.25f));
         }

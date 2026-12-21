@@ -1946,9 +1946,8 @@
             <unlock>
                 <condition requiredGroups="mvz2:contraption.force_pad" />
             </unlock>
-
             <properties>
-                <id name="mvz2:upgradeFrom" value="mvz2:AntiGravityPad" />
+                <id name="mvz2:upgradeFrom" value="mvz2:anti_gravity_pad" />
                 <bool name="mvz2:loyal" value="true" />
 
                 <bool name="mvz2:upgradeBlueprint" value="true" />
@@ -2591,29 +2590,7 @@
                 <id name="mvz2:rechargeId" value="mvz2:very_long" />
             </properties>
         </entity>
-        <entity template="contraption" id="AntiGravityPad" name="反重力板" tooltip="（需要重力板）\n反转上方物体的重力">
-            <unlock>
-                <condition required="mvz2:contraption.AntiGravityPad" />
-            </unlock>
-            <properties>
-                <bool name="mvz2:upgradeBlueprint" value="true" />
-                <id name="mvz2:upgradeFrom" value="mvz2:gravity_pad" />
-                <bool name="mvz2:loyal" value="true" />
-
-                <bool name="mvz2:triggerActive" value="true" />
-                <bool name="mvz2:shadowHidden" value="true" />
-                <bool name="mvz2:isFloor" value="true" />
-                <id name="mvz2:shell" value="mvz2:metal" />
-                <id name="mvz2:placement" value="mvz2:force_pad" />
-                <vector3 name="mvz2:size" x="64" y="2" z="64" />
-                <idArray name="mvz2:gridLayers" value="mvz2:carrier" />
-                <string name="mvz2:sortingLayer" value="Carriers" />
-
-                <int name="mvz2:cost" value="175" />
-                <int name="mvz2:triggerCost" value="50" />
-                <id name="mvz2:rechargeId" value="mvz2:very_long" />
-            </properties>
-        </entity>
+        
         
         <entity template="dispenser" id="DispenShield" name="发射器护罩" tooltip="发射箭矢并保护内部的器械">
             <unlock>
@@ -2834,15 +2811,16 @@
                 <id name="mvz2:rechargeId" value="mvz2:long" />
             </properties>
         </entity>
-        <entity template="contraption" id="anti_gravity_pad" name="反重力板" tooltip="（需要重力板）\n吹飞上方怪物的头盔">
-            <behaviours>
-                <behaviour operator="add" id="mvz2:anti_gravity_pad/evoke" />
-            </behaviours>
+        <entity template="contraption" id="anti_gravity_pad" name="反重力板" tooltip="（需要重力板）\n吹飞上方怪物的头盔，并反转上方物体的重力">
+            <unlock>
+                <condition required="mvz2:contraption.anti_gravity_pad" />
+            </unlock>
             <properties>
                 <bool name="mvz2:upgradeBlueprint" value="true" />
                 <id name="mvz2:upgradeFrom" value="mvz2:gravity_pad" />
                 <bool name="mvz2:loyal" value="true" />
 
+                <bool name="mvz2:triggerActive" value="true" />
                 <bool name="mvz2:shadowHidden" value="true" />
                 <bool name="mvz2:isFloor" value="true" />
                 <id name="mvz2:shell" value="mvz2:metal" />
@@ -2852,7 +2830,8 @@
                 <idArray name="mvz2:gridLayers" value="mvz2:carrier" />
                 <string name="mvz2:sortingLayer" value="Carriers" />
 
-                <int name="mvz2:cost" value="125" />
+                <int name="mvz2:cost" value="175" />
+                <int name="mvz2:triggerCost" value="50" />
                 <id name="mvz2:rechargeId" value="mvz2:very_long" />
             </properties>
         </entity>

@@ -2,15 +2,22 @@
 
 using System.Collections.Generic;
 using MVZ2.GameContent.Buffs;
+using MVZ2.GameContent.Buffs.Enemies;
+using MVZ2.GameContent.Damages;
 using MVZ2.GameContent.Detections;
 using MVZ2.GameContent.Entities;
+using MVZ2.Vanilla.Audios;
 using MVZ2.Vanilla.Detections;
+using MVZ2.Vanilla.Enemies;
 using MVZ2.Vanilla.Entities;
 using MVZ2.Vanilla.Properties;
 using MVZ2Logic.Armors;
 using MVZ2Logic.Entities;
+using MVZ2Logic.Level;
+using MVZ2Logic;
 using PVZEngine.Auras;
 using PVZEngine.Buffs;
+using PVZEngine.Damages;
 using PVZEngine.Definitions;
 using PVZEngine.Entities;
 using PVZEngine.Models;
@@ -21,25 +28,37 @@ using UnityEngine;
 
 namespace MVZ2.GameContent.Contraptions
 {
+    /// <summary>
+    /// 反重力板（合并版）：
+    /// 触发切换两种形态（参考寒冰发射器）：
+    /// 形态一（原版）：光环掀飞范围内敌怪的头盔，不推动投射物。
+    /// 形态二（EXP）：额外把范围内己方投射物向上推，让子弹抬高以命中空中目标。
+    /// 触发同时释放一次小型反重力（原版大招的弱化版，持续时间/力度/高度/冷却均有常量可调）。
+    /// 大招（EXP）：头顶落下铁砧，全场敌怪失去飞行能力并被地震击飞。
+    /// </summary>
     [AutoEntityBehaviourDefinition(VanillaContraptionNames.antiGravityPad)]
-    public class AntiGravityPad : AIEntityBehaviour
+    public class AntiGravityPad : ContraptionBehaviour
     {
         public AntiGravityPad(string nsp, string name) : base(nsp, name)
         {
             AddAura(new GravityAura());
+            projectileDetector = new AntiGravityPadDetector(false, PROJECTILE_AFFECT_HEIGHT);
         }
+
+        public override void Init(Entity entity)
+        {
+            base.Init(entity);
+            SetForm(entity, FORM_VANILLA);
+        }
+
         protected override void UpdateAI(Entity entity)
         {
             base.UpdateAI(entity);
 
-            var evoked = entity.IsEvoked();
-
+            // 原版技能：移除并抛飞范围内敌怪的头盔。
             using var enemiesItem = ListPool<Entity>.Rent();
             var enemies = enemiesItem.Value;
-
-            var detector = evoked ? evokedEnemyDetector : enemyDetector;
-            detector.DetectEntities(entity, enemies);
-
+            enemyDetector.DetectEntities(entity, enemies);
             var slot = LogicArmorSlots.main;
             foreach (var enemy in enemies)
             {
@@ -49,36 +68,233 @@ namespace MVZ2.GameContent.Contraptions
                     enemy.RemoveArmor(slot);
                     enemy.ThrowArmorDiscard(helmet, slot, Vector3.up * 10);
                 }
-                if (evoked)
-                {
-                    enemy.Velocity += Vector3.up * EVOKED_FLOAT_ACCELERATION;
-                }
             }
 
-            if (evoked)
-            {
-                var timer = GetEvocationTimer(entity);
-                if (timer.RunToExpiredAndNotNull())
-                {
-                    entity.SetEvoked(false);
-                }
-            }
+            // 触发冷却计时。
+            GetTriggerCooldownTimer(entity)?.Run();
+
+            UpdateTriggerEffect(entity);
+            UpdateProjectilePush(entity);
         }
+
         protected override void UpdateLogic(Entity entity)
         {
             base.UpdateLogic(entity);
             entity.SetAnimationBool("Evoked", entity.IsEvoked());
             entity.SetModelProperty("IsOn", !entity.IsAIFrozen());
         }
-        public static FrameTimer? GetEvocationTimer(Entity entity) => entity.GetProperty<FrameTimer>(PROP_EVOCATION_TIMER);
-        public static void SetEvocationTimer(Entity entity, FrameTimer? value) => entity.SetProperty(PROP_EVOCATION_TIMER, value);
 
-        public const float AFFECT_HEIGHT = 64;
-        public const float EVOKED_AFFECT_HEIGHT = 640;
-        public const float EVOKED_FLOAT_ACCELERATION = 3;
-        private static readonly VanillaEntityPropertyMeta<FrameTimer> PROP_EVOCATION_TIMER = new VanillaEntityPropertyMeta<FrameTimer>("evocation_timer");
+        // 大招（EXP）：头顶落下铁砧，全场敌怪失去飞行能力并短暂挂上反重力标记，随后地震击飞。
+        protected override void OnEvoke(Entity entity)
+        {
+            base.OnEvoke(entity);
+            var level = entity.Level;
+            entity.SpawnWithParams(VanillaContraptionID.anvil, entity.Position + Vector3.up * ANVIL_SPAWN_HEIGHT);
+
+            entityBuffer.Clear();
+            level.FindEntitiesNonAlloc(evokeTargetPredicator, entityBuffer);
+            foreach (var e in entityBuffer)
+            {
+                if (e.HasBuff<FlyBuff>())
+                    e.RemoveBuffs<FlyBuff>();
+            }
+            foreach (var e in entityBuffer)
+            {
+                if (!e.HasBuff(VanillaBuffID.Enemy.antiGravityPad))
+                    e.AddBuff(VanillaBuffID.Enemy.antiGravityPad);
+            }
+            Quake(entity);
+            foreach (var e in entityBuffer)
+            {
+                e.RemoveBuffs(VanillaBuffID.Enemy.antiGravityPad);
+            }
+        }
+
+        public override void PostDeath(Entity entity, DeathInfo damageInfo)
+        {
+            base.PostDeath(entity, damageInfo);
+            if (damageInfo.Effects.HasEffect(VanillaDamageEffects.REMOVE_ON_DEATH))
+                return;
+            var level = entity.Level;
+            entityBuffer.Clear();
+            level.FindEntitiesNonAlloc(evokeTargetPredicator, entityBuffer);
+            foreach (var e in entityBuffer)
+            {
+                if (e.HasBuff<FlyBuff>())
+                {
+                    e.RemoveBuffs<FlyBuff>();
+                }
+            }
+            foreach (var e in entityBuffer)
+            {
+                e.RemoveBuffs(VanillaBuffID.Enemy.antiGravityPad);
+            }
+        }
+
+        // 冷却期内整个触发不可用（不切形态、不释放小反重力、不扣机械能）。
+        public override bool CanTrigger(Entity entity)
+        {
+            if (!base.CanTrigger(entity))
+                return false;
+            var cooldown = GetTriggerCooldownTimer(entity);
+            if (cooldown != null && !cooldown.Expired)
+                return false;
+            return true;
+        }
+
+        // 触发（合并）：切换形态（贴图 + 是否向上推投射物），并释放一次小型反重力。
+        protected override void OnTrigger(Entity entity)
+        {
+            base.OnTrigger(entity);
+            int next = (GetForm(entity) + 1) % FORM_COUNT;
+            SetForm(entity, next);
+
+            SetTriggerCooldownTimer(entity, new FrameTimer(TRIGGER_COOLDOWN_FRAMES));
+            SetTriggerEffectTimer(entity, new FrameTimer(TRIGGER_DURATION_FRAMES));
+            entity.PlaySound(VanillaSoundID.magnetic);
+        }
+
+        // 小型反重力（原版大招弱化版）：持续 TRIGGER_DURATION_FRAMES 帧内，
+        // 高度 TRIGGER_AFFECT_HEIGHT 范围内的敌怪每帧获得向上的 TRIGGER_FLOAT_ACCELERATION 推力。
+        // 原版大招参照值：持续 300 帧 / 加速度 3 / 高度 640。
+        private void UpdateTriggerEffect(Entity entity)
+        {
+            var timer = GetTriggerEffectTimer(entity);
+            if (timer == null)
+                return;
+            bool expired = timer.RunToExpiredAndNotNull();
+
+            using var enemiesItem = ListPool<Entity>.Rent();
+            var enemies = enemiesItem.Value;
+            triggerEffectDetector.DetectEntities(entity, enemies);
+            foreach (var enemy in enemies)
+            {
+                enemy.Velocity += Vector3.up * TRIGGER_FLOAT_ACCELERATION;
+            }
+
+            if (expired)
+            {
+                SetTriggerEffectTimer(entity, null);
+            }
+        }
+
+        // 形态二（EXP）：把范围内己方投射物每帧向上推 PROJECTILE_PUSH_SPEED，
+        // 让子弹变高以命中空中怪物（低于 PROJECTILE_MIN_HEIGHT 的先抬到该高度）。
+        private void UpdateProjectilePush(Entity entity)
+        {
+            if (GetForm(entity) != FORM_EXP)
+                return;
+            var minY = entity.Position.y + PROJECTILE_MIN_HEIGHT;
+            detectBuffer.Clear();
+            projectileDetector.DetectEntities(entity, detectBuffer);
+            foreach (var projectile in detectBuffer)
+            {
+                Vector3 pos = projectile.Position;
+                pos.y = Mathf.Max(pos.y + PROJECTILE_PUSH_SPEED, minY);
+                projectile.Position = pos;
+            }
+        }
+
+        // 大招地震：击飞挂有反重力标记的地面敌怪。
+        private void Quake(Entity self)
+        {
+            detectBuffer.Clear();
+            self.Level.FindEntitiesNonAlloc(quakeTargetPredicator, detectBuffer);
+            foreach (var target in detectBuffer)
+            {
+                if (target.Type != EntityTypes.ENEMY)
+                    continue;
+                var knockbackMultiplier = target.GetStrongKnockbackMultiplier();
+                var vel = target.Velocity;
+                vel.x = QUAKE_KNOCKBACK_X * knockbackMultiplier;
+                vel.y = QUAKE_KNOCKBACK_Y * knockbackMultiplier;
+                target.Velocity = vel;
+                if (target.GetMass() <= VanillaMass.MEDIUM)
+                {
+                    target.RandomChangeAdjacentLane(self.RNG);
+                }
+                target.ApplyStrongImpact();
+            }
+            self.Level.ShakeScreen(QUAKE_SHAKE_FRAME, 0, QUAKE_SHAKE_POWER);
+            self.PlaySound(VanillaSoundID.lightningAttack);
+        }
+
+        private static readonly QuakeTargetPredicator quakeTargetPredicator = new QuakeTargetPredicator();
+        private class QuakeTargetPredicator : IPredicator<Entity>
+        {
+            public bool IsMatch(Entity value)
+            {
+                if (!value.ExistsAndAlive())
+                    return false;
+                if (!value.IsHostileEntity())
+                    return false;
+                if (!value.IsAboveLand())
+                    return false;
+                if (!value.HasBuff(VanillaBuffID.Enemy.antiGravityPad))
+                    return false;
+                return true;
+            }
+        }
+
+        // 形态：0=原版（只掀头盔），1=EXP（额外向上推投射物）。模型属性 ANTIGRAVITYLEVEL 驱动贴图切换。
+        public static int GetForm(Entity entity) => entity.GetProperty<int>(PROP_FORM);
+        public static void SetForm(Entity entity, int value)
+        {
+            entity.SetProperty(PROP_FORM, value);
+            entity.SetModelProperty("ANTIGRAVITYLEVEL", value);
+        }
+
+        public static FrameTimer? GetTriggerEffectTimer(Entity entity) => entity.GetProperty<FrameTimer>(PROP_TRIGGER_EFFECT_TIMER);
+        public static void SetTriggerEffectTimer(Entity entity, FrameTimer? value) => entity.SetProperty(PROP_TRIGGER_EFFECT_TIMER, value);
+
+        public static FrameTimer? GetTriggerCooldownTimer(Entity entity) => entity.GetProperty<FrameTimer>(PROP_TRIGGER_COOLDOWN_TIMER);
+        public static void SetTriggerCooldownTimer(Entity entity, FrameTimer? value) => entity.SetProperty(PROP_TRIGGER_COOLDOWN_TIMER, value);
+
+        public const int FORM_VANILLA = 0;
+        public const int FORM_EXP = 1;
+        public const int FORM_COUNT = 2;
+
+        public const float AFFECT_HEIGHT = 64;              // 光环掀头盔/反重力范围高度（原版值）
+        public const float ANVIL_SPAWN_HEIGHT = 600;        // 大招铁砧的下落高度
+        public const float PROJECTILE_AFFECT_HEIGHT = 96;   // 向上推投射物的检测高度（EXP值）
+        public const float PROJECTILE_MIN_HEIGHT = 5;       // 投射物最低抬升高度
+        public const float PROJECTILE_PUSH_SPEED = 6.666f;  // 投射物每帧上升速度（EXP值）
+
+        public const float QUAKE_KNOCKBACK_X = 4;           // 大招地震水平击飞力度
+        public const float QUAKE_KNOCKBACK_Y = 15;          // 大招地震垂直击飞力度
+        public const int QUAKE_SHAKE_FRAME = 15;            // 大招地震屏幕震动帧数
+        public const int QUAKE_SHAKE_POWER = 30;            // 大招地震屏幕震动强度
+
+        public const int TRIGGER_DURATION_FRAMES = 90;     // 触发小反重力持续时间（帧）
+        public const int TRIGGER_COOLDOWN_FRAMES = 300;     // 触发小反重力冷却（帧）
+        public const float TRIGGER_FLOAT_ACCELERATION = 1f; // 触发小反重力每帧向上加速度（原版大招为3）
+        public const float TRIGGER_AFFECT_HEIGHT = 320;     // 触发小反重力影响高度（原版大招为640）
+
+        private static readonly VanillaEntityPropertyMeta<int> PROP_FORM = new VanillaEntityPropertyMeta<int>("antigravity_form");
+        private static readonly VanillaEntityPropertyMeta<FrameTimer> PROP_TRIGGER_EFFECT_TIMER = new VanillaEntityPropertyMeta<FrameTimer>("trigger_effect_timer");
+        private static readonly VanillaEntityPropertyMeta<FrameTimer> PROP_TRIGGER_COOLDOWN_TIMER = new VanillaEntityPropertyMeta<FrameTimer>("trigger_cooldown_timer");
+
         private static Detector enemyDetector = new GravityPadDetector(true, AFFECT_HEIGHT);
-        private static Detector evokedEnemyDetector = new GravityPadDetector(true, EVOKED_AFFECT_HEIGHT);
+        private static Detector triggerEffectDetector = new GravityPadDetector(true, TRIGGER_AFFECT_HEIGHT);
+        private Detector projectileDetector;
+        private List<Entity> detectBuffer = new List<Entity>();
+        private List<Entity> entityBuffer = new List<Entity>();
+
+        // 大招/死亡清理的复用谓词：存活 + 敌对 + 非 Boss（零分配，替代闭包）。
+        private static readonly EvokeTargetPredicator evokeTargetPredicator = new EvokeTargetPredicator();
+        private class EvokeTargetPredicator : IPredicator<Entity>
+        {
+            public bool IsMatch(Entity value)
+            {
+                if (!value.ExistsAndAlive())
+                    return false;
+                if (!value.IsHostileEntity())
+                    return false;
+                if (value.Type == EntityTypes.BOSS)
+                    return false;
+                return true;
+            }
+        }
 
         public class GravityAura : AuraEffectDefinition
         {
@@ -94,12 +310,10 @@ namespace MVZ2.GameContent.Contraptions
                     return;
                 if (entity.IsAIFrozen())
                     return;
-                var evoked = entity.IsEvoked();
-                var detector = evoked ? evokedEnemyDetector : enemyDetector;
 
                 using var enemiesItem = ListPool<Entity>.Rent();
                 var enemies = enemiesItem.Value;
-                detector.DetectEntities(entity, enemies);
+                enemyDetector.DetectEntities(entity, enemies);
                 results.AddRange(enemies);
             }
         }

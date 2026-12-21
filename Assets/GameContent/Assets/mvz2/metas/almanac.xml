@@ -701,16 +701,16 @@
                 </flavor>
                 <flavor>
                     <conditions>
-                        <condition required="mvz2:contraption.AntiGravityPad" />
+                        <condition required="mvz2:contraption.anti_gravity_pad" />
                     </conditions>
-                    <p><![CDATA[有时<ref=[contraptions]mvz2:AntiGravityPad>反重力板</ref>会坐在他的脸上，让他释然这个世界为什么不尊重重力。]]></p>
+                    <p><![CDATA[有时<ref=[contraptions]mvz2:anti_gravity_pad>反重力板</ref>会坐在他的脸上，让他释然这个世界为什么不尊重重力。]]></p>
                     <p>Bgm：关羽之歌</p>
                 </flavor>
                 <flavor>
                     <conditions>
                         <condition required="mvz2:contraption.force_pad" />
                     </conditions>
-                    <p><![CDATA[<ref=[contraptions]mvz2:force_pad>传动力板</ref>有时会坐在<ref=[contraptions]mvz2:AntiGravityPad>反重力板</ref>的脸上，让承受了两份力的他不想要重力了。]]></p>
+                    <p><![CDATA[<ref=[contraptions]mvz2:force_pad>传动力板</ref>有时会坐在<ref=[contraptions]mvz2:anti_gravity_pad>反重力板</ref>的脸上，让承受了两份力的他不想要重力了。]]></p>
                     <p>Bgm：大石碎胸口</p>
                 </flavor>
                 <flavor>
@@ -761,9 +761,9 @@
                 </flavor>
                 <flavor>
                     <conditions>
-                        <condition required="mvz2:contraption.AntiGravityPad" />
+                        <condition required="mvz2:contraption.anti_gravity_pad" />
                     </conditions>
-                    <p>问<![CDATA[<ref=[contraptions]mvz2:AntiGravityPad>反重力板</ref>]]>，他能给出实证。</p>
+                    <p>问<![CDATA[<ref=[contraptions]mvz2:anti_gravity_pad>反重力板</ref>]]>，他能给出实证。</p>
                 </flavor>
                 <flavor>
                     <conditions>
@@ -1839,10 +1839,10 @@
             <flavor>
                 <p>狙击发射器酷爱玩FPS类游戏，它是个金枪黑百合，而他最喜欢的一把枪是AWP。村民曾夸它是“八百里开外一枪干掉僵尸的狙击手”……这一条只不过是胡诌罢了。</p>
                 <p/>
-                <p><![CDATA[<color=red><ref=[contraptions]mvz2:AntiGravityPad>反重力方块</ref>在哪？？？？！！？！？！？！？！？？！？！</color>]]></p>
+                <p><![CDATA[<color=red><ref=[contraptions]mvz2:anti_gravity_pad>反重力方块</ref>在哪？？？？！！？！？！？！？！？？！？！</color>]]></p>
             </flavor>
         </entry>
-        <entry id="mvz2:AntiGravityPad">
+        <entry id="mvz2:anti_gravity_pad">
             <tags>
                 <tag id="mvz2:placement_AntiGravityPad" />
             </tags>

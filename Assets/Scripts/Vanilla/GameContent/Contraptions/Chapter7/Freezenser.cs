@@ -17,6 +17,7 @@ using PVZEngine.Definitions;
 using PVZEngine.Entities;
 using PVZEngine.Models;
 using PVZEngine.Timing;
+using PVZEngine.Tools;
 using PVZEngine.Tools.Timing;
 using UnityEngine;
 
@@ -150,11 +151,9 @@ namespace MVZ2.GameContent.Contraptions
         private void ApplyWindPush(Entity entity)
         {
             var level = entity.Level;
+            windEnemyPredicator.lane = entity.GetLane();
             enemyBuffer.Clear();
-            level.FindEntitiesNonAlloc(e => e.Type == EntityTypes.ENEMY
-                && e.ExistsAndAlive()
-                && e.GetLane() == entity.GetLane()
-                && entity.IsHostile(e), enemyBuffer);
+            level.FindEntitiesNonAlloc(windEnemyPredicator, enemyBuffer);
             foreach (var enemy in enemyBuffer)
             {
                 var vel = enemy.Velocity;
@@ -229,12 +228,11 @@ namespace MVZ2.GameContent.Contraptions
             SetIcePathLastSpawn(entity, lastSpawn);
 
             // 前沿扫过区间 [front, newFront]：被冰道追上的敌人才冻结。
+            icePathEnemyPredicator.lane = entity.GetLane();
+            icePathEnemyPredicator.minX = front;
+            icePathEnemyPredicator.maxX = newFront;
             enemyBuffer.Clear();
-            level.FindEntitiesNonAlloc(e => e.Type == EntityTypes.ENEMY
-                && e.ExistsAndAlive()
-                && e.GetLane() == entity.GetLane()
-                && e.Position.x >= front
-                && e.Position.x <= newFront, enemyBuffer);
+            level.FindEntitiesNonAlloc(icePathEnemyPredicator, enemyBuffer);
             foreach (var enemy in enemyBuffer)
             {
                 enemy.InflictFrozenAndSlow(FROZEN_TIME, SLOW_TIME, new EntitySourceReference(entity));
@@ -281,6 +279,30 @@ namespace MVZ2.GameContent.Contraptions
             new VanillaEntityPropertyMeta<float>("IcePathLastSpawn");
 
         private List<Entity> enemyBuffer = new List<Entity>();
+
+        // 复用谓词：本行敌怪（可选 x 区间过滤），零闭包分配。
+        private static readonly LaneEnemyPredicator windEnemyPredicator = new LaneEnemyPredicator();
+        private static readonly LaneEnemyPredicator icePathEnemyPredicator = new LaneEnemyPredicator();
+        private class LaneEnemyPredicator : IPredicator<Entity>
+        {
+            public int lane;
+            public float minX = float.NegativeInfinity;
+            public float maxX = float.PositiveInfinity;
+            public bool IsMatch(Entity value)
+            {
+                if (value.Type != EntityTypes.ENEMY)
+                    return false;
+                if (!value.ExistsAndAlive())
+                    return false;
+                if (value.GetLane() != lane)
+                    return false;
+                if (!value.IsHostileEntity())
+                    return false;
+                if (value.Position.x < minX || value.Position.x > maxX)
+                    return false;
+                return true;
+            }
+        }
 
         public const int FORM_VANILLA = 0;
         public const int FORM_EXP = 1;
