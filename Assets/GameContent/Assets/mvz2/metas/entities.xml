@@ -5268,7 +5268,7 @@
         <!-- EXPAND Enemies Touhou -->
         <entity template="Skeleton_Exp" id="SatoriSkeleton" name="古明地觉骷髅" deathMessage="你的心中所想，我全部都听得见……">
             <unlock>
-                <condition required="mvz2:level.palace_5" />
+                <condition required="mvz2:level.palace_12" />
             </unlock>
             <behaviours>
                 <behaviour operator="add" id="mvz2:boated_enemy" />
@@ -5291,7 +5291,7 @@
 
         <entity template="Skeleton_Exp" id="KoishiSkeleton" name="古明地恋骷髅" deathMessage="好危险呐，哪天从这个世界的深处掉下去也说不定呢。">
             <unlock>
-                <condition required="mvz2:level.palace_10" />
+                <condition required="mvz2:level.palace_12" />
             </unlock>
             <behaviours>
                 <behaviour operator="add" id="mvz2:boated_enemy" />

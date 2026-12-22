@@ -171,6 +171,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 020720984bfa2524988207b5d9153337
+    m_Address: mvz2:curses/EXPAND_Curse/FrankensteinBrain
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 022947fb86228bd4db8ef65bae27f19e
     m_Address: mvz2:entity/EXPAND_Enemy/C7/SirenDrowned
     m_ReadOnly: 0
@@ -1165,6 +1172,13 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0d724f6621f367d4a8d65c8840ae12f7
+    m_Address: mvz2:enemy/EXPAND/FutoZombie
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 0d763afc8cc9cb644953bb63087e098a
     m_Address: mvz2:level/ship/ship_back
     m_ReadOnly: 0
@@ -1286,6 +1300,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 0fbbba219c45ca74497d29cf6fea2c5e
     m_Address: mvz2:mainmenu/spruce_planks
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0fc1d4c03fb3ec949ab7b661f3d2927f
+    m_Address: mvz2:entity/EXPAND_Enemy/FutoZombieHat
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -1517,6 +1538,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 11ddf9c5b34b6de459245a28986ea1ab
     m_Address: mvz2:ui/blueprint_lock
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 11e7e4fc83ad8ea48ac2fd34a477b67b
+    m_Address: mvz2:armor/EXPAND_armor/TozikoZombieHat
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -4222,6 +4250,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 305eb14cb2e0be1479ea734d9ef95cd2
+    m_Address: mvz2:entity/EXPAND_Enemy/TozikoZombieHat
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 30972c61ea296a2468f76e78a6efa1f3
     m_Address: mvz2:note/halloween
@@ -7673,6 +7708,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 56ecc1a3dfeaa4246969f46e201b533a
+    m_Address: mvz2:contraption/upgrade/AntiGravityPad
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 56f8b80b81069954a9380947b47bbe4e
     m_Address: mvz2:projectile/large_snowball
     m_ReadOnly: 0
@@ -8106,6 +8148,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5c24a05334f57014bb0729ffba8b3fe1
+    m_Address: mvz2:curses/EXPAND_Curse/HerobrineSkull
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 5c2a63853e3c0a44ca7d42827e94eb10
     m_Address: mvz2:revive_cast
@@ -10995,6 +11044,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sound
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 7e807231e3e7d824aa3dbc278d931948
+    m_Address: mvz2:curses/EXPAND_Curse/RedDragonsSeveredWing
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 7e8eb47bed3d1b741b1db0ad5acb7e8b
     m_Address: mvz2:entity/EXPAND_Enemy/C3/WitherSkeletonHorse
@@ -15860,6 +15916,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b7eaffc7bbd4f2140815499ee5cc45d6
+    m_Address: mvz2:entity/EXPAND_Enemy/TozikoZombie
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: b8020c439faa36e4a93b2a903db60899
     m_Address: mvz2:mobile_blueprint/splitenser
     m_ReadOnly: 0
@@ -16335,6 +16398,13 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bdd3e025e15c71e4c85f11f8de1cd040
+    m_Address: mvz2:curses/EXPAND_Curse/WitherHeartShield
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: bdd43ff2f7e3bcc47ad9202d737d70fd
     m_Address: mvz2:entity/EXPAND_Enemy/C3/TyrantBedserker
     m_ReadOnly: 0
@@ -16344,6 +16414,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: bded572031703084ca75d3a1a2cc8785
     m_Address: mvz2:bones/head
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bdeed2371a32a474693b1c57f691dbb3
+    m_Address: mvz2:armor/FutoZombieHat
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -16393,6 +16470,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: bef3ead7a1b3dc64f8747353a026d63c
     m_Address: mvz2:arcade/HeavyWeaponShootBalloon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bef4df40c7c4b7a4cb21bf2fa6fee51b
+    m_Address: mvz2:curses/EXPAND_Curse/NightmareMask
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -16901,6 +16985,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sound
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c57d853dcd9ef934dad10f288176741a
+    m_Address: mvz2:curses/EXPAND_Curse/LightBlock
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c5816986781e6ed43a95589c241ba803
     m_Address: mvz2:contraption/prologue/mine_tnt
@@ -17959,6 +18050,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d04d2afd770bda24382f697ba0bb4617
+    m_Address: mvz2:curses/EXPAND_Curse/ShadowCellCore
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: d04fa54aea815bb44be98b8a3bb2ed5b
     m_Address: mvz2:entity/contraption/soul_furnace_light
     m_ReadOnly: 0
@@ -18295,6 +18393,13 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d4ee3d77095db534b9c1700159a9e727
+    m_Address: mvz2:enemy/EXPAND/TozikoZombie
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: d4ee8be540cfcd14ebdc500a75d0a018
     m_Address: mvz2:mobile_blueprint/SuperMegaZombie
     m_ReadOnly: 0
@@ -18581,6 +18686,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sound
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d95e48e9f039e7c47a47aee206be07a7
+    m_Address: mvz2:curses/EXPAND_Curse/LeftHandBow
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: d9b55fc3b6b2926499d65dcf78652e42
     m_Address: mvz2:teleport_up
@@ -21170,6 +21282,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Music
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f7db24b731a9084429510f941cef1b61
+    m_Address: mvz2:entity/EXPAND_Enemy/FutoZombie
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: f80ba0ace60a8e14da852702aca7fd6e
     m_Address: mvz2:contraption/mausoleum/hellfire

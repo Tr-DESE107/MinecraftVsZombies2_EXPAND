@@ -641,6 +641,14 @@
         <armorconfig>mvz2:humanoid</armorconfig>
     </model>
 
+    <model name="SatoriSkeleton" type="entity" path="mvz2:enemy/palace/SatoriSkeleton" width="64" height="96" xOffset="10" yOffset="-44">
+        <armorconfig>mvz2:humanoid</armorconfig>
+    </model>
+    <model name="KoishiSkeleton" type="entity" path="mvz2:enemy/palace/KoishiSkeleton" width="64" height="96" xOffset="10" yOffset="-44">
+        <armorconfig>mvz2:humanoid</armorconfig>
+    </model>
+
+    <!--EXPAND Enemies C7-->
     <model name="ZombieNautilus" type="entity" path="mvz2:enemy/mountain/ZombieNautilus" width="75" height="48" xOffset="0" yOffset="-11" />
     <model name="AncientZombieNautilus" type="entity" path="mvz2:enemy/mountain/AncientZombieNautilus" width="75" height="48" xOffset="0" yOffset="-11" />
     <model name="Siren" type="entity" path="mvz2:enemy/mountain/Siren" width="32" height="22" xOffset="0" yOffset="-11" />
@@ -752,13 +760,6 @@
     </model>
     <model name="SquidDrowned" type="entity" path="mvz2:enemy/EXPAND/SquidDrowned" width="100" height="120" xOffset="0" yOffset="-50" />
 
-    <!--EXPAND Touhou-->
-    <model name="SatoriSkeleton" type="entity" path="mvz2:enemy/EXPAND/SatoriSkeleton" width="64" height="96" xOffset="10" yOffset="-44">
-        <armorconfig>mvz2:humanoid</armorconfig>
-    </model>
-    <model name="KoishiSkeleton" type="entity" path="mvz2:enemy/EXPAND/KoishiSkeleton" width="64" height="96" xOffset="10" yOffset="-44">
-        <armorconfig>mvz2:humanoid</armorconfig>
-    </model>
 
     <!-- Obstacles -->
     <model name="gargoyle_statue" type="entity" path="mvz2:obstacle/gargoyle_statue" width="64" height="96" xOffset="0" yOffset="-44" />

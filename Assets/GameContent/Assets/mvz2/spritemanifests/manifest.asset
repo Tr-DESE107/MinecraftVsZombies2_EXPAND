@@ -1242,6 +1242,9 @@ MonoBehaviour:
   - name: mobile_blueprint/KogasaZombie
     texture: {fileID: 2800000, guid: 226a3cf89e4a07e4aab3a61a2ba15f3e, type: 3}
     tags: []
+  - name: mobile_blueprint/KoishiSkeleton
+    texture: {fileID: 2800000, guid: 18c5864824ff9b64581a0d6f69f4639b, type: 3}
+    tags: []
   - name: mobile_blueprint/kraken
     texture: {fileID: 2800000, guid: 7b02c064d8862d043b3f72e9b597fb6b, type: 3}
     tags: []
@@ -1514,6 +1517,9 @@ MonoBehaviour:
     tags: []
   - name: mobile_blueprint/SailorZombie
     texture: {fileID: 2800000, guid: a32750f930e0ef44faf7b1915e84ab24, type: 3}
+    tags: []
+  - name: mobile_blueprint/SatoriSkeleton
+    texture: {fileID: 2800000, guid: f13ff1855d4491a4d893b4804e77bb54, type: 3}
     tags: []
   - name: mobile_blueprint/seija
     texture: {fileID: 2800000, guid: 9390c4e06c35d1849b57a496ba6b0339, type: 3}
@@ -3232,6 +3238,12 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/Cobblestone
     texture: {fileID: 2800000, guid: febc336ac09c358449eedd782617acf6, type: 3}
     tags: []
+  - name: entity/EXPAND_Enemy/FutoZombie
+    texture: {fileID: 2800000, guid: f7db24b731a9084429510f941cef1b61, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/FutoZombieHat
+    texture: {fileID: 2800000, guid: 0fc1d4c03fb3ec949ab7b661f3d2927f, type: 3}
+    tags: []
   - name: entity/EXPAND_Enemy/Heads_EXPAND
     texture: {fileID: 2800000, guid: 99922579875e5484a9060a6a44afba78, type: 3}
     tags: []
@@ -3285,6 +3297,12 @@ MonoBehaviour:
     tags: []
   - name: entity/EXPAND_Enemy/TeslaTrooper
     texture: {fileID: 2800000, guid: 5864d688036366a4189ccc01ce7e060d, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/TozikoZombie
+    texture: {fileID: 2800000, guid: b7eaffc7bbd4f2140815499ee5cc45d6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/TozikoZombieHat
+    texture: {fileID: 2800000, guid: 305eb14cb2e0be1479ea734d9ef95cd2, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/Vampire
     texture: {fileID: 2800000, guid: b59de1a585020644590d514251641b14, type: 3}
@@ -7374,6 +7392,10 @@ MonoBehaviour:
     index: 0
     sprite: {fileID: 21300000, guid: 226a3cf89e4a07e4aab3a61a2ba15f3e, type: 3}
     tags: []
+  - name: mobile_blueprint/KoishiSkeleton
+    index: 0
+    sprite: {fileID: 21300000, guid: 18c5864824ff9b64581a0d6f69f4639b, type: 3}
+    tags: []
   - name: mobile_blueprint/kraken
     index: 0
     sprite: {fileID: 21300000, guid: 7b02c064d8862d043b3f72e9b597fb6b, type: 3}
@@ -7737,6 +7759,10 @@ MonoBehaviour:
   - name: mobile_blueprint/SailorZombie
     index: 0
     sprite: {fileID: 21300000, guid: a32750f930e0ef44faf7b1915e84ab24, type: 3}
+    tags: []
+  - name: mobile_blueprint/SatoriSkeleton
+    index: 0
+    sprite: {fileID: 21300000, guid: f13ff1855d4491a4d893b4804e77bb54, type: 3}
     tags: []
   - name: mobile_blueprint/seija
     index: 0
@@ -13205,6 +13231,34 @@ MonoBehaviour:
     index: 5
     sprite: {fileID: 825940752, guid: febc336ac09c358449eedd782617acf6, type: 3}
     tags: []
+  - name: entity/EXPAND_Enemy/FutoZombie
+    index: 0
+    sprite: {fileID: -1831106008, guid: f7db24b731a9084429510f941cef1b61, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/FutoZombie
+    index: 1
+    sprite: {fileID: -56077515, guid: f7db24b731a9084429510f941cef1b61, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/FutoZombie
+    index: 2
+    sprite: {fileID: -51812782, guid: f7db24b731a9084429510f941cef1b61, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/FutoZombie
+    index: 3
+    sprite: {fileID: 2115952604, guid: f7db24b731a9084429510f941cef1b61, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/FutoZombie
+    index: 4
+    sprite: {fileID: 1062375961, guid: f7db24b731a9084429510f941cef1b61, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/FutoZombie
+    index: 5
+    sprite: {fileID: -733248409, guid: f7db24b731a9084429510f941cef1b61, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/FutoZombieHat
+    index: 0
+    sprite: {fileID: 318647315, guid: 0fc1d4c03fb3ec949ab7b661f3d2927f, type: 3}
+    tags: []
   - name: entity/EXPAND_Enemy/Heads_EXPAND
     index: 0
     sprite: {fileID: 720236074, guid: 99922579875e5484a9060a6a44afba78, type: 3}
@@ -13732,6 +13786,38 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/TeslaTrooper
     index: 5
     sprite: {fileID: -1676316945, guid: 5864d688036366a4189ccc01ce7e060d, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/TozikoZombie
+    index: 0
+    sprite: {fileID: 2064700351, guid: b7eaffc7bbd4f2140815499ee5cc45d6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/TozikoZombie
+    index: 1
+    sprite: {fileID: -1534046007, guid: b7eaffc7bbd4f2140815499ee5cc45d6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/TozikoZombie
+    index: 2
+    sprite: {fileID: 2053759891, guid: b7eaffc7bbd4f2140815499ee5cc45d6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/TozikoZombie
+    index: 3
+    sprite: {fileID: 194652705, guid: b7eaffc7bbd4f2140815499ee5cc45d6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/TozikoZombie
+    index: 4
+    sprite: {fileID: -2076152434, guid: b7eaffc7bbd4f2140815499ee5cc45d6, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/TozikoZombieHat
+    index: 0
+    sprite: {fileID: 97753278, guid: 305eb14cb2e0be1479ea734d9ef95cd2, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/TozikoZombieHat
+    index: 1
+    sprite: {fileID: 1814487928, guid: 305eb14cb2e0be1479ea734d9ef95cd2, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/TozikoZombieHat
+    index: 2
+    sprite: {fileID: -1714671850, guid: 305eb14cb2e0be1479ea734d9ef95cd2, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/Vampire
     index: 0
