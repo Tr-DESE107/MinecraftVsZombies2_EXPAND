@@ -4342,6 +4342,9 @@ MonoBehaviour:
   - name: entity/contraption/EXPAND_Contraption/SuperFireworkDispenser_update
     texture: {fileID: 2800000, guid: 01fd9d559ff84124393ac5de475e4acd, type: 3}
     tags: []
+  - name: entity/contraption/EXPAND_Contraption/teleporter_EXPAND
+    texture: {fileID: 2800000, guid: b04213acdde9f5049b12f147aabbd27a, type: 3}
+    tags: []
   - name: entity/contraption/EXPAND_Contraption/WoodenDropper
     texture: {fileID: 2800000, guid: 98377024446ed9c44aa8cb49fd8dd64f, type: 3}
     tags: []
@@ -17087,6 +17090,30 @@ MonoBehaviour:
   - name: entity/contraption/EXPAND_Contraption/SuperFireworkDispenser_update
     index: 0
     sprite: {fileID: 21300000, guid: 01fd9d559ff84124393ac5de475e4acd, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/teleporter_EXPAND
+    index: 0
+    sprite: {fileID: -310275645, guid: b04213acdde9f5049b12f147aabbd27a, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/teleporter_EXPAND
+    index: 1
+    sprite: {fileID: -1451014161, guid: b04213acdde9f5049b12f147aabbd27a, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/teleporter_EXPAND
+    index: 2
+    sprite: {fileID: -1963656568, guid: b04213acdde9f5049b12f147aabbd27a, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/teleporter_EXPAND
+    index: 3
+    sprite: {fileID: -108931270, guid: b04213acdde9f5049b12f147aabbd27a, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/teleporter_EXPAND
+    index: 4
+    sprite: {fileID: -1155070507, guid: b04213acdde9f5049b12f147aabbd27a, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/teleporter_EXPAND
+    index: 5
+    sprite: {fileID: 1801456603, guid: b04213acdde9f5049b12f147aabbd27a, type: 3}
     tags: []
   - name: entity/contraption/EXPAND_Contraption/WoodenDropper
     index: 0

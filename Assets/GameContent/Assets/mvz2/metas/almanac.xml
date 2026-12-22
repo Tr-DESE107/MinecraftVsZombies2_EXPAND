@@ -2321,6 +2321,19 @@
                 <p>施工中</p>
             </flavor>
         </entry>
+        <entry id="mvz2:GlowstoneDust">
+            <header>
+                <p><![CDATA[萤石粉能够让一个器械陷入沉睡，醒来后出现一个<ref=[misc]mvz2:starshard.lucid_dream>星之碎片</ref>。]]></p>
+            </header>
+            <properties>
+                <p>特点：<![CDATA[<color=red>一次性使用</color>]]></p>
+                <p>技能：<![CDATA[<color=red>无</color>]]></p>
+                <p>睡眠时间：<![CDATA[<color=red>30秒</color>]]></p>
+            </properties>
+            <flavor>
+                <p>美梦丝是个睡货，她每天睁开眼睛做的第一件事就是睡觉。瞧瞧她睡的，把自己的冷却时间也给睡短了。</p>
+            </flavor>
+        </entry>
 
 
         <!--EXPAND BlackCard-->

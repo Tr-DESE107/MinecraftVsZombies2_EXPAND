@@ -128,6 +128,8 @@ namespace MVZ2.GameContent.Contraptions
         public const string CraftingTable = "CraftingTable";
         public const string LuckyBlock = "LuckyBlock";
 
+        public const string GlowstoneDust = "GlowstoneDust";
+
         //EXPAND Fusion
         public const string ExplosionCore = "ExplosionCore";
         public const string ExplosionCore_GunpowderBarrel = "ExplosionCore_GunpowderBarrel";
@@ -275,6 +277,8 @@ namespace MVZ2.GameContent.Contraptions
         public static readonly NamespaceID Crafter = Get(VanillaContraptionNames.Crafter);
         public static readonly NamespaceID CraftingTable = Get(VanillaContraptionNames.CraftingTable);
         public static readonly NamespaceID LuckyBlock = Get(VanillaContraptionNames.LuckyBlock);
+
+        public static readonly NamespaceID GlowstoneDust = Get(VanillaContraptionNames.GlowstoneDust);
 
         //EXPAND Fusion
         public static readonly NamespaceID ExplosionCore = Get(VanillaContraptionNames.ExplosionCore);

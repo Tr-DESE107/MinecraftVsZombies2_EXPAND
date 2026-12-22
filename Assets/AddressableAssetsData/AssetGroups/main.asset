@@ -15251,6 +15251,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: b04213acdde9f5049b12f147aabbd27a
+    m_Address: mvz2:entity/contraption/EXPAND_Contraption/teleporter_EXPAND
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: b044499bf4b7e46459730b86132ba474
     m_Address: mvz2:entity/enemy/BloodlustHostZombieHead
     m_ReadOnly: 0

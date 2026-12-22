@@ -27,6 +27,7 @@ namespace MVZ2.GameContent.Placements
 
         //EXPAND
         public const string fusion = "fusion";
+        public const string glowstoneDust = "glowstone_dust";
 
     }
     public static class VanillaPlacementID
@@ -51,6 +52,7 @@ namespace MVZ2.GameContent.Placements
 
         //EXPAND
         public static readonly NamespaceID fusion = Get(VanillaPlacementNames.fusion);
+        public static readonly NamespaceID glowstoneDust = Get(VanillaPlacementNames.glowstoneDust);
 
         private static NamespaceID Get(string name)
         {

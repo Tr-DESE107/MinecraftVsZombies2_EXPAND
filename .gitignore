@@ -84,3 +84,4 @@ InitTestScene*.unity
 /push.sh
 TalkConverter
 /*.keystore
+/keystore.properties

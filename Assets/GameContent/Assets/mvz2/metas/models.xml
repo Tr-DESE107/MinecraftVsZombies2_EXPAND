@@ -167,6 +167,8 @@
     <model name="CraftingTable" type="entity" path="mvz2:contraption/EXPAND/CraftingTable" width="64" height="64" xOffset="0" yOffset="-28" />
     <model name="LuckyBlock" type="entity" path="mvz2:contraption/EXPAND/LuckyBlock" width="64" height="64" xOffset="0" yOffset="-28" />
 
+    <model name="GlowstoneDust" type="entity" path="mvz2:contraption/EXPAND/GlowstoneDust" width="64" height="64" xOffset="0" yOffset="-28" />
+
     <!--EXPAND BlackCard-->
     <model name="Bedrock" type="entity" path="mvz2:contraption/EXPAND/Bedrock" width="64" height="64" xOffset="2" yOffset="-28" />
     <model name="Barrier" type="entity" path="mvz2:contraption/EXPAND/Barrier" width="64" height="64" xOffset="0" yOffset="-28" />
