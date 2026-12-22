@@ -3881,6 +3881,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 2c3467ad07bd7d0448512068d7509187
+    m_Address: mvz2:projectile/EXPAND_projectile/MegaCompellingOrb
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 2c42c8de90a7c30499eae9212c363c7d
     m_Address: mvz2:mainmenu/back_to_mainmenu
     m_ReadOnly: 0
@@ -10477,6 +10484,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 797f417f4f80d3640bc17aae09077e7c
+    m_Address: mvz2:entity/projectile/EXPAND_projectiles/MegaCompellingOrb
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 79a357758cd7dff4d83ebc2928ce0812
     m_Address: mvz2:characters/armor_stand
