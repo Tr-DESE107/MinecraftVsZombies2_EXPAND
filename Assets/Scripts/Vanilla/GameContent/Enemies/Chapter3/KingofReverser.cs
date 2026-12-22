@@ -103,6 +103,16 @@ namespace MVZ2.GameContent.Enemies
                     {
                         var param = entity.GetShootParams();
                         param.damage = 0;
+                        // 每发射 2 发普通光球后，下一发改为高级光球（2 级魅惑），随后回到普通光球循环
+                        if (GetOrbCount(entity) >= MEGA_ORB_THRESHOLD)
+                        {
+                            param.projectileID = VanillaProjectileID.MegaCompellingOrb;
+                            SetOrbCount(entity, 0);
+                        }
+                        else
+                        {
+                            SetOrbCount(entity, GetOrbCount(entity) + 1);
+                        }
                         entity.ShootProjectile(param)?.Let(orb =>
                         {
                             orb.Target = target;
@@ -110,6 +120,7 @@ namespace MVZ2.GameContent.Enemies
                             SetOrb(entity, new EntityID(orb));
                         });
                         SetCasting(entity, true);
+                        UpdateCastingProperty(entity);
                     }
                 }
             }
@@ -173,6 +184,13 @@ namespace MVZ2.GameContent.Enemies
             var orbTimer = GetReverserTimer(entity);
             orbTimer?.ResetTime(REVERSER_COOLDOWN);
             SetCasting(entity, false);
+            UpdateCastingProperty(entity);
+        }
+
+        // 同步引擎的 casting 属性：EnemyStateBehaviour 据此把状态切为 CAST，使反逆者之王施法/召唤时站定不动
+        private static void UpdateCastingProperty(Entity entity)
+        {
+            entity.SetCasting(IsCasting(entity) || IsSummoning(entity));
         }
 
         // 常规索敌：任意非地板实体，无论能否被魅惑
@@ -185,13 +203,17 @@ namespace MVZ2.GameContent.Enemies
                 return false;
             return true;
         }
-        // 优先索敌：可被光球魅惑的目标
+        // 优先索敌：可被下一发光球魅惑的目标（高级光球充能完毕时按 2 级魅惑判定）
         private bool CharmingColliderFilter(Entity self, IEntityCollider collider)
         {
             if (!ColliderFilter(self, collider))
                 return false;
             var target = collider.Entity;
-            return CompellingOrb.CanControl(self, target);
+            return CompellingOrb.CanControl(self, target, GetNextOrbCharmLevel(self));
+        }
+        private static int GetNextOrbCharmLevel(Entity entity)
+        {
+            return GetOrbCount(entity) >= MEGA_ORB_THRESHOLD ? CharmLevels.GOLDEN_APPLE : CharmLevels.ORB;
         }
         #endregion
 
@@ -199,6 +221,7 @@ namespace MVZ2.GameContent.Enemies
         private void StartSummon(Entity entity)
         {
             SetSummoning(entity, true);
+            UpdateCastingProperty(entity);
             entity.PlaySound(VanillaSoundID.reviveCast);
             var summonTimer = GetSummonTimer(entity);
             summonTimer?.ResetTime(CAST_TIME);
@@ -207,6 +230,7 @@ namespace MVZ2.GameContent.Enemies
         private void EndSummon(Entity entity)
         {
             SetSummoning(entity, false);
+            UpdateCastingProperty(entity);
             var summonTimer = GetSummonTimer(entity);
             summonTimer?.ResetTime(CAST_COOLDOWN);
         }
@@ -279,6 +303,9 @@ namespace MVZ2.GameContent.Enemies
         public static void SetReverserTimer(Entity entity, FrameTimer timer) => entity.SetBehaviourField(ID, PROP_REVERSER_TIMER, timer);
         public static FrameTimer? GetReverserTimer(Entity entity) => entity.GetBehaviourField<FrameTimer>(ID, PROP_REVERSER_TIMER);
 
+        public static void SetOrbCount(Entity entity, int value) => entity.SetBehaviourField(ID, PROP_ORB_COUNT, value);
+        public static int GetOrbCount(Entity entity) => entity.GetBehaviourField<int>(ID, PROP_ORB_COUNT);
+
         public static void SetSummoning(Entity entity, bool timer) => entity.SetBehaviourField(ID, PROP_SUMMONING, timer);
         public static bool IsSummoning(Entity entity) => entity.GetBehaviourField<bool>(ID, PROP_SUMMONING);
         public static void SetSummonTimer(Entity entity, FrameTimer timer) => entity.SetBehaviourField(ID, PROP_SUMMON_TIMER, timer);
@@ -290,6 +317,7 @@ namespace MVZ2.GameContent.Enemies
         private Detector detector;
         private Detector charmDetector;
         private const int REVERSER_COOLDOWN = 300;
+        private const int MEGA_ORB_THRESHOLD = 2;
         private const int CONTROL_DETECT_TIME = 30;
 
         // �ٻ�
@@ -298,7 +326,6 @@ namespace MVZ2.GameContent.Enemies
         private const int BUILD_DETECT_TIME = 30;
         private const int MAX_BONE_WALL_COUNT = 15;
 
-        // ״̬
         //VanillaEnemyStates.MELEE_ATTACK
         public const int STATE_WALK = LogicEnemyStates.WALK;
         public const int STATE_ATTACK = LogicEnemyStates.MELEE_ATTACK;
@@ -311,6 +338,7 @@ namespace MVZ2.GameContent.Enemies
         // �����ֶ�
         public static readonly VanillaEntityPropertyMeta<bool> PROP_CASTING = new VanillaEntityPropertyMeta<bool>("Casting");
         public static readonly VanillaEntityPropertyMeta<EntityID> PROP_ORB = new VanillaEntityPropertyMeta<EntityID>("Orb");
+        public static readonly VanillaEntityPropertyMeta<int> PROP_ORB_COUNT = new VanillaEntityPropertyMeta<int>("OrbCount");
         public static readonly VanillaEntityPropertyMeta<FrameTimer> PROP_REVERSER_TIMER = new VanillaEntityPropertyMeta<FrameTimer>("ReverserTimer");
 
         public static readonly VanillaEntityPropertyMeta<bool> PROP_SUMMONING = new VanillaEntityPropertyMeta<bool>("Summoning");

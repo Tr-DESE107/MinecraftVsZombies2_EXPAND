@@ -45,7 +45,7 @@ namespace MVZ2.GameContent.Enemies
         public override void Init(Entity entity)
         {
             base.Init(entity);
-            SetStateTimer(entity, new FrameTimer(CAST_COOLDOWN));
+            SetStateTimer(entity, new FrameTimer(CastCooldown));
         }
         protected override void UpdateAI(Entity entity)
         {
@@ -127,7 +127,8 @@ namespace MVZ2.GameContent.Enemies
         public static FrameTimer? GetStateTimer(Entity entity) => entity.GetBehaviourField<FrameTimer>(ID, PROP_STATE_TIMER);
 
         #region 常量
-        private const int CAST_COOLDOWN = 300;
+        // 光球发射间隔（帧），子类可覆盖（如愤怒的反逆者更快）
+        protected virtual int CastCooldown => 300;
         private const int CONTROL_DETECT_TIME = 30;
 
         public const int STATE_WALK = LogicEnemyStates.WALK;

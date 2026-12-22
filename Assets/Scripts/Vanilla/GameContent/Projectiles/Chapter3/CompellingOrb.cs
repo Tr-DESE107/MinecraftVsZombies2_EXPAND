@@ -62,12 +62,12 @@ namespace MVZ2.GameContent.Projectiles
                 return;
             var target = hitResult.Other;
             var mesmerizer = projectile.Parent;
-            if (!mesmerizer.ExistsAndAlive() || !CanControl(mesmerizer, target))
+            if (!mesmerizer.ExistsAndAlive() || !CanControl(mesmerizer, target, CharmLevel))
             {
                 target.PlaySound(VanillaSoundID.mindClear);
                 return;
             }
-            target.CharmWithController(mesmerizer, new EntitySourceReference(projectile), CharmLevels.ORB);
+            target.CharmWithController(mesmerizer, new EntitySourceReference(projectile), CharmLevel);
             target.PlaySound(VanillaSoundID.mindControl);
         }
         public override void PostDeath(Entity entity, DeathInfo damageInfo)
@@ -78,13 +78,16 @@ namespace MVZ2.GameContent.Projectiles
             param.SetProperty(EngineEntityProps.SIZE, entity.GetScaledSize());
             entity.Spawn(VanillaEffectID.smoke, entity.Position, param);
         }
-        public static bool CanControl(Entity mesmerizer, Entity target)
+        // 光球魅惑等级：普通光球 1 级，高级光球(MegaCompellingOrb) 2 级
+        protected virtual int CharmLevel => CharmLevels.ORB;
+
+        public static bool CanControl(Entity mesmerizer, Entity target, int charmLevel = CharmLevels.ORB)
         {
             // 无敌目标（如吃了铁幕/无敌蓝图的重装兵器）免疫反逆者光球的控制
             if (target.GetProperty<bool>(EngineEntityProps.INVINCIBLE))
                 return false;
-            // 光球为 1 级魅惑：抗性等级 >= 1 的目标（如荧石保护的器械、武僧僵尸）无法被魅惑
-            if (target.GetCharmResistanceLevel() >= CharmLevels.ORB)
+            // 魅惑等级需大于目标抗性等级：抗性 >= 光球魅惑等级的目标无法被魅惑
+            if (target.GetCharmResistanceLevel() >= charmLevel)
                 return false;
             return target != mesmerizer && !target.IsCharmed() && (target.Type == EntityTypes.PLANT || target.Type == EntityTypes.ENEMY || target.Type == EntityTypes.OBSTACLE);
         }

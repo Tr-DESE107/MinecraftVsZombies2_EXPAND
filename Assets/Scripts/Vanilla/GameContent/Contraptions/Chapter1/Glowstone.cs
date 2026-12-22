@@ -61,7 +61,7 @@ namespace MVZ2.GameContent.Contraptions
                     target.RemoveCharm(new EntitySourceReference(entity));
                     target.PlaySound(VanillaSoundID.mindClear);
                 }
-                else if (target.IsEntityOf(VanillaProjectileID.compellingOrb) && target.IsHostile(entity))
+                else if ((target.IsEntityOf(VanillaProjectileID.compellingOrb) || target.IsEntityOf(VanillaProjectileID.MegaCompellingOrb)) && target.IsHostile(entity))
                 {
                     target.Die();
                 }
