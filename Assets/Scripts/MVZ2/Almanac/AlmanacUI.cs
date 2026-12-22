@@ -67,6 +67,10 @@ namespace MVZ2.Almanacs
         {
             enemies.SetEntries(entries);
         }
+        public void SetEnemyGroups(AlmanacEntryGroupViewData[] groups)
+        {
+            enemies.SetGroups(groups);
+        }
         public void SetArtifactEntries(AlmanacEntryViewData[] entries)
         {
             artifacts.SetEntries(entries);

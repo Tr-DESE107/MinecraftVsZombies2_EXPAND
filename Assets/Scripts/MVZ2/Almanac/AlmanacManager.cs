@@ -40,6 +40,34 @@ namespace MVZ2.Almanacs
             var ordered = CompressLayout(idList, GetEnemyCountPerRow());
             appendList.AddRange(ordered);
         }
+        public void GetEnemyPageGroups(List<AlmanacEntryGroup> appendList)
+        {
+            var groups = Main.ResourceManager.GetAlmanacMetaGroups(LogicAlmanacCategories.ENEMIES);
+            foreach (var group in groups)
+            {
+                var entries = group.entries;
+                var groupEntries = new NamespaceID?[entries.Length];
+                for (int i = 0; i < groupEntries.Length; i++)
+                {
+                    var entry = entries[i];
+                    if (entry == null)
+                        continue;
+                    var id = entry.id;
+                    if (!NamespaceID.IsValid(id))
+                        continue;
+                    if (Main.SaveManager.IsEnemyUnlocked(id) && !entry.hidden)
+                    {
+                        groupEntries[i] = id;
+                    }
+                }
+                var compressedEntries = CompressLayout(groupEntries, enemyCountPerRow).ToArray();
+                var g = new AlmanacEntryGroup(group.name, compressedEntries);
+                if (g.entries.Any(e => NamespaceID.IsValid(e)))
+                {
+                    appendList.Add(g);
+                }
+            }
+        }
         public void GetOrderedArtifactsByAlmanac(IEnumerable<NamespaceID> artifactsID, List<NamespaceID?> appendList)
         {
             var idList = GetUnlockedAlmanacEntries(LogicAlmanacCategories.ARTIFACTS, (id, entry) => artifactsID.Contains(id) && !entry.hidden);
@@ -206,6 +234,14 @@ namespace MVZ2.Almanacs
             {
                 name = Main.LanguageManager._p(LogicStrings.CONTEXT_ALMANAC_GROUP_NAME, group.name),
                 entries = group.entries.Select(GetMiscEntryViewData).ToArray()
+            };
+        }
+        public AlmanacEntryGroupViewData GetEnemyGroupViewData(AlmanacEntryGroup group)
+        {
+            return new AlmanacEntryGroupViewData()
+            {
+                name = Main.LanguageManager._p(LogicStrings.CONTEXT_ALMANAC_GROUP_NAME, group.name),
+                entries = group.entries.Select(GetEnemyEntryViewData).ToArray()
             };
         }
         #endregion

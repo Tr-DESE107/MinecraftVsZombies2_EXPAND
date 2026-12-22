@@ -51,13 +51,13 @@ namespace MVZ2.Almanacs
         public void OpenEnemyAlmanac(NamespaceID id)
         {
             ui.DisplayPage(AlmanacPageType.Enemies);
-            if (enemyEntries.Contains(id))
+            if (enemyGroups.Any(g => g.entries.Contains(id)))
             {
                 SetActiveEnemyEntry(id);
             }
             else
             {
-                SetActiveEnemyEntry(enemyEntries.FirstOrDefault());
+                SetActiveEnemyEntry(enemyGroups.SelectMany(g => g.entries).FirstOrDefault(e => e != null));
             }
         }
         private void Awake()
@@ -136,9 +136,6 @@ namespace MVZ2.Almanacs
         {
             switch (page)
             {
-                case AlmanacPageType.Enemies:
-                    SetActiveEnemyEntry(enemyEntries[index]);
-                    break;
                 case AlmanacPageType.Artifacts:
                     SetActiveArtifactEntry(artifactEntries[index]);
                     break;
@@ -149,6 +146,14 @@ namespace MVZ2.Almanacs
         {
             switch (page)
             {
+                case AlmanacPageType.Enemies:
+                    var enemyGroup = enemyGroups[groupIndex];
+                    var enemyEntry = enemyGroup.entries[entryIndex];
+                    if (enemyEntry != null)
+                    {
+                        SetActiveEnemyEntry(enemyEntry);
+                    }
+                    break;
                 case AlmanacPageType.Miscs:
                     var group = miscGroups[groupIndex];
                     var entry = group.entries[entryIndex];
@@ -322,8 +327,8 @@ namespace MVZ2.Almanacs
             contraptionEntries.Clear();
             Main.AlmanacManager.GetContraptionPageEntries(contraptionEntries);
 
-            enemyEntries.Clear();
-            Main.AlmanacManager.GetEnemyPageEntries(enemyEntries);
+            enemyGroups.Clear();
+            Main.AlmanacManager.GetEnemyPageGroups(enemyGroups);
 
             artifactEntries.Clear();
             Main.AlmanacManager.GetArtifactPageEntries(artifactEntries);
@@ -337,8 +342,8 @@ namespace MVZ2.Almanacs
             var commandBlockViewData = Main.AlmanacManager.GetChoosingBlueprintViewData(LogicContraptionID.commandBlock, false);
             ui.SetContraptionEntries(contraptionViewDatas, commandBlock, commandBlockViewData);
 
-            var enemyViewDatas = enemyEntries.Select(c => Main.AlmanacManager.GetEnemyEntryViewData(c)).ToArray();
-            ui.SetEnemyEntries(enemyViewDatas);
+            var enemyGroupViewDatas = enemyGroups.Select(c => Main.AlmanacManager.GetEnemyGroupViewData(c)).ToArray();
+            ui.SetEnemyGroups(enemyGroupViewDatas);
 
             var artifactViewDatas = artifactEntries.Select(c => Main.AlmanacManager.GetArtifactEntryViewData(c)).ToArray();
             ui.SetArtifactEntries(artifactViewDatas);
@@ -356,7 +361,7 @@ namespace MVZ2.Almanacs
         private void ViewEnemies()
         {
             ui.DisplayPage(AlmanacPageType.Enemies);
-            SetActiveEnemyEntry(enemyEntries.FirstOrDefault(e => e != null));
+            SetActiveEnemyEntry(enemyGroups.SelectMany(g => g.entries).FirstOrDefault(e => e != null));
         }
         private void ViewArtifacts()
         {
@@ -939,7 +944,7 @@ namespace MVZ2.Almanacs
                     }
                     break;
                 case HYPERLINK_TYPE_ENEMIES:
-                    if (!enemyEntries.Contains(pageID))
+                    if (!enemyGroups.Any(g => g.entries.Contains(pageID)))
                         return false;
                     break;
                 case HYPERLINK_TYPE_ARTIFACTS:
@@ -1037,7 +1042,7 @@ namespace MVZ2.Almanacs
         private MainManager Main => MainManager.Instance;
         private DescriptionPropReplacer? propReplacer;
         private List<NamespaceID?> contraptionEntries = new List<NamespaceID?>();
-        private List<NamespaceID?> enemyEntries = new List<NamespaceID?>();
+        private List<AlmanacEntryGroup> enemyGroups = new List<AlmanacEntryGroup>();
         private List<NamespaceID?> artifactEntries = new List<NamespaceID?>();
         private List<AlmanacEntryGroup> miscGroups = new List<AlmanacEntryGroup>();
         private List<AlmanacEntryTagInfo> currentTags = new List<AlmanacEntryTagInfo>();

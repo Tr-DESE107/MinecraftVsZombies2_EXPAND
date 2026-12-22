@@ -2348,6 +2348,8 @@
         </entry>
     </contraptions>
     <enemies>
+       <!--EXPAND C0：常规怪物-->
+        <group id="mvz2:enemies_c0" name="常规怪物" order="100">
         <entry id="mvz2:zombie">
             <header>
                 <p>僵尸会在死掉之前一直冲向你的脑子。</p>
@@ -2443,6 +2445,28 @@
                 <p>哦对，这个世界的亡灵白天不知怎么回事不会燃烧，所以你还是要被这帮小僵尸追着屁股咬</p>
             </flavor>
         </entry>
+        <entry id="mvz2:mega_mutant_zombie">
+            <header>
+                <p>超级突变僵尸可以粉碎你的器械，并在血量低至一半时投掷小鬼僵尸</p>
+            </header>
+            <properties>
+                <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" /></color>]]></p>
+                <p>速度：<![CDATA[<color=red><var id="mvz2:entity_speed" /></color>]]></p>
+            </properties>
+            <flavor>
+                <p>超级突变僵尸生来就是力量的二倍化身，他以自己的二倍力量为荣，他徒手便能手撕二个黑曜石，他是无数二倍器械和二倍玩家的梦魇。如此强大的怪物，谁能想到他在背地里很喜欢二倍的小猫咪？</p>
+                <p>可是被他抱过二倍的猫咪不知为何都去世了。</p>
+                <p />
+                <p>呃，上述文本我没在抖机灵啊(存疑)，超级突变僵尸可是古早换皮怪，就是换了个眼睛就有二倍血量！</p>
+                <p />
+                <p><![CDATA[<color=white>红瞳真可爱。</color>]]></p>
+            </flavor>
+        </entry>
+        </group>
+
+
+        <!--EXPAND C1：永夜沼泽-->
+        <group id="mvz2:enemies_c1" name="永夜沼泽" order="200">
         <entry id="mvz2:FlagSkeleton">
             <header>
                 <p>旗帜骷髅的出现标志着一大波怪物的到来。</p>
@@ -2694,7 +2718,10 @@
                 <p>理论上而言<![CDATA[<ref=[enemies]mvz2:SkeletonHead>骷髅头</ref>]]>才是模仿的地牢守卫，但就血量而言红眼僵尸头才是模仿的最像的。</p>
             </flavor>
         </entry>
+        </group>
 
+        <!--EXPAND C2：梦境世界-->
+        <group id="mvz2:enemies_c2" name="梦境世界" order="300">
 
         <entry id="mvz2:HostZombie">
             <header>
@@ -2957,8 +2984,11 @@
                 <p>据说这种恶魂曾经在地狱里非常常见。</p>
             </flavor>
         </entry>
+        </group>
 
 
+        <!--EXPAND C3：辉针城-->
+        <group id="mvz2:enemies_c3" name="辉针城" order="400">
         <entry id="mvz2:WitherSkeleton">
             <header>
                 <p>凋零骷髅会作为凋灵帝国的炮灰冲向你。</p>
@@ -3368,6 +3398,10 @@
                 <p><![CDATA[<color=grey>我想之后你要做好与厄普西隆作战的准备。</color>]]></p>
             </flavor>
         </entry>
+        </group>
+
+        <!--EXPAND C4：梦殿大祀庙-->
+        <group id="mvz2:enemies_c4" name="梦殿大祀庙" order="500">
 
         <entry id="mvz2:MonkZombie">
             <header>
@@ -3600,7 +3634,10 @@
                 <p>他同样不是什么大国的皇帝，只是个有点闲钱的僵尸演员，这身衣服看着很霸气，实际上造价不出50个绿宝石，而他掏了8000个钻石买了这件衣服。</p>
             </flavor>
         </entry>
+        </group>
 
+        <!--EXPAND C6：圣辇船-->
+        <group id="mvz2:enemies_c6_ship" name="圣辇船" order="600">
         <entry id="mvz2:PirateZombie">
             <header>
                 <p>醉醺醺的海盗僵尸会扑向你的防线。</p>
@@ -3859,8 +3896,10 @@
                 <p>啊呀，骇死我力！</p>
             </flavor>
         </entry>
+        </group>
 
-        <!--EXPAND C6-->
+        <!--EXPAND C6：地灵殿-->
+        <group id="mvz2:enemies_c6_palace" name="地灵殿" order="700">
         <entry id="mvz2:LeatherGhost">
             <header>
                 <p>皮帽幽灵能够在虚无的情况下极大降低受到的伤害。</p>
@@ -4089,6 +4128,44 @@
                 <p><![CDATA[<color=#C6D1C5>那这些家伙是哪来的？</color>]]></p>
             </flavor>
         </entry>
+
+        <entry id="mvz2:KoishiSkeleton">
+            <header>
+                <p>古明地恋骷髅入场后会完全隐身地穿行一段时间，随后才逐渐显形。</p>
+            </header>
+            <properties>
+                <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" />+<var id="armor_hp" /></color>]]></p>
+                <p>速度：<![CDATA[<color=red><var id="mvz2:entity_speed" /></color>]]></p>
+                <p>特点：<![CDATA[<color=red>入场后完全隐身 2 秒：任何光照都无法让它显形，免疫冻结与晕眩，并且会穿过器械。随后用 1.25 秒淡入显形。显形后处于「无意识状态」，器械不会主动索敌，只有它被冻结或晕眩时才会被重新锁定。</color>]]></p>
+            </properties>
+            <flavor>
+                <p>一个穿上古明地恋衣服的骷髅，所作所为皆如同那个封闭了内心的觉妖怪一般。封闭了内心之后，它只留下操纵无意识的力量。</p>
+                <p>它对一切都漫不经心，甚至不觉得自己正在拆解防线——可刚摆好的器械，确实正一件件地倒下去。</p>
+            </flavor>
+        </entry>
+        <entry id="mvz2:SatoriSkeleton">
+            <header>
+                <p>古明地觉骷髅会在蓄力片刻后，持续发射5秒的随机子弹。</p>
+            </header>
+            <properties>
+                <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" /></color>]]></p>
+                <p>速度：<![CDATA[<color=red><var id="mvz2:entity_speed" /></color>]]></p>
+                <p>伤害：<![CDATA[<color=red><var id="mvz2:entity_damage" /></color>]]></p>
+                <p>特殊：<![CDATA[<color=red>蓄力3秒后持续射击5秒；前方没有目标时不会开火；近身时会直接破坏器械</color>]]></p>
+            </properties>
+            <flavor>
+                <p>……你的心思，我全都听得见。</p>
+                <p />
+                <p>这个骷髅是个古明地觉厨，不知为何，它弄到了一件古明地觉的衣服。更奇怪的是，它甚至还能模仿其他怪物和器械的子弹。</p>
+                <p />
+                <p>如果在他面前想“这里没有器械”，他会不会真以为没有，然后继续往前走？</p>
+            </flavor>
+        </entry>
+        </group>
+        
+        <!-- C7：妖怪之山 -->
+        <group id="mvz2:enemies_c7" name="妖怪之山" order="800">
+        
         <entry id="mvz2:bubble_gun_gurgle">
             <variables>
                 <variable name="bubble_hp">property("mvz2:entity/maxHealth", "mvz2:bubble", "entity")</variable>
@@ -4196,26 +4273,10 @@
                 <p>你问他后来怎么变成溺尸的？呃——我刚才讲的是这个家伙的一名同事的故事。</p>
             </flavor>
         </entry>
+        </group>
         
-        <!--EXPAND EX-->
-        <entry id="mvz2:mega_mutant_zombie">
-            <header>
-                <p>超级突变僵尸可以粉碎你的器械，并在血量低至一半时投掷小鬼僵尸</p>
-            </header>
-            <properties>
-                <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" /></color>]]></p>
-                <p>速度：<![CDATA[<color=red><var id="mvz2:entity_speed" /></color>]]></p>
-            </properties>
-            <flavor>
-                <p>超级突变僵尸生来就是力量的二倍化身，他以自己的二倍力量为荣，他徒手便能手撕二个黑曜石，他是无数二倍器械和二倍玩家的梦魇。如此强大的怪物，谁能想到他在背地里很喜欢二倍的小猫咪？</p>
-                <p>可是被他抱过二倍的猫咪不知为何都去世了。</p>
-                <p />
-                <p>呃，上述文本我没在抖机灵啊(存疑)，超级突变僵尸可是古早换皮怪，就是换了个眼睛就有二倍血量！</p>
-                <p />
-                <p><![CDATA[<color=white>红瞳真可爱。</color>]]></p>
-            </flavor>
-        </entry>
-
+        <!--EXPAND EX：其他怪物-->
+        <group id="mvz2:enemies_ex" name="其他怪物" order="900">
         <entry id="mvz2:TeslaTrooper">
             <header>
                 <p>磁暴步兵会电击他的敌人。</p>
@@ -4252,9 +4313,11 @@
                 <p>别问为什么鱿鱼会飞，问就是魔法。</p>
             </flavor>
         </entry>-->
+        </group>
 
 
-        <!--Villager EXPAND -->
+        <!--Villager EXPAND ：村民-->
+        <group id="mvz2:enemies_villager" name="村民" order="1000">
         <entry id="mvz2:MutantVillager">
             <header>
                 <p>不幸成为<![CDATA[<color=#8B008B>拉恩</color>]]>实验品的突变村民可以粉碎你的器械，并在血量低至一半时投掷小鬼玩家模型</p>
@@ -4301,9 +4364,11 @@
                 <p>不过他们掉的钱倒是挺有用的就是了。</p>
             </flavor>
         </entry>
+        </group>
 
 
-        <!--Players EXPAND -->
+        <!--Players EXPAND：玩家模型 -->
+        <group id="mvz2:enemies_Mannequin" name="玩家模型" order="1100">
 
         <entry id="mvz2:Mannequin">
             <header>
@@ -4435,8 +4500,10 @@
                 <p>但这没法解释他为什么跟在小鬼玩家模型和超级小鬼玩家模型背后。</p>
             </flavor>
         </entry>
+        </group>
 
-        <!--EXPAND Random-->
+        <!--EXPAND Random：随机怪物-->
+        <group id="mvz2:enemies_random" name="随机怪物" order="1200">
         <entry id="mvz2:RandomZombie">
             <header>
                 <p>随机僵尸血量归零后会变成其他怪物。</p>
@@ -4541,46 +4608,7 @@
                 <p>或许我们该庆幸他死后不触发随机事件而只是变成随机怪物。</p>
             </flavor>
         </entry>
-
-        <!-- EXPAND Touhou -->
-        <entry id="mvz2:KoishiSkeleton">
-            <unlock>
-                <condition required="mvz2:level.palace_10" />
-            </unlock>
-            <header>
-                <p>古明地恋骷髅入场后会完全隐身地穿行一段时间，随后才逐渐显形。</p>
-            </header>
-            <properties>
-                <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" />+<var id="armor_hp" /></color>]]></p>
-                <p>速度：<![CDATA[<color=red><var id="mvz2:entity_speed" /></color>]]></p>
-                <p>特点：<![CDATA[<color=red>入场后完全隐身 2 秒：任何光照都无法让它显形，免疫冻结与晕眩，并且会穿过器械。随后用 1.25 秒淡入显形。显形后处于「无意识状态」，器械不会主动索敌，只有它被冻结或晕眩时才会被重新锁定。</color>]]></p>
-            </properties>
-            <flavor>
-                <p>一个穿上古明地恋衣服的骷髅，所作所为皆如同那个封闭了内心的觉妖怪一般。封闭了内心之后，他只留下操纵无意识的力量。</p>
-                <p>他对一切都漫不经心，甚至不觉得自己正在拆解防线——可刚摆好的器械，确实正一件件地倒下去。</p>
-            </flavor>
-        </entry>
-        <entry id="mvz2:SatoriSkeleton">
-            <unlock>
-                <condition required="mvz2:level.palace_5" />
-            </unlock>
-            <header>
-                <p>古明地觉骷髅会在蓄力片刻后，持续发射5秒的随机子弹。</p>
-            </header>
-            <properties>
-                <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" /></color>]]></p>
-                <p>速度：<![CDATA[<color=red><var id="mvz2:entity_speed" /></color>]]></p>
-                <p>伤害：<![CDATA[<color=red><var id="mvz2:entity_damage" /></color>]]></p>
-                <p>特殊：<![CDATA[<color=red>蓄力3秒后持续射击5秒；前方没有目标时不会开火；近身时会直接破坏器械</color>]]></p>
-            </properties>
-            <flavor>
-                <p>……你的心思，我全都听得见。</p>
-                <p />
-                <p>这个骷髅是个古明地觉厨，而不知为何，他弄到了一件古明地觉的衣服。更奇怪的是，他甚至还会模仿其他怪物和器械的技能。</p>
-                <p />
-                <p>如果在他面前想“这里没有器械”，他会不会真以为没有，然后继续往前走？</p>
-            </flavor>
-        </entry>
+        </group>
 
     </enemies>
     <artifacts>
