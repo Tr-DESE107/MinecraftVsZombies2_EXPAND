@@ -415,6 +415,37 @@ namespace MVZ2.Vanilla.Entities
             entity.SetProperty<bool>(CAN_DEACTIVE, value);
         }
 
+        #region 魅惑
+        // 实体可施加的魅惑等级(0=不具备魅惑能力)：1=反逆者光球，2=金苹果，3=最高级。
+        public static readonly PropertyMeta<int> CHARM_LEVEL = Get<int>("CharmLevel", 0);
+        public static int GetCharmLevel(this EntityDefinition definition)
+        {
+            return definition.GetProperty<int>(CHARM_LEVEL);
+        }
+        public static int GetCharmLevel(this Entity entity)
+        {
+            return entity.GetProperty<int>(CHARM_LEVEL);
+        }
+
+        // 能抵抗的魅惑等级上限(0=不抵抗)。定义级 loyal（忠诚）折算为抵抗 3 级；
+        // buff 提供的 loyal（如荧石保护）不参与折算，只按 CharmResistanceLevel 计算。
+        // 魅惑生效判定为纯数值比较：魅惑等级 > 抗性等级。
+        public static readonly PropertyMeta<int> CHARM_RESISTANCE_LEVEL = Get<int>("CharmResistanceLevel", 0);
+        public static int GetCharmResistanceLevel(this EntityDefinition definition)
+        {
+            var level = definition.GetProperty<int>(CHARM_RESISTANCE_LEVEL);
+            if (definition.IsLoyal())
+                level = Mathf.Max(level, 3);
+            return level;
+        }
+        public static int GetCharmResistanceLevel(this Entity entity)
+        {
+            var level = entity.GetProperty<int>(CHARM_RESISTANCE_LEVEL);
+            if (entity.GetProperty<bool>(LOYAL, ignoreBuffs: true))
+                level = Mathf.Max(level, 3);
+            return level;
+        }
+        #endregion
 
         public static readonly PropertyMeta<bool> NO_HELD_TARGET = Get<bool>("noHeldTarget");
         public static bool NoHeldTarget(this Entity entity)
@@ -565,6 +596,17 @@ namespace MVZ2.Vanilla.Entities
             return entity.GetProperty<NamespaceID[]>(FUSION_RESULTS);
         }
         #endregion
+    }
+
+    // 魅惑强度等级：魅惑等级需大于目标的魅惑抗性等级才能生效。
+    public static class CharmLevels
+    {
+        // 1 级：反逆者光球(compelling_orb)
+        public const int ORB = 1;
+        // 2 级：金苹果(goldenApple)
+        public const int GOLDEN_APPLE = 2;
+        // 3 级：最高级魅惑，仅忠诚（loyal）实体可以抵抗
+        public const int FULL = 3;
     }
 }
 

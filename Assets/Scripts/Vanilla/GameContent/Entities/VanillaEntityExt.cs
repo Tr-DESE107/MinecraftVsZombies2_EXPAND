@@ -1196,6 +1196,32 @@ namespace MVZ2.Vanilla.Entities
         #endregion
 
         #region 魅惑
+        // 魅惑等级需大于目标的魅惑抗性等级才能生效。
+        private static bool CanApplyCharm(Entity entity, int charmLevel)
+        {
+            return charmLevel > entity.GetCharmResistanceLevel();
+        }
+
+        // 带魅惑等级的魅惑：目标抗性不足时不施加 buff 并返回 false（不播放任何反馈，由调用方处理）。
+        public static bool CharmPermanent(this Entity entity, int faction, ILevelSourceReference? source, int charmLevel)
+        {
+            if (!CanApplyCharm(entity, charmLevel))
+                return false;
+            var buffDefinition = entity.Level.Content.GetBuffDefinition(VanillaBuffID.Entity.charm);
+            if (buffDefinition == null || !PreApplyStatusEffect(entity, buffDefinition, source))
+                return false;
+            var buff = entity.GetFirstBuff(buffDefinition);
+            if (buff == null)
+            {
+                buff = entity.AddBuff(buffDefinition);
+            }
+            CharmBuff.SetPermanent(buff, faction);
+            buff.Update();
+            PostApplyStatusEffect(entity, buff, source);
+            return true;
+        }
+
+        // 无视魅惑抗性的魅惑（脚本/BOSS 用），保持原有行为。
         public static void CharmPermanent(this Entity entity, int faction, ILevelSourceReference? source)
         {
             var buffDefinition = entity.Level.Content.GetBuffDefinition(VanillaBuffID.Entity.charm);
@@ -1209,6 +1235,25 @@ namespace MVZ2.Vanilla.Entities
             CharmBuff.SetPermanent(buff, faction);
             buff.Update();
             PostApplyStatusEffect(entity, buff, source);
+        }
+
+        // 带魅惑等级的魅惑：目标抗性不足时不施加 buff 并返回 false（不播放任何反馈，由调用方处理）。
+        public static bool CharmWithController(this Entity entity, Entity controller, ILevelSourceReference? source, int charmLevel)
+        {
+            if (!CanApplyCharm(entity, charmLevel))
+                return false;
+            var buffDefinition = entity.Level.Content.GetBuffDefinition(VanillaBuffID.Entity.charm);
+            if (buffDefinition == null || !PreApplyStatusEffect(entity, buffDefinition, source))
+                return false;
+            var buff = entity.GetFirstBuff(buffDefinition);
+            if (buff == null)
+            {
+                buff = entity.AddBuff(buffDefinition);
+            }
+            CharmBuff.SetController(buff, controller);
+            buff.Update();
+            PostApplyStatusEffect(entity, buff, source);
+            return true;
         }
 
         public static void CharmWithController(this Entity entity, Entity controller, ILevelSourceReference? source)

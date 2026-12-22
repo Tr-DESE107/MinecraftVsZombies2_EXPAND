@@ -316,6 +316,26 @@
             <value value="7" name="紫光" description="需要频率等级 &lt;color=purple&gt;7&lt;/color&gt;，被&lt;color=purple&gt;紫&lt;/color&gt;光照亮时显形" sprite="mvz2:ui/almanac/EXPAND_Tag/lightLevel[7]" backgroundColor="#8c00ff" />
         </enum>
 
+        <!-- 魅惑等级 tag：图标未定稿，sprite 暂用通用背景占位，后续替换 -->
+        <tag id="charmLevel" name="魅惑等级" enum="mvz2:charmLevel" priority="3500">
+            <background sprite="mvz2:ui/almanac/EXPAND_Tag/EXPANDTagBackgrounds[5]" />
+        </tag>
+        <enum id="charmLevel" type="int">
+            <value value="1" name="一级魅惑" description="可施加 &lt;color=#ff69b4&gt;1&lt;/color&gt; 级魅惑，无法魅惑能抵抗 &lt;color=#ff69b4&gt;1&lt;/color&gt; 级及以上魅惑的实体" sprite="mvz2:ui/almanac/EXPAND_Tag/EXPANDTagBackgrounds[5]" backgroundColor="#ff69b4" />
+            <value value="2" name="二级魅惑" description="可施加 &lt;color=#ff69b4&gt;2&lt;/color&gt; 级魅惑，可无视 &lt;color=#ff69b4&gt;1&lt;/color&gt; 级魅惑抵抗" sprite="mvz2:ui/almanac/EXPAND_Tag/EXPANDTagBackgrounds[5]" backgroundColor="#ff1493" />
+            <value value="3" name="三级魅惑" description="可施加 &lt;color=#ff69b4&gt;3&lt;/color&gt; 级魅惑，仅控制免疫实体可以抵抗" sprite="mvz2:ui/almanac/EXPAND_Tag/EXPANDTagBackgrounds[5]" backgroundColor="#c71585" />
+        </enum>
+
+        <!-- 魅惑抵抗等级 tag：图标未定稿，sprite 暂用通用背景占位，后续替换 -->
+        <tag id="charmResistanceLevel" name="魅惑抵抗" enum="mvz2:charmResistanceLevel" priority="3500">
+            <background sprite="mvz2:ui/almanac/EXPAND_Tag/EXPANDTagBackgrounds[5]" />
+        </tag>
+        <enum id="charmResistanceLevel" type="int">
+            <value value="1" name="抵抗一级魅惑" description="可抵抗 &lt;color=#c8a2c8&gt;1&lt;/color&gt; 级魅惑（如反逆者光球），但会被 &lt;color=#c8a2c8&gt;2&lt;/color&gt; 级及以上魅惑命中" sprite="mvz2:ui/almanac/EXPAND_Tag/EXPANDTagBackgrounds[5]" backgroundColor="#c8a2c8" />
+            <value value="2" name="抵抗二级魅惑" description="可抵抗 &lt;color=#c8a2c8&gt;2&lt;/color&gt; 级及以下魅惑（如金苹果），但会被 &lt;color=#c8a2c8&gt;3&lt;/color&gt; 级魅惑命中" sprite="mvz2:ui/almanac/EXPAND_Tag/EXPANDTagBackgrounds[5]" backgroundColor="#b088b0" />
+            <value value="3" name="抵抗三级魅惑" description="可抵抗任意魅惑（等同控制免疫）" sprite="mvz2:ui/almanac/EXPAND_Tag/EXPANDTagBackgrounds[5]" backgroundColor="#996699" />
+        </enum>
+
 
         <enum id="mass" type="int">
             <value value="-2" name="很轻" description="受到的击退极大" sprite="mvz2:ui/almanac/mass_tags[0]" backgroundColor="#696a7f" />

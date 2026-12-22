@@ -2086,6 +2086,9 @@ MonoBehaviour:
   - name: characters/EXPAND_Characters/CrazyVillager_ChineseNewYear
     texture: {fileID: 2800000, guid: dc3e837e38e396f4ab8cb7af2c11cfe8, type: 3}
     tags: []
+  - name: characters/EXPAND_Characters/CrazyVillager_Mechanic
+    texture: {fileID: 2800000, guid: 60e8643bcb1d5d0408a1c9bf9e982843, type: 3}
+    tags: []
   - name: characters/EXPAND_Characters/CrazyVillager_Miner
     texture: {fileID: 2800000, guid: ae7c216a6376c9e4e9ca2443933e00c9, type: 3}
     tags: []
@@ -3241,9 +3244,6 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/FutoZombie
     texture: {fileID: 2800000, guid: f7db24b731a9084429510f941cef1b61, type: 3}
     tags: []
-  - name: entity/EXPAND_Enemy/FutoZombieHat
-    texture: {fileID: 2800000, guid: 0fc1d4c03fb3ec949ab7b661f3d2927f, type: 3}
-    tags: []
   - name: entity/EXPAND_Enemy/Heads_EXPAND
     texture: {fileID: 2800000, guid: 99922579875e5484a9060a6a44afba78, type: 3}
     tags: []
@@ -3252,12 +3252,6 @@ MonoBehaviour:
     tags: []
   - name: entity/EXPAND_Enemy/Husk
     texture: {fileID: 2800000, guid: 726a4f9a95e028c4fbdf2f52183acded, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KoishiSkeleton
-    texture: {fileID: 2800000, guid: eb4d7b275c641bc418eeaaa83a405416, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KoishiSkeletonHat
-    texture: {fileID: 2800000, guid: 6cf8c928638c1434a97d96d876bd954f, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/LEOLau
     texture: {fileID: 2800000, guid: fd9ad7c66df138e4089d9de9d50b3639, type: 3}
@@ -3285,9 +3279,6 @@ MonoBehaviour:
     tags: []
   - name: entity/EXPAND_Enemy/SamuraiZombie
     texture: {fileID: 2800000, guid: 0092d96c8f3c343468247995cf274e1d, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SatoriSkeleton
-    texture: {fileID: 2800000, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/SpiderQueen
     texture: {fileID: 2800000, guid: 4d44ee70be474aa42a441d61c0ad08f7, type: 3}
@@ -4144,6 +4135,9 @@ MonoBehaviour:
   - name: entity/armor/EXPAND_armor/DrownedJockeyHelmet
     texture: {fileID: 2800000, guid: caf46dc44e4d1ad4da351c4e6a996512, type: 3}
     tags: []
+  - name: entity/armor/EXPAND_armor/FutoZombieHat
+    texture: {fileID: 2800000, guid: 0fc1d4c03fb3ec949ab7b661f3d2927f, type: 3}
+    tags: []
   - name: entity/armor/EXPAND_armor/GoldenHelmet
     texture: {fileID: 2800000, guid: 9e9e1ca0468eacb4c8a7f5a7275539ce, type: 3}
     tags: []
@@ -4167,6 +4161,9 @@ MonoBehaviour:
     tags: []
   - name: entity/armor/EXPAND_armor/KingSkeletonCrown
     texture: {fileID: 2800000, guid: f1cfdcfbaf466c34a9c3a526d15daa56, type: 3}
+    tags: []
+  - name: entity/armor/EXPAND_armor/KoishiSkeletonHat
+    texture: {fileID: 2800000, guid: 6cf8c928638c1434a97d96d876bd954f, type: 3}
     tags: []
   - name: entity/armor/EXPAND_armor/MannequinCannon
     texture: {fileID: 2800000, guid: 806b878d92e83964e80151c096c7d48a, type: 3}
@@ -4576,11 +4573,17 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/C6/Balloon
     texture: {fileID: 2800000, guid: 84a592dd8e4487b4daeb56d239c14555, type: 3}
     tags: []
+  - name: entity/EXPAND_Enemy/C6/KoishiSkeleton
+    texture: {fileID: 2800000, guid: eb4d7b275c641bc418eeaaa83a405416, type: 3}
+    tags: []
   - name: entity/EXPAND_Enemy/C6/NetherHunter
     texture: {fileID: 2800000, guid: f8e0894f904137a429e0d7e436ee9f3d, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/C6/NetherMage
     texture: {fileID: 2800000, guid: d2858ffdd8ba89a40a81bd2188feb7c9, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C6/SatoriSkeleton
+    texture: {fileID: 2800000, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/C6/WraithArcher
     texture: {fileID: 2800000, guid: e3542035435c8c642b228f47a21b0db5, type: 3}
@@ -8768,6 +8771,10 @@ MonoBehaviour:
   - name: characters/EXPAND_Characters/CrazyVillager_ChineseNewYear
     index: 0
     sprite: {fileID: 21300000, guid: dc3e837e38e396f4ab8cb7af2c11cfe8, type: 3}
+    tags: []
+  - name: characters/EXPAND_Characters/CrazyVillager_Mechanic
+    index: 0
+    sprite: {fileID: 21300000, guid: 60e8643bcb1d5d0408a1c9bf9e982843, type: 3}
     tags: []
   - name: characters/EXPAND_Characters/CrazyVillager_Miner
     index: 0
@@ -13255,10 +13262,6 @@ MonoBehaviour:
     index: 5
     sprite: {fileID: -733248409, guid: f7db24b731a9084429510f941cef1b61, type: 3}
     tags: []
-  - name: entity/EXPAND_Enemy/FutoZombieHat
-    index: 0
-    sprite: {fileID: 318647315, guid: 0fc1d4c03fb3ec949ab7b661f3d2927f, type: 3}
-    tags: []
   - name: entity/EXPAND_Enemy/Heads_EXPAND
     index: 0
     sprite: {fileID: 720236074, guid: 99922579875e5484a9060a6a44afba78, type: 3}
@@ -13358,38 +13361,6 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/Husk
     index: 4
     sprite: {fileID: -381921186, guid: 726a4f9a95e028c4fbdf2f52183acded, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KoishiSkeleton
-    index: 0
-    sprite: {fileID: -1733577368, guid: eb4d7b275c641bc418eeaaa83a405416, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KoishiSkeleton
-    index: 1
-    sprite: {fileID: -1660606203, guid: eb4d7b275c641bc418eeaaa83a405416, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KoishiSkeleton
-    index: 2
-    sprite: {fileID: -621698746, guid: eb4d7b275c641bc418eeaaa83a405416, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KoishiSkeleton
-    index: 3
-    sprite: {fileID: 850538711, guid: eb4d7b275c641bc418eeaaa83a405416, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KoishiSkeleton
-    index: 4
-    sprite: {fileID: 1635641871, guid: eb4d7b275c641bc418eeaaa83a405416, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KoishiSkeleton
-    index: 5
-    sprite: {fileID: 1128175431, guid: eb4d7b275c641bc418eeaaa83a405416, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KoishiSkeletonHat
-    index: 0
-    sprite: {fileID: 86213355, guid: 6cf8c928638c1434a97d96d876bd954f, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/KoishiSkeletonHat
-    index: 1
-    sprite: {fileID: -961003405, guid: 6cf8c928638c1434a97d96d876bd954f, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/LEOLau
     index: 0
@@ -13702,30 +13673,6 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/SamuraiZombie
     index: 4
     sprite: {fileID: -1808796182, guid: 0092d96c8f3c343468247995cf274e1d, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SatoriSkeleton
-    index: 0
-    sprite: {fileID: -251116180, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SatoriSkeleton
-    index: 1
-    sprite: {fileID: -1146960586, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SatoriSkeleton
-    index: 2
-    sprite: {fileID: 2080753590, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SatoriSkeleton
-    index: 3
-    sprite: {fileID: -552761537, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SatoriSkeleton
-    index: 4
-    sprite: {fileID: -2027460502, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
-    tags: []
-  - name: entity/EXPAND_Enemy/SatoriSkeleton
-    index: 5
-    sprite: {fileID: 1618086930, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/SpiderQueen
     index: 0
@@ -15978,6 +15925,10 @@ MonoBehaviour:
     index: 2
     sprite: {fileID: -119236699, guid: caf46dc44e4d1ad4da351c4e6a996512, type: 3}
     tags: []
+  - name: entity/armor/EXPAND_armor/FutoZombieHat
+    index: 0
+    sprite: {fileID: 318647315, guid: 0fc1d4c03fb3ec949ab7b661f3d2927f, type: 3}
+    tags: []
   - name: entity/armor/EXPAND_armor/GoldenHelmet
     index: 0
     sprite: {fileID: 1649289403, guid: 9e9e1ca0468eacb4c8a7f5a7275539ce, type: 3}
@@ -16041,6 +15992,14 @@ MonoBehaviour:
   - name: entity/armor/EXPAND_armor/KingSkeletonCrown
     index: 2
     sprite: {fileID: -820999370, guid: f1cfdcfbaf466c34a9c3a526d15daa56, type: 3}
+    tags: []
+  - name: entity/armor/EXPAND_armor/KoishiSkeletonHat
+    index: 0
+    sprite: {fileID: 86213355, guid: 6cf8c928638c1434a97d96d876bd954f, type: 3}
+    tags: []
+  - name: entity/armor/EXPAND_armor/KoishiSkeletonHat
+    index: 1
+    sprite: {fileID: -961003405, guid: 6cf8c928638c1434a97d96d876bd954f, type: 3}
     tags: []
   - name: entity/armor/EXPAND_armor/MannequinCannon
     index: 0
@@ -18622,6 +18581,30 @@ MonoBehaviour:
     index: 5
     sprite: {fileID: -1782127867, guid: 84a592dd8e4487b4daeb56d239c14555, type: 3}
     tags: []
+  - name: entity/EXPAND_Enemy/C6/KoishiSkeleton
+    index: 0
+    sprite: {fileID: -1733577368, guid: eb4d7b275c641bc418eeaaa83a405416, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C6/KoishiSkeleton
+    index: 1
+    sprite: {fileID: -1660606203, guid: eb4d7b275c641bc418eeaaa83a405416, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C6/KoishiSkeleton
+    index: 2
+    sprite: {fileID: -621698746, guid: eb4d7b275c641bc418eeaaa83a405416, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C6/KoishiSkeleton
+    index: 3
+    sprite: {fileID: 850538711, guid: eb4d7b275c641bc418eeaaa83a405416, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C6/KoishiSkeleton
+    index: 4
+    sprite: {fileID: 1635641871, guid: eb4d7b275c641bc418eeaaa83a405416, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C6/KoishiSkeleton
+    index: 5
+    sprite: {fileID: 1128175431, guid: eb4d7b275c641bc418eeaaa83a405416, type: 3}
+    tags: []
   - name: entity/EXPAND_Enemy/C6/NetherHunter
     index: 0
     sprite: {fileID: 1514042077, guid: f8e0894f904137a429e0d7e436ee9f3d, type: 3}
@@ -18673,6 +18656,30 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/C6/NetherMage
     index: 4
     sprite: {fileID: -539297711, guid: d2858ffdd8ba89a40a81bd2188feb7c9, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C6/SatoriSkeleton
+    index: 0
+    sprite: {fileID: -251116180, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C6/SatoriSkeleton
+    index: 1
+    sprite: {fileID: -1146960586, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C6/SatoriSkeleton
+    index: 2
+    sprite: {fileID: 2080753590, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C6/SatoriSkeleton
+    index: 3
+    sprite: {fileID: -552761537, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C6/SatoriSkeleton
+    index: 4
+    sprite: {fileID: -2027460502, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C6/SatoriSkeleton
+    index: 5
+    sprite: {fileID: 1618086930, guid: f45535bda8b2e7348a82a266e2027951, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/C6/WraithArcher
     index: 0

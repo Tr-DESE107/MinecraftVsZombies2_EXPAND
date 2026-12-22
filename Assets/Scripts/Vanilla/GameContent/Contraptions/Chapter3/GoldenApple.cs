@@ -47,12 +47,18 @@ namespace MVZ2.GameContent.Contraptions
                 return;
             if (target.IsAIFrozen())
                 return;
+            // 金苹果为 2 级魅惑：抗性等级 >= 2 的目标（如控制免疫实体）无法被魅惑，金苹果不消耗
+            if (enemy.GetCharmResistanceLevel() >= CharmLevels.GOLDEN_APPLE)
+            {
+                enemy.PlaySound(VanillaSoundID.mindClear);
+                return;
+            }
             if (target.IsEvoked())
             {
                 enemy.Neutralize();
                 var mutant = target.Spawn(VanillaEnemyID.mutantZombie, enemy.Position)?.Let(e =>
                 {
-                    e.CharmPermanent(target.GetFaction(), new EntitySourceReference(target));
+                    e.CharmPermanent(target.GetFaction(), new EntitySourceReference(target), CharmLevels.GOLDEN_APPLE);
                     e.InflictRegenerationBuff(2f, 60000, new EntitySourceReference(target));
                 });
                 enemy.Spawn(VanillaEffectID.mindControlLines, enemy.GetCenter());
@@ -63,7 +69,7 @@ namespace MVZ2.GameContent.Contraptions
             else
             {
                 enemy.Neutralize();
-                enemy.CharmPermanent(target.GetFaction(), new EntitySourceReference(target));
+                enemy.CharmPermanent(target.GetFaction(), new EntitySourceReference(target), CharmLevels.GOLDEN_APPLE);
                 enemy.InflictRegenerationBuff(2f, 60000, new EntitySourceReference(target));
                 enemy.Spawn(VanillaEffectID.mindControlLines, enemy.GetCenter());
                 enemy.PlaySound(VanillaSoundID.charmed);

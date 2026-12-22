@@ -14,6 +14,9 @@ namespace MVZ2.GameContent.Buffs.Contraptions
         public GlowstoneProtected(string nsp, string name) : base(nsp, name)
         {
             AddModifier(new BooleanModifier(VanillaEntityProps.LOYAL, true));
+            // 荧石保护使器械能抵抗 1 级魅惑（反逆者光球），但 2 级魅惑（金苹果）仍可生效。
+            // 此处提供的 loyal 用于 Boss/塔罗等忠诚目标过滤，不参与魅惑抗性折算
+            AddModifier(new IntModifier(VanillaEntityProps.CHARM_RESISTANCE_LEVEL, IntegerOperator.Set, 1));
         }
     }
 }

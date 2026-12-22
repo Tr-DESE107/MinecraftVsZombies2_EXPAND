@@ -1306,7 +1306,7 @@ MonoBehaviour:
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 0fc1d4c03fb3ec949ab7b661f3d2927f
-    m_Address: mvz2:entity/EXPAND_Enemy/FutoZombieHat
+    m_Address: mvz2:entity/armor/EXPAND_armor/FutoZombieHat
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -2235,6 +2235,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 18c5864824ff9b64581a0d6f69f4639b
+    m_Address: mvz2:mobile_blueprint/KoishiSkeleton
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 18e442e79747eb44a8b49ed5ec2c41dd
     m_Address: mvz2:entity/effect/SoulFreeze
@@ -3986,7 +3993,7 @@ MonoBehaviour:
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 2d8619fd1fe4ac24a977d248810108eb
-    m_Address: mvz2:enemy/EXPAND/SatoriSkeleton
+    m_Address: mvz2:enemy/palace/SatoriSkeleton
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -8631,6 +8638,13 @@ MonoBehaviour:
     - Main
     - Sound
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 60e8643bcb1d5d0408a1c9bf9e982843
+    m_Address: mvz2:characters/EXPAND_Characters/CrazyVillager_Mechanic
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 610273fe8572b5d4abc29354cc157783
     m_Address: mvz2:artifacts/broken_lock
     m_ReadOnly: 0
@@ -9514,7 +9528,7 @@ MonoBehaviour:
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 6cf8c928638c1434a97d96d876bd954f
-    m_Address: mvz2:entity/EXPAND_Enemy/KoishiSkeletonHat
+    m_Address: mvz2:entity/armor/EXPAND_armor/KoishiSkeletonHat
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -14993,7 +15007,7 @@ MonoBehaviour:
     - Model
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: ad875f64944dc81439800ab623ed2615
-    m_Address: mvz2:enemy/EXPAND/KoishiSkeleton
+    m_Address: mvz2:enemy/palace/KoishiSkeleton
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -20157,7 +20171,7 @@ MonoBehaviour:
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: eb4d7b275c641bc418eeaaa83a405416
-    m_Address: mvz2:entity/EXPAND_Enemy/KoishiSkeleton
+    m_Address: mvz2:entity/EXPAND_Enemy/C6/KoishiSkeleton
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -20695,6 +20709,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: f13ff1855d4491a4d893b4804e77bb54
+    m_Address: mvz2:mobile_blueprint/SatoriSkeleton
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: f14a7915d621a6d41b9c33aa5e927a0c
     m_Address: mvz2:store/background_kourindou
     m_ReadOnly: 0
@@ -20948,7 +20969,7 @@ MonoBehaviour:
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: f45535bda8b2e7348a82a266e2027951
-    m_Address: mvz2:entity/EXPAND_Enemy/SatoriSkeleton
+    m_Address: mvz2:entity/EXPAND_Enemy/C6/SatoriSkeleton
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main

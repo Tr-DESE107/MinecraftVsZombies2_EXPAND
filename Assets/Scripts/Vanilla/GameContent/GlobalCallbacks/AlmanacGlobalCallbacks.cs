@@ -77,12 +77,25 @@ namespace MVZ2.GameContent.GlobalCallbacks
             {
                 tags.Add(new AlmanacEntryTagInfo(VanillaAlmanacTagID.lightSource));
             }
-            // 光照频率：读取 entities.xml 的 <int name="mvz2:lightLevel" .../>，>=0 才出 tag    
-            // 多形态器械(如火焰发射器)的其它等级由图鉴条目 XML 手动补 <tag>，与此处自动生成的等级并列不冲突    
+            // 光照频率：读取 entities.xml 的 <int name="mvz2:lightLevel" .../>，>=0 才出 tag
+            // 多形态器械(如火焰发射器)的其它等级由图鉴条目 XML 手动补 <tag>，与此处自动生成的等级并列不冲突
             var lightLevel = entityDef.GetLightLevel();
             if (lightLevel >= 0)
             {
                 tags.Add(new AlmanacEntryTagInfo(VanillaAlmanacTagID.lightLevel, lightLevel.ToString()));
+            }
+            // 魅惑等级：读取 entities.xml 的 <int name="mvz2:CharmLevel" .../>，>0 才出 tag（图标未定稿，先预留接口）
+            var charmLevel = entityDef.GetCharmLevel();
+            if (charmLevel > 0)
+            {
+                tags.Add(new AlmanacEntryTagInfo(VanillaAlmanacTagID.charmLevel, charmLevel.ToString()));
+            }
+            // 魅惑抵抗等级：读取 entities.xml 的 <int name="mvz2:CharmResistanceLevel" .../>，
+            // 定义级 loyal（忠诚）折算为 3，>0 才出 tag（图标未定稿，先预留接口）
+            var charmResistanceLevel = entityDef.GetCharmResistanceLevel();
+            if (charmResistanceLevel > 0)
+            {
+                tags.Add(new AlmanacEntryTagInfo(VanillaAlmanacTagID.charmResistanceLevel, charmResistanceLevel.ToString()));
             }
             // 火焰
             if (entityDef.IsFire())

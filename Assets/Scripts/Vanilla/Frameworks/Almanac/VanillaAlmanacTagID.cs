@@ -41,6 +41,8 @@ namespace MVZ2.Vanilla.Almanac
         public static readonly NamespaceID producer = Get("producer");
         public static readonly NamespaceID lightLevel = Get("lightLevel");
         public static readonly NamespaceID wraithLightLevel = Get("wraithLightLevel");
+        public static readonly NamespaceID charmLevel = Get("charmLevel");
+        public static readonly NamespaceID charmResistanceLevel = Get("charmResistanceLevel");
 
         private static NamespaceID Get(string name)
         {

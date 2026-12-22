@@ -67,7 +67,7 @@ namespace MVZ2.GameContent.Projectiles
                 target.PlaySound(VanillaSoundID.mindClear);
                 return;
             }
-            target.CharmWithController(mesmerizer, new EntitySourceReference(projectile));
+            target.CharmWithController(mesmerizer, new EntitySourceReference(projectile), CharmLevels.ORB);
             target.PlaySound(VanillaSoundID.mindControl);
         }
         public override void PostDeath(Entity entity, DeathInfo damageInfo)
@@ -80,10 +80,13 @@ namespace MVZ2.GameContent.Projectiles
         }
         public static bool CanControl(Entity mesmerizer, Entity target)
         {
-            // 无敌目标（如吃了铁幕/无敌蓝图的重装兵器）免疫反逆者光球的控制  
+            // 无敌目标（如吃了铁幕/无敌蓝图的重装兵器）免疫反逆者光球的控制
             if (target.GetProperty<bool>(EngineEntityProps.INVINCIBLE))
                 return false;
-            return !target.IsLoyal() && target != mesmerizer && !target.IsCharmed() && (target.Type == EntityTypes.PLANT || target.Type == EntityTypes.ENEMY || target.Type == EntityTypes.OBSTACLE);
+            // 光球为 1 级魅惑：抗性等级 >= 1 的目标（如荧石保护的器械、武僧僵尸）无法被魅惑
+            if (target.GetCharmResistanceLevel() >= CharmLevels.ORB)
+                return false;
+            return target != mesmerizer && !target.IsCharmed() && (target.Type == EntityTypes.PLANT || target.Type == EntityTypes.ENEMY || target.Type == EntityTypes.OBSTACLE);
         }
         public static void SetStateTimer(Entity entity, FrameTimer timer) => entity.SetBehaviourField(ID, PROP_STATE_TIMER, timer);
         public static FrameTimer? GetStateTimer(Entity entity) => entity.GetBehaviourField<FrameTimer>(ID, PROP_STATE_TIMER);

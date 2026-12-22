@@ -33,6 +33,13 @@ namespace MVZ2.GameContent.Enemies
                 ignoreLowEnemy = false,
                 colliderFilter = (p, c) => ColliderFilter(p.entity, c)
             };
+            charmDetector = new DispenserDetector()
+            {
+                mask = EntityCollisionHelper.MASK_PLANT | EntityCollisionHelper.MASK_ENEMY | EntityCollisionHelper.MASK_OBSTACLE,
+                ignoreHighEnemy = false,
+                ignoreLowEnemy = false,
+                colliderFilter = (p, c) => CharmingColliderFilter(p.entity, c)
+            };
         }
 
         public override void Init(Entity entity)
@@ -49,7 +56,9 @@ namespace MVZ2.GameContent.Enemies
                 var stateTimer = GetStateTimer(entity);
                 if (stateTimer.RunToExpiredAndNotNull(entity.GetAttackSpeed()))
                 {
-                    var target = detector.DetectEntityWithTheLeast(entity, t => Mathf.Abs(entity.Position.x - t.Position.x));
+                    // 优先索敌可被魅惑的目标；无可魅惑目标时也会对任意敌对目标发射光球
+                    var target = charmDetector.DetectEntityWithTheLeast(entity, t => Mathf.Abs(entity.Position.x - t.Position.x))
+                        ?? detector.DetectEntityWithTheLeast(entity, t => Mathf.Abs(entity.Position.x - t.Position.x));
                     if (target == null)
                     {
                         stateTimer.Frame = CONTROL_DETECT_TIME;
@@ -93,16 +102,23 @@ namespace MVZ2.GameContent.Enemies
             stateTimer?.Reset();
             entity.SetCasting(false);
         }
+        // 常规索敌：任意非地板实体，无论能否被魅惑
         private bool ColliderFilter(Entity self, IEntityCollider collider)
         {
             if (!collider.IsForMain())
                 return false;
             var target = collider.Entity;
-            if (!CompellingOrb.CanControl(self, target))
-                return false;
             if (target.IsFloor())
                 return false;
             return true;
+        }
+        // 优先索敌：可被光球魅惑的目标
+        private bool CharmingColliderFilter(Entity self, IEntityCollider collider)
+        {
+            if (!ColliderFilter(self, collider))
+                return false;
+            var target = collider.Entity;
+            return CompellingOrb.CanControl(self, target);
         }
 
         public static void SetOrb(Entity entity, EntityID value) => entity.SetBehaviourField(ID, PROP_ORB, value);
@@ -118,6 +134,7 @@ namespace MVZ2.GameContent.Enemies
         public const int STATE_MELEE_ATTACK = LogicEnemyStates.MELEE_ATTACK;
         public const int STATE_CAST = LogicEnemyStates.CAST;
         private Detector detector;
+        private Detector charmDetector;
         public static readonly NamespaceID ID = VanillaEnemyID.AngryReverser;
         public static readonly VanillaEntityPropertyMeta<EntityID> PROP_ORB = new VanillaEntityPropertyMeta<EntityID>("Orb");
         public static readonly VanillaEntityPropertyMeta<FrameTimer> PROP_STATE_TIMER = new VanillaEntityPropertyMeta<FrameTimer>("StateTimer");

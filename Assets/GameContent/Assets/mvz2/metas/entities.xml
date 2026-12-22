@@ -25,6 +25,7 @@
 
                 <int name="mvz2:cost" value="0" />
                 <int name="mvz2:triggerCost" value="0" />
+                <int name="mvz2:CharmResistanceLevel" value="0" />
                 <id name="mvz2:rechargeId" value="mvz2:none" />
                 <float name="mvz2:WaterFloatThreshold" value="0.33333" />
             </properties>
@@ -58,6 +59,7 @@
                 <id name="mvz2:deathSound" value="mvz2:stone" />
                 <idArray name="mvz2:gridLayers" value="mvz2:main" />
                 <vector3 name="mvz2:model_position_offset" x="0" y="0" z="0"/>
+                <int name="mvz2:CharmResistanceLevel" value="0" />
             </properties>
         </contraption>
         <enemy type="2" parent="entity">
@@ -99,6 +101,7 @@
                 <int name="mvz2:airInteraction" value="2" />
                 <vector3 name="mvz2:model_position_offset" x="0" y="0" z="-3"/>
                 <bool name="mvz2:override_teleporter_cost" value="true" />
+                <int name="mvz2:CharmResistanceLevel" value="0" />
             </properties>
         </enemy>
         <obstacle type="3" parent="entity">
@@ -4631,6 +4634,7 @@
                 <int name="mvz2:cost" value="50" />
                 <float name="mvz2:maxHealth" value="300" />
                 <int name="mvz2:waterInteraction" value="2" />
+                <int name="mvz2:CharmResistanceLevel" value="1" />
             </properties>
         </entity>
         <entity template="zombie" id="LeatherMonkZombie" name="武僧皮帽僵尸" deathMessage="洒家今日便要开荤了！">
