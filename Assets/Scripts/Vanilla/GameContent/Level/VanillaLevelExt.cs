@@ -240,6 +240,10 @@ namespace MVZ2.Vanilla.Level
             {
                 flagEnemyID = VanillaEnemyID.AncientGhost;
             }
+            else if (areaID == VanillaAreaID.mountain)
+            {
+                flagEnemyID = VanillaEnemyID.DivingDrownedCoach;
+            }
 
             return level.Spawn(flagEnemyID, pos, null);
         }

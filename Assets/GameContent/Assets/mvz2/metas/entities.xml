@@ -5165,7 +5165,7 @@
         </entity>
         
         <!-- EXPAND Enemies C7 -->
-        <entity template="zombie" id="SnorkelZombie" name="潜水僵尸" deathMessage="咕噜咕噜咕噜">
+        <entity template="zombie" id="SnorkelZombie" name="潜水僵尸" deathMessage="你要试试无装备潜水吗">
             <unlock>
                 <condition required="mvz2:level.palace_11" />
             </unlock>
@@ -5173,7 +5173,19 @@
                 <int name="mvz2:waterInteraction" value="3" />
                 <float name="mvz2:WaterFloatThreshold" value="0.9" />
                 <float name="mvz2:maxAttackHeight" value="80" />
-                <float name="mvz2:maxHealth" value="400" />
+                <float name="mvz2:maxHealth" value="350" />
+            </properties>
+        </entity>
+        <entity template="Drowned_Exp" id="DivingDrownedCoach" name="潜水溺尸教练" deathMessage="潜水区传来噩耗">
+            <unlock>
+                <condition required="mvz2:level.mountain_1" />
+            </unlock>
+            <properties>
+                <int name="mvz2:waterInteraction" value="3" />
+                <float name="mvz2:WaterFloatThreshold" value="0.9" />
+                <float name="mvz2:maxAttackHeight" value="80" />
+                <float name="mvz2:maxHealth" value="350" />
+                <id name="mvz2:starting_armor" value="mvz2:RustedIronHelmet" />
             </properties>
         </entity>
 

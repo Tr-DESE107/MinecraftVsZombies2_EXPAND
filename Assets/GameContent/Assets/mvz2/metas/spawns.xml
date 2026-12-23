@@ -617,6 +617,13 @@
         <terrain water="true" />
         <weight base="1000" />
     </entry>
+    <entry id="DivingDrownedCoach" noEndless="true">
+        <entity id="mvz2:DivingDrownedCoach" />
+        <spawn level="0" />
+        <terrain water="true" />
+        <lanes only="water"/>
+        <weight base="0" />
+    </entry>
 
     <!--EXPAND Villager-->
     <entry id="VillagerGhast" entity="mvz2:VillagerGhast">

@@ -657,6 +657,10 @@
     <model name="SnorkelZombie" type="entity" path="mvz2:enemy/mountain/SnorkelZombie" width="64" height="96" xOffset="10" yOffset="-42">
         <armorconfig>mvz2:humanoid</armorconfig>
     </model>
+    <model name="DivingDrownedCoach" type="entity" path="mvz2:enemy/mountain/DivingDrownedCoach" width="64" height="96" xOffset="10" yOffset="-42">
+        <armorconfig>mvz2:humanoid</armorconfig>
+    </model>
+    <model name="MutantDrowned" type="entity" path="mvz2:enemy/mountain/MutantDrowned" width="200" height="180" xOffset="0" yOffset="-90" />
     <model name="MegaMutantDrowned" type="entity" path="mvz2:enemy/mountain/MegaMutantDrowned" width="200" height="180" xOffset="0" yOffset="-90" />
     <model name="ZombieNautilusJockey" type="entity" path="mvz2:enemy/mountain/ZombieNautilusJockey" width="96" height="120" xOffset="10" yOffset="-64">
         <armorconfig>mvz2:humanoid</armorconfig>

@@ -4612,6 +4612,9 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/C7/AncientZombieNautilus
     texture: {fileID: 2800000, guid: 5832bd8ec2066dd4f91a39162e9ac69b, type: 3}
     tags: []
+  - name: entity/EXPAND_Enemy/C7/DivingDrownedCoach
+    texture: {fileID: 2800000, guid: c0d00853d369d924eadbb448ae19a54b, type: 3}
+    tags: []
   - name: entity/EXPAND_Enemy/C7/DrownedJockey
     texture: {fileID: 2800000, guid: 52dec79613f63e54bb082a26f5f699b0, type: 3}
     tags: []
@@ -18874,6 +18877,34 @@ MonoBehaviour:
     index: 3
     sprite: {fileID: -592864516, guid: 5832bd8ec2066dd4f91a39162e9ac69b, type: 3}
     tags: []
+  - name: entity/EXPAND_Enemy/C7/DivingDrownedCoach
+    index: 0
+    sprite: {fileID: -1670154941, guid: c0d00853d369d924eadbb448ae19a54b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/DivingDrownedCoach
+    index: 1
+    sprite: {fileID: 1698998314, guid: c0d00853d369d924eadbb448ae19a54b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/DivingDrownedCoach
+    index: 2
+    sprite: {fileID: -136107789, guid: c0d00853d369d924eadbb448ae19a54b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/DivingDrownedCoach
+    index: 3
+    sprite: {fileID: -444228499, guid: c0d00853d369d924eadbb448ae19a54b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/DivingDrownedCoach
+    index: 4
+    sprite: {fileID: -261047635, guid: c0d00853d369d924eadbb448ae19a54b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/DivingDrownedCoach
+    index: 5
+    sprite: {fileID: 1848733447, guid: c0d00853d369d924eadbb448ae19a54b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/DivingDrownedCoach
+    index: 6
+    sprite: {fileID: -36815944, guid: c0d00853d369d924eadbb448ae19a54b, type: 3}
+    tags: []
   - name: entity/EXPAND_Enemy/C7/DrownedJockey
     index: 0
     sprite: {fileID: -998453108, guid: 52dec79613f63e54bb082a26f5f699b0, type: 3}
@@ -18996,7 +19027,79 @@ MonoBehaviour:
     tags: []
   - name: entity/EXPAND_Enemy/C7/MutantDrowned
     index: 0
-    sprite: {fileID: 21300000, guid: ec300954d52b22742a3903fcbdf897b7, type: 3}
+    sprite: {fileID: -1043305011, guid: ec300954d52b22742a3903fcbdf897b7, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MutantDrowned
+    index: 1
+    sprite: {fileID: -1070993387, guid: ec300954d52b22742a3903fcbdf897b7, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MutantDrowned
+    index: 2
+    sprite: {fileID: -42758926, guid: ec300954d52b22742a3903fcbdf897b7, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MutantDrowned
+    index: 3
+    sprite: {fileID: -120563250, guid: ec300954d52b22742a3903fcbdf897b7, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MutantDrowned
+    index: 4
+    sprite: {fileID: 1751791181, guid: ec300954d52b22742a3903fcbdf897b7, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MutantDrowned
+    index: 5
+    sprite: {fileID: -1960785708, guid: ec300954d52b22742a3903fcbdf897b7, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MutantDrowned
+    index: 6
+    sprite: {fileID: -883569425, guid: ec300954d52b22742a3903fcbdf897b7, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MutantDrowned
+    index: 7
+    sprite: {fileID: 1262283743, guid: ec300954d52b22742a3903fcbdf897b7, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MutantDrowned
+    index: 8
+    sprite: {fileID: 452402327, guid: ec300954d52b22742a3903fcbdf897b7, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MutantDrowned
+    index: 9
+    sprite: {fileID: 303069798, guid: ec300954d52b22742a3903fcbdf897b7, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MutantDrowned
+    index: 10
+    sprite: {fileID: -98531615, guid: ec300954d52b22742a3903fcbdf897b7, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MutantDrowned
+    index: 11
+    sprite: {fileID: 322205759, guid: ec300954d52b22742a3903fcbdf897b7, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MutantDrowned
+    index: 12
+    sprite: {fileID: -969849466, guid: ec300954d52b22742a3903fcbdf897b7, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MutantDrowned
+    index: 13
+    sprite: {fileID: 1979538502, guid: ec300954d52b22742a3903fcbdf897b7, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MutantDrowned
+    index: 14
+    sprite: {fileID: -1307025831, guid: ec300954d52b22742a3903fcbdf897b7, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MutantDrowned
+    index: 15
+    sprite: {fileID: -1500905628, guid: ec300954d52b22742a3903fcbdf897b7, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MutantDrowned
+    index: 16
+    sprite: {fileID: 568036560, guid: ec300954d52b22742a3903fcbdf897b7, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MutantDrowned
+    index: 17
+    sprite: {fileID: 511554972, guid: ec300954d52b22742a3903fcbdf897b7, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MutantDrowned
+    index: 18
+    sprite: {fileID: 951217945, guid: ec300954d52b22742a3903fcbdf897b7, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/C7/Siren
     index: 0
