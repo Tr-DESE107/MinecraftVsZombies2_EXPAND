@@ -3,6 +3,7 @@
 using System;
 using System.Xml;
 using MVZ2.IO;
+using MVZ2Logic.Spawns;
 using PVZEngine;
 using UnityEngine;
 
@@ -28,6 +29,8 @@ namespace MVZ2.Metas
         public bool NoEndless { get; private set; }
         public SpawnTerrainMeta? Terrain { get; private set; }
         public SpawnWeightMeta? Weight { get; private set; }
+        public int LaneOnly { get; private set; }
+        public int[]? LanePriorityWeights { get; private set; }
         public static SpawnMeta? FromXmlNode(XmlNode node, string defaultNsp)
         {
             var id = node.GetAttribute("id");
@@ -78,6 +81,30 @@ namespace MVZ2.Metas
             {
                 weight = SpawnWeightMeta.FromXmlNode(weightNode);
             }
+
+            var laneOnly = 0;
+            int[]? lanePriorityWeights = null;
+            var lanesNode = node["lanes"];
+            if (lanesNode != null)
+            {
+                laneOnly = ParseLaneTerrainFlags(id, lanesNode.GetAttribute("only"));
+                lanePriorityWeights = ParseLanePriorityWeights(id, lanesNode.GetAttribute("priority"), lanesNode.GetAttribute("weight"));
+                if (laneOnly != 0 && lanePriorityWeights != null)
+                {
+                    Debug.LogWarning($"SpawnMeta {id}: <lanes> cannot have both \"only\" and \"priority\", \"only\" will be used.");
+                    lanePriorityWeights = null;
+                }
+                // 指定了水路/空路但未在 <terrain> 中放行时给出提示。
+                var laneFlags = GetLaneFlagsFromWeights(lanePriorityWeights);
+                if ((laneFlags & LogicSpawnProps.LANE_TERRAIN_WATER) != 0 && !(terrain?.Water ?? false))
+                {
+                    Debug.LogWarning($"SpawnMeta {id}: <lanes> only/priority contains water, but <terrain water=\"true\"/> is not set, water lanes will never be candidates.");
+                }
+                if ((laneFlags & LogicSpawnProps.LANE_TERRAIN_AIR) != 0 && !(terrain?.Air ?? false))
+                {
+                    Debug.LogWarning($"SpawnMeta {id}: <lanes> only/priority contains air, but <terrain air=\"true\"/> is not set, air lanes will never be candidates.");
+                }
+            }
             return new SpawnMeta(id, type)
             {
                 Entity = entity,
@@ -89,8 +116,96 @@ namespace MVZ2.Metas
                 MinSpawnWave = minWave,
                 PreviewCount = previewCount,
                 Terrain = terrain,
-                Weight = weight
+                Weight = weight,
+                LaneOnly = laneOnly,
+                LanePriorityWeights = lanePriorityWeights
             };
+        }
+        private static int ParseLaneTerrainFlags(string id, string? value)
+        {
+            if (string.IsNullOrEmpty(value))
+                return 0;
+            var flags = 0;
+            var parts = value.Split(',');
+            foreach (var part in parts)
+            {
+                switch (part.Trim().ToLowerInvariant())
+                {
+                    case "water":
+                        flags |= LogicSpawnProps.LANE_TERRAIN_WATER;
+                        break;
+                    case "land":
+                        flags |= LogicSpawnProps.LANE_TERRAIN_LAND;
+                        break;
+                    case "air":
+                        flags |= LogicSpawnProps.LANE_TERRAIN_AIR;
+                        break;
+                    default:
+                        Debug.LogWarning($"SpawnMeta {id}: unknown lane terrain type \"{part}\" in <lanes>, expected water/land/air.");
+                        break;
+                }
+            }
+            return flags;
+        }
+        // 解析优先地形与对应权重，按索引与 priority 列表配对；未填的权重使用默认值。
+        private static int[]? ParseLanePriorityWeights(string id, string? priority, string? weights)
+        {
+            if (string.IsNullOrEmpty(priority))
+            {
+                if (!string.IsNullOrEmpty(weights))
+                {
+                    Debug.LogWarning($"SpawnMeta {id}: <lanes> weight has no effect without \"priority\".");
+                }
+                return null;
+            }
+            var terrains = priority.Split(',');
+            var weightTexts = string.IsNullOrEmpty(weights) ? Array.Empty<string>() : weights.Split(',');
+            var result = new int[3];
+            for (int i = 0; i < terrains.Length; i++)
+            {
+                var weight = LogicSpawnProps.LANE_PRIORITY_DEFAULT_WEIGHT;
+                if (i < weightTexts.Length)
+                {
+                    if (!int.TryParse(weightTexts[i].Trim(), out weight) || weight <= 0)
+                    {
+                        Debug.LogWarning($"SpawnMeta {id}: invalid lane priority weight \"{weightTexts[i]}\", using default {LogicSpawnProps.LANE_PRIORITY_DEFAULT_WEIGHT}.");
+                        weight = LogicSpawnProps.LANE_PRIORITY_DEFAULT_WEIGHT;
+                    }
+                }
+                switch (terrains[i].Trim().ToLowerInvariant())
+                {
+                    case "water":
+                        result[0] = weight;
+                        break;
+                    case "land":
+                        result[1] = weight;
+                        break;
+                    case "air":
+                        result[2] = weight;
+                        break;
+                    default:
+                        Debug.LogWarning($"SpawnMeta {id}: unknown lane terrain type \"{terrains[i]}\" in <lanes>, expected water/land/air.");
+                        break;
+                }
+            }
+            if (weightTexts.Length > terrains.Length)
+            {
+                Debug.LogWarning($"SpawnMeta {id}: <lanes> has more weight values ({weightTexts.Length}) than priority terrains ({terrains.Length}), extra values are ignored.");
+            }
+            return result;
+        }
+        private static int GetLaneFlagsFromWeights(int[]? weights)
+        {
+            if (weights == null)
+                return 0;
+            var flags = 0;
+            if (weights.Length > 0 && weights[0] > 0)
+                flags |= LogicSpawnProps.LANE_TERRAIN_WATER;
+            if (weights.Length > 1 && weights[1] > 0)
+                flags |= LogicSpawnProps.LANE_TERRAIN_LAND;
+            if (weights.Length > 2 && weights[2] > 0)
+                flags |= LogicSpawnProps.LANE_TERRAIN_AIR;
+            return flags;
         }
     }
     public class SpawnTerrainMeta

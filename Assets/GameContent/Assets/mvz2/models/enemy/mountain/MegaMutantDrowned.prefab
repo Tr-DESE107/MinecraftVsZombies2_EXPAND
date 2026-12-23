@@ -185,6 +185,10 @@ PrefabInstance:
       propertyPath: sprites.Array.data[2]
       value: 
       objectReference: {fileID: 1174818698, guid: 4f37f60ef652ef742bfa0f7929a94fe9, type: 3}
+    - target: {fileID: 5009995267738991530, guid: 5b197e2b4a8161c4e8f1808052883a63, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 1484931262, guid: 4f37f60ef652ef742bfa0f7929a94fe9, type: 3}
     - target: {fileID: 5026431102385192122, guid: 5b197e2b4a8161c4e8f1808052883a63, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -276,7 +280,7 @@ PrefabInstance:
     - target: {fileID: 6832615838901575277, guid: 5b197e2b4a8161c4e8f1808052883a63, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -489567102, guid: abbc33df2cd585342a1278ffb2b9f4b8, type: 3}
+      objectReference: {fileID: 1513425386, guid: 4f37f60ef652ef742bfa0f7929a94fe9, type: 3}
     - target: {fileID: 7023629671900661716, guid: 5b197e2b4a8161c4e8f1808052883a63, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -309,6 +313,10 @@ PrefabInstance:
       propertyPath: sprites.Array.data[2]
       value: 
       objectReference: {fileID: 1416367143, guid: 4f37f60ef652ef742bfa0f7929a94fe9, type: 3}
+    - target: {fileID: 9213634906671326995, guid: 5b197e2b4a8161c4e8f1808052883a63, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: 7215516241914704323, guid: 5b197e2b4a8161c4e8f1808052883a63, type: 3}

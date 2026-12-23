@@ -4878,28 +4878,6 @@
             </properties>
         </entity>
 
-        <entity template="Drowned_Exp" id="SquidDrowned" name="鱿鱼溺尸" deathMessage="你被鱿鱼缠住了！">
-            <unlock>
-                <condition required="mvz2:level.MutantCrisis" />
-            </unlock>
-            <behaviours>
-                <behaviour operator="add" id="mvz2:enemy_melee" />
-                <behaviour operator="add" id="mvz2:pop_captain/animation" />
-            </behaviours>
-            <properties>
-                <float name="mvz2:maxHealth" value="1000" />
-                <float name="mvz2:damage" value="200" />
-                <float name="mvz2:attackSpeed" value="1" />
-                <float name="mvz2:speed" value="1" />
-                <float name="mvz2:mass" value="1" />
-                <id name="mvz2:shape" value="mvz2:SquidDrowned" />
-                <id name="mvz2:projectileId" value="mvz2:Squid" />
-                <id name="mvz2:Category" value="mvz2:Drowned_Exp" />
-                <vector3 name="mvz2:shotOffset" x="30" y="100" z="0" />
-                <int name="mvz2:cost" value="400" />
-            </properties>
-        </entity>
-        
         <entity template="specialEnemy" id="PirateBomb" name="海盗炸弹" deathMessage="小作坊下药就是猛">
             <unlock>
                 <condition required="mvz2:level.TrueAndFalseSteve" />
@@ -5187,79 +5165,9 @@
         </entity>
         
         <!-- EXPAND Enemies C7 -->
-        <entity template="enemy" id="ZombieNautilus" name="僵尸鹦鹉螺" deathMessage="我顶死你">
-            <unlock>
-                <condition required="mvz2:level.ship_11" />
-            </unlock>
-            <behaviours>
-                <behaviour operator="remove" id="mvz2:enemy_melee" />
-                <behaviour operator="replace" source="mvz2:enemy_state" id="mvz2:zombie_nautilus/state" />
-            </behaviours>
-            <properties>
-                <int name="mvz2:waterInteraction" value="3" />
-                <float name="mvz2:WaterFloatThreshold" value="0.18" />
-                <float name="mvz2:WaterDragMultiplier" value="0.5" />
-                <float name="mvz2:maxHealth" value="400" />
-                <vector3 name="mvz2:passengerOffset" x="0" y="18" z="0" />
-                <float name="mvz2:speed" value="2" />
-                <vector3 name="mvz2:size" x="60" y="48" z="60" />
-                <id name="mvz2:crySound" value="mvz2:ZombieNautilus_Ambient" />
-                <id name="mvz2:deathSound" value="mvz2:ZombieNautilus_Death" />
-            </properties>
-        </entity>
-
-        <entity template="enemy" id="AncientZombieNautilus" name="古代僵尸鹦鹉螺" deathMessage="远古之力觉醒">
-            <unlock>
-                <condition required="mvz2:level.ship_11" />
-            </unlock>
-            <behaviours>
-                <behaviour operator="remove" id="mvz2:enemy_melee" />
-                <behaviour operator="replace" source="mvz2:enemy_state" id="mvz2:zombie_nautilus/state" />
-            </behaviours>
-            <properties>
-                <float name="mvz2:maxHealth" value="900" />
-                <int name="mvz2:waterInteraction" value="3" />
-                <float name="mvz2:WaterFloatThreshold" value="0.18" />
-                <float name="mvz2:WaterDragMultiplier" value="0.5" />
-                <vector3 name="mvz2:passengerOffset" x="0" y="18" z="0" />
-                <float name="mvz2:speed" value="2" />
-                <vector3 name="mvz2:size" x="60" y="48" z="60" />
-                <id name="mvz2:crySound" value="mvz2:ZombieNautilus_Ambient" />
-                <id name="mvz2:deathSound" value="mvz2:ZombieNautilus_Death" />
-            </properties>
-        </entity>
-
-        <entity template="drowned" id="ZombieNautilusJockey" name="鹦鹉螺溺尸骑士" deathMessage="沉入海底">
-            <unlock>
-                <condition required="mvz2:level.ship_11" />
-            </unlock>
-            <behaviours>
-                <behaviour operator="replace" source="mvz2:enemy_state" id="mvz2:zombie_nautilus_jockey/state" />
-            </behaviours>
-            <properties>
-                <int name="mvz2:cost" value="125" />
-                <float name="mvz2:maxHealth" value="250" />
-                <id name="mvz2:starting_armor" value="mvz2:DrownedJockeyHelmet" />
-            </properties>
-        </entity>
-
-        <entity template="enemy" id="Siren" name="塞壬" deathMessage="看人不能只看脸">
-            <unlock>
-                <condition required="mvz2:level.ship_11" />
-            </unlock>
-            <behaviours>
-                <behaviour operator="remove" id="mvz2:enemy_melee" />
-            </behaviours>
-            <properties>
-                <int name="mvz2:waterInteraction" value="3" />
-                <float name="mvz2:maxHealth" value="800" />
-                <float name="mvz2:WaterFloatThreshold" value="0.18" />
-            </properties>
-        </entity>
-        
         <entity template="zombie" id="SnorkelZombie" name="潜水僵尸" deathMessage="咕噜咕噜咕噜">
             <unlock>
-                <condition required="mvz2:level.ship_11" />
+                <condition required="mvz2:level.palace_11" />
             </unlock>
             <properties>
                 <int name="mvz2:waterInteraction" value="3" />
@@ -5269,23 +5177,68 @@
             </properties>
         </entity>
 
-        <entity template="imp" id="ImpMermaidDrowned" name="美人鱼小鬼溺尸" deathMessage="电死你！">
+        <entity template="Drowned_Exp" id="SquidDrowned" name="鱿鱼溺尸" deathMessage="你被鱿鱼缠住了！">
             <unlock>
-                <condition requiredGroups="mvz2:enemy.bubble_gun_gurgle" />
+                <condition required="mvz2:level.mountain_2" />
             </unlock>
+            <behaviours>
+                <behaviour operator="add" id="mvz2:enemy_melee" />
+                <behaviour operator="add" id="mvz2:pop_captain/animation" />
+            </behaviours>
             <properties>
-                <float name="mvz2:fallResistance" value="18" />
-                <int name="mvz2:cost" value="50" />
-                <id name="mvz2:crySound" value="mvz2:drowned_cry" />
-                <id name="mvz2:deathSound" value="mvz2:drowned_death" />
+                <float name="mvz2:maxHealth" value="1000" />
+                <float name="mvz2:damage" value="200" />
+                <float name="mvz2:attackSpeed" value="1" />
+                <float name="mvz2:speed" value="1" />
+                <float name="mvz2:mass" value="1" />
+                <id name="mvz2:shape" value="mvz2:SquidDrowned" />
+                <id name="mvz2:projectileId" value="mvz2:Squid" />
+                <id name="mvz2:Category" value="mvz2:Drowned_Exp" />
+                <vector3 name="mvz2:shotOffset" x="30" y="100" z="0" />
+                <int name="mvz2:cost" value="400" />
                 <int name="mvz2:waterInteraction" value="3" />
-                <float name="mvz2:maxHealth" value="165" />
             </properties>
         </entity>
 
-        <entity template="mutantZombie" id="MegaMutantDrowned" name="超级突变溺尸" deathMessage="房子被挤满了">
+        <entity template="drowned" id="ZombieNautilusJockey" name="僵尸鹦鹉螺骑士" deathMessage="沉入海底">
             <unlock>
-                <condition required="mvz2:level.dream_10" />
+                <condition required="mvz2:level.mountain_4" />
+            </unlock>
+            <behaviours>
+                <behaviour operator="replace" source="mvz2:enemy_state" id="mvz2:zombie_nautilus_jockey/state" />
+            </behaviours>
+            <properties>
+                <int name="mvz2:cost" value="125" />
+                <float name="mvz2:maxHealth" value="250" />
+                <id name="mvz2:starting_armor" value="mvz2:DrownedJockeyHelmet" />
+                <int name="mvz2:waterInteraction" value="3" />
+            </properties>
+        </entity>
+
+        <entity template="enemy" id="ZombieNautilus" name="僵尸鹦鹉螺" deathMessage="我顶死你">
+            <unlock>
+                <condition required="mvz2:level.mountain_4" />
+            </unlock>
+            <behaviours>
+                <behaviour operator="remove" id="mvz2:enemy_melee" />
+                <behaviour operator="replace" source="mvz2:enemy_state" id="mvz2:zombie_nautilus/state" />
+            </behaviours>
+            <properties>
+                <int name="mvz2:waterInteraction" value="3" />
+                <float name="mvz2:WaterFloatThreshold" value="0.18" />
+                <float name="mvz2:WaterDragMultiplier" value="0.5" />
+                <float name="mvz2:maxHealth" value="400" />
+                <vector3 name="mvz2:passengerOffset" x="0" y="18" z="0" />
+                <float name="mvz2:speed" value="2" />
+                <vector3 name="mvz2:size" x="60" y="48" z="60" />
+                <id name="mvz2:crySound" value="mvz2:ZombieNautilus_Ambient" />
+                <id name="mvz2:deathSound" value="mvz2:ZombieNautilus_Death" />
+            </properties>
+        </entity>
+
+        <entity template="mutantZombie" id="MutantDrowned" name="突变溺尸" deathMessage="房子被挤满了">
+            <unlock>
+                <condition required="mvz2:level.mountain_5" />
             </unlock>
             <properties>
                 <float name="mvz2:mass" value="2" />
@@ -5307,6 +5260,82 @@
                 <int name="mvz2:waterInteraction" value="3" />
             </properties>
         </entity>
+
+        <entity template="enemy" id="Siren" name="塞壬" deathMessage="看人不能只看脸">
+            <unlock>
+                <condition required="mvz2:level.mountain_7" />
+            </unlock>
+            <behaviours>
+                <behaviour operator="remove" id="mvz2:enemy_melee" />
+            </behaviours>
+            <properties>
+                <int name="mvz2:waterInteraction" value="3" />
+                <float name="mvz2:maxHealth" value="800" />
+                <float name="mvz2:WaterFloatThreshold" value="0.18" />
+            </properties>
+        </entity>
+
+        <entity template="mutantZombie" id="MegaMutantDrowned" name="超级突变溺尸" deathMessage="房子被挤满了">
+            <unlock>
+                <condition required="mvz2:level.mountain_9" />
+            </unlock>
+            <properties>
+                <float name="mvz2:mass" value="2" />
+                <float name="mvz2:maxHealth" value="8000" />
+                <float name="mvz2:maxAttackHeight" value="100" />
+                <float name="mvz2:speed" value="1" />
+                <float name="mvz2:range" value="40" />
+                <vector3 name="mvz2:size" x="80" y="170" z="60" />
+                <id name="mvz2:crySound" value="mvz2:mutant_cry" />
+                <id name="mvz2:deathSound" value="mvz2:mutant_death" />
+                <float name="mvz2:takenCrushDamage" value="900" />
+                <bool name="mvz2:immuneVortex" value="true" />
+                <int name="mvz2:vehicleInteraction" value="2" />
+                <bool name="mvz2:immune_slowing" value="true" />
+
+                <vector3 name="shadowScale" x="2" y="2" z="1" />
+
+                <int name="mvz2:cost" value="800" />
+                <int name="mvz2:waterInteraction" value="3" />
+            </properties>
+        </entity>
+
+        <entity template="enemy" id="AncientZombieNautilus" name="古代僵尸鹦鹉螺" deathMessage="远古之力觉醒">
+            <unlock>
+                <condition required="mvz2:level.mountain_11" />
+            </unlock>
+            <behaviours>
+                <behaviour operator="remove" id="mvz2:enemy_melee" />
+                <behaviour operator="replace" source="mvz2:enemy_state" id="mvz2:zombie_nautilus/state" />
+            </behaviours>
+            <properties>
+                <float name="mvz2:maxHealth" value="900" />
+                <int name="mvz2:waterInteraction" value="3" />
+                <float name="mvz2:WaterFloatThreshold" value="0.18" />
+                <float name="mvz2:WaterDragMultiplier" value="0.5" />
+                <vector3 name="mvz2:passengerOffset" x="0" y="18" z="0" />
+                <float name="mvz2:speed" value="2" />
+                <vector3 name="mvz2:size" x="60" y="48" z="60" />
+                <id name="mvz2:crySound" value="mvz2:ZombieNautilus_Ambient" />
+                <id name="mvz2:deathSound" value="mvz2:ZombieNautilus_Death" />
+            </properties>
+        </entity>
+
+        <entity template="imp" id="ImpMermaidDrowned" name="美人鱼小鬼溺尸" deathMessage="电死你！">
+            <unlock>
+                <condition requiredGroups="mvz2:enemy.bubble_gun_gurgle" />
+            </unlock>
+            <properties>
+                <float name="mvz2:fallResistance" value="18" />
+                <int name="mvz2:cost" value="50" />
+                <id name="mvz2:crySound" value="mvz2:drowned_cry" />
+                <id name="mvz2:deathSound" value="mvz2:drowned_death" />
+                <int name="mvz2:waterInteraction" value="3" />
+                <float name="mvz2:maxHealth" value="165" />
+            </properties>
+        </entity>
+
+        
 
         <!-- EXPAND Enemies Touhou -->
         <entity template="Skeleton_Exp" id="SatoriSkeleton" name="古明地觉骷髅" deathMessage="你的心中所想，我全部都听得见……">
@@ -6484,6 +6513,9 @@
         </entity>
         <entity template="drowned" id="drowned" name="溺尸" deathMessage="沉入海底">
             <behaviours includeSelf="false"/>
+            <unlock>
+                <condition required="mvz2:level.palace_11" />
+            </unlock>
             <properties>
                 <int name="mvz2:cost" value="50" />
                 <int name="mvz2:teleporter_cost" value="-25" />
@@ -6491,6 +6523,9 @@
         </entity>
         <entity template="drowned" id="leather_capped_drowned" name="皮帽溺尸" deathMessage="沉入海底">
             <behaviours includeSelf="false"/>
+            <unlock>
+                <condition required="mvz2:level.palace_11" />
+            </unlock>
             <properties>
                 <id name="mvz2:starting_armor" value="mvz2:leather_cap" />
                 <int name="mvz2:cost" value="75" />
@@ -6499,6 +6534,9 @@
         </entity>
         <entity template="drowned" id="iron_helmetted_drowned" name="铁盔溺尸" deathMessage="沉入海底">
             <behaviours includeSelf="false"/>
+            <unlock>
+                <condition required="mvz2:level.palace_11" />
+            </unlock>
             <properties>
                 <id name="mvz2:starting_armor" value="mvz2:iron_helmet" />
                 <int name="mvz2:cost" value="125" />

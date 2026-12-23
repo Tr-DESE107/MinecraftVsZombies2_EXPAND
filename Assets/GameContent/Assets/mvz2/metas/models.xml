@@ -367,7 +367,7 @@
     <model name="skeleton_warrior" type="entity" path="mvz2:enemy/mausoleum/skeleton_warrior" width="66" height="92" xOffset="16" yOffset="-45">
         <armorconfig>mvz2:humanoid</armorconfig>
     </model>
-    <model name="skeleton_mage" type="entity" path="mvz2:enemy/mausoleum/skeleton_mage" width="64" height="96" xOffset="10" yOffset="-44">
+        <model name="skeleton_mage" type="entity" path="mvz2:enemy/mausoleum/skeleton_mage" width="64" height="96" xOffset="16" yOffset="-44">
         <armorconfig>mvz2:humanoid</armorconfig>
         <override path="mvz2:enemy/EXPAND/LGBTMage">
             <conditions>
@@ -375,7 +375,7 @@
             </conditions>
         </override>
     </model>
-    <model name="skeleton_mage_fire" type="entity" path="mvz2:enemy/mausoleum/skeleton_mage" width="64" height="96" xOffset="10" yOffset="-44">
+    <model name="skeleton_mage_fire" type="entity" path="mvz2:enemy/mausoleum/skeleton_mage" width="64" height="96" xOffset="16" yOffset="-44">
         <armorconfig>mvz2:humanoid</armorconfig>
         <animator updateOnShot="true">
             <parameters>
@@ -388,7 +388,7 @@
             </conditions>
         </override>
     </model>
-    <model name="skeleton_mage_frost" type="entity" path="mvz2:enemy/mausoleum/skeleton_mage" width="64" height="96" xOffset="10" yOffset="-44">
+    <model name="skeleton_mage_frost" type="entity" path="mvz2:enemy/mausoleum/skeleton_mage" width="64" height="96" xOffset="16" yOffset="-44">
         <armorconfig>mvz2:humanoid</armorconfig>
         <animator updateOnShot="true">
             <parameters>
@@ -401,7 +401,7 @@
             </conditions>
         </override>
     </model>
-    <model name="skeleton_mage_lightning" type="entity" path="mvz2:enemy/mausoleum/skeleton_mage" width="64" height="96" xOffset="10" yOffset="-44">
+    <model name="skeleton_mage_lightning" type="entity" path="mvz2:enemy/mausoleum/skeleton_mage" width="64" height="96" xOffset="16" yOffset="-44">
         <armorconfig>mvz2:humanoid</armorconfig>
         <animator updateOnShot="true">
             <parameters>
@@ -549,7 +549,7 @@
         <armorconfig>mvz2:humanoid</armorconfig>
     </model>
     <model name="BerserkerHead" type="entity" path="mvz2:enemy/castle/BerserkerHead" width="32" height="22" xOffset="0" yOffset="-11" />
-    <model name="WintherMage" type="entity" path="mvz2:enemy/castle/WintherMage" width="80" height="128" xOffset="14" yOffset="-55">
+    <model name="WintherMage" type="entity" path="mvz2:enemy/castle/WintherMage" width="84" height="128" xOffset="16" yOffset="-60">
         <armorconfig>mvz2:humanoid</armorconfig>
     </model>
     <model name="NetherTroopCarrier" type="entity" path="mvz2:enemy/castle/NetherTroopCarrier" width="168" height="120" xOffset="9" yOffset="-45" />
@@ -651,10 +651,10 @@
     </model>
 
     <!--EXPAND Enemies C7-->
-    <model name="ZombieNautilus" type="entity" path="mvz2:enemy/mountain/ZombieNautilus" width="75" height="48" xOffset="0" yOffset="-11" />
-    <model name="AncientZombieNautilus" type="entity" path="mvz2:enemy/mountain/AncientZombieNautilus" width="75" height="48" xOffset="0" yOffset="-11" />
-    <model name="Siren" type="entity" path="mvz2:enemy/mountain/Siren" width="32" height="22" xOffset="0" yOffset="-11" />
-    <model name="SnorkelZombie" type="entity" path="mvz2:enemy/mountain/SnorkelZombie" width="64" height="96" xOffset="10" yOffset="-44">
+    <model name="ZombieNautilus" type="entity" path="mvz2:enemy/mountain/ZombieNautilus" width="102" height="60" xOffset="4" yOffset="-28" />
+    <model name="AncientZombieNautilus" type="entity" path="mvz2:enemy/mountain/AncientZombieNautilus" width="102" height="60" xOffset="4" yOffset="-28" />
+    <model name="Siren" type="entity" path="mvz2:enemy/mountain/Siren" width="124" height="72" xOffset="-14" yOffset="-36" />
+    <model name="SnorkelZombie" type="entity" path="mvz2:enemy/mountain/SnorkelZombie" width="64" height="96" xOffset="10" yOffset="-42">
         <armorconfig>mvz2:humanoid</armorconfig>
     </model>
     <model name="MegaMutantDrowned" type="entity" path="mvz2:enemy/mountain/MegaMutantDrowned" width="200" height="180" xOffset="0" yOffset="-90" />

@@ -4303,6 +4303,9 @@ MonoBehaviour:
   - name: entity/contraption/EXPAND_Contraption/GlowingObsidian
     texture: {fileID: 2800000, guid: 362ec34db25b2fb459a027fb1cad54b1, type: 3}
     tags: []
+  - name: entity/contraption/EXPAND_Contraption/GlowstoneDust
+    texture: {fileID: 2800000, guid: d3a05387ca0ec0e4d98521c676f02311, type: 3}
+    tags: []
   - name: entity/contraption/EXPAND_Contraption/HBomb
     texture: {fileID: 2800000, guid: bbd4be12f257d2f4f944b2efa37399a9, type: 3}
     tags: []
@@ -16894,6 +16897,10 @@ MonoBehaviour:
   - name: entity/contraption/EXPAND_Contraption/GlowingObsidian
     index: 5
     sprite: {fileID: 417242517, guid: 362ec34db25b2fb459a027fb1cad54b1, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/GlowstoneDust
+    index: 0
+    sprite: {fileID: 21300000, guid: d3a05387ca0ec0e4d98521c676f02311, type: 3}
     tags: []
   - name: entity/contraption/EXPAND_Contraption/HBomb
     index: 0

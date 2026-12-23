@@ -726,6 +726,11 @@ namespace MVZ2.Modding
 
                 def.SetProperty(LogicSpawnProps.NO_ENDLESS, meta.NoEndless);
                 def.SetProperty(LogicSpawnProps.EXCLUDED_AREA_TAGS, meta.Terrain?.ExcludedAreaTags ?? Array.Empty<NamespaceID>());
+                def.SetProperty(LogicSpawnProps.SPAWN_LANE_ONLY, meta.LaneOnly);
+                if (meta.LanePriorityWeights != null)
+                {
+                    def.SetProperty(LogicSpawnProps.SPAWN_LANE_PRIORITY_WEIGHTS, meta.LanePriorityWeights);
+                }
 
                 if (weight != null)
                 {

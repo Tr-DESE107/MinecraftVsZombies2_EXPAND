@@ -13,7 +13,31 @@ namespace MVZ2Logic.Spawns
         {
             return new PropertyMeta<T>(name);
         }
-        #region ×îĞ¡Éú³É²¨´Î
+        #region è½¦é“åœ°å½¢æ ‡è®°
+        public const int LANE_TERRAIN_WATER = 1;
+        public const int LANE_TERRAIN_LAND = 2;
+        public const int LANE_TERRAIN_AIR = 4;
+        #endregion
+
+        #region æŒ‡å®šè½¦é“ç”Ÿæˆ
+        public static readonly PropertyMeta<int> SPAWN_LANE_ONLY = Get<int>("laneOnly");
+        public static int GetSpawnLaneOnly(this SpawnDefinition def)
+        {
+            return def.GetProperty<int>(SPAWN_LANE_ONLY);
+        }
+        #endregion
+
+        #region ä¼˜å…ˆè½¦é“ç”Ÿæˆ
+        public const int LANE_PRIORITY_DEFAULT_WEIGHT = 3;
+        // ç´¢å¼•ï¼š0=æ°´è·¯ï¼Œ1=é™†è·¯ï¼Œ2=ç©ºè·¯ï¼›å…ƒç´  <=0 è¡¨ç¤ºè¯¥åœ°å½¢ä¸æ˜¯ä¼˜å…ˆåœ°å½¢ã€‚
+        public static readonly PropertyMeta<int[]> SPAWN_LANE_PRIORITY_WEIGHTS = Get<int[]>("lanePriorityWeights");
+        public static int[]? GetSpawnLanePriorityWeights(this SpawnDefinition def)
+        {
+            return def.GetProperty<int[]>(SPAWN_LANE_PRIORITY_WEIGHTS);
+        }
+        #endregion
+
+        #region æœ€å°ç”Ÿæˆæ³¢æ¬¡
         public static readonly PropertyMeta<int> MIN_SPAWN_WAVE = Get<int>("minSpawnWave");
         public static int GetMinSpawnWave(this SpawnDefinition def)
         {
@@ -21,7 +45,7 @@ namespace MVZ2Logic.Spawns
         }
         #endregion
 
-        #region Éú³ÉµÈ¼¶
+        #region ç”Ÿæˆç­‰çº§
         public static readonly PropertyMeta<int> SPAWN_LEVEL = Get<int>("spawn_level");
         public static int GetSpawnLevel(this SpawnDefinition def)
         {
@@ -29,7 +53,7 @@ namespace MVZ2Logic.Spawns
         }
         #endregion
 
-        #region Ë®Â·Éú³É
+        #region æ°´è·¯ç”Ÿæˆ
         public static readonly PropertyMeta<bool> SPAWN_IN_WATER = Get<bool>("spawn_in_water");
         public static bool SpawnInWater(this SpawnDefinition def)
         {
@@ -37,7 +61,7 @@ namespace MVZ2Logic.Spawns
         }
         #endregion
 
-        #region ¿ÕÂ·Éú³É
+        #region ç©ºè·¯ç”Ÿæˆ
         public static readonly PropertyMeta<bool> SPAWN_IN_AIR = Get<bool>("spawn_in_air");
         public static bool SpawnInAir(this SpawnDefinition def)
         {
@@ -45,7 +69,7 @@ namespace MVZ2Logic.Spawns
         }
         #endregion
 
-        #region Éú³ÉÊµÌå
+        #region ç”Ÿæˆå®ä½“
         public static readonly PropertyMeta<NamespaceID> SPAWN_ENTITY = Get<NamespaceID>("spawn_entity");
         public static NamespaceID? GetSpawnEntity(this SpawnDefinition def)
         {
@@ -53,7 +77,7 @@ namespace MVZ2Logic.Spawns
         }
         #endregion
 
-        #region Éú³ÉÊµÌå±äÖÖ
+        #region ç”Ÿæˆå®ä½“å˜ç§
         public static readonly PropertyMeta<int> SPAWN_ENTITY_VARIANT = Get<int>("spawn_entity_variant");
         public static int GetSpawnEntityVariant(this SpawnDefinition def)
         {
@@ -61,7 +85,7 @@ namespace MVZ2Logic.Spawns
         }
         #endregion
 
-        #region ÎŞ¾¡Ä£Ê½½ûÓÃ
+        #region æ— å°½æ¨¡å¼ç¦ç”¨
         public static readonly PropertyMeta<bool> NO_ENDLESS = Get<bool>("no_endless");
         public static bool IsNoEndless(this SpawnDefinition def)
         {
@@ -69,7 +93,7 @@ namespace MVZ2Logic.Spawns
         }
         #endregion
 
-        #region ÅÅ³ıµÄ³¡µØ±êÇ©
+        #region æ’é™¤çš„åœºåœ°æ ‡ç­¾
         public static readonly PropertyMeta<NamespaceID[]> EXCLUDED_AREA_TAGS = Get<NamespaceID[]>("excluded_area_tags");
         public static NamespaceID[]? GetExcludedAreaTags(this SpawnDefinition def)
         {
@@ -77,7 +101,7 @@ namespace MVZ2Logic.Spawns
         }
         #endregion
 
-        #region Ô¤ÀÀÊµÌå
+        #region é¢„è§ˆå®ä½“
         public static readonly PropertyMeta<NamespaceID> PREVIEW_ENTITY = Get<NamespaceID>("preview_entity");
         public static NamespaceID? GetPreviewEntity(this SpawnDefinition def)
         {
@@ -85,7 +109,7 @@ namespace MVZ2Logic.Spawns
         }
         #endregion
 
-        #region Ô¤ÀÀÊµÌå±äÖÖ
+        #region é¢„è§ˆå®ä½“å˜ç§
         public static readonly PropertyMeta<int> PREVIEW_VARIANT = Get<int>("preview_variant");
         public static int GetPreviewVariant(this SpawnDefinition def)
         {
@@ -93,7 +117,7 @@ namespace MVZ2Logic.Spawns
         }
         #endregion
 
-        #region Ô¤ÀÀÊµÌåÊıÁ¿
+        #region é¢„è§ˆå®ä½“æ•°é‡
         public static readonly PropertyMeta<int> PREVIEW_COUNT = Get<int>("previewCount");
         public static int GetPreviewCount(this SpawnDefinition def)
         {
@@ -101,7 +125,7 @@ namespace MVZ2Logic.Spawns
         }
         #endregion
 
-        #region È¨ÖØ»ùÊı
+        #region æƒé‡åŸºæ•°
         public static readonly PropertyMeta<int> WEIGHT_BASE = Get<int>("weightBase");
         public static int GetWeightBase(this SpawnDefinition def)
         {
@@ -109,7 +133,7 @@ namespace MVZ2Logic.Spawns
         }
         #endregion
 
-        #region È¨ÖØË¥¼õ¿ªÊ¼Æì
+        #region æƒé‡è¡°å‡å¼€å§‹æ——
         public static readonly PropertyMeta<int> WEIGHT_DECAY_START = Get<int>("weightDecayStart");
         public static int GetWeightDecayStartFlag(this SpawnDefinition def)
         {
@@ -117,7 +141,7 @@ namespace MVZ2Logic.Spawns
         }
         #endregion
 
-        #region È¨ÖØË¥¼õ½áÊøÆì
+        #region æƒé‡è¡°å‡ç»“æŸæ——
         public static readonly PropertyMeta<int> WEIGHT_DECAY_END = Get<int>("weightDecayEnd");
         public static int GetWeightDecayEndFlag(this SpawnDefinition def)
         {
@@ -125,7 +149,7 @@ namespace MVZ2Logic.Spawns
         }
         #endregion
 
-        #region Ã¿ÆìÈ¨ÖØË¥¼õ
+        #region æ¯æ——æƒé‡è¡°å‡
         public static readonly PropertyMeta<int> WEIGHT_DECAY = Get<int>("weightDecay");
         public static int GetWeightDecayPerFlag(this SpawnDefinition def)
         {

@@ -18316,6 +18316,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d3a05387ca0ec0e4d98521c676f02311
+    m_Address: mvz2:entity/contraption/EXPAND_Contraption/GlowstoneDust
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: d3abb2eb473d06b4dab0a2d3da4c76d0
     m_Address: mvz2:talk/dialog_weird
     m_ReadOnly: 0
@@ -21641,6 +21648,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: fb8d1a996398fc349b3d0ef7daaba903
     m_Address: mvz2:projectile/seija_magic_bomb
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: fb9b78667cd31804fa27d539efbe0139
+    m_Address: mvz2:contraption/EXPAND/GlowstoneDust
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main

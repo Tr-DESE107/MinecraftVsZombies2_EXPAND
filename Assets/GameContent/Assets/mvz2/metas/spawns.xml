@@ -562,19 +562,60 @@
     <entry id="drowned" entity="mvz2:drowned">
         <spawn level="1" />
         <preview count="3" />
-        <terrain water="true" air="true" />
+        <terrain water="true"/>
         <weight base="4000" decreaseStart="5" decreaseEnd="25" decreasePerFlag="180" />
     </entry>
     <entry id="leather_capped_drowned" entity="mvz2:leather_capped_drowned">
         <spawn level="2" />
         <preview count="2" />
-        <terrain water="true" air="true" />
+        <terrain water="true"/>
         <weight base="4000" decreaseStart="5" decreaseEnd="25" decreasePerFlag="150" />
     </entry>
     <entry id="iron_helmetted_drowned" entity="mvz2:iron_helmetted_drowned">
         <spawn level="4" />
-        <terrain water="true" air="true" />
+        <terrain water="true"/>
         <weight base="3000" />
+    </entry>
+    <entry id="SnorkelZombie" entity="mvz2:SnorkelZombie">
+        <spawn level="2" />
+        <terrain water="true"/>
+        <lanes priority="water"/>
+        <weight base="3000"/>
+    </entry>
+    <entry id="SquidDrowned" entity="mvz2:SquidDrowned" noEndless="true">
+        <spawn level="5" minWave="4"/>
+        <terrain water="true" />
+        <weight base="1500" />
+    </entry>
+    <entry id="ZombieNautilus" entity="mvz2:ZombieNautilus">
+        <spawn level="2" minWave="4" />
+        <terrain water="true" />
+        <lanes only="water"/>
+        <weight base="2000" />
+    </entry>
+    <entry id="ZombieNautilusJockey">
+        <entity id="mvz2:ZombieNautilusJockey" />
+        <terrain water="true"/>
+        <lanes priority="water"/>
+        <spawn level="4" minWave="5" />
+        <weight base="2000" />
+    </entry>
+    <entry id="MutantDrowned">
+        <entity id="mvz2:MutantDrowned" />
+        <spawn level="10" minWave="8" />
+        <terrain water="true" />
+        <weight base="1500" />
+    </entry>
+    <entry id="Siren" entity="mvz2:Siren">
+        <spawn level="3" minWave="5" />
+        <terrain water="true" />
+        <lanes only="water"/>
+        <weight base="1250" />
+    </entry>
+    <entry id="MegaMutantDrowned" entity="mvz2:MegaMutantDrowned" noEndless="true">
+        <spawn level="10" minWave="10" />
+        <terrain water="true" />
+        <weight base="1000" />
     </entry>
 
     <!--EXPAND Villager-->

@@ -55,7 +55,7 @@ namespace MVZ2.GameContent.Contraptions
             entity.RemoveBuffs<NocturnalBuff>();
             // 移除短路。
             entity.RemoveBuffs<FrankensteinShockedBuff>();
-            // 提前唤醒睡眠，睡得越久返还概率越高（0%~70%）。
+            // 提前唤醒睡眠，睡得越久返还概率越高（20%~80%）。
             var silkBuff = entity.GetFirstBuff<DreamSilkBuff>();
             if (silkBuff != null)
             {
