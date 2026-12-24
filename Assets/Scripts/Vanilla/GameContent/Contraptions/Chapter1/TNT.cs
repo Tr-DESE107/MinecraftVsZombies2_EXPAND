@@ -54,6 +54,12 @@ namespace MVZ2.GameContent.Contraptions
         }
         public static DamageOutput[] Explode(Entity entity, float range, float damage)
         {
+            // 受电充能：爆炸半径提升一格(实体属性 mvz2:range 120 = 1.5格，+40 为一格 → 2.5格)
+            if (IsCharged(entity))
+            {
+                range += CHARGED_RANGE_BONUS;
+                entity.PlaySound(VanillaSoundID.thunder);
+            }
             var damageEffects = new DamageEffectList(VanillaDamageEffects.MUTE, VanillaDamageEffects.DAMAGE_BODY_AFTER_ARMOR_BROKEN, VanillaDamageEffects.EXPLOSION);
             var damageOutputs = entity.Explode(entity.Position, range, entity.GetFaction(), damage, damageEffects);
             entity.BlowUpEnemiesToSky(range, damageOutputs);
@@ -65,12 +71,13 @@ namespace MVZ2.GameContent.Contraptions
             {
                 EvokedExplode(entity, range, damage);
             }
-            if (IsCharged(entity))
-            {
-                ExplodeArcs(entity, entity.Position);
-                ChargedExplode(entity, entity.GetDamage());
-                entity.PlaySound(VanillaSoundID.thunder);
-            }
+            // 原版全场电爆逻辑(半径1000无视护甲)，已按新设计停用：充能改为半径+1格
+            //if (IsCharged(entity))
+            //{
+            //    ExplodeArcs(entity, entity.Position);
+            //    ChargedExplode(entity, entity.GetDamage());
+            //    entity.PlaySound(VanillaSoundID.thunder);
+            //}
             entity.Level.Triggers.RunCallbackFiltered(VanillaLevelCallbacks.POST_CONTRAPTION_DETONATE, new EntityCallbackParams(entity), entity.GetDefinitionID());
 
             return damageOutputs;
@@ -151,6 +158,8 @@ namespace MVZ2.GameContent.Contraptions
                 collider.TakeDamage(damage, effects, entity);
             }
         }
+        // 受电充能后的爆炸半径加成(实体属性 mvz2:range 为基础值，+40 为一格)
+        public const float CHARGED_RANGE_BONUS = 40;
         public static bool IsDumb(Entity entity) => entity.GetProperty<bool>(PROP_DUMB);
         public static void SetDumb(Entity entity, bool value) => entity.SetProperty(PROP_DUMB, value);
         public static readonly VanillaEntityPropertyMeta<bool> PROP_DUMB = new VanillaEntityPropertyMeta<bool>("dumb");

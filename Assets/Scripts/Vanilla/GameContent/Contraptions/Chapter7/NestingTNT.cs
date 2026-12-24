@@ -31,8 +31,24 @@ namespace MVZ2.GameContent.Contraptions
         {
             Explode(entity, range, damage);
         }
+        public override void PostTakeDamage(DamageOutput result)
+        {
+            base.PostTakeDamage(result);
+            if (result.BodyResult == null)
+                return;
+            // 受电充能：任何带 LIGHTNING 效果的伤害使下一次爆炸伤害翻倍(三形态共用本行为)
+            if (result.BodyResult.Effects.HasEffect(VanillaDamageEffects.LIGHTNING))
+            {
+                TNT.Charge(result.Entity);
+            }
+        }
         public static DamageOutput[] Explode(Entity entity, float range, float damage)
         {
+            // 受电充能：爆炸伤害翻倍
+            if (TNT.IsCharged(entity))
+            {
+                damage *= CHARGED_DAMAGE_MULTIPLIER;
+            }
             var damageEffects = new DamageEffectList(VanillaDamageEffects.MUTE, VanillaDamageEffects.DAMAGE_BODY_AFTER_ARMOR_BROKEN, VanillaDamageEffects.EXPLOSION);
             var damageOutputs = entity.Explode(entity.Position, range, entity.GetFaction(), damage, damageEffects);
             entity.BlowUpEnemiesToSky(range, damageOutputs);
@@ -59,6 +75,10 @@ namespace MVZ2.GameContent.Contraptions
         }
         public static NamespaceID? GetBlueprintIDToSpawn(Entity entity) => entity.GetProperty<NamespaceID>(PROP_BLUEPRINT_ID_TO_SPAWN);
         public static void SetBlueprintIDToSpawn(Entity entity, NamespaceID? value) => entity.SetProperty<NamespaceID>(PROP_BLUEPRINT_ID_TO_SPAWN, value);
+
+        // 受电充能后的爆炸伤害倍率
+        public const float CHARGED_DAMAGE_MULTIPLIER = 2f;
+
         private static readonly VanillaEntityPropertyMeta<NamespaceID> PROP_BLUEPRINT_ID_TO_SPAWN = new VanillaEntityPropertyMeta<NamespaceID>("blueprint_id_to_spawn");
     }
 }
