@@ -14,6 +14,8 @@ namespace MVZ2.GameContent.Buffs.Contraptions
 {
     // 器械带电 buff 父类：统一带电粒子视觉(磁暴线圈同款 ShockStaticParticles)
     // 子类通过覆写虚参数定制效果，也可在自身构造函数中继续 AddModifier/AddModelInsertion 扩展
+    // 注意：父类不加攻速修改器——需要攻速变化的子类在自己的构造函数里用常量倍率自行 AddModifier
+    // (属性延迟求值的 FloatModifier 有坑，勿用 PROP key 形式的攻速修改器)
     // 现有子类：TeslaCoilOvercharge(磁暴线圈过载：攻速×1.25，持续300帧)
     public class ChargedContraptionBuff : BuffDefinition
     {
@@ -21,14 +23,11 @@ namespace MVZ2.GameContent.Buffs.Contraptions
         {
             // 统一带电粒子视觉(与磁暴线圈同款)
             AddModelInsertion(LogicModelHelper.ANCHOR_CENTER, VanillaModelKeys.ShockStaticParticles, VanillaModelID.ShockStaticParticles);
-            // 攻击速度修改器：倍率从 buff 属性读取(PostAdd 时按子类参数初始化，默认 1 表示无影响)
-            AddModifier(new FloatModifier(VanillaEntityProps.ATTACK_SPEED, NumberOperator.Multiply, PROP_ATTACK_SPEED_MULTIPLIER));
         }
 
         public override void PostAdd(Buff buff)
         {
             base.PostAdd(buff);
-            buff.SetProperty(PROP_ATTACK_SPEED_MULTIPLIER, DefaultAttackSpeedMultiplier);
             buff.SetProperty(PROP_TIMER, new FrameTimer(DefaultTimeout));
         }
 
@@ -53,9 +52,6 @@ namespace MVZ2.GameContent.Buffs.Contraptions
 
         // ===== 子类可覆写的参数 =====
 
-        // 攻击速度倍率(默认 1 = 不影响攻速)
-        protected virtual float DefaultAttackSpeedMultiplier => 1f;
-
         // 带电持续帧数(默认 300，<=0 表示永久带电)
         protected virtual int DefaultTimeout => 300;
 
@@ -71,8 +67,6 @@ namespace MVZ2.GameContent.Buffs.Contraptions
             timer.ResetTime(value);
         }
 
-        // 攻击速度倍率(buff 属性，由 PostAdd 按子类参数写入)
-        public static readonly VanillaBuffPropertyMeta<float> PROP_ATTACK_SPEED_MULTIPLIER = new VanillaBuffPropertyMeta<float>("AttackSpeedMultiplier", 1f);
         // 带电计时器
         public static readonly VanillaBuffPropertyMeta<FrameTimer> PROP_TIMER = new VanillaBuffPropertyMeta<FrameTimer>("Timer");
     }

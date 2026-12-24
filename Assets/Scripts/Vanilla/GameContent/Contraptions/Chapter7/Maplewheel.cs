@@ -3,6 +3,7 @@
 using System.Collections.Generic;
 using MVZ2.GameContent.Areas;
 using MVZ2.GameContent.Artifacts;
+using MVZ2.GameContent.Buffs;
 using MVZ2.GameContent.Buffs.Contraptions;
 using MVZ2.GameContent.Buffs.Projectiles;
 using MVZ2.GameContent.Damages;
@@ -66,7 +67,7 @@ namespace MVZ2.GameContent.Contraptions
 
             UpdateElectrify(entity);
         }
-        // 带电后强化经过的金属子弹：判定自身带电 buff，对实现 IElectrifyBehaviour 的子弹挂 ElectrifiedBuff(磁暴线圈同款)
+        // 带电后强化经过的金属子弹与风刃：判定自身带电 buff
         private void UpdateElectrify(Entity maplewheel)
         {
             if (!maplewheel.HasBuff<MapleWheelChargedBuff>())
@@ -75,11 +76,34 @@ namespace MVZ2.GameContent.Contraptions
             electrifyDetector.DetectEntities(maplewheel, electrifyBuffer);
             foreach (Entity target in electrifyBuffer)
             {
+                // 风刃是纯模板投射物(无 IElectrifyBehaviour 实现)：枫车专属带电强化，直接挂 ElectrifiedBuff
+                if (target.IsEntityOf(VanillaProjectileID.airSlash))
+                {
+                    ChargeProjectile(target);
+                    continue;
+                }
                 var behaviour = target.Definition?.GetBehaviour<IElectrifyBehaviour>();
                 if (behaviour == null)
                     continue;
                 behaviour.Electrify(target, maplewheel);
             }
+        }
+        // 带电的枫车发射风刃时，风刃出膛直接带电
+        public override Entity? Shoot(Entity entity)
+        {
+            var projectile = base.Shoot(entity);
+            if (projectile != null && projectile.ExistsAndAlive() && entity.HasBuff<MapleWheelChargedBuff>())
+            {
+                ChargeProjectile(projectile);
+            }
+            return projectile;
+        }
+        // 给投射物挂 ElectrifiedBuff(带电判定：命中追加电伤 + 电弧视觉；HasBuff 防重复叠加)
+        private static void ChargeProjectile(Entity projectile)
+        {
+            if (projectile.HasBuff<ElectrifiedBuff>())
+                return;
+            projectile.AddBuff(VanillaBuffID.Projectile.Electrified);
         }
         private Detector electrifyDetector;
         private List<Entity> electrifyBuffer = new List<Entity>();
