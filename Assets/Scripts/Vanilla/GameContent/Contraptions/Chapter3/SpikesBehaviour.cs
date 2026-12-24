@@ -64,6 +64,7 @@ namespace MVZ2.GameContent.Contraptions
                         foreach (var target in detectBuffer)
                         {
                             target.TakeDamage(entity.GetDamage(), new DamageEffectList(VanillaDamageEffects.GROUND_SPIKES), entity);
+                            ApplyAttackExtraDamage(entity, target);
                             if (target.TryDestroyBySpikes(entity))
                             {
                                 entity.TakeDamage(entity.GetTakenCrushDamage(), new DamageEffectList(VanillaDamageEffects.GRIND), target.Entity)?.Let(o =>
@@ -98,6 +99,7 @@ namespace MVZ2.GameContent.Contraptions
                     foreach (var target in detectBuffer)
                     {
                         target.TakeDamage(entity.GetDamage(), new DamageEffectList(VanillaDamageEffects.GROUND_SPIKES), entity);
+                        ApplyAttackExtraDamage(entity, target);
                     }
                     entity.TriggerAnimation("Attack");
                 }
@@ -141,6 +143,11 @@ namespace MVZ2.GameContent.Contraptions
             evocationTimer?.ResetTime(EvocationDuration);
             var attackTimer = GetAttackTimer(entity);
             attackTimer?.ResetTime(EvocationAttackCooldown);
+        }
+
+        // 攻击时的附加效果钩子：普通扎刺与大招扎刺每次命中后调用(尖刺方块带电时附加等量电击伤害)
+        protected virtual void ApplyAttackExtraDamage(Entity entity, IEntityCollider target)
+        {
         }
         public static FrameTimer? GetAttackTimer(Entity entity) => entity.GetBehaviourField<FrameTimer>(PROP_ATTACK_TIMER);
         public static void SetAttackTimer(Entity entity, FrameTimer timer) => entity.SetBehaviourField(PROP_ATTACK_TIMER, timer);

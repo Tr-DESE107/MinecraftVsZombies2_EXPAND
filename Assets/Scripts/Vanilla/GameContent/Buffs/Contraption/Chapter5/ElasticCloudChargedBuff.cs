@@ -63,7 +63,7 @@ namespace MVZ2.GameContent.Buffs.Contraptions
         // 每秒扣血间隔(帧)
         public const int DAMAGE_INTERVAL = 30;
         // 每秒扣除的血量
-        public const float DAMAGE_PER_SECOND = 20;
+        public const float DAMAGE_PER_SECOND = 5;
         // 带电贴图切换的模型属性名(模型侧用该属性绑定带电/普通贴图)
         public const string PROP_CHARGED_MODEL = "Charged";
         // 扣血计时器

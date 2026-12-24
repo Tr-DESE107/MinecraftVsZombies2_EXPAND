@@ -285,20 +285,27 @@ namespace MVZ2.GameContent.Buffs
             public const string carryingOtherCattail = "carrying_other_cattail";
             public const string whirlwindAttack = "whirlwind_attack";
             public const string absorbedByKraken = "absorbed_by_kraken";
+
             //EXPAND
+            public const string FireDispenserCursedBuff = "FireDispenserCursedBuff";
+            public const string FireDispenserSoulFireBuff = "FireDispenserSoulFireBuff";
+            public const string ChippedWitherSkeletonSkullReduceHealthBuff = "ChippedWitherSkeletonSkullReduceHealthBuff";
+            public const string HeavyWeaponSelfDestruct = "HeavyWeaponSelfDestruct";
+            public const string HeavyWeaponThrowMarker = "HeavyWeaponThrowMarker";
+            public const string HeavyWeaponAttackUp = "HeavyWeaponAttackUp";
+
+            //EXPAND ChargedContraption
+            public const string ChargedContraption = "ChargedContraption";
             public const string TeslaCoilOvercharge = "TeslaCoilOvercharge";
             public const string MapleWheelCharged = "MapleWheelCharged";
             public const string ElasticCloudCharged = "ElasticCloudCharged";
             public const string EjectorCharged = "EjectorCharged";
             public const string AutotrapCharged = "AutotrapCharged";
             public const string CattailMKIICharged = "CattailMKIICharged";
-            public const string FireDispenserCursedBuff = "FireDispenserCursedBuff";
-            public const string FireDispenserSoulFireBuff = "FireDispenserSoulFireBuff";
-            public const string ChippedWitherSkeletonSkullReduceHealthBuff = "ChippedWitherSkeletonSkullReduceHealthBuff";
-            
-            public const string HeavyWeaponSelfDestruct = "HeavyWeaponSelfDestruct";
-            public const string HeavyWeaponThrowMarker = "HeavyWeaponThrowMarker";
-            public const string HeavyWeaponAttackUp = "HeavyWeaponAttackUp";
+            public const string SilvenserCharged = "SilvenserCharged";
+            public const string GoldenDropperCharged = "GoldenDropperCharged";
+            public const string CopperDropperCharged = "CopperDropperCharged";
+            public const string SpikeBlockCharged = "SpikeBlockCharged";
 
         }
         public static class Enemy
@@ -743,20 +750,28 @@ namespace MVZ2.GameContent.Buffs
             public static readonly NamespaceID extendingArm = Get(VanillaBuffNames.Contraption.extendingArm);
             public static readonly NamespaceID krakensTentacleAttackSpeed = Get(VanillaBuffNames.Contraption.krakensTentacleAttackSpeed);
             public static readonly NamespaceID carryingOtherTargetable = Get(VanillaBuffNames.Contraption.carryingOtherCattail);
+
             //EXPAND
+            public static readonly NamespaceID FireDispenserCursedBuff = Get(VanillaBuffNames.Contraption.FireDispenserCursedBuff);
+            public static readonly NamespaceID FireDispenserSoulFireBuff = Get(VanillaBuffNames.Contraption.FireDispenserSoulFireBuff);
+            public static readonly NamespaceID ChippedWitherSkeletonSkullReduceHealthBuff = Get(VanillaBuffNames.Contraption.ChippedWitherSkeletonSkullReduceHealthBuff);
+            public static readonly NamespaceID HeavyWeaponSelfDestruct = Get(VanillaBuffNames.Contraption.HeavyWeaponSelfDestruct);
+            public static readonly NamespaceID HeavyWeaponThrowMarker = Get(VanillaBuffNames.Contraption.HeavyWeaponThrowMarker);
+            public static readonly NamespaceID HeavyWeaponAttackUp = Get(VanillaBuffNames.Contraption.HeavyWeaponAttackUp);
+
+            //EXPAND ChargedContraption
+            public static readonly NamespaceID ChargedContraption = Get(VanillaBuffNames.Contraption.ChargedContraption);
             public static readonly NamespaceID TeslaCoilOvercharge = Get(VanillaBuffNames.Contraption.TeslaCoilOvercharge);
             public static readonly NamespaceID MapleWheelCharged = Get(VanillaBuffNames.Contraption.MapleWheelCharged);
             public static readonly NamespaceID ElasticCloudCharged = Get(VanillaBuffNames.Contraption.ElasticCloudCharged);
             public static readonly NamespaceID EjectorCharged = Get(VanillaBuffNames.Contraption.EjectorCharged);
             public static readonly NamespaceID AutotrapCharged = Get(VanillaBuffNames.Contraption.AutotrapCharged);
             public static readonly NamespaceID CattailMKIICharged = Get(VanillaBuffNames.Contraption.CattailMKIICharged);
-            public static readonly NamespaceID FireDispenserCursedBuff = Get(VanillaBuffNames.Contraption.FireDispenserCursedBuff);
-            public static readonly NamespaceID FireDispenserSoulFireBuff = Get(VanillaBuffNames.Contraption.FireDispenserSoulFireBuff);
-            public static readonly NamespaceID ChippedWitherSkeletonSkullReduceHealthBuff = Get(VanillaBuffNames.Contraption.ChippedWitherSkeletonSkullReduceHealthBuff);
+            public static readonly NamespaceID SilvenserCharged = Get(VanillaBuffNames.Contraption.SilvenserCharged);
+            public static readonly NamespaceID GoldenDropperCharged = Get(VanillaBuffNames.Contraption.GoldenDropperCharged);
+            public static readonly NamespaceID CopperDropperCharged = Get(VanillaBuffNames.Contraption.CopperDropperCharged);
+            public static readonly NamespaceID SpikeBlockCharged = Get(VanillaBuffNames.Contraption.SpikeBlockCharged);
             
-            public static readonly NamespaceID HeavyWeaponSelfDestruct = Get(VanillaBuffNames.Contraption.HeavyWeaponSelfDestruct);
-            public static readonly NamespaceID HeavyWeaponThrowMarker = Get(VanillaBuffNames.Contraption.HeavyWeaponThrowMarker);
-            public static readonly NamespaceID HeavyWeaponAttackUp = Get(VanillaBuffNames.Contraption.HeavyWeaponAttackUp);
         }
         public static class Enemy
         {

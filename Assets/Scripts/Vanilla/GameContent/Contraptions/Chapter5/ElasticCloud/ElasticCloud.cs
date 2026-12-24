@@ -154,7 +154,7 @@ namespace MVZ2.GameContent.Contraptions
         public const float KNOCKBACK_DISTANCE = 20f;
         public const float BOUNCE_DAMAGE = 300f;
         // 带电反弹敌人时的电击伤害(带 LIGHTNING 效果，敌人感电并累积 ES)
-        public const float CHARGED_BOUNCE_DAMAGE = 200f;
+        public const float CHARGED_BOUNCE_DAMAGE = 150f;
         public const float KNOCKBACK_COOLDOWN_SECONDS = 1f;
     }
 }

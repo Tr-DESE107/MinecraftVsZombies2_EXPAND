@@ -1299,6 +1299,7 @@
             <properties>
                 <p>耐久：<![CDATA[<color=red><var id="mvz2:entity_health" /></color>]]></p>
                 <p>耐久消耗：<![CDATA[<color=red>300（怪物），450（怪物，困难难度），20（子弹）</color>]]></p>
+                <p>带电：<![CDATA[<color=red>被<tag id="mvz2:damage_type" enum="mvz2:lightning"/>伤害命中后进入永久带电状态：每秒受到5点电能伤害，反弹的敌方子弹会附带带电效果，反弹敌方怪物时对其造成150点<tag id="mvz2:damage_type" enum="mvz2:lightning"/>电击伤害</color>]]></p>
                 <p>技能：<![CDATA[<color=red>击退并弹飞半径2.5格内的所有敌方怪物</color>]]></p>
             </properties>
             <flavor>

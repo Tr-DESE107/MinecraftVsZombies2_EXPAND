@@ -1047,6 +1047,7 @@
             <properties>
                 <bool name="mvz2:canDeactive" value="false" />
                 <float name="mvz2:damage" value="20" />
+                <float name="mvz2:es_short_circuit_threshold" value="0" />
                 <bool name="mvz2:shadowHidden" value="true" />
                 <bool name="mvz2:isFloor" value="true" />
                 <float name="mvz2:attackSpeed" value="2" />
@@ -2621,6 +2622,9 @@
         </entity>
 
         <entity template="contraption" id="ElectricShockCore" name="电击核心" tooltip="放下后立即电击本格的所有单位">
+            <unlock>
+                <condition required="mvz2:level.mountain_1"/>
+            </unlock>
             <behaviours>
                 <behaviour operator="add" id="mvz2:timeout_remove" />
                 <behaviour operator="add" id="mvz2:fadeout_by_timeout" />
