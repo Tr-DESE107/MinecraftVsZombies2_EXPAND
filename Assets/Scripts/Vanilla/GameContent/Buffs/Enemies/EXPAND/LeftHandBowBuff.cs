@@ -10,10 +10,6 @@ using PVZEngine.Modifiers;
 
 namespace MVZ2.GameContent.Buffs.Enemies
 {
-    /// <summary>
-    /// LeftHandBowBuff类
-    /// 只提供伤害减免效果，并且当怪物处于攻击状态时触发
-    /// </summary>
     [AutoBuffDefinition(VanillaBuffNames.Enemy.LeftHandBowBuff)]
     public class LeftHandBowBuff : BuffDefinition
     {

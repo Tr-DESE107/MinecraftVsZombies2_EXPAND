@@ -6,26 +6,45 @@ using MVZ2.Vanilla.Entities;
 using MVZ2.Vanilla.Projectiles;
 using MVZ2.Vanilla.Properties;
 using MVZ2Logic.Entities;
+using MVZ2Logic.Level;
 using PVZEngine;
 using PVZEngine.Collisions;
 using PVZEngine.Definitions;
 using PVZEngine.Entities;
 using PVZEngine.Models;
 using PVZEngine.Modifiers;
+using PVZEngine.Timing;
 using PVZEngine.Tools;
 using PVZEngine.Tools.Random;
+using PVZEngine.Tools.Timing;
 using PVZEngine.Tools.Unity;
 using UnityEngine;
 
 namespace MVZ2.GameContent.Contraptions
 {
     [AutoEntityBehaviourDefinition(VanillaContraptionNames.prismaticPylon)]
-    public class PrismaticPylon : AIEntityBehaviour
+    // 基类由 AIEntityBehaviour 改为 ContraptionBehaviour，以获得 Trigger(切换底座颜色) 与 Evoke(大招) 机制
+    public class PrismaticPylon : ContraptionBehaviour
     {
         public PrismaticPylon(string nsp, string name) : base(nsp, name)
         {
             AddModifier(new BooleanModifier(LogicEntityProps.IS_LIGHT_SOURCE, BooleanOperator.Set, LogicContraptionProps.PROP_EVOKED));
             AddModifier(new IntModifier(EngineEntityProps.COLLISION_MASK_FRIENDLY, IntegerOperator.BitOr, EntityCollisionHelper.MASK_PROJECTILE));
+        }
+        public override void Init(Entity entity)
+        {
+            base.Init(entity);
+            SetBaseState(entity, 0); // 初始白色底座(7色均分)
+            // 初始配额按当前光源数设定(0光源=4发)
+            SetQuotaRemain(entity, GetQuotaFor(entity));
+        }
+
+        // ===== 调档(Trigger)：切换底座颜色状态，0~7 循环(0白 1红 2橙 3黄 4绿 5青 6蓝 7紫) =====
+        protected override void OnTrigger(Entity entity)
+        {
+            base.OnTrigger(entity);
+            int state = (GetBaseState(entity) + 1) % 8;
+            SetBaseState(entity, state);
         }
         protected override void UpdateLogic(Entity entity)
         {
@@ -44,6 +63,64 @@ namespace MVZ2.GameContent.Contraptions
             SetCrystalAlpha(entity, crystalAlpha);
             entity.SetAnimationFloat("CrystalAlpha", crystalAlpha);
             entity.SetModelProperty("Evoked", count > 0);
+
+            // 周期统计照射到本塔的光源数量(决定每周期配额)，写模型属性供显示
+            UpdateLightSourceCount(entity);
+            // 周期配额：每 TRANSFORM_QUOTA_PERIOD_FRAMES 帧一个周期，配额 = 4发/光源 × (1 + 光源数)
+            UpdateTransformQuota(entity);
+            // 底座颜色状态(0~7)驱动贴图切换(预制体已绑定 OutputLevel 属性)
+            entity.SetModelProperty("OutputLevel", GetBaseState(entity));
+            entity.SetModelProperty("LightSourceCount", GetLightSourceCount(entity));
+        }
+        // 照射到本塔的光源数量统计(照抄 AmethystPylon_Lit：白天算 1 个，上限 MAX_LIGHT_SOURCE_COUNT)
+        private static void UpdateLightSourceCount(Entity entity)
+        {
+            var timer = GetLightCheckTimer(entity);
+            if (timer == null)
+            {
+                timer = TimerHelper.NewSecondTimer(LIGHT_CHECK_SECONDS);
+                SetLightCheckTimer(entity, timer);
+            }
+            if (!timer.RunToExpired())
+                return;
+            lightSourceBuffer.Clear();
+            entity.Level.GetIlluminationLightSourcesNonAlloc(entity, lightSourceBuffer);
+            int count = 0;
+            if (entity.Level.IsDay())
+            {
+                count++;
+            }
+            foreach (var source in lightSourceBuffer)
+            {
+                var sourceEntity = entity.Level.FindEntityByID(source);
+                if (sourceEntity.ExistsAndAlive() && (sourceEntity.IsVulnerableEntity() || sourceEntity.Type == EntityTypes.CART))
+                {
+                    count++;
+                }
+            }
+            count = Mathf.Clamp(count, 0, MAX_LIGHT_SOURCE_COUNT);
+            SetLightSourceCount(entity, count);
+            timer.Reset();
+        }
+        // 周期配额维护：周期结束时按当前光源数重算配额(剩余配额不累积到下一周期)
+        private static void UpdateTransformQuota(Entity entity)
+        {
+            var timer = GetQuotaTimer(entity);
+            if (timer == null)
+            {
+                timer = new FrameTimer(TRANSFORM_QUOTA_PERIOD_FRAMES);
+                SetQuotaTimer(entity, timer);
+            }
+            if (timer.RunToExpired())
+            {
+                timer.ResetTime(TRANSFORM_QUOTA_PERIOD_FRAMES);
+                SetQuotaRemain(entity, GetQuotaFor(entity));
+            }
+        }
+        private static int GetQuotaFor(Entity entity)
+        {
+            // 0个光源 4 发，每多一个光源 +4 发，满级 4 光源 = 20 发
+            return TRANSFORM_QUOTA_PER_LIGHT * (1 + GetLightSourceCount(entity));
         }
         public override void PostCollision(EntityCollision collision, int state)
         {
@@ -60,6 +137,9 @@ namespace MVZ2.GameContent.Contraptions
                 return;
             if (target.IsProjectileColliderIgnored(collision.Collider))
                 return;
+            // 变换限流：本周期配额用尽后子弹直接穿过，不变换
+            if (GetQuotaRemain(entity) <= 0)
+                return;
             var projectileID = entity.GetProjectileID();
             if (!NamespaceID.IsValid(projectileID))
                 return;
@@ -74,23 +154,19 @@ namespace MVZ2.GameContent.Contraptions
             {
                 TransformProjectile(entity, target);
             }
+            // 消耗一发配额
+            SetQuotaRemain(entity, GetQuotaRemain(entity) - 1);
         }
+        // 一发其他子弹只能变成一发彩色子弹
         public static void TransformProjectile(Entity entity, Entity projectile)
         {
-            int count = TRANSFORM_COUNT;
             var projectileID = entity.GetProjectileID();
             if (NamespaceID.IsValid(projectileID))
             {
-                using var modesItem = ListPool<PrismaticPylonProjectileMode>.Rent();
-                var modes = modesItem.Value;
-                GetPossibleProjectileModes(entity, projectile, count, modes);
-                for (int i = 0; i < count; i++)
-                {
-                    var mode = modes[i];
-                    var position = projectile.Position;
-                    var velocity = projectile.Velocity * (1 + (i * 0.25f));
-                    mode.Apply(entity, projectileID, projectile, position, velocity);
-                }
+                var mode = GetPossibleProjectileMode(entity, GetBaseState(entity));
+                var position = projectile.Position;
+                var velocity = projectile.Velocity;
+                mode.Apply(entity, projectileID, projectile, position, velocity);
                 projectile.Remove();
             }
         }
@@ -117,7 +193,7 @@ namespace MVZ2.GameContent.Contraptions
                     using var lightBulletsItem = ListPool<Entity>.Rent();
                     var lightBullets = lightBulletsItem.Value;
 
-                    var bullet = PrismaticPylonProjectileMode.CreateProjectile(entity, projectileID, projectile, position, velocity, hsv, lightColor);
+                    var bullet = PrismaticPylonProjectileMode.CreateProjectile(entity, projectileID, projectile, position, velocity, hsv, lightColor, colorMode.LightLevel);
                     if (!bullet.ExistsAndAlive())
                         continue;
 
@@ -130,10 +206,44 @@ namespace MVZ2.GameContent.Contraptions
                 projectile.Remove();
             }
         }
-        public static void GetPossibleProjectileModes(Entity entity, Entity projectile, int count, List<PrismaticPylonProjectileMode> results)
+        // 单发颜色抽取：白色(0)=7色均分；其他底座色 = 50%直接出对应色，其余50%由其他6色均分
+        public static PrismaticPylonProjectileMode GetPossibleProjectileMode(Entity entity, int baseState)
         {
             var rng = entity.RNG;
-            projectileModes.RandomTake(count, rng, results);
+            if (baseState > 0)
+            {
+                if (rng.NextPercent(BASE_STATE_COLOR_CHANCE))
+                {
+                    var weighted = GetModeByLightLevel(baseState);
+                    if (weighted != null)
+                    {
+                        return weighted;
+                    }
+                }
+                // 其余 50% 由其他 6 色均分
+                return GetRandomModeExcluding(baseState, rng);
+            }
+            // 白色底座：7 色均分
+            return projectileModes.Random(rng);
+        }
+        private static PrismaticPylonProjectileMode? GetModeByLightLevel(int level)
+        {
+            foreach (var mode in projectileModes)
+            {
+                if (mode.LightLevel == level)
+                    return mode;
+            }
+            return null;
+        }
+        private static PrismaticPylonProjectileMode GetRandomModeExcluding(int baseState, RandomGenerator rng)
+        {
+            otherModeBuffer.Clear();
+            foreach (var mode in projectileModes)
+            {
+                if (mode.LightLevel != baseState)
+                    otherModeBuffer.Add(mode);
+            }
+            return otherModeBuffer.Random(rng);
         }
         public static void SetCrystalAlpha(Entity entity, float value) => entity.SetProperty(PROP_CRYSTAL_ALPHA, value);
         public static float GetCrystalAlpha(Entity entity) => entity.GetProperty<float>(PROP_CRYSTAL_ALPHA);
@@ -141,14 +251,41 @@ namespace MVZ2.GameContent.Contraptions
         public static int GetKaleidoscopeCount(Entity entity) => entity.GetProperty<int>(PROP_KALEIDOSCOPE_COUNT);
         public static void SetTransformerPrism(Entity entity, EntityID? value) => entity.SetProperty(PROP_TRANSFORMER_PRISM, value);
         public static EntityID? GetTransformerPrism(Entity entity) => entity.GetProperty<EntityID>(PROP_TRANSFORMER_PRISM);
-        public const int TRANSFORM_COUNT = 3;
+        // 底座颜色状态(0~7)：behaviour field 供 C# 逻辑读取，同时写 model 属性供贴图切换
+        public static int GetBaseState(Entity entity) => entity.GetBehaviourField<int>(PROP_BASE_STATE);
+        public static void SetBaseState(Entity entity, int value)
+        {
+            entity.SetBehaviourField(PROP_BASE_STATE, value);
+            entity.SetModelProperty("OutputLevel", value);
+        }
+        public static int GetLightSourceCount(Entity entity) => entity.GetBehaviourField<int>(PROP_LIGHT_SOURCE_COUNT);
+        public static void SetLightSourceCount(Entity entity, int value) => entity.SetBehaviourField(PROP_LIGHT_SOURCE_COUNT, value);
+        public static int GetQuotaRemain(Entity entity) => entity.GetBehaviourField<int>(PROP_QUOTA_REMAIN);
+        public static void SetQuotaRemain(Entity entity, int value) => entity.SetBehaviourField(PROP_QUOTA_REMAIN, value);
+        public static FrameTimer? GetLightCheckTimer(Entity entity) => entity.GetBehaviourField<FrameTimer>(PROP_LIGHT_CHECK_TIMER);
+        public static void SetLightCheckTimer(Entity entity, FrameTimer? value) => entity.SetBehaviourField(PROP_LIGHT_CHECK_TIMER, value);
+        public static FrameTimer? GetQuotaTimer(Entity entity) => entity.GetBehaviourField<FrameTimer>(PROP_QUOTA_TIMER);
+        public static void SetQuotaTimer(Entity entity, FrameTimer? value) => entity.SetBehaviourField(PROP_QUOTA_TIMER, value);
         public const float ANGLE_PER_EVOKED_BULLET = -10;
         public const float EVOKED_CRYSTAL_ALPHA_SPEED = 0.1f;
         public const float NOT_EVOKED_CRYSTAL_ALPHA_SPEED = -0.03f;
         public const float EVOCATION_DURATION_SECONDS = 7f;
+        // 变换周期配额：每 5 秒(150帧)一个周期，配额 = 4发 × (1 + 光源数)，满级 4 光源 = 20 发
+        public const int TRANSFORM_QUOTA_PERIOD_FRAMES = 150;
+        public const int TRANSFORM_QUOTA_PER_LIGHT = 4;
+        // 光源计数检查间隔(照抄 AmethystPylon_Lit)，最大 4 个光源
+        public const float LIGHT_CHECK_SECONDS = 7 / 30f;
+        public const int MAX_LIGHT_SOURCE_COUNT = 4;
+        // 底座色(非白)时直接出对应色子弹的概率(其余概率由其他6色均分)
+        public const float BASE_STATE_COLOR_CHANCE = 0.5f;
         public static readonly VanillaBuffPropertyMeta<int> PROP_KALEIDOSCOPE_COUNT = new VanillaBuffPropertyMeta<int>("kaleidoscope_count");
         public static readonly VanillaBuffPropertyMeta<EntityID> PROP_TRANSFORMER_PRISM = new VanillaBuffPropertyMeta<EntityID>("transformer_prism");
         public static readonly VanillaBuffPropertyMeta<float> PROP_CRYSTAL_ALPHA = new VanillaBuffPropertyMeta<float>("crystal_alpha");
+        public static readonly VanillaEntityPropertyMeta<int> PROP_BASE_STATE = new VanillaEntityPropertyMeta<int>("prism_base_state");
+        public static readonly VanillaEntityPropertyMeta<int> PROP_LIGHT_SOURCE_COUNT = new VanillaEntityPropertyMeta<int>("prism_light_source_count");
+        public static readonly VanillaEntityPropertyMeta<int> PROP_QUOTA_REMAIN = new VanillaEntityPropertyMeta<int>("prism_quota_remain");
+        public static readonly VanillaEntityPropertyMeta<FrameTimer> PROP_LIGHT_CHECK_TIMER = new VanillaEntityPropertyMeta<FrameTimer>("prism_light_check_timer");
+        public static readonly VanillaEntityPropertyMeta<FrameTimer> PROP_QUOTA_TIMER = new VanillaEntityPropertyMeta<FrameTimer>("prism_quota_timer");
         public static readonly int[] evokedColorModeIndexes = new int[]
         {
             0,
@@ -165,5 +302,7 @@ namespace MVZ2.GameContent.Contraptions
             new PrismaticPylonProjectileModeBlue(),
             new PrismaticPylonProjectileModePurple(),
         };
+        private static HashSet<long> lightSourceBuffer = new HashSet<long>();
+        private static List<PrismaticPylonProjectileMode> otherModeBuffer = new List<PrismaticPylonProjectileMode>();
     }
 }

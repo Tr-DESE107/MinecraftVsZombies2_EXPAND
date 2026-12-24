@@ -16,6 +16,8 @@ namespace MVZ2.GameContent.Contraptions
         {
             return VanillaBuffID.Projectile.prismaticPylonProjectileRed;
         }
+        // 红 = 光照等级 1
+        public override int LightLevel => 1;
         public override void Apply(Entity entity, NamespaceID projectileID, Entity oldProjectile, Vector3 position, Vector3 velocity)
         {
             for (int i = 0; i < 2; i++)

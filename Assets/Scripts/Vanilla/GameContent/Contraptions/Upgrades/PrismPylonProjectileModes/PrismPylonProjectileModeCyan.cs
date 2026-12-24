@@ -13,6 +13,8 @@ namespace MVZ2.GameContent.Contraptions
         {
             return VanillaBuffID.Projectile.prismaticPylonProjectileCyan;
         }
+        // 青 = 光照等级 5
+        public override int LightLevel => 5;
         public override Vector3 GetHSV(Entity entity, Entity oldProjectile)
         {
             return new Vector3(180, 0, 0);

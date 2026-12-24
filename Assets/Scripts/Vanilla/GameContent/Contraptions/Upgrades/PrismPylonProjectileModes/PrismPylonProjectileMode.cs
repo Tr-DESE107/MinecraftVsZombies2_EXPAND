@@ -16,6 +16,8 @@ namespace MVZ2.GameContent.Contraptions
     public abstract class PrismaticPylonProjectileMode
     {
         public abstract NamespaceID GetModeBuffID();
+        // 本颜色对应的光照等级(1红 2橙 3黄 4绿 5青 6蓝 7紫)，光弹以该等级成为光源照亮怨灵
+        public virtual int LightLevel => 0;
         public virtual Vector3 GetHSV(Entity entity, Entity oldProjectile) => Vector3.zero;
         public virtual Color GetLightColor(Entity entity, Entity oldProjectile) => Color.red;
         public virtual void Apply(Entity entity, NamespaceID projectileID, Entity oldProjectile, Vector3 position, Vector3 velocity)
@@ -34,13 +36,20 @@ namespace MVZ2.GameContent.Contraptions
 
         }
         #region 生成
-        public static SpawnParams GetSpawnParams(Entity? prism, Entity oldProjectile, Vector3 velocity, Vector3 hsv, Color lightColor)
+        public static SpawnParams GetSpawnParams(Entity? prism, Entity oldProjectile, Vector3 velocity, Vector3 hsv, Color lightColor, int lightLevel)
         {
             var spawnParams = new SpawnParams();
             spawnParams.SetProperty(EngineEntityProps.FACTION, oldProjectile.GetFaction());
             spawnParams.SetProperty(VanillaEntityProps.DAMAGE, oldProjectile.GetDamage());
             spawnParams.SetProperty(LogicEntityProps.HSV_OFFSET, hsv);
             spawnParams.SetProperty(LogicEntityProps.LIGHT_COLOR, lightColor);
+            if (lightLevel >= 0)
+            {
+                // 光弹自身成为带颜色等级的光源：照亮 WraithBuff 按等级匹配的怨灵
+                spawnParams.SetProperty(LogicEntityProps.IS_LIGHT_SOURCE, true);
+                spawnParams.SetProperty(LogicEntityProps.LIGHT_LEVEL, lightLevel);
+                spawnParams.SetProperty(LogicEntityProps.LIGHT_RANGE, LIGHT_SOURCE_RANGE);
+            }
             if (prism != null)
             {
                 spawnParams.SetProperty(PrismaticPylon.PROP_TRANSFORMER_PRISM, new EntityID(prism));
@@ -48,6 +57,8 @@ namespace MVZ2.GameContent.Contraptions
             spawnParams.EntityVelocity = velocity;
             return spawnParams;
         }
+        // 光弹的照亮范围
+        public static readonly Vector3 LIGHT_SOURCE_RANGE = Vector3.one * 64f;
         public static Entity? SpawnProjectile(NamespaceID projectileID, Vector3 pos, Entity oldProjectile, SpawnParams spawnParams)
         {
             return oldProjectile.Level.SpawnSourced(projectileID, pos, oldProjectile.SpawnerReference, spawnParams);
@@ -55,14 +66,14 @@ namespace MVZ2.GameContent.Contraptions
         #endregion
 
         #region 创建
-        public static SpawnParams GetCreateProjectileSpawnParams(Entity? prism, Entity oldProjectile, Vector3 velocity, Vector3 hsv, Color lightColor)
+        public static SpawnParams GetCreateProjectileSpawnParams(Entity? prism, Entity oldProjectile, Vector3 velocity, Vector3 hsv, Color lightColor, int lightLevel)
         {
-            var spawnParams = GetSpawnParams(prism, oldProjectile, velocity, hsv, lightColor);
+            var spawnParams = GetSpawnParams(prism, oldProjectile, velocity, hsv, lightColor, lightLevel);
             return spawnParams;
         }
-        public static Entity? CreateProjectile(Entity? prism, NamespaceID projectileID, Entity oldProjectile, Vector3 position, Vector3 velocity, Vector3 hsv, Color lightColor)
+        public static Entity? CreateProjectile(Entity? prism, NamespaceID projectileID, Entity oldProjectile, Vector3 position, Vector3 velocity, Vector3 hsv, Color lightColor, int lightLevel)
         {
-            var spawnParams = GetCreateProjectileSpawnParams(prism, oldProjectile, velocity, hsv, lightColor);
+            var spawnParams = GetCreateProjectileSpawnParams(prism, oldProjectile, velocity, hsv, lightColor, lightLevel);
             return CreateProjectile(prism, projectileID, oldProjectile, position, spawnParams);
         }
         public static Entity? CreateProjectile(Entity? prism, NamespaceID projectileID, Entity oldProjectile, Vector3 position, SpawnParams spawnParams)
@@ -82,7 +93,7 @@ namespace MVZ2.GameContent.Contraptions
         #region 锟芥换
         protected SpawnParams GetReplaceProjectileSpawnParams(Entity prism, Entity oldProjectile, Vector3 velocity)
         {
-            return GetSpawnParams(prism, oldProjectile, velocity, GetHSV(prism, oldProjectile), GetLightColor(prism, oldProjectile));
+            return GetSpawnParams(prism, oldProjectile, velocity, GetHSV(prism, oldProjectile), GetLightColor(prism, oldProjectile), LightLevel);
         }
         protected Entity? ReplaceProjectile(Entity entity, NamespaceID projectileID, Entity oldProjectile, Vector3 position, Vector3 velocity)
         {
@@ -102,7 +113,8 @@ namespace MVZ2.GameContent.Contraptions
         #region 
         public static SpawnParams GetCloneProjectileSpawnParams(Entity? prism, Entity oldProjectile, Vector3 velocity)
         {
-            return GetSpawnParams(prism, oldProjectile, velocity, oldProjectile.GetHSVOffset(), oldProjectile.GetLightColor());
+            // 克隆弹(红分裂/绿分裂)继承原弹的光源属性与光照等级
+            return GetSpawnParams(prism, oldProjectile, velocity, oldProjectile.GetHSVOffset(), oldProjectile.GetLightColor(), oldProjectile.GetLightLevel());
         }
         public static Entity? CloneProjectile(Entity? prism, NamespaceID projectileID, Entity oldProjectile, Vector3 position, Vector3 velocity)
         {

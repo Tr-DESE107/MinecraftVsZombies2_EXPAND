@@ -4321,6 +4321,13 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 318eddd6d8744c343998bb3f417f4b17
+    m_Address: mvz2:ui/almanac/EXPAND_Tag/charmLevel
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 319433371d6e7c945a25348c8bd53839
     m_Address: mvz2:artifacts/censer_of_forgotten
     m_ReadOnly: 0
@@ -9240,6 +9247,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6894eef3ef31eee42bf1dc369aca4104
+    m_Address: mvz2:ui/almanac/EXPAND_Tag/charmResistanceLevel
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 68a29b6e72abdd043bd05f88aac0eae2
     m_Address: mvz2:arcade/iz/puzzle_can_you_pass_it
     m_ReadOnly: 0
@@ -12695,6 +12709,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 920660d8b5a897e4dabf0e03a06b2f2e
+    m_Address: mvz2:entity/contraption/EXPAND_Contraption/ElasticCloud
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 920b141a3aa01fa4cade9dd0da5d5b7a
     m_Address: mvz2:horse_gallop1

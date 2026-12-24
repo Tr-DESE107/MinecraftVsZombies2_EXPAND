@@ -4276,6 +4276,9 @@ MonoBehaviour:
   - name: entity/contraption/EXPAND_Contraption/DispenShield
     texture: {fileID: 2800000, guid: 1832a4f210266bb4dabd155004f7ae23, type: 3}
     tags: []
+  - name: entity/contraption/EXPAND_Contraption/ElasticCloud
+    texture: {fileID: 2800000, guid: 920660d8b5a897e4dabf0e03a06b2f2e, type: 3}
+    tags: []
   - name: entity/contraption/EXPAND_Contraption/ElectricShockCore
     texture: {fileID: 2800000, guid: d65443ac5dc205d4691c02ce7da6ef9e, type: 3}
     tags: []
@@ -4809,6 +4812,12 @@ MonoBehaviour:
     tags: []
   - name: ui/almanac/EXPAND_Tag/BodyType
     texture: {fileID: 2800000, guid: 1e419583af9144740988beecf5ba6bf2, type: 3}
+    tags: []
+  - name: ui/almanac/EXPAND_Tag/charmLevel
+    texture: {fileID: 2800000, guid: 318eddd6d8744c343998bb3f417f4b17, type: 3}
+    tags: []
+  - name: ui/almanac/EXPAND_Tag/charmResistanceLevel
+    texture: {fileID: 2800000, guid: 6894eef3ef31eee42bf1dc369aca4104, type: 3}
     tags: []
   - name: ui/almanac/EXPAND_Tag/Contraption_ALL
     texture: {fileID: 2800000, guid: ad9e7909a6ed17048a163d4868bc1308, type: 3}
@@ -16768,6 +16777,30 @@ MonoBehaviour:
     index: 1
     sprite: {fileID: 1405419950, guid: 1832a4f210266bb4dabd155004f7ae23, type: 3}
     tags: []
+  - name: entity/contraption/EXPAND_Contraption/ElasticCloud
+    index: 0
+    sprite: {fileID: 789273043, guid: 920660d8b5a897e4dabf0e03a06b2f2e, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/ElasticCloud
+    index: 1
+    sprite: {fileID: -1885286206, guid: 920660d8b5a897e4dabf0e03a06b2f2e, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/ElasticCloud
+    index: 2
+    sprite: {fileID: 1160840760, guid: 920660d8b5a897e4dabf0e03a06b2f2e, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/ElasticCloud
+    index: 3
+    sprite: {fileID: -611050830, guid: 920660d8b5a897e4dabf0e03a06b2f2e, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/ElasticCloud
+    index: 4
+    sprite: {fileID: -1531854221, guid: 920660d8b5a897e4dabf0e03a06b2f2e, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/ElasticCloud
+    index: 5
+    sprite: {fileID: -15880348, guid: 920660d8b5a897e4dabf0e03a06b2f2e, type: 3}
+    tags: []
   - name: entity/contraption/EXPAND_Contraption/ElectricShockCore
     index: 0
     sprite: {fileID: 21300000, guid: d65443ac5dc205d4691c02ce7da6ef9e, type: 3}
@@ -19855,6 +19888,30 @@ MonoBehaviour:
   - name: ui/almanac/EXPAND_Tag/BodyType
     index: 0
     sprite: {fileID: 21300000, guid: 1e419583af9144740988beecf5ba6bf2, type: 3}
+    tags: []
+  - name: ui/almanac/EXPAND_Tag/charmLevel
+    index: 0
+    sprite: {fileID: 1628447168, guid: 318eddd6d8744c343998bb3f417f4b17, type: 3}
+    tags: []
+  - name: ui/almanac/EXPAND_Tag/charmLevel
+    index: 1
+    sprite: {fileID: -1333155115, guid: 318eddd6d8744c343998bb3f417f4b17, type: 3}
+    tags: []
+  - name: ui/almanac/EXPAND_Tag/charmLevel
+    index: 2
+    sprite: {fileID: 917575570, guid: 318eddd6d8744c343998bb3f417f4b17, type: 3}
+    tags: []
+  - name: ui/almanac/EXPAND_Tag/charmResistanceLevel
+    index: 0
+    sprite: {fileID: 246555717, guid: 6894eef3ef31eee42bf1dc369aca4104, type: 3}
+    tags: []
+  - name: ui/almanac/EXPAND_Tag/charmResistanceLevel
+    index: 1
+    sprite: {fileID: -198492952, guid: 6894eef3ef31eee42bf1dc369aca4104, type: 3}
+    tags: []
+  - name: ui/almanac/EXPAND_Tag/charmResistanceLevel
+    index: 2
+    sprite: {fileID: 58782279, guid: 6894eef3ef31eee42bf1dc369aca4104, type: 3}
     tags: []
   - name: ui/almanac/EXPAND_Tag/Contraption_C0
     index: 0
