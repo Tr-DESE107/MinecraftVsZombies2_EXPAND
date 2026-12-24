@@ -1766,7 +1766,7 @@
 
                 <id name="mvz2:placeSound" value="mvz2:metal_break" />
                 <int name="mvz2:cost" value="50" />
-                <int name="mvz2:triggerCost" value="50" />
+                <int name="mvz2:triggerCost" value="25" />
                 <id name="mvz2:rechargeId" value="mvz2:long" />
             </properties>
         </entity>
@@ -1862,6 +1862,7 @@
                 <id name="mvz2:placeSound" value="mvz2:trap_open" />
                 <int name="mvz2:cost" value="75" />
                 <id name="mvz2:rechargeId" value="mvz2:long" />
+                <float name="mvz2:ES_Attack" value="20" />
             </properties>
         </entity>
         <entity template="nestingTNT" id="nesting_tnt" name="套娃TNT" tooltip="触发后爆炸，可以触发三次">
@@ -2638,7 +2639,7 @@
                 <idArray name="mvz2:gridLayers" value="" />
                 <id name="mvz2:placement" value="mvz2:any" />
                 <bool name="mvz2:water_displacement_immune" value="true" />
-                <float name="mvz2:damage" value="200" />
+                <float name="mvz2:damage" value="150" />
                 <float name="mvz2:ES_Attack" value="200" />
                 <int name="mvz2:cost" value="75" />
                 <int name="mvz2:hp_bar_visibility" value="-1" />

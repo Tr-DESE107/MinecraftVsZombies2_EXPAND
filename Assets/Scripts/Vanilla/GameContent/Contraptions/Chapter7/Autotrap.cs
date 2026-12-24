@@ -2,11 +2,14 @@
 
 using System.Collections.Generic;
 using MVZ2.GameContent.Buffs;
+using MVZ2.GameContent.Buffs.Contraptions;
+using MVZ2.GameContent.Buffs.Enemies;
 using MVZ2.GameContent.Damages;
 using MVZ2.GameContent.Detections;
 using MVZ2.GameContent.Effects;
 using MVZ2.GameContent.Entities;
 using MVZ2.Vanilla.Audios;
+using MVZ2.Vanilla.Callbacks;
 using MVZ2.Vanilla.Contraptions;
 using MVZ2.Vanilla.Detections;
 using MVZ2.Vanilla.Entities;
@@ -15,6 +18,7 @@ using MVZ2Logic.Entities;
 using MVZ2Logic.Level;
 using PVZEngine.Auras;
 using PVZEngine.Buffs;
+using PVZEngine.Callbacks;
 using PVZEngine.Collisions;
 using PVZEngine.Damages;
 using PVZEngine.Definitions;
@@ -33,6 +37,21 @@ namespace MVZ2.GameContent.Contraptions
         public Autotrap(string nsp, string name) : base(nsp, name)
         {
             AddAura(new TrappedAura());
+            // 受电充能：参照磁暴线圈模式，被 LIGHTNING 伤害命中时挂载自己的带电 buff
+            AddTrigger(VanillaLevelCallbacks.PRE_ENTITY_TAKE_DAMAGE, PreEntityTakeDamageCallback);
+        }
+        private void PreEntityTakeDamageCallback(VanillaLevelCallbacks.PreTakeDamageParams param, CallbackResult<bool> callbackResult)
+        {
+            var damageInfo = param.input;
+            var entity = damageInfo.Entity;
+            if (entity == null)
+                return;
+            if (!entity.IsEntityOf(VanillaContraptionID.autotrap))
+                return;
+            if (damageInfo.Effects.HasEffect(VanillaDamageEffects.LIGHTNING) && !entity.HasBuff<AutotrapChargedBuff>())
+            {
+                entity.AddBuff<AutotrapChargedBuff>();
+            }
         }
         protected override void UpdateAI(Entity entity)
         {
@@ -139,7 +158,7 @@ namespace MVZ2.GameContent.Contraptions
                 else
                 {
                     var damage = trap.GetDamage() * GetTrappedDamageMultiplier(trap);
-                    TrapDamage(trap, trap.Target, damage);
+                    TrapDamage(trap, trap.Target, damage, trapped: true);
                 }
             }
             trap.State = STATE_CLOSED;
@@ -183,9 +202,20 @@ namespace MVZ2.GameContent.Contraptions
         {
             return trap.State == STATE_OPENING;
         }
-        public static void TrapDamage(Entity trap, Entity target, float damage)
+        public static void TrapDamage(Entity trap, Entity target, float damage, bool trapped = false)
         {
             target.TakeDamage(damage, new DamageEffectList(VanillaDamageEffects.SLICE), trap);
+            // 带电的自动夹子：夹击附加等量电击伤害(LIGHTNING 效果，敌方开启 ES 时会按 XML ES_Attack 累积电应力)
+            if (trap.HasBuff<AutotrapChargedBuff>())
+            {
+                var shockDamage = damage * CHARGED_SHOCK_DAMAGE_MULTIPLIER;
+                target.TakeDamage(shockDamage, new DamageEffectList(VanillaDamageEffects.LIGHTNING), trap);
+                // 夹取瞬间的撕咬额外结算一次更高的 ES(普通持续撕扯只走 XML 的 mvz2:ES_Attack)
+                if (trapped)
+                {
+                    ElectricalStressBuff.ApplyStress(target, TRAPPED_ES_ATTACK);
+                }
+            }
         }
         public static void Instakill(Entity trap, Entity target)
         {
@@ -200,8 +230,9 @@ namespace MVZ2.GameContent.Contraptions
         }
         public static void ChargedExplode(Entity trap)
         {
-            var radius = trap.GetRange();
-            var damage = trap.GetDamage() * GetEvokedDamageMultiplier(trap);
+            // 大招电爆：动画(电弧)与伤害均局限于本格(EVOKE_RADIUS 与磁暴线圈落点半径一致)，伤害固定 EVOKE_EXPLODE_DAMAGE
+            var radius = EVOKE_RADIUS;
+            var damage = EVOKE_EXPLODE_DAMAGE;
             var effects = new DamageEffectList(VanillaDamageEffects.LIGHTNING, VanillaDamageEffects.DAMAGE_BODY_AFTER_ARMOR_BROKEN, VanillaDamageEffects.STUNS_FRANKENSTEIN);
             TNT.ExplodeArcs(trap, trap.GetCenter(), radius);
             TNT.ChargedExplode(trap, damage, radius);
@@ -233,13 +264,10 @@ namespace MVZ2.GameContent.Contraptions
         public static void SetTrappedDamageMultiplier(Entity entity, float value) => entity.SetBehaviourField(PROP_TRAPPED_DAMAGE_MULTIPLIER, value);
         public static float GetTrappedDamageInterval(Entity entity) => entity.GetBehaviourField<float>(PROP_TRAPPED_DAMAGE_INTERVAL);
         public static void SetTrappedDamageInterval(Entity entity, float value) => entity.SetBehaviourField(PROP_TRAPPED_DAMAGE_INTERVAL, value);
-        public static float GetEvokedDamageMultiplier(Entity entity) => entity.GetBehaviourField<float>(PROP_EVOKED_DAMAGE_MULTIPLIER);
-        public static void SetEvokedDamageMultiplier(Entity entity, float value) => entity.SetBehaviourField(PROP_EVOKED_DAMAGE_MULTIPLIER, value);
         public static readonly VanillaEntityPropertyMeta<FrameTimer> PROP_STATE_TIMER = new VanillaEntityPropertyMeta<FrameTimer>("state_timer");
-        public static readonly VanillaEntityPropertyMeta<float> PROP_CONTINUOUS_DAMAGE_MULTIPLIER = new VanillaEntityPropertyMeta<float>("continuous_damage_multiplier", 0.05f);
-        public static readonly VanillaEntityPropertyMeta<float> PROP_TRAPPED_DAMAGE_MULTIPLIER = new VanillaEntityPropertyMeta<float>("trapped_damage_multiplier", 0.2f);
+        public static readonly VanillaEntityPropertyMeta<float> PROP_CONTINUOUS_DAMAGE_MULTIPLIER = new VanillaEntityPropertyMeta<float>("continuous_damage_multiplier", 0.1f);
+        public static readonly VanillaEntityPropertyMeta<float> PROP_TRAPPED_DAMAGE_MULTIPLIER = new VanillaEntityPropertyMeta<float>("trapped_damage_multiplier", 0.4f);
         public static readonly VanillaEntityPropertyMeta<float> PROP_TRAPPED_DAMAGE_INTERVAL = new VanillaEntityPropertyMeta<float>("trapped_damage_interval", 0.5f);
-        public static readonly VanillaEntityPropertyMeta<float> PROP_EVOKED_DAMAGE_MULTIPLIER = new VanillaEntityPropertyMeta<float>("evoked_damage_multiplier", 18f);
 
         public static Detector trapDetector = new AutotrapDetector(true)
         {
@@ -247,6 +275,14 @@ namespace MVZ2.GameContent.Contraptions
         };
         public const int CLOSING_FRAMES = 2;
         public const int OPENING_FRAMES = 2;
+        // 带电时夹击附加的电击伤害倍率(相对夹击伤害)
+        public const float CHARGED_SHOCK_DAMAGE_MULTIPLIER = 1f;
+        // 带电夹取瞬间额外结算的 ES(一次性，独立于 XML 的 mvz2:ES_Attack)
+        public const float TRAPPED_ES_ATTACK = 100f;
+        // 大招电爆伤害(固定值)
+        public const float EVOKE_EXPLODE_DAMAGE = 4500f;
+        // 大招电爆半径(局限本格，与磁暴线圈落点半径一致)
+        public const float EVOKE_RADIUS = 20f;
         public const int STATE_OPEN = VanillaContraptionStates.AUTOTRAP_OPEN;
         public const int STATE_CLOSING = VanillaContraptionStates.AUTOTRAP_CLOSING;
         public const int STATE_CLOSED = VanillaContraptionStates.AUTOTRAP_CLOSED;

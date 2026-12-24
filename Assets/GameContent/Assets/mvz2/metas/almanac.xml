@@ -1633,8 +1633,8 @@
                 <variable name="trapped_damage">property("mvz2:entity_behaviour/autotrap/trapped_damage_multiplier") * global("mvz2:entity_damage")</variable>
                 <variable name="continuous_damage">property("mvz2:entity_behaviour/autotrap/continuous_damage_multiplier") * global("mvz2:entity_damage")</variable>
                 <variable name="continuous_interval">property("mvz2:entity_behaviour/autotrap/trapped_damage_interval")</variable>
-                <variable name="evoked_damage">property("mvz2:entity_behaviour/autotrap/evoked_damage_multiplier") * global("mvz2:entity_damage")</variable>
-                <variable name="evoked_range">global("mvz2:entity_range_in_tiles")</variable>
+                <variable name="evoked_damage">4500</variable>
+                <variable name="evoked_range">1</variable>
             </variables>
             <header>
                 <p>自动兽夹会夹住踩到它的第一个敌人，将其困住并持续造成伤害直到其死亡。之后自动兽夹便可以再次被使用。</p>
