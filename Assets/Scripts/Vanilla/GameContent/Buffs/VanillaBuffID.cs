@@ -287,6 +287,8 @@ namespace MVZ2.GameContent.Buffs
             public const string absorbedByKraken = "absorbed_by_kraken";
             //EXPAND
             public const string TeslaCoilOvercharge = "TeslaCoilOvercharge";
+            public const string MapleWheelCharged = "MapleWheelCharged";
+            public const string ElasticCloudCharged = "ElasticCloudCharged";
             public const string FireDispenserCursedBuff = "FireDispenserCursedBuff";
             public const string FireDispenserSoulFireBuff = "FireDispenserSoulFireBuff";
             public const string ChippedWitherSkeletonSkullReduceHealthBuff = "ChippedWitherSkeletonSkullReduceHealthBuff";
@@ -740,6 +742,8 @@ namespace MVZ2.GameContent.Buffs
             public static readonly NamespaceID carryingOtherTargetable = Get(VanillaBuffNames.Contraption.carryingOtherCattail);
             //EXPAND
             public static readonly NamespaceID TeslaCoilOvercharge = Get(VanillaBuffNames.Contraption.TeslaCoilOvercharge);
+            public static readonly NamespaceID MapleWheelCharged = Get(VanillaBuffNames.Contraption.MapleWheelCharged);
+            public static readonly NamespaceID ElasticCloudCharged = Get(VanillaBuffNames.Contraption.ElasticCloudCharged);
             public static readonly NamespaceID FireDispenserCursedBuff = Get(VanillaBuffNames.Contraption.FireDispenserCursedBuff);
             public static readonly NamespaceID FireDispenserSoulFireBuff = Get(VanillaBuffNames.Contraption.FireDispenserSoulFireBuff);
             public static readonly NamespaceID ChippedWitherSkeletonSkullReduceHealthBuff = Get(VanillaBuffNames.Contraption.ChippedWitherSkeletonSkullReduceHealthBuff);

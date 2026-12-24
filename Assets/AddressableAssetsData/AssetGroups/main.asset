@@ -2286,7 +2286,7 @@ MonoBehaviour:
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 19b96b36e7e105241a972659f9e0c61c
-    m_Address: mvz2:entity/contraption/ExplosionCore
+    m_Address: mvz2:entity/contraption/EXPAND_Contraption/ExplosionCore
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -7198,7 +7198,7 @@ MonoBehaviour:
     - Sound
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 50a8ea65ed9d3a547ad90f45bd8f587e
-    m_Address: mvz2:entity/contraption/Eviltombstone
+    m_Address: mvz2:entity/contraption/EXPAND_Contraption/Eviltombstone
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -18554,6 +18554,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d65443ac5dc205d4691c02ce7da6ef9e
+    m_Address: mvz2:entity/contraption/EXPAND_Contraption/ElectricShockCore
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: d6598510d1ea3de4aac158689e0dd22d
     m_Address: mvz2:tesla_attack
     m_ReadOnly: 0
@@ -19526,6 +19533,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e30de032c80cc5148b30e3066ce2d2e3
+    m_Address: mvz2:contraption/EXPAND/ElectricShockCore
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: e318019ce39b4634c928b30fcef9d747
     m_Address: mvz2:entity/EXPAND_Enemy/RandomEnemy/RandomZombieWall
