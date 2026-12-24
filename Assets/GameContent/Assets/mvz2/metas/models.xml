@@ -1132,6 +1132,8 @@
     <model name="BedrockHelmet" type="armor" path="mvz2:armor/EXPAND_armor/BedrockHelmet" width="36" height="14" xOffset="0" yOffset="0" />
     <model name="BarrierHelmet" type="armor" path="mvz2:armor/EXPAND_armor/BarrierHelmet" width="36" height="14" xOffset="0" yOffset="0" />
     <model name="NetheriteHelmet" type="armor" path="mvz2:armor/EXPAND_armor/NetheriteHelmet" width="36" height="26" xOffset="0" yOffset="2" />
+    <!--EXPAND 电学系统：珊瑚头盔(贴图资源需放置在 mvz2:armor/EXPAND_armor/CoralHelmet)-->
+    <model name="CoralHelmet" type="armor" path="mvz2:armor/EXPAND_armor/CoralHelmet" width="36" height="14" xOffset="0" yOffset="0" />
 
     <model name="MannequinCannon" type="armor" path="mvz2:armor/MannequinCannon" width="64" height="48" xOffset="5" yOffset="7" />
     <model name="ChiefCannon" type="armor" path="mvz2:armor/EXPAND_armor/ChiefCannon" width="64" height="48" xOffset="5" yOffset="7" />

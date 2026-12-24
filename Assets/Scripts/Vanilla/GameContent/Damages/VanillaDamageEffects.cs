@@ -45,6 +45,8 @@ namespace MVZ2.GameContent.Damages
         public static readonly NamespaceID STUNS_FRANKENSTEIN = Get("stuns_frankenstein");
         public static readonly NamespaceID NO_MODIFICATION = Get("no_modification");
         public static readonly NamespaceID SPLASH = Get("splash");
+        // EXPAND 电学系统：经导电格传导的命中(区别于磁暴线圈落点半径直接命中)，ES 结算跳过此类伤害
+        public static readonly NamespaceID CONDUCTED = Get("conducted");
 
         // Death Reason
         public static readonly NamespaceID SACRIFICE = Get("sacrifice");

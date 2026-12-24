@@ -165,9 +165,13 @@ namespace MVZ2.GameContent.Contraptions
             damageEffects = damageEffects ?? new DamageEffectList(VanillaDamageEffects.LIGHTNING, VanillaDamageEffects.DAMAGE_BODY_AFTER_ARMOR_BROKEN, VanillaDamageEffects.MUTE);
             var level = source.Level;
             detectBuffer.Clear();
+            conductedBuffer.Clear();
+            directHitBuffer.Clear();
             gridDetectBuffer.Clear();
             var overlapParam = OverlapParams.Hostile(faction, EntityCollisionHelper.MASK_VULNERABLE);
+            // 落点半径内直接命中
             level.OverlapSphereNonAlloc(targetPosition, shockRadius, overlapParam, detectBuffer);
+            // 导电格传导命中(单独缓冲，伤害追加 CONDUCTED 标记：ES 只结算直接命中，传导命中不累积电应力)
             if (targetPosition.y <= level.GetGroundY(targetPosition.x, targetPosition.z) && level.IsConductiveAt(targetPosition.x, targetPosition.z))
             {
                 level.GetConnectedConductiveGrids(targetPosition, 1, 1, gridDetectBuffer);
@@ -175,44 +179,69 @@ namespace MVZ2.GameContent.Contraptions
                 {
                     var column = grid.Column;
                     var lane = grid.Lane;
-                    Detection.OverlapGridGroundNonAlloc(level, column, lane, overlapParam, detectBuffer);
+                    Detection.OverlapGridGroundNonAlloc(level, column, lane, overlapParam, conductedBuffer);
                     var x = level.GetColumnCenterX(column);
                     var z = level.GetLaneCenterZ(lane);
                     var y = level.GetGroundY(x, z);
                     source.Spawn(VanillaEffectID.waterLightningParticles, new Vector3(x, y, z));
                 }
             }
+            // 直接命中优先结算
             foreach (var collider in detectBuffer)
             {
-                var entity = collider.Entity;
+                directHitBuffer.Add(collider.Entity.ID);
+                ApplyShockHit(collider, damage, damageEffects, source);
+            }
+            // 传导命中：追加 CONDUCTED 标记，并与直接命中按实体 ID 去重(同一实体只结算一次)
+            var conductedEffects = AppendEffect(damageEffects, VanillaDamageEffects.CONDUCTED);
+            foreach (var collider in conductedBuffer)
+            {
+                if (directHitBuffer.Contains(collider.Entity.ID))
+                    continue;
+                ApplyShockHit(collider, damage, conductedEffects, source);
+            }
+        }
 
-                collider.TakeDamage(damage, damageEffects, source);
+        // 单次电击命中结算(直接命中与传导命中共用，保持原有附带效果一致)
+        private static void ApplyShockHit(IEntityCollider collider, float damage, DamageEffectList effects, Entity source)
+        {
+            var entity = collider.Entity;
 
-                // 只对器械类型的实体使用短路  
-                if (entity.Type == EntityTypes.PLANT)
+            collider.TakeDamage(damage, effects, source);
+
+            // 只对器械类型的实体使用短路
+            if (entity.Type == EntityTypes.PLANT)
+            {
+                //entity.ShortCircuit(150);
+                entity.ShortCircuit(150, new EntitySourceReference(entity));
+            }
+            if (entity.Type == EntityTypes.ENEMY)
+            {
+                //entity.ShortCircuit(150);
+                entity.InflictShock(30, new EntitySourceReference(entity));
+                // 只有当 TeslaCoil 拥有 Overcharge buff 时才能移除飞行能力
+                if (source.HasBuff<TeslaCoilOvercharge>() && entity.HasBuff<FlyBuff>())
                 {
-                    //entity.ShortCircuit(150);
-                    entity.ShortCircuit(150, new EntitySourceReference(entity));
-                }
-                if (entity.Type == EntityTypes.ENEMY)
-                {
-                    //entity.ShortCircuit(150);  
-                    entity.InflictShock(30, new EntitySourceReference(entity));
-                    // 只有当 TeslaCoil 拥有 Overcharge buff 时才能移除飞行能力  
-                    if (source.HasBuff<TeslaCoilOvercharge>() && entity.HasBuff<FlyBuff>())
+                    if (entity.RNG.Next(4) == 0)
                     {
-                        if (entity.RNG.Next(4) == 0)
-                        {
-                            entity.RemoveBuffs<FlyBuff>();
-                            entity.Stun(60);
-                        }
-                        if (entity.RNG.Next(2) == 0)
-                        {
-                            entity.Stun(30);
-                        }
+                        entity.RemoveBuffs<FlyBuff>();
+                        entity.Stun(60);
+                    }
+                    if (entity.RNG.Next(2) == 0)
+                    {
+                        entity.Stun(30);
                     }
                 }
             }
+        }
+
+        private static DamageEffectList AppendEffect(DamageEffectList effects, NamespaceID effect)
+        {
+            var original = effects.GetEffects();
+            var appended = new NamespaceID[original.Length + 1];
+            original.CopyTo(appended, 0);
+            appended[original.Length] = effect;
+            return new DamageEffectList(appended);
         }
         public static void CreateArc(Entity source, Vector3 sourcePosition, Vector3 targetPosition)
         {
@@ -239,6 +268,8 @@ namespace MVZ2.GameContent.Contraptions
 
         private Detector detector;
         private static List<IEntityCollider> detectBuffer = new List<IEntityCollider>();
+        private static List<IEntityCollider> conductedBuffer = new List<IEntityCollider>();
+        private static HashSet<long> directHitBuffer = new HashSet<long>();
         private static HashSet<LawnGrid> gridDetectBuffer = new HashSet<LawnGrid>();
         private static readonly NamespaceID ID = VanillaContraptionID.teslaCoil;
     }

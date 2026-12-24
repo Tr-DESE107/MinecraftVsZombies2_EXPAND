@@ -102,6 +102,26 @@ namespace MVZ2.Level.Entities
                 };
                 hpBarBuffer.Add(viewData);
             }
+
+            // ES 电应力条：电学计算开启(如佩戴珊瑚头盔)的实体在血条/护甲条之后追加
+            // 格式：{S}/{U_B}(黄色)|{U_inst}(红色，瞬时击穿阈值)
+            if (entity.IsESEnabled())
+            {
+                var breakdownVoltage = entity.GetESBreakdownVoltage();
+                if (breakdownVoltage > 0)
+                {
+                    var stress = entity.GetESStress();
+                    var instantThreshold = entity.GetESInstantThreshold();
+                    var esViewData = new HPBarViewData()
+                    {
+                        barAmount = Mathf.Clamp01(stress / breakdownVoltage),
+                        barColor = Color.yellow,
+                        text = $"{stress:0}/{breakdownVoltage:0}<color=#ff0000>|{instantThreshold:0}</color>",
+                        icon = null
+                    };
+                    hpBarBuffer.Add(esViewData);
+                }
+            }
         }
         public MainManager Main => MainManager.Instance;
         public EntityController Controller { get; }

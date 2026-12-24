@@ -300,6 +300,21 @@
                 <float name="mvz2:maxHealth" value="2738" />
             </props>
         </entry>
+
+        <!--EXPAND 电学系统：珊瑚头盔，佩戴者开启电学计算(ES_Enabled)，阈值/漏电可通过属性调整-->
+        <entry id="CoralHelmet" type="mvz2:helmet">
+            <behaviours>
+                <behaviour id="mvz2:damage_state_3" />
+                <behaviour id="mvz2:CoralHelmet" />
+            </behaviours>
+            <props>
+                <id name="mvz2:shell" value="mvz2:leather" />
+                <float name="mvz2:maxHealth" value="370" />
+                <float name="mvz2:ES_BreakdownVoltage" value="100" />
+                <float name="mvz2:ES_InstantThreshold" value="50" />
+                <float name="mvz2:ES_LeakRate" value="10" />
+            </props>
+        </entry>
         
         <entry id="BedrockHelmet" type="mvz2:helmet">
             <behaviours>

@@ -389,6 +389,9 @@ namespace MVZ2.GameContent.Buffs
             public const string AncientGhostBuff = "AncientGhostBuff";
             public const string koishiInvisible = "koishi_invisible";
             public const string AmethystPylonGlowing = "AmethystPylonGlowing";
+            public const string ElectricalStress = "ElectricalStress";
+            public const string CoralPowered = "CoralPowered";
+            public const string MegaMutantRated = "MegaMutantRated";
 
         }
         public static class Obstacle
@@ -832,6 +835,9 @@ namespace MVZ2.GameContent.Buffs
             public static readonly NamespaceID AncientGhostBuff = Get(VanillaBuffNames.Enemy.AncientGhostBuff);
             public static readonly NamespaceID koishiInvisible = Get(VanillaBuffNames.Enemy.koishiInvisible);
             public static readonly NamespaceID AmethystPylonGlowing = Get(VanillaBuffNames.Enemy.AmethystPylonGlowing);
+            public static readonly NamespaceID ElectricalStress = Get(VanillaBuffNames.Enemy.ElectricalStress);
+            public static readonly NamespaceID CoralPowered = Get(VanillaBuffNames.Enemy.CoralPowered);
+            public static readonly NamespaceID MegaMutantRated = Get(VanillaBuffNames.Enemy.MegaMutantRated);
 
 
         }

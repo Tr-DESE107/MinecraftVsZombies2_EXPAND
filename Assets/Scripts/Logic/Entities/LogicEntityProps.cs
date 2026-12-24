@@ -324,6 +324,111 @@ namespace MVZ2Logic.Entities
 
         #endregion
 
+        #region 电学 (Electrical Stress System)
+
+        // 施加电压 V_app：攻击方单次电攻击携带的电属性值，单位 ES(Electrical Stress unit)，未标注默认 1
+        public static readonly PropertyMeta<float> ES_ATTACK = Get<float>("ES_Attack", 1f);
+        public static float GetESAttack(this EntityDefinition definition)
+        {
+            return definition.GetProperty<float>(ES_ATTACK);
+        }
+        public static float GetESAttack(this Entity entity)
+        {
+            return entity.GetProperty<float>(ES_ATTACK);
+        }
+        public static void SetESAttack(this Entity entity, float value)
+        {
+            entity.SetProperty(ES_ATTACK, value);
+        }
+
+        // 电学计算开关：false 时电学结算直接跳过(零开销)，由珊瑚头盔 aura buff 或 XML 直接开启
+        public static readonly PropertyMeta<bool> ES_ENABLED = Get<bool>("ES_Enabled");
+        public static bool IsESEnabled(this EntityDefinition definition)
+        {
+            return definition.GetProperty<bool>(ES_ENABLED);
+        }
+        public static bool IsESEnabled(this Entity entity)
+        {
+            return entity.GetProperty<bool>(ES_ENABLED);
+        }
+        public static void SetESEnabled(this Entity entity, bool value)
+        {
+            entity.SetProperty(ES_ENABLED, value);
+        }
+
+        // 当前电应力 S(运行时累积量，由 ElectricalStressBuff 维护，供 ES 条显示)
+        public static readonly PropertyMeta<float> ES_STRESS = Get<float>("ES_Stress");
+        public static float GetESStress(this Entity entity)
+        {
+            return entity.GetProperty<float>(ES_STRESS);
+        }
+        public static void SetESStress(this Entity entity, float value)
+        {
+            entity.SetProperty(ES_STRESS, value);
+        }
+
+        // 累积击穿阈值 U_B(aging breakdown，老化击穿判据)
+        public static readonly PropertyMeta<float> ES_BREAKDOWN_VOLTAGE = Get<float>("ES_BreakdownVoltage");
+        public static float GetESBreakdownVoltage(this EntityDefinition definition)
+        {
+            return definition.GetProperty<float>(ES_BREAKDOWN_VOLTAGE);
+        }
+        public static float GetESBreakdownVoltage(this Entity entity)
+        {
+            return entity.GetProperty<float>(ES_BREAKDOWN_VOLTAGE);
+        }
+        public static void SetESBreakdownVoltage(this Entity entity, float value)
+        {
+            entity.SetProperty(ES_BREAKDOWN_VOLTAGE, value);
+        }
+
+        // 瞬时击穿阈值 U_inst(intrinsic breakdown，本征击穿判据)，<=0 表示不启用瞬时击穿
+        public static readonly PropertyMeta<float> ES_INSTANT_THRESHOLD = Get<float>("ES_InstantThreshold");
+        public static float GetESInstantThreshold(this EntityDefinition definition)
+        {
+            return definition.GetProperty<float>(ES_INSTANT_THRESHOLD);
+        }
+        public static float GetESInstantThreshold(this Entity entity)
+        {
+            return entity.GetProperty<float>(ES_INSTANT_THRESHOLD);
+        }
+        public static void SetESInstantThreshold(this Entity entity, float value)
+        {
+            entity.SetProperty(ES_INSTANT_THRESHOLD, value);
+        }
+
+        // 漏电速率 λ(ES/s)，电应力自然衰减
+        public static readonly PropertyMeta<float> ES_LEAK_RATE = Get<float>("ES_LeakRate");
+        public static float GetESLeakRate(this EntityDefinition definition)
+        {
+            return definition.GetProperty<float>(ES_LEAK_RATE);
+        }
+        public static float GetESLeakRate(this Entity entity)
+        {
+            return entity.GetProperty<float>(ES_LEAK_RATE);
+        }
+        public static void SetESLeakRate(this Entity entity, float value)
+        {
+            entity.SetProperty(ES_LEAK_RATE, value);
+        }
+
+        // 过压损坏态持续帧数，默认 150
+        public static readonly PropertyMeta<int> ES_BREAKDOWN_DURATION = Get<int>("ES_BreakdownDuration", 150);
+        public static int GetESBreakdownDuration(this EntityDefinition definition)
+        {
+            return definition.GetProperty<int>(ES_BREAKDOWN_DURATION);
+        }
+        public static int GetESBreakdownDuration(this Entity entity)
+        {
+            return entity.GetProperty<int>(ES_BREAKDOWN_DURATION);
+        }
+        public static void SetESBreakdownDuration(this Entity entity, int value)
+        {
+            entity.SetProperty(ES_BREAKDOWN_DURATION, value);
+        }
+
+        #endregion
+
         #region 影子
         public static readonly PropertyMeta<bool> SHADOW_HIDDEN = Get<bool>("shadowHidden");
         public static readonly PropertyMeta<float> SHADOW_ALPHA = Get<float>("shadowAlpha");
