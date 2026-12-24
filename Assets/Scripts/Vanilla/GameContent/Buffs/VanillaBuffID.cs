@@ -291,6 +291,7 @@ namespace MVZ2.GameContent.Buffs
             public const string ElasticCloudCharged = "ElasticCloudCharged";
             public const string EjectorCharged = "EjectorCharged";
             public const string AutotrapCharged = "AutotrapCharged";
+            public const string CattailMKIICharged = "CattailMKIICharged";
             public const string FireDispenserCursedBuff = "FireDispenserCursedBuff";
             public const string FireDispenserSoulFireBuff = "FireDispenserSoulFireBuff";
             public const string ChippedWitherSkeletonSkullReduceHealthBuff = "ChippedWitherSkeletonSkullReduceHealthBuff";
@@ -748,6 +749,7 @@ namespace MVZ2.GameContent.Buffs
             public static readonly NamespaceID ElasticCloudCharged = Get(VanillaBuffNames.Contraption.ElasticCloudCharged);
             public static readonly NamespaceID EjectorCharged = Get(VanillaBuffNames.Contraption.EjectorCharged);
             public static readonly NamespaceID AutotrapCharged = Get(VanillaBuffNames.Contraption.AutotrapCharged);
+            public static readonly NamespaceID CattailMKIICharged = Get(VanillaBuffNames.Contraption.CattailMKIICharged);
             public static readonly NamespaceID FireDispenserCursedBuff = Get(VanillaBuffNames.Contraption.FireDispenserCursedBuff);
             public static readonly NamespaceID FireDispenserSoulFireBuff = Get(VanillaBuffNames.Contraption.FireDispenserSoulFireBuff);
             public static readonly NamespaceID ChippedWitherSkeletonSkullReduceHealthBuff = Get(VanillaBuffNames.Contraption.ChippedWitherSkeletonSkullReduceHealthBuff);
