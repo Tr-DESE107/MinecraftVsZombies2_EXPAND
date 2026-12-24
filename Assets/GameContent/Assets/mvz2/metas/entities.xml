@@ -2613,6 +2613,38 @@
             </properties>
         </entity>
 
+        <entity template="contraption" id="ElectricShockCore" name="电击核心" tooltip="放下后立即电击本格的所有单位">
+            <behaviours>
+                <behaviour operator="add" id="mvz2:timeout_remove" />
+                <behaviour operator="add" id="mvz2:fadeout_by_timeout" />
+            </behaviours>
+            <properties>
+                <bool name="mvz2:cannotDig" value="true" />
+                <bool name="mvz2:invincible" value="true" />
+                <bool name="mvz2:canDeactive" value="false" />
+                <bool name="mvz2:loyal" value="true" />
+                <bool name="mvz2:instantEvoke" value="false" />
+                <int name="mvz2:maxTimeout" value="30" />
+                <int name="mvz2:waterInteraction" value="0" />
+                <int name="mvz2:airInteraction" value="0" />
+                <float name="mvz2:gravity" value="-0.25" />
+                <vector3 name="mvz2:size" x="0" y="0" z="0" />
+                <id name="mvz2:shell" value="mvz2:grass" />
+                
+                <id name="mvz2:placeSound" null="true" />
+                <id name="mvz2:deathSound" null="true" />
+                <id name="mvz2:hitSound" null="true" />
+                <idArray name="mvz2:gridLayers" value="" />
+                <bool name="mvz2:water_displacement_immune" value="true" />
+                <float name="mvz2:damage" value="200" />
+                <float name="mvz2:ES_Attack" value="200" />
+                <int name="mvz2:cost" value="75" />
+                <int name="mvz2:hp_bar_visibility" value="-1" />
+                <int name="mvz2:teleporter_team_spawn_order" value="1" />
+                <id name="mvz2:rechargeId" value="mvz2:medium" />
+            </properties>
+        </entity>
+
         <entity template="dispenser" id="Snipenser" name="狙击发射器" tooltip="（需要发射器）\n攻击全场敌人">
             <unlock>
                 <condition required="mvz2:contraption.Snipenser" />

@@ -2401,12 +2401,6 @@ MonoBehaviour:
   - name: entity/contraption/error_block
     texture: {fileID: 2800000, guid: 1106f96e2391f404caf8c7b2974ba5ea, type: 3}
     tags: []
-  - name: entity/contraption/Eviltombstone
-    texture: {fileID: 2800000, guid: 50a8ea65ed9d3a547ad90f45bd8f587e, type: 3}
-    tags: []
-  - name: entity/contraption/ExplosionCore
-    texture: {fileID: 2800000, guid: 19b96b36e7e105241a972659f9e0c61c, type: 3}
-    tags: []
   - name: entity/contraption/firework_dispenser
     texture: {fileID: 2800000, guid: 4fa4eb018eeee64479e6ea997fc1968a, type: 3}
     tags: []
@@ -4282,8 +4276,17 @@ MonoBehaviour:
   - name: entity/contraption/EXPAND_Contraption/DispenShield
     texture: {fileID: 2800000, guid: 1832a4f210266bb4dabd155004f7ae23, type: 3}
     tags: []
+  - name: entity/contraption/EXPAND_Contraption/ElectricShockCore
+    texture: {fileID: 2800000, guid: d65443ac5dc205d4691c02ce7da6ef9e, type: 3}
+    tags: []
   - name: entity/contraption/EXPAND_Contraption/Eradicator
     texture: {fileID: 2800000, guid: 17b5db58744a62b40aa838a035741a85, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/Eviltombstone
+    texture: {fileID: 2800000, guid: 50a8ea65ed9d3a547ad90f45bd8f587e, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/ExplosionCore
+    texture: {fileID: 2800000, guid: 19b96b36e7e105241a972659f9e0c61c, type: 3}
     tags: []
   - name: entity/contraption/EXPAND_Contraption/ExplosionCore_GlowingObsidian
     texture: {fileID: 2800000, guid: 1fadbf08bd9a0504db10721f41834d1c, type: 3}
@@ -10019,14 +10022,6 @@ MonoBehaviour:
   - name: entity/contraption/error_block
     index: 0
     sprite: {fileID: 21300000, guid: 1106f96e2391f404caf8c7b2974ba5ea, type: 3}
-    tags: []
-  - name: entity/contraption/Eviltombstone
-    index: 0
-    sprite: {fileID: 21300000, guid: 50a8ea65ed9d3a547ad90f45bd8f587e, type: 3}
-    tags: []
-  - name: entity/contraption/ExplosionCore
-    index: 0
-    sprite: {fileID: 21300000, guid: 19b96b36e7e105241a972659f9e0c61c, type: 3}
     tags: []
   - name: entity/contraption/firework_dispenser
     index: 0
@@ -16773,6 +16768,10 @@ MonoBehaviour:
     index: 1
     sprite: {fileID: 1405419950, guid: 1832a4f210266bb4dabd155004f7ae23, type: 3}
     tags: []
+  - name: entity/contraption/EXPAND_Contraption/ElectricShockCore
+    index: 0
+    sprite: {fileID: 21300000, guid: d65443ac5dc205d4691c02ce7da6ef9e, type: 3}
+    tags: []
   - name: entity/contraption/EXPAND_Contraption/Eradicator
     index: 0
     sprite: {fileID: 460737641, guid: 17b5db58744a62b40aa838a035741a85, type: 3}
@@ -16788,6 +16787,14 @@ MonoBehaviour:
   - name: entity/contraption/EXPAND_Contraption/Eradicator
     index: 3
     sprite: {fileID: -1668233880, guid: 17b5db58744a62b40aa838a035741a85, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/Eviltombstone
+    index: 0
+    sprite: {fileID: 21300000, guid: 50a8ea65ed9d3a547ad90f45bd8f587e, type: 3}
+    tags: []
+  - name: entity/contraption/EXPAND_Contraption/ExplosionCore
+    index: 0
+    sprite: {fileID: 21300000, guid: 19b96b36e7e105241a972659f9e0c61c, type: 3}
     tags: []
   - name: entity/contraption/EXPAND_Contraption/ExplosionCore_GlowingObsidian
     index: 0

@@ -129,6 +129,7 @@ namespace MVZ2.GameContent.Contraptions
         public const string LuckyBlock = "LuckyBlock";
 
         public const string GlowstoneDust = "GlowstoneDust";
+        public const string ElectricShockCore = "ElectricShockCore";
 
         //EXPAND Fusion
         public const string ExplosionCore = "ExplosionCore";
@@ -279,6 +280,7 @@ namespace MVZ2.GameContent.Contraptions
         public static readonly NamespaceID LuckyBlock = Get(VanillaContraptionNames.LuckyBlock);
 
         public static readonly NamespaceID GlowstoneDust = Get(VanillaContraptionNames.GlowstoneDust);
+        public static readonly NamespaceID ElectricShockCore = Get(VanillaContraptionNames.ElectricShockCore);
 
         //EXPAND Fusion
         public static readonly NamespaceID ExplosionCore = Get(VanillaContraptionNames.ExplosionCore);

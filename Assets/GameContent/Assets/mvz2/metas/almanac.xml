@@ -2335,6 +2335,19 @@
             </flavor>
         </entry>
 
+        <entry id="mvz2:ElectricShockCore">
+            <header>
+                <p><![CDATA[电击核心会在放下后立即对所在的格子释放一次<color=red>无差别电击</color>，对敌我双方造成伤害，随后消散。若落在水面或水渍上，电击还会沿导电格扩散。]]></p>
+            </header>
+            <properties>
+                <p>特点：<![CDATA[<color=red>一次性使用·无差别电击</color>]]></p>
+                <p>伤害：<![CDATA[<color=red>200</color>]]></p>
+            </properties>
+            <flavor>
+                <p>没人知道这颗核心里封存的是什么，只知道千万别用手摸——上一个摸它的家伙现在还在医院里抽搐。</p>
+            </flavor>
+        </entry>
+
 
         <!--EXPAND BlackCard-->
         <!--
