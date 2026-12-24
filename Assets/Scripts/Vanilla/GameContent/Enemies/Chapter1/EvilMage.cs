@@ -123,7 +123,7 @@ namespace MVZ2.GameContent.Enemies
                 entity.SpawnWithParams(VanillaEnemyID.WitherBoneWall, wallPos);
             }
         }
-        #region ����
+        #region 常量
         private const int CAST_COOLDOWN = 420;
         private const int CAST_TIME = 30;
         private const int BUILD_DETECT_TIME = 30;
@@ -132,6 +132,6 @@ namespace MVZ2.GameContent.Enemies
         public const int STATE_CAST = LogicEnemyStates.CAST;
         public static readonly NamespaceID ID = VanillaEnemyID.EvilMage;
         public static readonly VanillaEntityPropertyMeta<FrameTimer> PROP_STATE_TIMER = new VanillaEntityPropertyMeta<FrameTimer>("StateTimer");
-        #endregion ����
+        #endregion 常量
     }
 }

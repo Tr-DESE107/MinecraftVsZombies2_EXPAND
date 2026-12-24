@@ -1,4 +1,4 @@
-#nullable enable
+ï»¿#nullable enable
 
 using MukioI18n;
 using UnityEngine;
@@ -11,7 +11,7 @@ namespace MVZ2Logic
         {
             return Global.Localization.GetText(VALUE_PERCENT, Mathf.RoundToInt(value * 100));
         }
-        [TranslateMsg("Öµ£¬{0}Îª°Ù·ÖÊý")]
+        [TranslateMsg("å€¼ï¼Œ{0}ä¸ºç™¾åˆ†æ•°")]
         public const string VALUE_PERCENT = "{0}%";
     }
 }

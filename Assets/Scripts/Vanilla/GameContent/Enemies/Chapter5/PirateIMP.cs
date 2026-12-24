@@ -30,7 +30,7 @@ namespace MVZ2.GameContent.Enemies
         {
             base.UpdateAI(enemy);
 
-            // ÿ֡�ƽ� reload ��ʱ��  
+            // 每帧推进 reload 计时器  
             var reloadTimer = GetReloadTimer(enemy);
             if (reloadTimer != null)
             {
@@ -41,7 +41,7 @@ namespace MVZ2.GameContent.Enemies
                 }
             }
 
-            // ����Ƿ����ӵ�  
+            // 检查是否还有子弹  
             if (GetAmmo(enemy) > 0)
             {
                 if (CanShoot(enemy))
@@ -57,21 +57,21 @@ namespace MVZ2.GameContent.Enemies
                     enemy.Target = null;
                 }
 
-                // Զ�̹���״̬�³��Կ���  
+                // 远程攻击状态下尝试开火  
                 if (enemy.State == STATE_RANGED_ATTACK && enemy.Target != null)
                 {
                     if (!GetIsReloading(enemy))
                     {
-                        // ����һ���ӵ�  
+                        // 消耗一发子弹  
                         int currentAmmo = GetAmmo(enemy);
                         currentAmmo--;
                         SetAmmo(enemy, currentAmmo);
 
-                        // �����ӵ�  
+                        // 发射子弹  
                         enemy.ShootProjectile();
                         enemy.PlaySound(VanillaSoundID.gunShot);
 
-                        // ���� reload  
+                        // 进入 reload  
                         SetIsReloading(enemy, true);
                         SetReloadTimer(enemy, new FrameTimer(RELOAD_TIME));
                     }
@@ -79,7 +79,7 @@ namespace MVZ2.GameContent.Enemies
             }
             else
             {
-                // �ӵ����꣬תΪ��ս����  
+                // 子弹用完，转为近战攻击  
                 enemy.Target = null;
             }
         }
@@ -102,27 +102,27 @@ namespace MVZ2.GameContent.Enemies
 
         private void FireGun(Entity entity)
         {
-            // ����Ƿ��Ѿ�����ȴ��
+            // 检查是否已经在冷却中
             if (!GetIsReloading(entity))
             {
-                // ����һ���ӵ�
+                // 消耗一发子弹
                 int currentAmmo = GetAmmo(entity);
                 currentAmmo--;
                 SetAmmo(entity, currentAmmo);
 
-                // �����ӵ�
+                // 发射子弹
                 entity.ShootProjectile();
                 entity.PlaySound(VanillaSoundID.gunShot);
 
-                // ���� reload ״̬
+                // 设置 reload 状态
                 SetIsReloading(entity, true);
 
-                // ���� reload ��ʱ��
+                // 重置 reload 计时器
                 SetReloadTimer(entity, new FrameTimer(RELOAD_TIME));
             }
             else
             {
-                // ���� reload �߼�
+                // 处理 reload 逻辑
                 var reloadTimer = GetReloadTimer(entity);
                 if (reloadTimer != null && reloadTimer.Expired)
                 {
@@ -131,15 +131,15 @@ namespace MVZ2.GameContent.Enemies
             }
         }
 
-        // ��ȡ�������ӵ�����
+        // 获取和设置子弹数量
         public static int GetAmmo(Entity enemy) => enemy.GetBehaviourField<int>(ID, PROP_AMMO) is int ammo ? ammo : MAX_AMMO;
         public static void SetAmmo(Entity enemy, int value) => enemy.SetBehaviourField(ID, PROP_AMMO, value);
 
-        // ��ȡ������ reload ״̬
+        // 获取和设置 reload 状态
         public static bool GetIsReloading(Entity enemy) => enemy.GetBehaviourField<bool>(ID, PROP_IS_RELOADING);
         public static void SetIsReloading(Entity enemy, bool value) => enemy.SetBehaviourField(ID, PROP_IS_RELOADING, value);
 
-        // ��ȡ������ reload ��ʱ��
+        // 获取和设置 reload 计时器
         public static FrameTimer? GetReloadTimer(Entity enemy) => enemy.GetBehaviourField<FrameTimer>(ID, PROP_RELOAD_TIMER);
         public static void SetReloadTimer(Entity enemy, FrameTimer value) => enemy.SetBehaviourField(ID, PROP_RELOAD_TIMER, value);
 
@@ -150,7 +150,7 @@ namespace MVZ2.GameContent.Enemies
         public static readonly VanillaEntityPropertyMeta<FrameTimer> PROP_RELOAD_TIMER = new VanillaEntityPropertyMeta<FrameTimer>("reloadTimer");
         public const int STATE_WALK = LogicEnemyStates.WALK;
         public const int STATE_RANGED_ATTACK = LogicEnemyStates.RANGED_ATTACK;
-        public const int MAX_AMMO = 1; // ����ӵ�����
-        public const int RELOAD_TIME = 90; //  reload ʱ�䣨֡��
+        public const int MAX_AMMO = 1; // 最大子弹数量
+        public const int RELOAD_TIME = 90; //  reload 时间（帧）
     }
 }

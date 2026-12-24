@@ -29,7 +29,7 @@ namespace MVZ2.GameContent.Buffs.Enemies
             var entity = param.entity;
             if (!entity.HasBuff<BoatBuff>())
                 return;
-            // �����鴬������
+            // 掉落碎船掉落物
             entity.Level.Spawn(VanillaEffectID.brokenArmor, entity.GetCenter(), entity)?.Let(e =>
             {
                 e.Velocity = new Vector3(e.RNG.NextFloat() * 20 - 10, 5, 0);

@@ -1,4 +1,4 @@
-#nullable enable
+ï»¿#nullable enable
 
 using System.Collections.Generic;
 using System.Linq;
@@ -15,7 +15,7 @@ namespace MVZ2.Inputs
         {
             UpdatePointerRelease();
         }
-        #region Ö¸ÕëÊäÈë
+        #region æŒ‡é’ˆè¾“å…¥
         private void UpdatePointerRelease()
         {
             if (Input.touchCount > 0)

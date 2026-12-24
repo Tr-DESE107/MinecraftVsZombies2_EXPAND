@@ -21,7 +21,7 @@ namespace MVZ2.GameContent.Enemies
         public override void Init(Entity entity)
         {
             base.Init(entity);
-            // ��ʼ��ʱ��¼ԭʼ������  
+            // 初始化时记录原始攻击力  
             originalDamage = entity.GetDamage();
             hasDrunk = false;
         }
@@ -31,17 +31,17 @@ namespace MVZ2.GameContent.Enemies
             base.UpdateLogic(entity);
             entity.SetModelDamagePercent();
 
-            // ����Ƿ�Ӧ�ô����Ⱦ�Ч��  
+            // 检查是否应该触发喝酒效果  
             CheckAndDrink(entity);
         }
 
         private void CheckAndDrink(Entity entity)
         {
-            // ����Ѿ��ȹ��ƻ����Ѿ����������ټ��  
+            // 如果已经喝过酒或者已经死亡，不再检查  
             if (hasDrunk || entity.IsDead)
                 return;
 
-            // ��Ѫ������50%ʱ�����Ⱦ�  
+            // 当血量低于50%时触发喝酒  
             if (entity.Health <= entity.GetMaxHealth() * 0.5f)
             {
                 Drink(entity);
@@ -50,17 +50,17 @@ namespace MVZ2.GameContent.Enemies
 
         private void Drink(Entity entity)
         {
-            // ����ѺȾ�  
+            // 标记已喝酒  
             hasDrunk = true;
 
-            // ����������  
+            // 攻击力翻倍  
             float newDamage = originalDamage * 2f;
             entity.SetDamage(newDamage);
 
-            // ���źȾ���Ч����ѡ��  
+            // 播放喝酒音效（可选）  
             entity.PlaySound(VanillaSoundID.anvil);
 
-            // ���������Ӿ�Ч��  
+            // 可以添加视觉效果  
             //var effect = entity.Level.Spawn(VanillaEffectID.levelup, entity.Position + new Vector3(0, 50, 0));
             //if (effect != null)
             //{
@@ -68,13 +68,13 @@ namespace MVZ2.GameContent.Enemies
             //}
         }
 
-        // ��ѡ���ṩ��������Ƿ��ѺȾ�  
+        // 可选：提供方法检查是否已喝酒  
         public bool HasDrunk()
         {
             return hasDrunk;
         }
 
-        // ��ѡ����д��ȡ�˺��ķ�����ȷ��������ȷ���˺�ֵ  
+        // 可选：重写获取伤害的方法，确保返回正确的伤害值  
         //public override float GetDamage(Entity entity)
         //{
         //    if (hasDrunk)

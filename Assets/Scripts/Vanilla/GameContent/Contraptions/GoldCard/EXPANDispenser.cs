@@ -31,15 +31,15 @@ namespace MVZ2.GameContent.Contraptions
             InitShootTimer(entity);
             SetEvocationTimer(entity, new FrameTimer(EVOCATION_TIME));
             SetRepeatTimer(entity, new FrameTimer(REPEAT_INVERVAL));
-            SetHasMissileBox(entity, false); // ��ʼ��Ϊfalse  
-            SetMissileCount(entity, 0); // ��ʼ����������Ϊ0  
+            SetHasMissileBox(entity, false); // 初始化为false  
+            SetMissileCount(entity, 0); // 初始化导弹数量为0  
             SetMissileAttackTimer(entity, new FrameTimer(MISSILE_ATTACK_INTERVAL));
         }
         protected override void UpdateAI(Entity entity)
         {
             base.UpdateAI(entity);
 
-            // ���µ���������ʱ��    
+            // 更新导弹攻击计时器    
             var missileAttackTimer = GetMissileAttackTimer(entity);
             if (missileAttackTimer != null)
             {
@@ -97,7 +97,7 @@ namespace MVZ2.GameContent.Contraptions
 
         public override bool CanTrigger(Entity entity)
         {
-            // ӵ�е�����ʱ�޷�����  
+            // 拥有导弹盒时无法触发  
             if (HasMissileBox(entity))
                 return false;
             return base.CanTrigger(entity);
@@ -107,7 +107,7 @@ namespace MVZ2.GameContent.Contraptions
         {
             base.OnTrigger(entity);
 
-            // �������õ�����  
+            // 触发后获得导弹盒  
             SetHasMissileBox(entity, true);
             SetMissileCount(entity, MISSILE_MAX_COUNT);
 
@@ -123,18 +123,18 @@ namespace MVZ2.GameContent.Contraptions
         {
             base.OnEvoke(entity);
 
-            //��õ�����    
+            //获得导弹盒    
             SetHasMissileBox(entity, true);
             SetMissileCount(entity, MISSILE_MAX_COUNT);
 
-            // ����ԭ�е�����Ч��  
+            // 保持原有的升级效果  
             if (!entity.HasBuff<HFPDUpgradedBuff>())
             {
                 entity.AddBuff<HFPDUpgradedBuff>();
             }
             entity.PlaySound(VanillaSoundID.motor);
 
-            // ���ò��������м�ʱ��  
+            // 重置并启动大招计时器  
             var evocationTimer = GetEvocationTimer(entity);
             evocationTimer?.Reset();
             entity.SetEvoked(true);
@@ -145,22 +145,22 @@ namespace MVZ2.GameContent.Contraptions
             var missileCount = GetMissileCount(entity);
             if (missileCount <= 0)
             {
-                // �������꣬�Ƴ�������    
+                // 导弹用完，移除导弹盒    
                 SetHasMissileBox(entity, false);
                 return;
             }
 
-            // �����ϡ��С���������·�Ŀ��е���    
+            // 索敌上、中、下三条线路的空中敌人    
             var currentLane = entity.GetLane();
             var maxLane = entity.Level.GetMaxLaneCount();
 
             Entity? target = null;
             int targetLane = currentLane;
 
-            // ����������ǰ��·    
+            // 优先搜索当前线路    
             target = FindFlyingEnemyInLane(entity, currentLane);
 
-            // �����ǰ��·û�У������Ϸ���·    
+            // 如果当前线路没有，搜索上方线路    
             if (target == null && currentLane > 0)
             {
                 target = FindFlyingEnemyInLane(entity, currentLane - 1);
@@ -168,7 +168,7 @@ namespace MVZ2.GameContent.Contraptions
                     targetLane = currentLane - 1;
             }
 
-            // �������û�У������·���·    
+            // 如果还是没有，搜索下方线路    
             if (target == null && currentLane < maxLane - 1)
             {
                 target = FindFlyingEnemyInLane(entity, currentLane + 1);
@@ -178,12 +178,12 @@ namespace MVZ2.GameContent.Contraptions
 
             if (target != null && target.Exists())
             {
-                // ����С����    
+                // 发射小导弹    
                 ShootMissile(entity, target);
                 entity.TriggerAnimation("Shoot");
                 SetMissileCount(entity, missileCount - 1);
 
-                // ��������ʱ�Ƴ�������    
+                // 导弹用完时移除导弹盒    
                 if (GetMissileCount(entity) <= 0)
                 {
                     SetHasMissileBox(entity, false);
@@ -202,10 +202,10 @@ namespace MVZ2.GameContent.Contraptions
                 colliderFilter = (self, collider) =>
                 {
                     var enemy = collider.Entity;
-                    // ֻ�����е���    
+                    // 只检测空中敌人    
                     if (!enemy.Definition.IsFlyingEnemy())
                         return false;
-                    // ����Ƿ���ָ����·    
+                    // 检查是否在指定线路    
                     if (enemy.GetLane() != lane)
                         return false;
                     return true;
@@ -238,7 +238,7 @@ namespace MVZ2.GameContent.Contraptions
             evocationTimer.Run();
             if (evocationTimer.PassedInterval(2))
             {
-                // ֱ�ӵ��û��෽��  
+                // 直接调用基类方法  
                 var projectile = Shoot(entity);
                 if (projectile != null)
                     projectile.Velocity *= 2;
@@ -251,7 +251,7 @@ namespace MVZ2.GameContent.Contraptions
             }
         }
 
-        // �������������    
+        // 导弹盒相关属性    
         public static bool HasMissileBox(Entity entity) => entity.GetBehaviourField<bool>(PROP_HAS_MISSILE_BOX);
         public static void SetHasMissileBox(Entity entity, bool value) => entity.SetBehaviourField(PROP_HAS_MISSILE_BOX, value);
         public static int GetMissileCount(Entity entity) => entity.GetBehaviourField<int>(PROP_MISSILE_COUNT);
@@ -275,7 +275,7 @@ namespace MVZ2.GameContent.Contraptions
         public const int REPEAT_COUNT = 8;
         public const int REPEAT_COUNT_UPGRADED = 12;
         public const int MISSILE_MAX_COUNT = 8;
-        public const int MISSILE_ATTACK_INTERVAL = 45; // �������������֡��    
+        public const int MISSILE_ATTACK_INTERVAL = 45; // 导弹攻击间隔（帧）    
 
         public static readonly VanillaEntityPropertyMeta<FrameTimer> PROP_EVOCATION_TIMER = new VanillaEntityPropertyMeta<FrameTimer>("EvocationTimer");
         public static readonly VanillaEntityPropertyMeta<FrameTimer> PROP_REPEAT_TIMER = new VanillaEntityPropertyMeta<FrameTimer>("RepeatTimer");

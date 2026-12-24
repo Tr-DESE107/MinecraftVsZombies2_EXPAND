@@ -1,4 +1,4 @@
-#nullable enable
+ï»¿#nullable enable
 
 using System;
 using System.Globalization;
@@ -78,15 +78,15 @@ namespace ExpressionEvaluator
             {
                 char c = _text[_pos];
 
-                // ´¦Àí×ªÒå£º\" -> "
+                // å¤„ç†è½¬ä¹‰ï¼š\" -> "
                 if (c == '\\' && _pos + 1 < _text.Length && _text[_pos + 1] == '"')
                 {
                     sb.Append('"');
-                    _pos += 2; // Ìø¹ý \" Á½¸ö×Ö·û
+                    _pos += 2; // è·³è¿‡ \" ä¸¤ä¸ªå­—ç¬¦
                     continue;
                 }
 
-                // Î´×ªÒåµÄ " ²ÅÊÇ×Ö·û´®½áÊø
+                // æœªè½¬ä¹‰çš„ " æ‰æ˜¯å­—ç¬¦ä¸²ç»“æŸ
                 if (c == '"')
                     break;
 

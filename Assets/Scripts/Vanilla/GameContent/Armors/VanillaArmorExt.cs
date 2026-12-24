@@ -114,7 +114,7 @@ namespace MVZ2.Vanilla.Armors
         {
             return VanillaEntityExt.Heal(new HealInput(amount, armor.Owner, armor, source));
         }
-        #region ����̴ݻ�
+        #region 被尖刺摧毁
         public static bool TryDestroyBySpikes(this Armor armor, Entity source)
         {
             bool destroyed = false;

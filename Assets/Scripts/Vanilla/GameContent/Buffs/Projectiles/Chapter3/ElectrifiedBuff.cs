@@ -30,7 +30,7 @@ namespace MVZ2.GameContent.Buffs.Projectiles
         public override void PostAdd(Buff buff)
         {
             base.PostAdd(buff);
-            buff.SetProperty(PROP_HIT_COUNT, 0); // ��ʼ�����м���  
+            buff.SetProperty(PROP_HIT_COUNT, 0); // 初始化命中计数  
             UpdateLightRange(buff);
         }
 
@@ -73,7 +73,7 @@ namespace MVZ2.GameContent.Buffs.Projectiles
 
 
 
-            // �����˺�      
+            // 溅射伤害      
             var entity = projectile;
             var level = entity.Level;
             var damageEffects = new DamageEffectList(VanillaDamageEffects.LIGHTNING);
@@ -83,14 +83,14 @@ namespace MVZ2.GameContent.Buffs.Projectiles
             var splashAmount = additionalDamage;
             entity.SplashDamage(hit.Collider, center, radius, faction, splashAmount, damageEffects);
 
-            // �������м�����ֻ��¼TakeDamage������¼SplashDamage��  
+            // 增加命中计数（只记录TakeDamage，不记录SplashDamage）  
             foreach (var buff in buffs)
             {
                 int hitCount = buff.GetProperty<int>(PROP_HIT_COUNT);
                 hitCount++;
                 buff.SetProperty(PROP_HIT_COUNT, hitCount);
 
-                // �ﵽ3�����к��Ƴ�buff  
+                // 达到3次命中后移除buff  
                 if (hitCount >= MAX_HIT_COUNT)
                 {
                     buff.Remove();

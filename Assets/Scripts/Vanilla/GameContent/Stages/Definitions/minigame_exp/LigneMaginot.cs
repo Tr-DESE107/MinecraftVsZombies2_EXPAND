@@ -42,7 +42,7 @@ namespace MVZ2.GameContent.Stages
 
             var rand = new System.Random();
 
-            // ���ѡ Num �����ظ�װ��
+            // 随机选取 Num 个不重复装置
             var selectedContraptions = allContraptions.OrderBy(x => rand.Next()).Take(Num).ToArray();
 
             var usedPositions = new System.Collections.Generic.HashSet<(int, int)>();
@@ -52,8 +52,8 @@ namespace MVZ2.GameContent.Stages
                 int col, row;
                 do
                 {
-                    col = 7; // 0~8��
-                    row = rand.Next(0, 5);  // 0~4��
+                    col = 7; // 0~8列
+                    row = rand.Next(0, 5);  // 0~4行
                 } while (!usedPositions.Add((col, row)));
 
                 float x = level.GetEntityColumnX(col);

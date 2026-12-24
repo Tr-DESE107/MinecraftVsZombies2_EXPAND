@@ -1,4 +1,4 @@
-using UnityEngine;
+ï»¿using UnityEngine;
 using UnityEngine.Rendering;
 
 namespace MVZ2.Tests
@@ -13,17 +13,17 @@ namespace MVZ2.Tests
         private Sprite ShotIcon()
         {
             var pictureName = name ?? "ModelIcon";
-            //´´½¨Ò»¸öÓÃÓÚäÖÈ¾Í¼Æ¬µÄRenderTexture
+            //åˆ›å»ºä¸€ä¸ªç”¨äºæ¸²æŸ“å›¾ç‰‡çš„RenderTexture
             var renderTexture = CreateRenderTexture();
-            //ÉèÖÃÄ£ĞÍ¡£
+            //è®¾ç½®æ¨¡å‹ã€‚
             SetupModel();
-            // Ïà»úäÖÈ¾¡£
+            // ç›¸æœºæ¸²æŸ“ã€‚
             CameraRender(renderTexture);
-            // ´ÓRender Texture¶ÁÈ¡ÏñËØ²¢±£´æÎªÍ¼Æ¬
+            // ä»Render Textureè¯»å–åƒç´ å¹¶ä¿å­˜ä¸ºå›¾ç‰‡
             var texture = GrabTexture(renderTexture, pictureName);
             var sprite = CreateSprite(texture, pictureName);
             FinalClean(renderTexture);
-            // ´´½¨Sprite¡£
+            // åˆ›å»ºSpriteã€‚
             return sprite;
         }
         private RenderTexture CreateRenderTexture()
@@ -56,7 +56,7 @@ namespace MVZ2.Tests
             texture.ReadPixels(new Rect(0, 0, width, height), 0, 0);
             texture.Apply();
             texture.name = pictureName;
-            RenderTexture.active = null; // ÖØÖÃ»î¶¯µÄRender Texture
+            RenderTexture.active = null; // é‡ç½®æ´»åŠ¨çš„Render Texture
 
             return texture;
         }

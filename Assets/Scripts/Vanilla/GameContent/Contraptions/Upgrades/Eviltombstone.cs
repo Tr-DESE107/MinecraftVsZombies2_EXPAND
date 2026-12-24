@@ -123,7 +123,7 @@ namespace MVZ2.GameContent.Contraptions
 
         private static NamespaceID[] RandomSkeleton = new NamespaceID[]
         {
-            //�������
+            //怪物出怪
             VanillaEnemyID.NetherWarrior,
             VanillaEnemyID.berserker
         };

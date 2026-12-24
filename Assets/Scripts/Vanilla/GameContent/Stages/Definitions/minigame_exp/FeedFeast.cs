@@ -29,7 +29,7 @@ namespace MVZ2.GameContent.Stages
         {
             base.OnSetup(level);
 
-            // �� column 1 ��ÿһ�з��������¯  
+            // 在 column 1 的每一行放置灵魂熔炉  
             for (int row = 0; row < 5; row++)
             {
                 float x = level.GetEntityColumnX(1);
@@ -39,10 +39,10 @@ namespace MVZ2.GameContent.Stages
                 level.Spawn(VanillaContraptionID.soulFurnace, pos, null);
             }
 
-            // ���ó� column 1 ��������и���  
+            // 禁用除 column 1 以外的所有格子  
             for (int col = 0; col < level.GetMaxColumnCount(); col++)
             {
-                if (col == 1 || col == 2) continue; // ���������¯������  
+                if (col == 1 || col == 2) continue; // 跳过灵魂熔炉所在列  
                 for (int lane = 0; lane < level.GetMaxLaneCount(); lane++)
                 {
                     var grid = level.GetGrid(col, lane);
@@ -56,7 +56,7 @@ namespace MVZ2.GameContent.Stages
         {
             base.OnUpdate(level);
 
-            // ����ά�ֽ��ã��������� goldenGrid buff �ĳ�ʱ��ʱ��  
+            // 永久维持禁用：重置所有 goldenGrid buff 的超时计时器  
             for (int col = 0; col < level.GetMaxColumnCount(); col++)
             {
                 if (col == 1 || col == 2) continue;
@@ -68,7 +68,7 @@ namespace MVZ2.GameContent.Stages
                     var buff = grid.GetFirstBuff(VanillaBuffID.Grid.goldenGrid);
                     if (buff != null)
                     {
-                        // ����ʱ������ 40% ʱ���ã�������ְ�͸����"������ʧ"�Ӿ�Ч��  
+                        // 当计时器过了 40% 时重置，避免出现半透明的"即将消失"视觉效果  
                         var timer = buff.GetProperty<FrameTimer>(GoldenGridBuff.PROP_TIMEOUT_TIMER);
                         if (timer != null && timer.GetPassedPercentage() > 0.4f)
                         {
@@ -77,7 +77,7 @@ namespace MVZ2.GameContent.Stages
                     }
                     else
                     {
-                        // ��� buff �������Ƴ���������Ȼ��ƣ�����������  
+                        // 如果 buff 被意外移除（如红龙等机制），重新添加  
                         grid.AddBuff(VanillaBuffID.Grid.goldenGrid);
                     }
                 }

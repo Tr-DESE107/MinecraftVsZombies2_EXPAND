@@ -36,7 +36,7 @@ namespace MVZ2.GameContent.Detections
             var center = self.GetCenter();
             var target = collider.Entity;
 
-            // �� Overcharge buff ʱ�����Ƹ߶�  
+            // 有 Overcharge buff 时不限制高度  
             bool hasOvercharge = self.HasBuff<TeslaCoilOvercharge>();
             bool heightValid = hasOvercharge || target.Position.y <= self.Position.y + 40;
 

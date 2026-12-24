@@ -1,7 +1,7 @@
-half4 Grayscale(half4 color, half3 factor)
+ï»¿half4 Grayscale(half4 color, half3 factor)
 {
-    //»ñÈ¡»Ò¶ÈÖµ
+    //è·å–ç°åº¦å€¼
     half _texGray = dot(color.rgb, factor);
-    //½«»Ò¶ÈÖµ·Ö±ğ¸³ÓèrgbÈıÉ«Í¨µÀ
+    //å°†ç°åº¦å€¼åˆ†åˆ«èµ‹äºˆrgbä¸‰è‰²é€šé“
     return half4(_texGray, _texGray, _texGray, color.a);
 }

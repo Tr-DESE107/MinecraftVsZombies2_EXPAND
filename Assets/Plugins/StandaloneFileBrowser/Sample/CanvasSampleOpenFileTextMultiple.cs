@@ -1,4 +1,4 @@
-using System.Text;
+锘縰sing System.Text;
 using System.Collections;
 using System.Collections.Generic;
 using System.Runtime.InteropServices;
@@ -53,9 +53,9 @@ public class CanvasSampleOpenFileTextMultiple : MonoBehaviour, IPointerDownHandl
     private IEnumerator OutputRoutine(string[] urlArr) {
         var outputText = "";
         for (int i = 0; i < urlArr.Length; i++) {
-#pragma warning disable CS0618 // 类型或成员已过时
+#pragma warning disable CS0618 // 绫诲瀷鎴栨垚鍛樺凡杩囨椂
             var loader = new WWW(urlArr[i]);
-#pragma warning restore CS0618 // 类型或成员已过时
+#pragma warning restore CS0618 // 绫诲瀷鎴栨垚鍛樺凡杩囨椂
             yield return loader;
             outputText += loader.text;
         }

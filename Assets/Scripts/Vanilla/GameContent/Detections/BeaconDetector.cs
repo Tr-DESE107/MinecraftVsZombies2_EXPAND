@@ -28,7 +28,7 @@ namespace MVZ2.GameContent.Detections
             var maxX = LevelPositions.LEVEL_WIDTH;
             var minZ = 0;  
             var maxZ = LevelPositions.LAWN_HEIGHT;
-            var sizeY = 1000; // ȷ������ĸ߶ȸ��������  
+            var sizeY = 1000; // 确保足够的高度覆盖所有方向  
             var center = self.GetCenter();  
             center.x = (minX + maxX) * 0.5f;  
             center.y = source.y + projectileSize.y - sizeY * 0.5f;  
@@ -52,7 +52,7 @@ namespace MVZ2.GameContent.Detections
   
             Bounds targetBounds = collider.GetBoundingBox();  
               
-            // �����6����������  
+            // 遍历所有6个方向进行检测  
             foreach (var direction in Beacon.shootDirections)  
             {  
                 var dir = direction;  
@@ -61,7 +61,7 @@ namespace MVZ2.GameContent.Detections
                 var capsule = new Capsule(source, destination, radius);  
                   
                 if (Geometry.CollideBetweenCubeAndCapsule(capsule, targetBounds))
-                // ʹ��������Χ�е��ײ��  
+                // 使用胶囊体与包围盒的碰撞检测  
                 {  
                     return true;  
                 }  

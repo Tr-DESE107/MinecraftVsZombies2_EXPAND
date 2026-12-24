@@ -1,0 +1,3 @@
+#!/bin/sh
+# 合并提交生成前检查暂存区中的代码文件编码。
+exec "$(dirname "$0")/_check.sh" staged

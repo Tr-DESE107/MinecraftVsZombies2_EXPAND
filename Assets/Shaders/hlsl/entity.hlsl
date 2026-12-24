@@ -1,4 +1,4 @@
-#include "UnityCG.cginc"
+ï»¿#include "UnityCG.cginc"
 
 #ifndef LEVEL
 #include "level.hlsl"
@@ -88,20 +88,20 @@ v2f_entity EntityVert(appdata_entity v)
 
 half4 GetEntityFragColor(v2f_entity i)
 {
-    // µØĞÎ²ÃÇĞ
+    // åœ°å½¢è£åˆ‡
     if (!CheckTerrainValid(i.levelUV))
     {
         return 0;
     }
 #if DEPTH_TEST
-    // ³¡¾°Éî¶È²ÃÇĞ
+    // åœºæ™¯æ·±åº¦è£åˆ‡
     if (!CheckDepthValid(i.world, i.levelUV))
     {
         return 0;
     }
 #endif
 #if CIRCLE_TILED
-    // ÉÈĞÎ²ÃÇĞĞ§¹û
+    // æ‰‡å½¢è£åˆ‡æ•ˆæœ
     if (!CheckCircleTile(i.uv))
     {
         return 0;
@@ -109,21 +109,21 @@ half4 GetEntityFragColor(v2f_entity i)
 #endif
     
     half4 col = tex2D(_MainTex, i.uv);
-    // RendererÌá¹©µÄÑÕÉ«
+    // Rendereræä¾›çš„é¢œè‰²
     col *= i.color;
-    // »Ò¶È
+    // ç°åº¦
     if (_Grayscale > 0 || _GrayscaleMaterial > 0)
     {
         col = Grayscale(col, _GrayscaleFactor);
     }
-    // HSVÆ«ÒÆ
+    // HSVåç§»
     col = ModifyHSV(col, _HSVOffset);
-    // TintÊôĞÔ
+    // Tintå±æ€§
     col *= _Color;
-    // ColorOffsetÊôĞÔ
+    // ColorOffsetå±æ€§
     col.rgb = col.rgb + _ColorOffset.rgb;
                             
-    // È¼ÉÕÈÜ½âĞ§¹û
+    // ç‡ƒçƒ§æº¶è§£æ•ˆæœ
     burn_struct burnParams = GetBurnParameters(i);
     col = Burn(col, burnParams);
     if (col.a <= 0)
@@ -132,7 +132,7 @@ half4 GetEntityFragColor(v2f_entity i)
     }
     
 #if LIT
-    // ¹âÕÕĞ§¹û
+    // å…‰ç…§æ•ˆæœ
     col = ApplyLight(col, i.levelUV);
 #endif
     return col;

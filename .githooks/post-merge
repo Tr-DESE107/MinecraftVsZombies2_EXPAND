@@ -1,0 +1,10 @@
+#!/bin/sh
+# 合并结束后检查本次合并（包括快进合并）带入的代码文件编码，异常时给出提示。
+set -u
+if ! git rev-parse -q --verify ORIG_HEAD >/dev/null 2>&1; then
+    exit 0
+fi
+if ! "$(dirname "$0")/_check.sh" diff ORIG_HEAD HEAD; then
+    echo "[encoding-check] 本次合并引入了编码异常的代码文件，请用 UTF-8 重新保存并提交修复。" >&2
+fi
+exit 0

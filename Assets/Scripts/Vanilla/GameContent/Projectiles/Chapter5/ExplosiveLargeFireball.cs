@@ -91,7 +91,7 @@ namespace MVZ2.GameContent.Projectiles
             var level = entity.Level;
             var position = entity.GetCenter();
             var range = entity.GetRange();
-            // ����˺�
+            // 造成伤害
             var effects = new DamageEffectList(VanillaDamageEffects.FIRE, VanillaDamageEffects.EXPLOSION, VanillaDamageEffects.DAMAGE_BODY_AFTER_ARMOR_BROKEN);
             var damageOutputs = entity.Explode(position, range, entity.GetFaction(), entity.GetDamage(), effects);
             foreach (var output in damageOutputs)
@@ -106,7 +106,7 @@ namespace MVZ2.GameContent.Projectiles
                 }
             }
 
-            // ���»���
+            // 留下火焰
             var column = entity.GetColumn();
             var lane = entity.GetLane();
             for (int x = column - 1; x <= column + 1; x++)
@@ -120,14 +120,14 @@ namespace MVZ2.GameContent.Projectiles
                     GridFire.Spawn(grid, entity, param);
                 }
             }
-            // ������Ч
+            // 创建特效
             Explosion.Spawn(entity, position, range)?.Let(e =>
             {
                 e.SetTint(new Color(1, 0.2f, 0, 1));
             });
             level.ShakeScreen(20, 0, 30);
             entity.PlaySound(VanillaSoundID.meteorLand);
-            // �Ƴ�
+            // 移除
             entity.Remove();
         }
         public void BeBlown(Entity entity, Entity source)

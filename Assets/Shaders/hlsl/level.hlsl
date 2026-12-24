@@ -1,10 +1,10 @@
-#include "UnityCG.cginc"
+ï»¿#include "UnityCG.cginc"
 #define LEVEL
 
 float4 _LevelMapST;
 float2 GetLevelUV(float4 vertex)
 {
-    // ½«Ä£ĞÍ¿Õ¼ä×ø±ê×ª»»µ½ÊÀ½ç¿Õ¼ä
+    // å°†æ¨¡å‹ç©ºé—´åæ ‡è½¬æ¢åˆ°ä¸–ç•Œç©ºé—´
     float2 worldPos = mul(unity_ObjectToWorld, vertex);
     worldPos.y += 2.1;
     return (worldPos.xy + _LevelMapST.zw) / _LevelMapST.xy;

@@ -25,11 +25,11 @@ namespace MVZ2.GameContent.Contraptions
             var hit = param.hit;
             var proj = hit.Projectile;
             var target = hit.Other;
-            if (!target.Definition.HasBehaviour(this)) // �����е�ʵ������и�Behaviour
+            if (!target.Definition.HasBehaviour(this)) // 被击中的实体必须有该Behaviour
                 return;
-            if (!target.IsHostile(proj)) // ʵ����䵯�����ǵжԵ�
+            if (!target.IsHostile(proj)) // 实体和射弹必须是敌对的
                 return;
-            // �����䵯��������Ӫ��Ϊ��ʵ�����Ӫ��
+            // 弹回射弹，并将阵营改为该实体的阵营。
             var velocity = target.GetFacingDirection() * proj.Velocity.magnitude;
             proj.Velocity = velocity;
             proj.SetFaction(target.GetFaction());

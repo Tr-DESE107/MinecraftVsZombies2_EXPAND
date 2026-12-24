@@ -1,4 +1,4 @@
-using System.Collections.Generic;
+ï»¿using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using UnityEditor;
@@ -42,15 +42,15 @@ namespace MVZ2.Editor
         }
         public static List<string> SortPrefabsByNesting(List<string> prefabPaths)
         {
-            // 1. ¹ıÂË & È¥ÖØ
+            // 1. è¿‡æ»¤ & å»é‡
             var validPaths = prefabPaths
                 .Where(p => !string.IsNullOrEmpty(p) && p.EndsWith(".prefab"))
                 .Distinct()
                 .ToList();
 
             var pathSet = new HashSet<string>(validPaths);
-            var adjacency = new Dictionary<string, List<string>>(); // ±»ÒÀÀµ·½ -> ÒÀÀµËüµÄ
-            var inDegree = new Dictionary<string, int>();          // Èë¶È = ÓĞ¶àÉÙ¸ö Prefab ÒÀÀµËü£¨·´ÏòÓïÒå£©
+            var adjacency = new Dictionary<string, List<string>>(); // è¢«ä¾èµ–æ–¹ -> ä¾èµ–å®ƒçš„
+            var inDegree = new Dictionary<string, int>();          // å…¥åº¦ = æœ‰å¤šå°‘ä¸ª Prefab ä¾èµ–å®ƒï¼ˆåå‘è¯­ä¹‰ï¼‰
 
             foreach (var path in validPaths)
             {
@@ -58,25 +58,25 @@ namespace MVZ2.Editor
                 inDegree[path] = 0;
             }
 
-            // 2. ½¨±ß£ºA ÒÀÀµ B Ê±£¬±ß·½ÏòÎª B -> A
+            // 2. å»ºè¾¹ï¼šA ä¾èµ– B æ—¶ï¼Œè¾¹æ–¹å‘ä¸º B -> A
             foreach (var path in validPaths)
             {
-                // Ö»ÓÃÖ±½ÓÒÀÀµ£¬±ÜÃâ¼ä½ÓÒÀÀµÎÛÈ¾Í¼
+                // åªç”¨ç›´æ¥ä¾èµ–ï¼Œé¿å…é—´æ¥ä¾èµ–æ±¡æŸ“å›¾
                 var deps = AssetDatabase.GetDependencies(path, false);
                 var added = new HashSet<string>();
                 foreach (var dep in deps)
                 {
-                    if (dep == path) continue;                // ÅÅ³ı×Ô¼º
-                    if (!pathSet.Contains(dep)) continue;     // Ö»±£ÁôÁĞ±íÄÚµÄ Prefab
-                    if (!added.Add(dep)) continue;            // ·ÀÖ¹ÖØ¸´ÒÀÀµµ¼ÖÂÈë¶È¶à¼Ó
+                    if (dep == path) continue;                // æ’é™¤è‡ªå·±
+                    if (!pathSet.Contains(dep)) continue;     // åªä¿ç•™åˆ—è¡¨å†…çš„ Prefab
+                    if (!added.Add(dep)) continue;            // é˜²æ­¢é‡å¤ä¾èµ–å¯¼è‡´å…¥åº¦å¤šåŠ 
 
-                    // ¹Ø¼ü£º±»ÒÀÀµµÄ dep Ö¸ÏòÒÀÀµ·½ path
+                    // å…³é”®ï¼šè¢«ä¾èµ–çš„ dep æŒ‡å‘ä¾èµ–æ–¹ path
                     adjacency[dep].Add(path);
                     inDegree[path]++;
                 }
             }
 
-            // 3. Kahn ÍØÆËÅÅĞò£º´ÓÈë¶ÈÎª 0£¨Ã»ÓĞ±»ÈÎºÎ Prefab ÒÀÀµ£¬¼´×îµ×²ã£©¿ªÊ¼
+            // 3. Kahn æ‹“æ‰‘æ’åºï¼šä»å…¥åº¦ä¸º 0ï¼ˆæ²¡æœ‰è¢«ä»»ä½• Prefab ä¾èµ–ï¼Œå³æœ€åº•å±‚ï¼‰å¼€å§‹
             var queue = new Queue<string>();
             foreach (var kv in inDegree)
                 if (kv.Value == 0) queue.Enqueue(kv.Key);
@@ -93,12 +93,12 @@ namespace MVZ2.Editor
                 }
             }
 
-            // 4. ¶µµ×£ºÑ­»·ÒÀÀµÊ±×·¼ÓÊ£Óà½Úµã
+            // 4. å…œåº•ï¼šå¾ªç¯ä¾èµ–æ—¶è¿½åŠ å‰©ä½™èŠ‚ç‚¹
             if (sorted.Count < validPaths.Count)
             {
                 var remaining = validPaths.Where(p => !sorted.Contains(p));
                 sorted.AddRange(remaining);
-                Debug.LogWarning("¼ì²âµ½Ñ­»·ÒÀÀµ£¬²¿·Ö Prefab ÎŞ·¨Íê³ÉÍØÆËÅÅĞò£¬ÒÑ×·¼Óµ½Ä©Î²¡£");
+                Debug.LogWarning("æ£€æµ‹åˆ°å¾ªç¯ä¾èµ–ï¼Œéƒ¨åˆ† Prefab æ— æ³•å®Œæˆæ‹“æ‰‘æ’åºï¼Œå·²è¿½åŠ åˆ°æœ«å°¾ã€‚");
             }
 
             return sorted;

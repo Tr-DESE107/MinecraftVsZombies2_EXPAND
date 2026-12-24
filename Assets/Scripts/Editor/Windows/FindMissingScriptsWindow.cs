@@ -1,4 +1,4 @@
-using UnityEditor;
+ï»¿using UnityEditor;
 using UnityEngine;
 
 public class FindMissingScriptsWindow : EditorWindow
@@ -11,23 +11,23 @@ public class FindMissingScriptsWindow : EditorWindow
 
     private void OnGUI()
     {
-        GUILayout.Label("³¡¾°ÓëÏîÄ¿¼ì²é", EditorStyles.boldLabel);
+        GUILayout.Label("åœºæ™¯ä¸é¡¹ç›®æ£€æŸ¥", EditorStyles.boldLabel);
 
-        if (GUILayout.Button("É¨Ãèµ±Ç°³¡¾°ÖĞµÄ Missing ½Å±¾", GUILayout.Height(35)))
+        if (GUILayout.Button("æ‰«æå½“å‰åœºæ™¯ä¸­çš„ Missing è„šæœ¬", GUILayout.Height(35)))
         {
             FindInScene();
         }
 
         EditorGUILayout.Space(10);
-        GUILayout.Label("Prefab ¼ì²é", EditorStyles.boldLabel);
+        GUILayout.Label("Prefab æ£€æŸ¥", EditorStyles.boldLabel);
 
-        if (GUILayout.Button("É¨ÃèÈ«ÏîÄ¿ Prefab ÖĞµÄ Missing ½Å±¾", GUILayout.Height(35)))
+        if (GUILayout.Button("æ‰«æå…¨é¡¹ç›® Prefab ä¸­çš„ Missing è„šæœ¬", GUILayout.Height(35)))
         {
             FindInPrefabs();
         }
     }
 
-    // É¨Ãè³¡¾°
+    // æ‰«æåœºæ™¯
     private static void FindInScene()
     {
         GameObject[] goArray = Object.FindObjectsByType<GameObject>(FindObjectsInactive.Include, FindObjectsSortMode.None);
@@ -35,40 +35,40 @@ public class FindMissingScriptsWindow : EditorWindow
 
         foreach (GameObject go in goArray)
         {
-            missingCount += CheckGameObject(go, $"³¡¾°ÎïÌå: {GetGameObjectPath(go)}", go);
+            missingCount += CheckGameObject(go, $"åœºæ™¯ç‰©ä½“: {GetGameObjectPath(go)}", go);
         }
 
-        Debug.Log($"<color=green>¡¾³¡¾°É¨ÃèÍê±Ï¡¿¹²ÕÒµ½ {missingCount} ´¦ Missing ½Å±¾¡£</color>");
+        Debug.Log($"<color=green>ã€åœºæ™¯æ‰«æå®Œæ¯•ã€‘å…±æ‰¾åˆ° {missingCount} å¤„ Missing è„šæœ¬ã€‚</color>");
     }
 
-    // É¨ÃèÈ«ÏîÄ¿ Prefab
+    // æ‰«æå…¨é¡¹ç›® Prefab
     private static void FindInPrefabs()
     {
-        // Ñ°ÕÒÏîÄ¿ÖĞËùÓĞµÄ .prefab ÎÄ¼ş
+        // å¯»æ‰¾é¡¹ç›®ä¸­æ‰€æœ‰çš„ .prefab æ–‡ä»¶
         string[] allPrefabGuids = AssetDatabase.FindAssets("t:Prefab");
         int missingCount = 0;
         int prefabCount = 0;
 
-        // ÏÔÊ¾½ø¶ÈÌõ
+        // æ˜¾ç¤ºè¿›åº¦æ¡
         for (int i = 0; i < allPrefabGuids.Length; i++)
         {
             string assetPath = AssetDatabase.GUIDToAssetPath(allPrefabGuids[i]);
-            EditorUtility.DisplayProgressBar("ÕıÔÚÉ¨Ãè Prefab", assetPath, (float)i / allPrefabGuids.Length);
+            EditorUtility.DisplayProgressBar("æ­£åœ¨æ‰«æ Prefab", assetPath, (float)i / allPrefabGuids.Length);
 
-            // ¼ÓÔØ Prefab
+            // åŠ è½½ Prefab
             GameObject prefab = AssetDatabase.LoadAssetAtPath<GameObject>(assetPath);
             if (prefab != null)
             {
                 prefabCount++;
-                // ¼ì²é Prefab ±¾Éí¼°ÆäËùÓĞ×ÓÎïÌå
+                // æ£€æŸ¥ Prefab æœ¬èº«åŠå…¶æ‰€æœ‰å­ç‰©ä½“
                 Transform[] allChildren = prefab.GetComponentsInChildren<Transform>(true);
                 foreach (Transform child in allChildren)
                 {
-                    int found = CheckGameObject(child.gameObject, $"Prefab ×ÊÔ´: {assetPath} (ÎïÌå: {child.name})", prefab);
+                    int found = CheckGameObject(child.gameObject, $"Prefab èµ„æº: {assetPath} (ç‰©ä½“: {child.name})", prefab);
                     if (found > 0)
                     {
                         missingCount += found;
-                        // Èç¹ûÓĞ¸Ä¶¯£¬±ê¼Ç¸Ã Prefab Îª¡°ÔàÊı¾İ¡±£¬ÒÔ±ã±£´æ
+                        // å¦‚æœæœ‰æ”¹åŠ¨ï¼Œæ ‡è®°è¯¥ Prefab ä¸ºâ€œè„æ•°æ®â€ï¼Œä»¥ä¾¿ä¿å­˜
                         EditorUtility.SetDirty(prefab);
                     }
                 }
@@ -76,12 +76,12 @@ public class FindMissingScriptsWindow : EditorWindow
         }
 
         EditorUtility.ClearProgressBar();
-        AssetDatabase.SaveAssets(); // ±£´æËùÓĞ±»±ê¼ÇĞŞ¸ÄµÄ Prefab
+        AssetDatabase.SaveAssets(); // ä¿å­˜æ‰€æœ‰è¢«æ ‡è®°ä¿®æ”¹çš„ Prefab
 
-        Debug.Log($"<color=yellow>¡¾Prefab É¨ÃèÍê±Ï¡¿¹²¼ì²éÁË {prefabCount} ¸ö Prefab£¬·¢ÏÖ {missingCount} ´¦ Missing ½Å±¾¡£</color>");
+        Debug.Log($"<color=yellow>ã€Prefab æ‰«æå®Œæ¯•ã€‘å…±æ£€æŸ¥äº† {prefabCount} ä¸ª Prefabï¼Œå‘ç° {missingCount} å¤„ Missing è„šæœ¬ã€‚</color>");
     }
 
-    // ºËĞÄ¼ì²éÂß¼­
+    // æ ¸å¿ƒæ£€æŸ¥é€»è¾‘
     private static int CheckGameObject(GameObject go, string logContext, Object assetToSelect)
     {
         int count = 0;
@@ -89,11 +89,11 @@ public class FindMissingScriptsWindow : EditorWindow
 
         for (int i = 0; i < components.Length; i++)
         {
-            if (components[i] == null) // ×é¼şÎª¿ÕËµÃ÷¶ªÊ§
+            if (components[i] == null) // ç»„ä»¶ä¸ºç©ºè¯´æ˜ä¸¢å¤±
             {
                 count++;
-                // ´òÓ¡´íÎóÈÕÖ¾£¬µã»÷¸ÃÈÕÖ¾¿ÉÒÔÖ±½Ó¶¨Î»µ½¶ÔÓ¦µÄ Prefab ×Ê²ú»ò³¡¾°ÎïÌå
-                Debug.LogError($"·¢ÏÖ Missing ½Å±¾£¡Î»ÖÃ -> {logContext}", assetToSelect);
+                // æ‰“å°é”™è¯¯æ—¥å¿—ï¼Œç‚¹å‡»è¯¥æ—¥å¿—å¯ä»¥ç›´æ¥å®šä½åˆ°å¯¹åº”çš„ Prefab èµ„äº§æˆ–åœºæ™¯ç‰©ä½“
+                Debug.LogError($"å‘ç° Missing è„šæœ¬ï¼ä½ç½® -> {logContext}", assetToSelect);
             }
         }
         return count;

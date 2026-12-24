@@ -49,7 +49,7 @@ namespace MVZ2.GameContent.Enemies
         {
             base.UpdateAI(enemy);
 
-            // �����������ĺ���������ȴ�������ں����½��빥��׼���׶�  
+            // 处理三连发的后续射击：等待间隔到期后，重新进入攻击准备阶段  
             int burstCount = GetBurstCount(enemy);
             if (burstCount > 0 && enemy.State == STATE_WALK)
             {
@@ -59,21 +59,21 @@ namespace MVZ2.GameContent.Enemies
                     var target = FindTarget(enemy);
                     if (target != null && target.Exists())
                     {
-                        // ����������һ�������� Target���������л��� RANGED_ATTACK ״̬  
+                        // 像正常攻击一样：设置 Target，让引擎切换到 RANGED_ATTACK 状态  
                         enemy.Target = target;
                         var shootTimer = GetStateTimer(enemy);
                         shootTimer?.ResetTime(SHOOT_DURATION);
                         enemy.PlayCrySound(VanillaSoundID.ghast_affectionate_scream);
-                        // �������� Fire���� STATE_RANGED_ATTACK �ļ�ʱ�����ں��� Fire  
+                        // 不在这里 Fire，等 STATE_RANGED_ATTACK 的计时器到期后再 Fire  
                     }
                     else
                     {
-                        // û��Ŀ�꣬�����ⷢ��������һ��  
+                        // 没有目标，跳过这发，继续下一发  
                         SetBurstCount(enemy, burstCount - 1);
                         burstTimer.ResetTime(BURST_INTERVAL);
                     }
                 }
-                return; // �����ڼ䲻ִ��������ȴ�߼�  
+                return; // 连射期间不执行正常冷却逻辑  
             }
 
             if (CanShoot(enemy))
@@ -92,7 +92,7 @@ namespace MVZ2.GameContent.Enemies
                                 {
                                     enemy.Target = target;
                                     shootTimer.ResetTime(SHOOT_DURATION);
-                                    // �����ι�����ShotIndex==2���ĵ�һ��Ҳ��������Ч  
+                                    // 第三次攻击（ShotIndex==2）的第一发也用特殊音效  
                                     if (GetShotIndex(enemy) == 2)
                                         enemy.PlayCrySound(VanillaSoundID.ghast_affectionate_scream);
                                     else
@@ -117,7 +117,7 @@ namespace MVZ2.GameContent.Enemies
                                 int burstRemaining = GetBurstCount(enemy);
                                 if (burstRemaining > 0)
                                 {
-                                    // ���������У��ݼ� BurstCount������ ShotIndex  
+                                    // 正在连射中：递减 BurstCount，不动 ShotIndex  
                                     SetBurstCount(enemy, burstRemaining - 1);
                                     if (burstRemaining - 1 > 0)
                                     {
@@ -128,15 +128,15 @@ namespace MVZ2.GameContent.Enemies
                                 }
                                 else
                                 {
-                                    // ���������У��������� ShotIndex  
+                                    // 不在连射中：正常处理 ShotIndex  
                                     int shotIndex = GetShotIndex(enemy);
                                     if (shotIndex == 2)
                                     {
-                                        // �����ι����ĵ�1���շ��䣬��������  
+                                        // 第三次攻击的第1发刚发射，启动连射  
                                         SetBurstCount(enemy, BURST_TOTAL - 1);
                                         var bt = GetBurstTimer(enemy);
                                         bt?.ResetTime(BURST_INTERVAL);
-                                        SetShotIndex(enemy, 0); // ����ѭ��  
+                                        SetShotIndex(enemy, 0); // 重置循环  
                                     }
                                     else
                                     {
@@ -185,7 +185,7 @@ namespace MVZ2.GameContent.Enemies
         public static void SetStateTimer(Entity enemy, FrameTimer value)  
             => enemy.SetBehaviourField(PROP_STATE_TIMER, value);  
   
-        // --- Shot Index (0, 1, 2 ѭ��) ---  
+        // --- Shot Index (0, 1, 2 循环) ---  
         public static int GetShotIndex(Entity enemy)  
             => enemy.GetBehaviourField<int>(PROP_SHOT_INDEX);  
         public static void SetShotIndex(Entity enemy, int value)  
@@ -237,13 +237,13 @@ namespace MVZ2.GameContent.Enemies
   
         private Detector detector;  
   
-        // ���Զ���  
+        // 属性定义  
         public static readonly VanillaEntityPropertyMeta<FrameTimer> PROP_STATE_TIMER = new VanillaEntityPropertyMeta<FrameTimer>("StateTimer");  
         public static readonly VanillaEntityPropertyMeta<int> PROP_SHOT_INDEX = new VanillaEntityPropertyMeta<int>("ShotIndex");  
         public static readonly VanillaEntityPropertyMeta<int> PROP_BURST_COUNT = new VanillaEntityPropertyMeta<int>("BurstCount");  
         public static readonly VanillaEntityPropertyMeta<FrameTimer> PROP_BURST_TIMER = new VanillaEntityPropertyMeta<FrameTimer>("BurstTimer");  
   
-        // ����  
+        // 常量  
         public const int SHOOT_COOLDOWN = 135;  
         public const int SHOOT_DURATION = 15;  
         public const int BURST_TOTAL = 3;

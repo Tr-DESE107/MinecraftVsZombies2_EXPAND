@@ -1,4 +1,4 @@
-Shader "MinecraftVSZombies2/Legacy/Particle"
+ï»¿Shader "MinecraftVSZombies2/Legacy/Particle"
 {
     Properties
     {
@@ -83,13 +83,13 @@ Shader "MinecraftVSZombies2/Legacy/Particle"
                 float2 levelUV = GetLevelUV(v.vertex);
 
                 float4 lodUV = float4(levelUV, 0.0, 0.0);
-                // ¹âÕÕ
+                // å…‰ç…§
                 #if LIT
                 o.color = ApplyLightParticle(o.color, lodUV);
                 #endif
 
 
-                // Éî¶È²âÊÔ
+                // æ·±åº¦æµ‹è¯•
                 #if DEPTH_TEST
                 float4 world = mul(unity_ObjectToWorld, v.vertex);
                 float factor = SampleDepthColorFactor(world, lodUV, _SoftFactor);

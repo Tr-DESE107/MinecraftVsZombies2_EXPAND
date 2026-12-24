@@ -11,20 +11,20 @@ namespace MVZ2.GameContent.Artifacts
     [AutoArtifactDefinition(VanillaArtifactNames.AngelsFeather)]
     public class AngelsFeather : ArtifactDefinition
     {
-        private float timer = 0f;  // ��ʱ����ǰֵ
-        private float interval = 5f;  // ��ʱ������λ�룬���Ը��������޸�
+        private float timer = 0f;  // 计时器当前值
+        private float interval = 5f;  // 计时间隔，单位秒，可以根据需求修改
 
         public AngelsFeather(string nsp, string name) : base(nsp, name)
         {
         }
 
-        // ����ArtifactDefinition��һ������Update�ķ���
-        // ���û�У�����Ҫ�ҵ���Ϸ��ѭ������õĵط�������OnTick��OnUpdate��OnArtifactUpdate��
+        // 假设ArtifactDefinition有一个类似Update的方法
+        // 如果没有，你需要找到游戏主循环里调用的地方，比如OnTick、OnUpdate、OnArtifactUpdate等
         public override void PostUpdate(Artifact artifact)
         {
             base.PostUpdate(artifact);
 
-            // �����artifact�ṩdeltaTime���ã�û�����ù̶�ʱ��ģ��
+            // 如果有artifact提供deltaTime就用，没有则用固定时间模拟
             float deltaTime = UnityEngine.Time.deltaTime;
 
             timer += deltaTime;

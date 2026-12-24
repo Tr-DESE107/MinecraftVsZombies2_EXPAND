@@ -41,7 +41,7 @@ namespace MVZ2.GameContent.Contraptions
             {
                 cooldownTimer.Run(entity.GetAttackSpeed());
             }
-            // ������ȴ״̬����  
+            // 更新冷却状态属性  
             var cooldownTimer0 = GetTriggerCooldownTimer(entity);
             bool isOnCooldown = cooldownTimer0 != null && !cooldownTimer0.Expired;
             entity.SetModelProperty("OnCooldown", isOnCooldown);

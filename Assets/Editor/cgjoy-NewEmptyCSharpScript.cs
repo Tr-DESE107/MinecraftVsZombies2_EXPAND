@@ -1,4 +1,4 @@
-using UnityEngine;
+ï»¿using UnityEngine;
 using UnityEditor;
 using System.IO;
 using System.Collections.Generic;
@@ -25,23 +25,23 @@ public class PrefabScreenshotTool : EditorWindow
     private bool isDraggingToSource = false;
     private bool isDraggingToTarget = false;
 
-    [MenuItem("Tools/Ô¤ÖÆÌå½ØÍ¼¹¤¾ß")]
+    [MenuItem("Tools/é¢„åˆ¶ä½“æˆªå›¾å·¥å…·")]
     public static void ShowWindow()
     {
-        GetWindow<PrefabScreenshotTool>("Ô¤ÖÆÌå½ØÍ¼¹¤¾ß");
+        GetWindow<PrefabScreenshotTool>("é¢„åˆ¶ä½“æˆªå›¾å·¥å…·");
     }
 
     private void OnGUI()
     {
-        GUILayout.Label("Ô¤ÖÆÌå½ØÍ¼¹¤¾ß", EditorStyles.boldLabel);
+        GUILayout.Label("é¢„åˆ¶ä½“æˆªå›¾å·¥å…·", EditorStyles.boldLabel);
         EditorGUILayout.Space();
 
         scrollPosition = EditorGUILayout.BeginScrollView(scrollPosition);
 
-        // Ô´ÎÄ¼ş¼ĞÉèÖÃ - Ö§³ÖÍÏ×§
-        EditorGUILayout.LabelField("Ô´ÎÄ¼ş¼ĞÉèÖÃ", EditorStyles.boldLabel);
+        // æºæ–‡ä»¶å¤¹è®¾ç½® - æ”¯æŒæ‹–æ‹½
+        EditorGUILayout.LabelField("æºæ–‡ä»¶å¤¹è®¾ç½®", EditorStyles.boldLabel);
 
-        // ÍÏ×§ÇøÓò
+        // æ‹–æ‹½åŒºåŸŸ
         Rect dropAreaRect = EditorGUILayout.BeginVertical("Box");
         GUIStyle dropAreaStyle = new GUIStyle(EditorStyles.centeredGreyMiniLabel);
         dropAreaStyle.normal.textColor = isDraggingToSource ? Color.white : Color.gray;
@@ -50,21 +50,21 @@ public class PrefabScreenshotTool : EditorWindow
 
         GUI.Box(dropAreaRect, GUIContent.none);
 
-        GUILayout.Label("½«ÎÄ¼ş¼Ğ»òÔ¤ÖÆÌåÍÏ×§µ½´Ë´¦", dropAreaStyle);
-        GUILayout.Label("»òÊ¹ÓÃÏÂ·½µÄÂ·¾¶ÊäÈë¿ò", EditorStyles.miniLabel);
+        GUILayout.Label("å°†æ–‡ä»¶å¤¹æˆ–é¢„åˆ¶ä½“æ‹–æ‹½åˆ°æ­¤å¤„", dropAreaStyle);
+        GUILayout.Label("æˆ–ä½¿ç”¨ä¸‹æ–¹çš„è·¯å¾„è¾“å…¥æ¡†", EditorStyles.miniLabel);
         EditorGUILayout.EndVertical();
 
-        // ´¦ÀíÍÏ×§ÊÂ¼ş
+        // å¤„ç†æ‹–æ‹½äº‹ä»¶
         HandleDropEvents(dropAreaRect, ref isDraggingToSource, true);
 
-        // Â·¾¶ÊäÈëÇøÓò
+        // è·¯å¾„è¾“å…¥åŒºåŸŸ
         EditorGUILayout.BeginHorizontal();
-        sourceFolderPath = EditorGUILayout.TextField("Ô¤ÖÆÌåÎÄ¼ş¼ĞÂ·¾¶", sourceFolderPath);
+        sourceFolderPath = EditorGUILayout.TextField("é¢„åˆ¶ä½“æ–‡ä»¶å¤¹è·¯å¾„", sourceFolderPath);
 
-        // ä¯ÀÀ°´Å¥
-        if (GUILayout.Button("ä¯ÀÀ", GUILayout.Width(60)))
+        // æµè§ˆæŒ‰é’®
+        if (GUILayout.Button("æµè§ˆ", GUILayout.Width(60)))
         {
-            string path = EditorUtility.OpenFolderPanel("Ñ¡ÔñÔ¤ÖÆÌåÎÄ¼ş¼Ğ", sourceFolderPath, "");
+            string path = EditorUtility.OpenFolderPanel("é€‰æ‹©é¢„åˆ¶ä½“æ–‡ä»¶å¤¹", sourceFolderPath, "");
             if (!string.IsNullOrEmpty(path))
             {
                 sourceFolderPath = "Assets" + path.Replace(Application.dataPath, "");
@@ -72,7 +72,7 @@ public class PrefabScreenshotTool : EditorWindow
         }
         EditorGUILayout.EndHorizontal();
 
-        // ÏÔÊ¾µ±Ç°Ñ¡ÔñµÄÎÄ¼ş/ÎÄ¼ş¼ĞĞÅÏ¢
+        // æ˜¾ç¤ºå½“å‰é€‰æ‹©çš„æ–‡ä»¶/æ–‡ä»¶å¤¹ä¿¡æ¯
         if (!string.IsNullOrEmpty(sourceFolderPath))
         {
             string displayPath = sourceFolderPath;
@@ -82,24 +82,24 @@ public class PrefabScreenshotTool : EditorWindow
             }
 
             EditorGUILayout.BeginHorizontal();
-            GUILayout.Label("µ±Ç°Ñ¡Ôñ:", EditorStyles.miniLabel, GUILayout.Width(60));
+            GUILayout.Label("å½“å‰é€‰æ‹©:", EditorStyles.miniLabel, GUILayout.Width(60));
 
-            // ¼ì²éÊÇÎÄ¼ş»¹ÊÇÎÄ¼ş¼Ğ
+            // æ£€æŸ¥æ˜¯æ–‡ä»¶è¿˜æ˜¯æ–‡ä»¶å¤¹
             if (File.Exists(sourceFolderPath))
             {
-                // Èç¹ûÊÇÎÄ¼ş£¬ÏÔÊ¾ÎÄ¼şÃû
+                // å¦‚æœæ˜¯æ–‡ä»¶ï¼Œæ˜¾ç¤ºæ–‡ä»¶å
                 string fileName = Path.GetFileName(sourceFolderPath);
-                GUILayout.Label($"ÎÄ¼ş: {fileName}", EditorStyles.miniLabel);
+                GUILayout.Label($"æ–‡ä»¶: {fileName}", EditorStyles.miniLabel);
             }
             else if (Directory.Exists(sourceFolderPath))
             {
-                // Èç¹ûÊÇÎÄ¼ş¼Ğ£¬ÏÔÊ¾ÎÄ¼ş¼ĞÃû
+                // å¦‚æœæ˜¯æ–‡ä»¶å¤¹ï¼Œæ˜¾ç¤ºæ–‡ä»¶å¤¹å
                 string folderName = Path.GetFileName(sourceFolderPath);
                 if (string.IsNullOrEmpty(folderName))
                 {
-                    folderName = "¸ùÄ¿Â¼";
+                    folderName = "æ ¹ç›®å½•";
                 }
-                GUILayout.Label($"ÎÄ¼ş¼Ğ: {folderName}", EditorStyles.miniLabel);
+                GUILayout.Label($"æ–‡ä»¶å¤¹: {folderName}", EditorStyles.miniLabel);
             }
 
             EditorGUILayout.EndHorizontal();
@@ -107,10 +107,10 @@ public class PrefabScreenshotTool : EditorWindow
 
         EditorGUILayout.Space();
 
-        // Ä¿±êÎÄ¼ş¼ĞÉèÖÃ - Ö§³ÖÍÏ×§
-        EditorGUILayout.LabelField("±£´æÎÄ¼ş¼ĞÉèÖÃ", EditorStyles.boldLabel);
+        // ç›®æ ‡æ–‡ä»¶å¤¹è®¾ç½® - æ”¯æŒæ‹–æ‹½
+        EditorGUILayout.LabelField("ä¿å­˜æ–‡ä»¶å¤¹è®¾ç½®", EditorStyles.boldLabel);
 
-        // ÍÏ×§ÇøÓò
+        // æ‹–æ‹½åŒºåŸŸ
         Rect targetDropAreaRect = EditorGUILayout.BeginVertical("Box");
         GUIStyle targetDropAreaStyle = new GUIStyle(EditorStyles.centeredGreyMiniLabel);
         targetDropAreaStyle.normal.textColor = isDraggingToTarget ? Color.white : Color.gray;
@@ -119,21 +119,21 @@ public class PrefabScreenshotTool : EditorWindow
 
         GUI.Box(targetDropAreaRect, GUIContent.none);
 
-        GUILayout.Label("½«ÎÄ¼ş¼ĞÍÏ×§µ½´Ë´¦", targetDropAreaStyle);
-        GUILayout.Label("»òÊ¹ÓÃÏÂ·½µÄÂ·¾¶ÊäÈë¿ò", EditorStyles.miniLabel);
+        GUILayout.Label("å°†æ–‡ä»¶å¤¹æ‹–æ‹½åˆ°æ­¤å¤„", targetDropAreaStyle);
+        GUILayout.Label("æˆ–ä½¿ç”¨ä¸‹æ–¹çš„è·¯å¾„è¾“å…¥æ¡†", EditorStyles.miniLabel);
         EditorGUILayout.EndVertical();
 
-        // ´¦ÀíÍÏ×§ÊÂ¼ş
+        // å¤„ç†æ‹–æ‹½äº‹ä»¶
         HandleDropEvents(targetDropAreaRect, ref isDraggingToTarget, false);
 
-        // Â·¾¶ÊäÈëÇøÓò
+        // è·¯å¾„è¾“å…¥åŒºåŸŸ
         EditorGUILayout.BeginHorizontal();
-        targetFolderPath = EditorGUILayout.TextField("½ØÍ¼±£´æÂ·¾¶", targetFolderPath);
+        targetFolderPath = EditorGUILayout.TextField("æˆªå›¾ä¿å­˜è·¯å¾„", targetFolderPath);
 
-        // ä¯ÀÀ°´Å¥
-        if (GUILayout.Button("ä¯ÀÀ", GUILayout.Width(60)))
+        // æµè§ˆæŒ‰é’®
+        if (GUILayout.Button("æµè§ˆ", GUILayout.Width(60)))
         {
-            string path = EditorUtility.OpenFolderPanel("Ñ¡Ôñ±£´æÎÄ¼ş¼Ğ", targetFolderPath, "");
+            string path = EditorUtility.OpenFolderPanel("é€‰æ‹©ä¿å­˜æ–‡ä»¶å¤¹", targetFolderPath, "");
             if (!string.IsNullOrEmpty(path))
             {
                 targetFolderPath = "Assets" + path.Replace(Application.dataPath, "");
@@ -143,36 +143,36 @@ public class PrefabScreenshotTool : EditorWindow
 
         EditorGUILayout.Space();
 
-        // ½ØÍ¼ÉèÖÃ
-        EditorGUILayout.LabelField("½ØÍ¼ÉèÖÃ", EditorStyles.boldLabel);
-        screenshotSize = EditorGUILayout.Vector2IntField("½ØÍ¼³ß´ç(¿í¡Á¸ß)", screenshotSize);
-        backgroundColor = EditorGUILayout.ColorField("±³¾°ÑÕÉ«", backgroundColor);
-        includeSubfolders = EditorGUILayout.Toggle("°üº¬×ÓÎÄ¼ş¼Ğ", includeSubfolders);
+        // æˆªå›¾è®¾ç½®
+        EditorGUILayout.LabelField("æˆªå›¾è®¾ç½®", EditorStyles.boldLabel);
+        screenshotSize = EditorGUILayout.Vector2IntField("æˆªå›¾å°ºå¯¸(å®½Ã—é«˜)", screenshotSize);
+        backgroundColor = EditorGUILayout.ColorField("èƒŒæ™¯é¢œè‰²", backgroundColor);
+        includeSubfolders = EditorGUILayout.Toggle("åŒ…å«å­æ–‡ä»¶å¤¹", includeSubfolders);
 
         EditorGUILayout.Space();
 
-        // ÅÄÉã½Ç¶ÈÑ¡Ôñ
-        EditorGUILayout.LabelField("ÅÄÉã½Ç¶ÈÑ¡Ôñ", EditorStyles.boldLabel);
+        // æ‹æ‘„è§’åº¦é€‰æ‹©
+        EditorGUILayout.LabelField("æ‹æ‘„è§’åº¦é€‰æ‹©", EditorStyles.boldLabel);
         EditorGUILayout.BeginVertical("Box");
-        captureFront = EditorGUILayout.Toggle("ÕıÃæÊÓÍ¼", captureFront);
-        captureBack = EditorGUILayout.Toggle("±³ÃæÊÓÍ¼", captureBack);
-        captureLeft = EditorGUILayout.Toggle("×ó²àÊÓÍ¼", captureLeft);
-        captureRight = EditorGUILayout.Toggle("ÓÒ²àÊÓÍ¼", captureRight);
-        captureTop = EditorGUILayout.Toggle("¶¥²¿ÊÓÍ¼", captureTop);
-        captureBottom = EditorGUILayout.Toggle("µ×²¿ÊÓÍ¼", captureBottom);
+        captureFront = EditorGUILayout.Toggle("æ­£é¢è§†å›¾", captureFront);
+        captureBack = EditorGUILayout.Toggle("èƒŒé¢è§†å›¾", captureBack);
+        captureLeft = EditorGUILayout.Toggle("å·¦ä¾§è§†å›¾", captureLeft);
+        captureRight = EditorGUILayout.Toggle("å³ä¾§è§†å›¾", captureRight);
+        captureTop = EditorGUILayout.Toggle("é¡¶éƒ¨è§†å›¾", captureTop);
+        captureBottom = EditorGUILayout.Toggle("åº•éƒ¨è§†å›¾", captureBottom);
         EditorGUILayout.EndVertical();
 
-        // ¿ìËÙÑ¡Ôñ°´Å¥
+        // å¿«é€Ÿé€‰æ‹©æŒ‰é’®
         EditorGUILayout.BeginHorizontal();
-        if (GUILayout.Button("È«Ñ¡"))
+        if (GUILayout.Button("å…¨é€‰"))
         {
             captureFront = captureBack = captureLeft = captureRight = captureTop = captureBottom = true;
         }
-        if (GUILayout.Button("È«²»Ñ¡"))
+        if (GUILayout.Button("å…¨ä¸é€‰"))
         {
             captureFront = captureBack = captureLeft = captureRight = captureTop = captureBottom = false;
         }
-        if (GUILayout.Button("½öÕı±³Ãæ"))
+        if (GUILayout.Button("ä»…æ­£èƒŒé¢"))
         {
             captureFront = captureBack = true;
             captureLeft = captureRight = captureTop = captureBottom = false;
@@ -181,21 +181,21 @@ public class PrefabScreenshotTool : EditorWindow
 
         EditorGUILayout.Space();
 
-        // ĞÅÏ¢ÏÔÊ¾
+        // ä¿¡æ¯æ˜¾ç¤º
         int selectedAnglesCount = GetSelectedAnglesCount();
-        EditorGUILayout.HelpBox($"½ØÍ¼³ß´ç: {screenshotSize.x}¡Á{screenshotSize.y}\n" +
-                               $"Ñ¡ÖĞ½Ç¶È: {selectedAnglesCount}¸ö\n" +
-                               $"Ô´ÎÄ¼ş¼Ğ: {sourceFolderPath}\n" +
-                               $"±£´æÎÄ¼ş¼Ğ: {targetFolderPath}", MessageType.Info);
+        EditorGUILayout.HelpBox($"æˆªå›¾å°ºå¯¸: {screenshotSize.x}Ã—{screenshotSize.y}\n" +
+                               $"é€‰ä¸­è§’åº¦: {selectedAnglesCount}ä¸ª\n" +
+                               $"æºæ–‡ä»¶å¤¹: {sourceFolderPath}\n" +
+                               $"ä¿å­˜æ–‡ä»¶å¤¹: {targetFolderPath}", MessageType.Info);
 
         EditorGUILayout.Space();
 
-        // Ö´ĞĞ°´Å¥
+        // æ‰§è¡ŒæŒ‰é’®
         GUI.enabled = !string.IsNullOrEmpty(sourceFolderPath) &&
                      !string.IsNullOrEmpty(targetFolderPath) &&
                      selectedAnglesCount > 0;
 
-        if (GUILayout.Button("Éú³ÉÔ¤ÖÆÌå½ØÍ¼", GUILayout.Height(30)))
+        if (GUILayout.Button("ç”Ÿæˆé¢„åˆ¶ä½“æˆªå›¾", GUILayout.Height(30)))
         {
             GeneratePrefabScreenshots();
         }
@@ -215,13 +215,13 @@ public class PrefabScreenshotTool : EditorWindow
                 if (!dropArea.Contains(evt.mousePosition))
                     return;
 
-                // ¼ì²éÍÏ×§µÄÄÚÈİ
+                // æ£€æŸ¥æ‹–æ‹½çš„å†…å®¹
                 if (DragAndDrop.paths != null && DragAndDrop.paths.Length > 0)
                 {
                     string path = DragAndDrop.paths[0];
 
-                    // Èç¹ûÊÇÔ´ÎÄ¼ş¼ĞÇøÓò£¬½ÓÊÜÎÄ¼şºÍÎÄ¼ş¼Ğ
-                    // Èç¹ûÊÇÄ¿±êÎÄ¼ş¼ĞÇøÓò£¬Ö»½ÓÊÜÎÄ¼ş¼Ğ
+                    // å¦‚æœæ˜¯æºæ–‡ä»¶å¤¹åŒºåŸŸï¼Œæ¥å—æ–‡ä»¶å’Œæ–‡ä»¶å¤¹
+                    // å¦‚æœæ˜¯ç›®æ ‡æ–‡ä»¶å¤¹åŒºåŸŸï¼Œåªæ¥å—æ–‡ä»¶å¤¹
                     if (isSource || Directory.Exists(path))
                     {
                         DragAndDrop.visualMode = DragAndDropVisualMode.Copy;
@@ -231,18 +231,18 @@ public class PrefabScreenshotTool : EditorWindow
                         {
                             DragAndDrop.AcceptDrag();
 
-                            // ´¦ÀíÍÏ×§µÄÄÚÈİ
+                            // å¤„ç†æ‹–æ‹½çš„å†…å®¹
                             if (isSource)
                             {
-                                // Ô´ÎÄ¼ş¼Ğ£ºÈç¹ûÊÇÎÄ¼ş£¬È¡ÆäËùÔÚÎÄ¼ş¼Ğ£»Èç¹ûÊÇÎÄ¼ş¼Ğ£¬Ö±½ÓÓÃ
+                                // æºæ–‡ä»¶å¤¹ï¼šå¦‚æœæ˜¯æ–‡ä»¶ï¼Œå–å…¶æ‰€åœ¨æ–‡ä»¶å¤¹ï¼›å¦‚æœæ˜¯æ–‡ä»¶å¤¹ï¼Œç›´æ¥ç”¨
                                 if (File.Exists(path))
                                 {
-                                    // Èç¹ûÊÇUnity×Ê²ú£¬×ª»»ÎªÏà¶ÔÂ·¾¶
+                                    // å¦‚æœæ˜¯Unityèµ„äº§ï¼Œè½¬æ¢ä¸ºç›¸å¯¹è·¯å¾„
                                     if (path.StartsWith(Application.dataPath))
                                     {
                                         sourceFolderPath = "Assets" + path.Substring(Application.dataPath.Length);
 
-                                        // Èç¹ûÊÇÔ¤ÖÆÌåÎÄ¼ş£¬È¡ÆäËùÔÚÎÄ¼ş¼Ğ
+                                        // å¦‚æœæ˜¯é¢„åˆ¶ä½“æ–‡ä»¶ï¼Œå–å…¶æ‰€åœ¨æ–‡ä»¶å¤¹
                                         if (Path.GetExtension(sourceFolderPath).ToLower() == ".prefab")
                                         {
                                             sourceFolderPath = Path.GetDirectoryName(sourceFolderPath);
@@ -250,13 +250,13 @@ public class PrefabScreenshotTool : EditorWindow
                                     }
                                     else
                                     {
-                                        // ·ÇÏîÄ¿ÄÚÎÄ¼ş£¬È¡ÆäÄ¿Â¼
+                                        // éé¡¹ç›®å†…æ–‡ä»¶ï¼Œå–å…¶ç›®å½•
                                         sourceFolderPath = Path.GetDirectoryName(path);
                                     }
                                 }
                                 else if (Directory.Exists(path))
                                 {
-                                    // ÎÄ¼ş¼Ğ
+                                    // æ–‡ä»¶å¤¹
                                     if (path.StartsWith(Application.dataPath))
                                     {
                                         sourceFolderPath = "Assets" + path.Substring(Application.dataPath.Length);
@@ -269,7 +269,7 @@ public class PrefabScreenshotTool : EditorWindow
                             }
                             else
                             {
-                                // Ä¿±êÎÄ¼ş¼Ğ£ºÖ»½ÓÊÜÎÄ¼ş¼Ğ
+                                // ç›®æ ‡æ–‡ä»¶å¤¹ï¼šåªæ¥å—æ–‡ä»¶å¤¹
                                 if (Directory.Exists(path))
                                 {
                                     if (path.StartsWith(Application.dataPath))
@@ -314,7 +314,7 @@ public class PrefabScreenshotTool : EditorWindow
 
     private void GeneratePrefabScreenshots()
     {
-        // È·±£±£´æÎÄ¼ş¼Ğ´æÔÚ
+        // ç¡®ä¿ä¿å­˜æ–‡ä»¶å¤¹å­˜åœ¨
         if (!Directory.Exists(targetFolderPath))
         {
             Directory.CreateDirectory(targetFolderPath);
@@ -322,10 +322,10 @@ public class PrefabScreenshotTool : EditorWindow
 
         List<string> validPrefabPaths = new List<string>();
 
-        // ¼ì²éÔ´Â·¾¶ÊÇÎÄ¼ş»¹ÊÇÎÄ¼ş¼Ğ
+        // æ£€æŸ¥æºè·¯å¾„æ˜¯æ–‡ä»¶è¿˜æ˜¯æ–‡ä»¶å¤¹
         if (File.Exists(sourceFolderPath))
         {
-            // Èç¹ûÊÇµ¥¸öÎÄ¼ş£¬¼ì²éÊÇ·ñÊÇÔ¤ÖÆÌå
+            // å¦‚æœæ˜¯å•ä¸ªæ–‡ä»¶ï¼Œæ£€æŸ¥æ˜¯å¦æ˜¯é¢„åˆ¶ä½“
             string extension = Path.GetExtension(sourceFolderPath).ToLower();
             if (extension == ".prefab")
             {
@@ -333,13 +333,13 @@ public class PrefabScreenshotTool : EditorWindow
             }
             else
             {
-                EditorUtility.DisplayDialog("´íÎó", "Ñ¡ÔñµÄÎÄ¼ş²»ÊÇÔ¤ÖÆÌåÎÄ¼ş(.prefab)", "È·¶¨");
+                EditorUtility.DisplayDialog("é”™è¯¯", "é€‰æ‹©çš„æ–‡ä»¶ä¸æ˜¯é¢„åˆ¶ä½“æ–‡ä»¶(.prefab)", "ç¡®å®š");
                 return;
             }
         }
         else if (Directory.Exists(sourceFolderPath))
         {
-            // Èç¹ûÊÇÎÄ¼ş¼Ğ£¬²éÕÒËùÓĞÔ¤ÖÆÌå
+            // å¦‚æœæ˜¯æ–‡ä»¶å¤¹ï¼ŒæŸ¥æ‰¾æ‰€æœ‰é¢„åˆ¶ä½“
             string searchPattern = "*.prefab";
             SearchOption searchOption = includeSubfolders ? SearchOption.AllDirectories : SearchOption.TopDirectoryOnly;
 
@@ -355,31 +355,31 @@ public class PrefabScreenshotTool : EditorWindow
         }
         else
         {
-            EditorUtility.DisplayDialog("Â·¾¶´íÎó", "Ô´Â·¾¶²»´æÔÚ»òÎŞ·¨·ÃÎÊ", "È·¶¨");
+            EditorUtility.DisplayDialog("è·¯å¾„é”™è¯¯", "æºè·¯å¾„ä¸å­˜åœ¨æˆ–æ— æ³•è®¿é—®", "ç¡®å®š");
             return;
         }
 
         if (validPrefabPaths.Count == 0)
         {
-            EditorUtility.DisplayDialog("Î´ÕÒµ½Ô¤ÖÆÌå", "ÔÚÑ¡¶¨µÄÂ·¾¶ÖĞÎ´ÕÒµ½Ô¤ÖÆÌåÎÄ¼ş¡£", "È·¶¨");
+            EditorUtility.DisplayDialog("æœªæ‰¾åˆ°é¢„åˆ¶ä½“", "åœ¨é€‰å®šçš„è·¯å¾„ä¸­æœªæ‰¾åˆ°é¢„åˆ¶ä½“æ–‡ä»¶ã€‚", "ç¡®å®š");
             return;
         }
 
-        // ÉèÖÃÏà»úºÍäÖÈ¾ÎÆÀí
+        // è®¾ç½®ç›¸æœºå’Œæ¸²æŸ“çº¹ç†
         SetupCamera();
 
         int successCount = 0;
         int totalCount = validPrefabPaths.Count;
         int totalScreenshots = totalCount * GetSelectedAnglesCount();
 
-        // ´¦ÀíÃ¿¸öÔ¤ÖÆÌå
+        // å¤„ç†æ¯ä¸ªé¢„åˆ¶ä½“
         for (int i = 0; i < validPrefabPaths.Count; i++)
         {
             string prefabPath = validPrefabPaths[i];
 
-            // ¸üĞÂ½ø¶ÈÌõ
-            EditorUtility.DisplayProgressBar("Éú³É½ØÍ¼ÖĞ",
-                $"ÕıÔÚ´¦Àí: {Path.GetFileNameWithoutExtension(prefabPath)} ({i + 1}/{totalCount})",
+            // æ›´æ–°è¿›åº¦æ¡
+            EditorUtility.DisplayProgressBar("ç”Ÿæˆæˆªå›¾ä¸­",
+                $"æ­£åœ¨å¤„ç†: {Path.GetFileNameWithoutExtension(prefabPath)} ({i + 1}/{totalCount})",
                 (float)i / totalCount);
 
             if (GenerateScreenshotsForPrefab(prefabPath))
@@ -388,24 +388,24 @@ public class PrefabScreenshotTool : EditorWindow
             }
         }
 
-        // ÇåÀí
+        // æ¸…ç†
         CleanupCamera();
         EditorUtility.ClearProgressBar();
 
-        // Ë¢ĞÂ×ÊÔ´Êı¾İ¿âÒÔÏÔÊ¾ĞÂ½ØÍ¼
+        // åˆ·æ–°èµ„æºæ•°æ®åº“ä»¥æ˜¾ç¤ºæ–°æˆªå›¾
         AssetDatabase.Refresh();
 
-        EditorUtility.DisplayDialog("½ØÍ¼Éú³ÉÍê³É",
-            $"³É¹¦´¦Àí {successCount} ¸öÔ¤ÖÆÌå¡£\nÉú³ÉÁË {totalScreenshots} ÕÅ½ØÍ¼¡£", "È·¶¨");
+        EditorUtility.DisplayDialog("æˆªå›¾ç”Ÿæˆå®Œæˆ",
+            $"æˆåŠŸå¤„ç† {successCount} ä¸ªé¢„åˆ¶ä½“ã€‚\nç”Ÿæˆäº† {totalScreenshots} å¼ æˆªå›¾ã€‚", "ç¡®å®š");
     }
 
     private void SetupCamera()
     {
-        // ´´½¨Ïà»úÓÎÏ·¶ÔÏó
+        // åˆ›å»ºç›¸æœºæ¸¸æˆå¯¹è±¡
         GameObject cameraGO = new GameObject("ScreenshotCamera");
         renderCamera = cameraGO.AddComponent<Camera>();
 
-        // ÅäÖÃÏà»ú
+        // é…ç½®ç›¸æœº
         renderCamera.orthographic = false;
         renderCamera.fieldOfView = 60f;
         renderCamera.nearClipPlane = 0.01f;
@@ -413,7 +413,7 @@ public class PrefabScreenshotTool : EditorWindow
         renderCamera.clearFlags = CameraClearFlags.SolidColor;
         renderCamera.backgroundColor = backgroundColor;
 
-        // ´´½¨äÖÈ¾ÎÆÀí
+        // åˆ›å»ºæ¸²æŸ“çº¹ç†
         renderTexture = new RenderTexture(screenshotSize.x, screenshotSize.y, 24);
         renderCamera.targetTexture = renderTexture;
     }
@@ -435,34 +435,34 @@ public class PrefabScreenshotTool : EditorWindow
     {
         try
         {
-            // ¼ÓÔØÔ¤ÖÆÌå
+            // åŠ è½½é¢„åˆ¶ä½“
             GameObject prefab = null;
 
             if (prefabPath.StartsWith("Assets/"))
             {
-                // Unity×Ê²úÂ·¾¶
+                // Unityèµ„äº§è·¯å¾„
                 prefab = AssetDatabase.LoadAssetAtPath<GameObject>(prefabPath);
             }
             else
             {
-                // Íâ²¿Â·¾¶£¨¿ÉÄÜÀ´×ÔÍÏ×§µÄÍâ²¿ÎÄ¼ş£©
-                Debug.LogWarning($"ÎŞ·¨¼ÓÔØÍâ²¿Ô¤ÖÆÌå: {prefabPath}¡£ÇëÈ·±£Ô¤ÖÆÌåÔÚÏîÄ¿AssetsÎÄ¼ş¼ĞÄÚ¡£");
+                // å¤–éƒ¨è·¯å¾„ï¼ˆå¯èƒ½æ¥è‡ªæ‹–æ‹½çš„å¤–éƒ¨æ–‡ä»¶ï¼‰
+                Debug.LogWarning($"æ— æ³•åŠ è½½å¤–éƒ¨é¢„åˆ¶ä½“: {prefabPath}ã€‚è¯·ç¡®ä¿é¢„åˆ¶ä½“åœ¨é¡¹ç›®Assetsæ–‡ä»¶å¤¹å†…ã€‚");
                 return false;
             }
 
             if (prefab == null)
             {
-                Debug.LogWarning($"ÎŞ·¨¼ÓÔØÔ¤ÖÆÌå: {prefabPath}");
+                Debug.LogWarning($"æ— æ³•åŠ è½½é¢„åˆ¶ä½“: {prefabPath}");
                 return false;
             }
 
-            // ÊµÀı»¯Ô¤ÖÆÌå
+            // å®ä¾‹åŒ–é¢„åˆ¶ä½“
             GameObject instance = Instantiate(prefab, Vector3.zero, Quaternion.identity);
 
-            // »ñÈ¡±ß½ç¿òÓÃÓÚÏà»ú¶¨Î»
+            // è·å–è¾¹ç•Œæ¡†ç”¨äºç›¸æœºå®šä½
             Bounds bounds = CalculateBounds(instance);
 
-            // ÎªÑ¡¶¨µÄ½Ç¶ÈÉú³É½ØÍ¼
+            // ä¸ºé€‰å®šçš„è§’åº¦ç”Ÿæˆæˆªå›¾
             int screenshotsTaken = 0;
 
             if (captureFront)
@@ -513,15 +513,15 @@ public class PrefabScreenshotTool : EditorWindow
                 screenshotsTaken++;
             }
 
-            // ÇåÀíÊµÀı
+            // æ¸…ç†å®ä¾‹
             DestroyImmediate(instance);
 
-            Debug.Log($"Îª {prefab.name} Éú³ÉÁË {screenshotsTaken} ÕÅ½ØÍ¼");
+            Debug.Log($"ä¸º {prefab.name} ç”Ÿæˆäº† {screenshotsTaken} å¼ æˆªå›¾");
             return true;
         }
         catch (System.Exception e)
         {
-            Debug.LogError($"Îª {prefabPath} Éú³É½ØÍ¼Ê±³ö´í: {e.Message}\n{e.StackTrace}");
+            Debug.LogError($"ä¸º {prefabPath} ç”Ÿæˆæˆªå›¾æ—¶å‡ºé”™: {e.Message}\n{e.StackTrace}");
             return false;
         }
     }
@@ -550,7 +550,7 @@ public class PrefabScreenshotTool : EditorWindow
         Vector3 lookAtPosition = bounds.center;
 
         float objectSize = Mathf.Max(bounds.size.x, bounds.size.y, bounds.size.z);
-        float distance = objectSize * 1.5f; // Ôö¼Ó¾àÀëÒÔ»ñµÃ¸üºÃµÄÊÓ½Ç
+        float distance = objectSize * 1.5f; // å¢åŠ è·ç¦»ä»¥è·å¾—æ›´å¥½çš„è§†è§’
 
         switch (angle.ToLower())
         {
@@ -580,25 +580,25 @@ public class PrefabScreenshotTool : EditorWindow
 
     private void SaveRenderTextureToFile(string prefabName, string angleName)
     {
-        // ÇåÀíÎÄ¼şÃû£¨ÒÆ³ı·Ç·¨×Ö·û£©
+        // æ¸…ç†æ–‡ä»¶åï¼ˆç§»é™¤éæ³•å­—ç¬¦ï¼‰
         string cleanPrefabName = CleanFileName(prefabName);
 
-        // ´ÓäÖÈ¾ÎÆÀí´´½¨Texture2D
+        // ä»æ¸²æŸ“çº¹ç†åˆ›å»ºTexture2D
         RenderTexture.active = renderTexture;
         Texture2D texture = new Texture2D(renderTexture.width, renderTexture.height, TextureFormat.RGB24, false);
         texture.ReadPixels(new Rect(0, 0, renderTexture.width, renderTexture.height), 0, 0);
         texture.Apply();
         RenderTexture.active = null;
 
-        // ±àÂëÎªPNG
+        // ç¼–ç ä¸ºPNG
         byte[] bytes = texture.EncodeToPNG();
         DestroyImmediate(texture);
 
-        // ±£´æÎÄ¼ş
+        // ä¿å­˜æ–‡ä»¶
         string filename = $"{cleanPrefabName}_{angleName}.png";
         string filepath = Path.Combine(targetFolderPath, filename);
 
-        // È·±£ÎÄ¼şÃûÎ¨Ò»
+        // ç¡®ä¿æ–‡ä»¶åå”¯ä¸€
         int counter = 1;
         while (File.Exists(filepath))
         {
@@ -612,7 +612,7 @@ public class PrefabScreenshotTool : EditorWindow
 
     private string CleanFileName(string fileName)
     {
-        // ÒÆ³ıÎÄ¼şÃûÖĞµÄ·Ç·¨×Ö·û
+        // ç§»é™¤æ–‡ä»¶åä¸­çš„éæ³•å­—ç¬¦
         string invalidChars = new string(Path.GetInvalidFileNameChars());
         string invalidRegStr = string.Format("[{0}]", Regex.Escape(invalidChars));
         return Regex.Replace(fileName, invalidRegStr, "_");

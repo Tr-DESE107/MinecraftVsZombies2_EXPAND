@@ -90,7 +90,7 @@ namespace MVZ2.GameContent.Spawns
                     var pos = new Vector3(x, y, z);
                     var background = level.Spawn(VanillaEffectID.ufoBackground, pos, null);
                     float speedMultiplier = 1;
-                    // ����ؿ����н��༫�죬�����UFOҲ����١�
+                    // 如果关卡运行节奏极快，则背景的UFO也会加速。
                     var minLevelTime = Mathf.Min(level.GetWaveMaxSeconds(), level.GetWaveAdvanceSeconds());
                     if (minLevelTime <= TARGET_BACKGROUND_TIME)
                     {

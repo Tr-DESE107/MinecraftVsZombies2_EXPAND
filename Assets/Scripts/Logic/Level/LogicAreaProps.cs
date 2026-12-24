@@ -16,7 +16,7 @@ namespace MVZ2Logic.Level
             return new PropertyMeta<T>(name, defaultValue, obsoleteNames);
         }
 
-        #region ģ��ID
+        #region 模型ID
         public static readonly PropertyMeta<NamespaceID> MODEL_ID = Get<NamespaceID>("modelID");
         public static NamespaceID? GetModelID(this LevelEngine game)
         {
@@ -28,7 +28,7 @@ namespace MVZ2Logic.Level
         }
         #endregion
 
-        #region ��֮��Ƭͼ��
+        #region 星之碎片图标
         public static readonly PropertyMeta<SpriteReference> STARSHARD_ICON = Get<SpriteReference>("starshardIcon");
         public static SpriteReference? GetStarshardIcon(this LevelEngine game)
         {
@@ -36,7 +36,7 @@ namespace MVZ2Logic.Level
         }
         #endregion
 
-        #region ����
+        #region 光照
         public static readonly PropertyMeta<Color> BACKGROUND_LIGHT = Get("backgroundLight", Color.white);
         public static readonly PropertyMeta<Color> GLOBAL_LIGHT = Get("globalLight", Color.white);
         public static Color GetBackgroundLight(this LevelEngine level)
@@ -54,7 +54,7 @@ namespace MVZ2Logic.Level
         }
         #endregion
 
-        #region ��λ��
+        #region 门位置
         public static readonly PropertyMeta<float> DOOR_Z_MIN = Get<float>("door_z_min");
         public static float GetDoorZMin(this LevelEngine game)
         {

@@ -46,7 +46,7 @@ namespace MVZ2.Level.Components
         {
             return Main.SoundManager.IsPlaying(id);
         }
-        #region ѭ����Ч
+        #region 循环音效
         public bool IsPlayingLoopSound(NamespaceID id)
         {
             return playingLoopSounds.Contains(id);

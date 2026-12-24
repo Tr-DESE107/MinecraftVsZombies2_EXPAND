@@ -13,7 +13,7 @@ namespace MVZ2.GameContent.Stages
     {
         public PuzzleRandomCvsRandomEStage(string nsp, string name) : base(nsp, name, VanillaIZombieLayoutID.puzzleRandomCvsRandomE)
         {
-            // ���ʵ���ʼ���ص�,����������Ϊ CONTRAPTION ����  
+            // 添加实体初始化回调,过滤器设置为 CONTRAPTION 类型  
             AddTriggerFiltered(LevelCallbacks.POST_ENTITY_INIT, PostEntityInitCallback, EntityTypes.PLANT);
         }
 
@@ -22,17 +22,17 @@ namespace MVZ2.GameContent.Stages
             var entity = param.entity;
             var level = entity.Level;
 
-            // ����Ƿ��ǵ�ǰ�ؿ�  
+            // 检查是否是当前关卡  
             if (level.StageDefinition != this)
                 return;
 
-            // ����Ƿ��� random_china  
+            // 检查是否是 random_china  
             if (entity.Definition.GetID() == VanillaContraptionID.randomChina)
             {
-                // ����1: ֱ������Ѫ��Ϊ 0(�Ƽ�)  
+                // 方案1: 直接设置血量为 0(推荐)  
                 //entity.Health = 0;  
 
-                // ����2: ���ߵ��� Die ����  
+                // 方案2: 或者调用 Die 方法  
                 entity.Die();
             }
         }

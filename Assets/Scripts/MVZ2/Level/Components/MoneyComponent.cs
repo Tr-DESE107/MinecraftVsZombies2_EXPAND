@@ -68,7 +68,7 @@ namespace MVZ2.Level.Components
                 delayedMoneyEntities.Remove(entity);
             }
         }
-        // ���������
+        // 不保存这个
         private Dictionary<Entity, int> delayedMoneyEntities = new Dictionary<Entity, int>();
         public static readonly NamespaceID componentID = new NamespaceID(Global.BuiltinNamespace, "money");
     }

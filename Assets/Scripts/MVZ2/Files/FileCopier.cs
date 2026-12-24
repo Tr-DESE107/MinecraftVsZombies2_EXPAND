@@ -1,4 +1,4 @@
-#nullable enable
+ï»¿#nullable enable
 
 using System.Collections.Concurrent;
 using System.IO;
@@ -11,7 +11,7 @@ namespace MVZ2.IO
     {
         public async UniTask CopyZipEntryTo(ZipArchiveEntry entry, string path)
         {
-            // Èç¹ûÒÑ¾­ÓĞ¿½±´ÈÎÎñÔÚ½øĞĞ£¬Ö±½ÓµÈ´ıËüµÄ½á¹û
+            // å¦‚æœå·²ç»æœ‰æ‹·è´ä»»åŠ¡åœ¨è¿›è¡Œï¼Œç›´æ¥ç­‰å¾…å®ƒçš„ç»“æœ
             if (_copyTasks.TryGetValue(path, out var existingTask))
             {
                 await existingTask;
@@ -34,7 +34,7 @@ namespace MVZ2.IO
         {
             FileHelper.ValidateDirectoryExists(path);
 
-            // Ô­×ÓĞÔÓÅ»¯£ºÏÈĞ´µ½ÁÙÊ±ÎÄ¼ş£¬³É¹¦ºóÔÙÖØÃüÃû
+            // åŸå­æ€§ä¼˜åŒ–ï¼šå…ˆå†™åˆ°ä¸´æ—¶æ–‡ä»¶ï¼ŒæˆåŠŸåå†é‡å‘½å
             var tempWritePath = path + ".tmp";
             try
             {
@@ -43,12 +43,12 @@ namespace MVZ2.IO
                     using var stream = new FileStream(tempWritePath, FileMode.Create, FileAccess.Write, FileShare.None, 8192, useAsync: true);
                     await entryStream.CopyToAsync(stream);
                 }
-                // ¿½±´³É¹¦ºóÔ­×ÓÌæ»»
+                // æ‹·è´æˆåŠŸååŸå­æ›¿æ¢
                 FileHelper.Move(tempWritePath, path, overwrite: true);
             }
             catch
             {
-                // ÇåÀíÁÙÊ±ÎÄ¼ş
+                // æ¸…ç†ä¸´æ—¶æ–‡ä»¶
                 if (File.Exists(tempWritePath))
                     File.Delete(tempWritePath);
                 throw;

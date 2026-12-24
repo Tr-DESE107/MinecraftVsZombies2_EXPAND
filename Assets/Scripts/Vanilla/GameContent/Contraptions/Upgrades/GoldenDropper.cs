@@ -23,7 +23,7 @@ namespace MVZ2.GameContent.Contraptions
         {
             base.Init(entity);
             InitShootTimer(entity);
-            SetTriggered(entity, false); // ��ʼ��Ϊδ����  
+            SetTriggered(entity, false); // 初始化为未触发  
         }
 
         protected override void UpdateAI(Entity entity)
@@ -38,7 +38,7 @@ namespace MVZ2.GameContent.Contraptions
 
         public override bool CanTrigger(Entity entity)
         {
-            // �����״̬������δ���  
+            // 已触发状态下无法再次触发  
             if (IsTriggered(entity))
                 return false;
             return base.CanTrigger(entity);
@@ -47,7 +47,7 @@ namespace MVZ2.GameContent.Contraptions
         protected override void OnTrigger(Entity entity)
         {
             base.OnTrigger(entity);
-            SetTriggered(entity, true); // ��������������  
+            SetTriggered(entity, true); // 触发后标记为已触发  
             entity.PlaySound(VanillaSoundID.launch);
         }
 
@@ -58,7 +58,7 @@ namespace MVZ2.GameContent.Contraptions
 
             if (isTriggered)
             {
-                // ����������������  
+                // 触发后：向三个方向发射  
                 foreach (var direction in shootDirections)
                 {
                     var dir = direction;
@@ -70,7 +70,7 @@ namespace MVZ2.GameContent.Contraptions
             }
             else
             {
-                // ����ǰ��ֻ���һ�����ǰ��  
+                // 触发前：只发射一发（向前）  
                 var dir = shootDirections[0];
                 dir.x *= entity.GetFacingX();
                 var shootParams = entity.GetShootParams();
@@ -97,15 +97,15 @@ namespace MVZ2.GameContent.Contraptions
             entity.PlaySound(VanillaSoundID.launch);
         }
 
-        // ����״̬��� 
+        // 触发状态相关 
         public static bool IsTriggered(Entity entity) => entity.GetBehaviourField<bool>(ID, PROP_TRIGGERED);
         public static void SetTriggered(Entity entity, bool value) => entity.SetBehaviourField(ID, PROP_TRIGGERED, value);
 
         public static Vector3[] shootDirections = new Vector3[]
         {
-            new Vector3(1, 0, 0),   // ��ǰ  
-            new Vector3(0.5f, 0, 0.25f).normalized,   // ������  
-            new Vector3(0.5f, 0, -0.25f).normalized,    // ������  
+            new Vector3(1, 0, 0),   // 向前  
+            new Vector3(0.5f, 0, 0.25f).normalized,   // 向左上  
+            new Vector3(0.5f, 0, -0.25f).normalized,    // 向右上  
         };
 
         private static readonly NamespaceID ID = VanillaContraptionID.goldenDropper;

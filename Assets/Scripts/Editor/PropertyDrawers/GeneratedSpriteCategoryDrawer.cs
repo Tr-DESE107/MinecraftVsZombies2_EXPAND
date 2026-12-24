@@ -1,4 +1,4 @@
-using MVZ2.Sprites;
+ï»¿using MVZ2.Sprites;
 using PVZEngine.Tools.Unity;
 using UnityEditor;
 using UnityEngine;
@@ -72,9 +72,9 @@ namespace MVZ2.Editor
                 }
                 var path = $"{folderPath}/{name}.png";
                 sprite.texture.SaveToPath(path);
-                Debug.Log($"ÒÑ±£´æÌùÍ¼{path}¡£");
+                Debug.Log($"å·²ä¿å­˜è´´å›¾{path}ã€‚");
             }
-            Debug.Log("ÌùÍ¼±£´æÍê±Ï¡£");
+            Debug.Log("è´´å›¾ä¿å­˜å®Œæ¯•ã€‚");
         }
     }
 }

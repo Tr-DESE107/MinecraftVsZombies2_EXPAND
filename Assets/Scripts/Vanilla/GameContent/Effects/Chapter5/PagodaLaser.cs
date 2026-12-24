@@ -134,7 +134,7 @@ namespace MVZ2.GameContent.Effects
 
                 var level = entity.Level;
 
-                // �ƶ�������������
+                // 移动激光照射区域。
                 var speed = Mathf.Lerp(10, 40, timer.GetPassedPercentage());
                 var startDestination = GetDestination(entity);
                 var destination = startDestination;
@@ -144,7 +144,7 @@ namespace MVZ2.GameContent.Effects
                 destination.y = level.GetGroundY(destination.x, destination.z);
                 SetDestination(entity, destination);
 
-                // ���ظ�
+                // 点金地格。
                 var column = level.GetColumn(destination.x);
                 var lane = level.GetLane(destination.z);
                 var grid = level.GetGrid(column, lane);

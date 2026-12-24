@@ -19,11 +19,11 @@ namespace MVZ2.GameContent.Contraptions
         protected override void UpdateLogic(Entity contraption)  
         {  
             base.UpdateLogic(contraption);  
-            // ����Ѫ���������𶯻�  
+            // 根据血量更新受损动画  
             contraption.SetModelDamagePercent();  
         }  
   
-        // ���ܱ�����ǿ��  
+        // 不能被大招强化  
         public override bool CanEvoke(Entity entity)  
         {  
             return false;  

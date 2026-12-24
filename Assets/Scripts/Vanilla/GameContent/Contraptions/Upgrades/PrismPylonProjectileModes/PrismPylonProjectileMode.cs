@@ -33,7 +33,7 @@ namespace MVZ2.GameContent.Contraptions
         {
 
         }
-        #region ����
+        #region 生成
         public static SpawnParams GetSpawnParams(Entity? prism, Entity oldProjectile, Vector3 velocity, Vector3 hsv, Color lightColor)
         {
             var spawnParams = new SpawnParams();
@@ -54,7 +54,7 @@ namespace MVZ2.GameContent.Contraptions
         }
         #endregion
 
-        #region ����
+        #region 创建
         public static SpawnParams GetCreateProjectileSpawnParams(Entity? prism, Entity oldProjectile, Vector3 velocity, Vector3 hsv, Color lightColor)
         {
             var spawnParams = GetSpawnParams(prism, oldProjectile, velocity, hsv, lightColor);
@@ -79,7 +79,7 @@ namespace MVZ2.GameContent.Contraptions
         }
         #endregion
 
-        #region �滻
+        #region 锟芥换
         protected SpawnParams GetReplaceProjectileSpawnParams(Entity prism, Entity oldProjectile, Vector3 velocity)
         {
             return GetSpawnParams(prism, oldProjectile, velocity, GetHSV(prism, oldProjectile), GetLightColor(prism, oldProjectile));
@@ -133,6 +133,6 @@ namespace MVZ2.GameContent.Contraptions
                 }
             }
         }
-        #endregion ����
+        #endregion 复制
     }
 }

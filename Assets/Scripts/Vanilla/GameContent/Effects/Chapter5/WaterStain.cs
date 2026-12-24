@@ -154,7 +154,7 @@ namespace MVZ2.GameContent.Effects
                         continue;
                     if (other.GetGravity() <= 0 || !other.IsOnGround)
                         continue;
-                    if (other.GetMass() >= VanillaMass.VERY_HEAVY) // ��Ӱ�켫�ص��ˡ�
+                    if (other.GetMass() >= VanillaMass.VERY_HEAVY) // 不影响极重敌人。
                         continue;
                     results.Add(other);
                 }

@@ -1,4 +1,4 @@
-using System;
+ï»¿using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
@@ -79,7 +79,7 @@ namespace MVZ2.Editor
                 return;
             if (collider.transform.parent == model.transform)
                 return;
-            // Èç¹ûÅö×²ÌåµÄ¸¸ÎïÌå²»ÊÇÄ£ĞÍ±¾Éí£¬Ôò½«Åö×²ÌåÒÆµ½Ä£ĞÍÏÂ
+            // å¦‚æœç¢°æ’ä½“çš„çˆ¶ç‰©ä½“ä¸æ˜¯æ¨¡å‹æœ¬èº«ï¼Œåˆ™å°†ç¢°æ’ä½“ç§»åˆ°æ¨¡å‹ä¸‹
             GameObject newColliderGO;
             if (!colliderPrefab)
             {
@@ -105,7 +105,7 @@ namespace MVZ2.Editor
             Debug.Log($"{path}: {successfully}");
         }
 
-        #region ×ª»»Ä£ĞÍ
+        #region è½¬æ¢æ¨¡å‹
         public static void ConvertModel()
         {
             foreach (var gameObject in Selection.gameObjects)
@@ -169,7 +169,7 @@ namespace MVZ2.Editor
         }
         #endregion
 
-        #region Ó¦ÓÃĞŞ¸Ä
+        #region åº”ç”¨ä¿®æ”¹
         private static void ConvertAddedGameObject(GameObject root, ModificationInfo mod)
         {
             var name = Path.GetFileNameWithoutExtension(mod.targetPath);
@@ -258,41 +258,41 @@ namespace MVZ2.Editor
         }
         private static void ApplyModelModifications(GameObject go, List<ModificationInfo> modifications, List<InnerObjectReference> innerReferences)
         {
-            // ´¦ÀíĞÂÔöGameObject
+            // å¤„ç†æ–°å¢GameObject
             var addedGameObjects = modifications.Where(m => m.type == ModificationType.AddedGameObject);
             foreach (var mod in addedGameObjects)
             {
                 ConvertAddedGameObject(go, mod);
             }
 
-            // ´¦ÀíĞÂÔö×é¼ş
+            // å¤„ç†æ–°å¢ç»„ä»¶
             foreach (var mod in modifications.Where(m => m.type == ModificationType.AddedComponent))
             {
                 ConvertAddedComponent(go, mod);
             }
 
-            // ´¦ÀíÊôĞÔ¸ü¸Ä
+            // å¤„ç†å±æ€§æ›´æ”¹
             foreach (var mod in modifications.Where(m => m.type == ModificationType.Property))
             {
                 ConvertPropertyModification(go, mod);
             }
 
-            // ´¦ÀíÒÆ³ı×é¼ş
+            // å¤„ç†ç§»é™¤ç»„ä»¶
             foreach (var mod in modifications.Where(m => m.type == ModificationType.RemovedComponent))
             {
                 ConvertRemovedComponent(go, mod);
             }
-            // ´¦ÀíÒÆ³ıGameObject
+            // å¤„ç†ç§»é™¤GameObject
             foreach (var mod in modifications.Where(m => m.type == ModificationType.RemovedGameObject))
             {
                 ConvertRemovedGameObject(go, mod);
             }
-            // ´¦ÀíObjectÒıÓÃ
+            // å¤„ç†Objectå¼•ç”¨
             RedirectObjectReferences(go, innerReferences);
         }
         #endregion
 
-        #region »ñÈ¡ĞŞ¸Ä
+        #region è·å–ä¿®æ”¹
         private static void GetPrefabVariantModificationsRelativeTo(string variantPath, string prefabPath, List<ModificationInfo> results)
         {
             var chain = new List<string>();
@@ -315,19 +315,19 @@ namespace MVZ2.Editor
                 return;
             }
 
-            // »ñÈ¡ÊôĞÔĞŞ¸Ä
+            // è·å–å±æ€§ä¿®æ”¹
             GetPrefabVariantPropertyModifications(prefab, list);
 
-            // »ñÈ¡Ìí¼ÓµÄ×é¼ş
+            // è·å–æ·»åŠ çš„ç»„ä»¶
             GetPrefabVariantAddedComponents(prefab, list);
 
-            // »ñÈ¡ÒÆ³ıµÄ×é¼ş
+            // è·å–ç§»é™¤çš„ç»„ä»¶
             GetPrefabVariantRemovedComponents(prefab, list);
 
-            // »ñÈ¡Ìí¼ÓµÄ×Ó¶ÔÏó
+            // è·å–æ·»åŠ çš„å­å¯¹è±¡
             GetPrefabVariantAddedGameObjects(prefab, list);
 
-            // »ñÈ¡ÒÆ³ıµÄ¶ÔÏó
+            // è·å–ç§»é™¤çš„å¯¹è±¡
             GetPrefabVariantRemovedGameObjects(prefab, list);
         }
         private static void GetPrefabVariantPropertyModifications(GameObject prefab, List<ModificationInfo> list)
@@ -343,13 +343,13 @@ namespace MVZ2.Editor
                     Type targetType = mod.target.GetType();
                     var propertyPath = mod.propertyPath;
 
-                    // Ìø¹ı¸ùÎïÌåµÄ Transform
+                    // è·³è¿‡æ ¹ç‰©ä½“çš„ Transform
                     if (mod.target is Transform trans)
                     {
                         if (!trans.parent && mod.propertyPath == "m_Position")
                             continue;
                     }
-                    // Ìø¹ıÃû³Æ
+                    // è·³è¿‡åç§°
                     else if (mod.target is GameObject go)
                     {
                         if (mod.propertyPath == "m_Name")
@@ -357,7 +357,7 @@ namespace MVZ2.Editor
                     }
                     var targetPath = GetTargetRelativePath(mod.target, prefab.transform);
 
-                    // ÖØ¸´ÊôĞÔĞŞ¸Ä
+                    // é‡å¤å±æ€§ä¿®æ”¹
                     list.RemoveAll(e => e.type == ModificationType.Property && e.targetPath == targetPath && e.targetType == targetType && e.propertyPath == propertyPath);
 
                     Object modifiedObject = GetObjectByPath(prefab, targetPath, targetType);
@@ -462,7 +462,7 @@ namespace MVZ2.Editor
         }
         #endregion
 
-        #region »ñÈ¡ÄÚ²¿ÒıÓÃ
+        #region è·å–å†…éƒ¨å¼•ç”¨
         private static void RedirectObjectReferences(GameObject root, List<InnerObjectReference> innerReferences)
         {
             foreach (var reference in innerReferences)

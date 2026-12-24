@@ -56,7 +56,7 @@ namespace MVZ2.GameContent.Contraptions
                 }
             }
         }
-        // �����޸ģ�������������߼�
+        // 核心修改：添加随机发射逻辑
         public override Entity? Shoot(Entity entity)
         {
             if (entity.RNG.Next(6) == 0)

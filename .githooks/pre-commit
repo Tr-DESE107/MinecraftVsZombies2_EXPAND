@@ -1,0 +1,3 @@
+#!/bin/sh
+# 提交前检查暂存区中的代码文件编码，防止 GBK/混合编码或 U+FFFD 进入仓库。
+exec "$(dirname "$0")/_check.sh" staged

@@ -1,4 +1,4 @@
-#nullable enable
+﻿#nullable enable
 
 using System.Collections.Generic;
 using MVZ2Logic.Blueprints;
@@ -56,14 +56,14 @@ namespace MVZ2Logic.Grids
             }
         }
 
-        #region ������Ч
+        #region 放置音效
         public static NamespaceID? GetPlaceSound(this LawnGrid grid, Entity entity)
         {
             return grid.Definition.GetPlaceSound(entity);
         }
         #endregion
 
-        #region ������ͼ
+        #region 放置蓝图
         public static void UseEntityBlueprint(this LawnGrid grid, SeedPack seed, IHeldItemData heldItemData)
         {
             var seedDef = seed.Definition;
@@ -79,10 +79,10 @@ namespace MVZ2Logic.Grids
         }
         #endregion
 
-        #region ������ͼ����
+        #region 放置蓝图定义
         /// <summary>
-        /// ��һ�������λ���Ϸ���һ����ͼ��
-        /// �����ʵ����ͼ��������<see cref="PlaceEntityBlueprint"/>������һ��ʵ�壬��������ʵ���϶ѵ���
+        /// 在一个网格的位置上放置一个蓝图。
+        /// 如果是实体蓝图，则会调用<see cref="PlaceEntityBlueprint"/>，放置一个实体，或在已有实体上堆叠。
         /// </summary>
         /// <param name="grid"></param>
         /// <param name="seedDef"></param>
@@ -102,7 +102,7 @@ namespace MVZ2Logic.Grids
         }
         #endregion
 
-        #region ����ʵ��
+        #region 生成实体
         public static bool CanSpawnEntity(this LawnGrid grid, NamespaceID entityID)
         {
             return grid.GetEntitySpawnStatus(entityID) == null;
@@ -118,7 +118,7 @@ namespace MVZ2Logic.Grids
         public static NamespaceID? GetEntitySpawnStatus(this LawnGrid grid, EntityDefinition entityDef)
         {
             var level = grid.Level;
-            // �ɷ��á�
+            // 可放置。
             var placementID = entityDef.GetPlacementID();
             if (placementID == null)
                 return null;
@@ -129,7 +129,7 @@ namespace MVZ2Logic.Grids
         }
         #endregion
 
-        #region ����ʵ��
+        #region 放置实体
         public static bool CanPlaceBlueprint(this LawnGrid grid, NamespaceID seedID, out NamespaceID? error)
         {
             error = null;
@@ -170,7 +170,7 @@ namespace MVZ2Logic.Grids
         public static NamespaceID? GetEntityPlaceStatus(this LawnGrid grid, EntityDefinition entityDef)
         {
             var level = grid.Level;
-            // �ɷ��á�
+            // 可放置。
             var placementID = entityDef.GetPlacementID();
             if (placementID == null)
                 return null;
@@ -272,7 +272,7 @@ namespace MVZ2Logic.Grids
         }
         #endregion
 
-        #region �ؿ鷽��
+        #region 地块方向
         public static void GetDirectionedTile(TileDirection direction, int column, int lane, out int newColumn, out int newLane)
         {
             newColumn = column;

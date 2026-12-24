@@ -28,7 +28,7 @@ namespace MVZ2.GameContent.Enemies
     {
         public KingofReverser(string nsp, string name) : base(nsp, name)
         {
-            // �����������ο� AngryReverser
+            // 光球检测器，参考 AngryReverser
             detector = new DispenserDetector()
             {
                 mask = EntityCollisionHelper.MASK_PLANT | EntityCollisionHelper.MASK_ENEMY | EntityCollisionHelper.MASK_OBSTACLE,
@@ -49,22 +49,22 @@ namespace MVZ2.GameContent.Enemies
         {
             base.Init(entity);
 
-            // ��ʼ�����������ļ�ʱ��
-            SetReverserTimer(entity, new FrameTimer(REVERSER_COOLDOWN)); // ����
-            SetSummonTimer(entity, new FrameTimer(CAST_COOLDOWN));      // �����ٻ�
+            // 初始化两个独立的计时器
+            SetReverserTimer(entity, new FrameTimer(REVERSER_COOLDOWN)); // 光球
+            SetSummonTimer(entity, new FrameTimer(CAST_COOLDOWN));      // 骷髅召唤
         }
 
         protected override int GetActionState(Entity enemy)
         {
             var state = base.GetActionState(enemy);
 
-            // ��������ͷŹ����л��� CAST ����
+            // 如果正在释放光球，切换到 CAST 动画
             if (state == STATE_WALK && IsCasting(enemy))
             {
                 return STATE_CAST;
             }
 
-            // ��������ٻ����ã��л��� NECROMANCER_CAST ����
+            // 如果正在召唤骷髅，切换到 NECROMANCER_CAST 动画
             if (state == STATE_WALK && IsSummoning(enemy))
             {
                 return STATE_CAST;
@@ -86,7 +86,7 @@ namespace MVZ2.GameContent.Enemies
             if (entity.IsDead)
                 return;
 
-            // ---------- �����߼� ----------
+            // ---------- 光球逻辑 ----------
             if (entity.State == STATE_WALK && !IsCasting(entity))
             {
                 var orbTimer = GetReverserTimer(entity);
@@ -134,7 +134,7 @@ namespace MVZ2.GameContent.Enemies
                 }
             }
 
-            // ---------- �ٻ��߼� ----------
+            // ---------- 召唤逻辑 ----------
             if (entity.State == STATE_WALK && !IsSummoning(entity))
             {
                 var summonTimer = GetSummonTimer(entity);
@@ -165,20 +165,20 @@ namespace MVZ2.GameContent.Enemies
         {
             base.PostDeath(entity, info);
 
-            // �������
+            // 清理光球
             if (entity.State == STATE_CAST)
             {
                 EndCasting(entity);
             }
 
-            // �����ٻ�
+            // 清理召唤
             if (entity.State == STATE_CAST)
             {
                 EndSummon(entity);
             }
         }
 
-        #region �������
+        #region 光球相关
         private void EndCasting(Entity entity)
         {
             var orbTimer = GetReverserTimer(entity);
@@ -217,7 +217,7 @@ namespace MVZ2.GameContent.Enemies
         }
         #endregion
 
-        #region �ٻ����
+        #region 召唤相关
         private void StartSummon(Entity entity)
         {
             SetSummoning(entity, true);
@@ -278,7 +278,7 @@ namespace MVZ2.GameContent.Enemies
 
         private static NamespaceID[] RandomSkeleton = new NamespaceID[]
         {
-            //�������
+            //怪物出怪
             VanillaEnemyID.WitherSkeleton,
             VanillaEnemyID.NetherWarrior,
             VanillaEnemyID.NetherArcher,
@@ -295,7 +295,7 @@ namespace MVZ2.GameContent.Enemies
         };
 
 
-        #region ���Դ�ȡ��
+        #region 属性存取器
         public static void SetCasting(Entity entity, bool timer) => entity.SetBehaviourField(ID, PROP_CASTING, timer);
         public static bool IsCasting(Entity entity) => entity.GetBehaviourField<bool>(ID, PROP_CASTING);
         public static void SetOrb(Entity entity, EntityID value) => entity.SetBehaviourField(ID, PROP_ORB, value);
@@ -312,15 +312,15 @@ namespace MVZ2.GameContent.Enemies
         public static FrameTimer? GetSummonTimer(Entity entity) => entity.GetBehaviourField<FrameTimer>(ID, PROP_SUMMON_TIMER);
         #endregion
 
-        #region ����
-        // ����
+        #region 常量
+        // 光球
         private Detector detector;
         private Detector charmDetector;
         private const int REVERSER_COOLDOWN = 300;
         private const int MEGA_ORB_THRESHOLD = 2;
         private const int CONTROL_DETECT_TIME = 30;
 
-        // �ٻ�
+        // 召唤
         private const int CAST_COOLDOWN = 300;
         private const int CAST_TIME = 30;
         private const int BUILD_DETECT_TIME = 30;
@@ -335,7 +335,7 @@ namespace MVZ2.GameContent.Enemies
         // ID
         public static readonly NamespaceID ID = VanillaEnemyID.KingofReverser;
 
-        // �����ֶ�
+        // 属性字段
         public static readonly VanillaEntityPropertyMeta<bool> PROP_CASTING = new VanillaEntityPropertyMeta<bool>("Casting");
         public static readonly VanillaEntityPropertyMeta<EntityID> PROP_ORB = new VanillaEntityPropertyMeta<EntityID>("Orb");
         public static readonly VanillaEntityPropertyMeta<int> PROP_ORB_COUNT = new VanillaEntityPropertyMeta<int>("OrbCount");

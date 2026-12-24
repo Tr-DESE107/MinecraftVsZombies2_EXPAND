@@ -37,7 +37,7 @@ namespace MVZ2.GameContent.Enemies
                 entity.State = GetActiveState(entity);
                 return;
             }
-            if (entity.State == STATE_DEATH && !entity.IsDead) // ���������״̬
+            if (entity.State == STATE_DEATH && !entity.IsDead) // 复活后重置状态
             {
                 entity.State = GetActiveState(entity);
                 return;

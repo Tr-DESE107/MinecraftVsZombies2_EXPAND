@@ -14,12 +14,12 @@ using PVZEngine.Definitions;
 
 namespace MVZ2.GameContent.Buffs.Enemies
 {
-    [AutoBuffDefinition(VanillaBuffNames.Entity.Regeneration)]  // ע����������� Regeneration �� Buff����
+    [AutoBuffDefinition(VanillaBuffNames.Entity.Regeneration)]  // 注册用于实体再生的 Regeneration 的 Buff 定义
     public class RegenerationBuff : BuffDefinition
     {
         public RegenerationBuff(string nsp, string name) : base(nsp, name)
         {
-            // ������ӻ�Ѫ��Ч������ð�̹�֮�ࣨ��ѡ��
+            // 可以添加回血特效，比如冒绿光之类（可选）
             AddModelInsertion(LogicModelHelper.ANCHOR_CENTER, VanillaModelKeys.RegenerationParticles, VanillaModelID.RegenerationParticles);
         }
 
@@ -30,7 +30,7 @@ namespace MVZ2.GameContent.Buffs.Enemies
             var entity = buff.GetEntity();
             if (entity != null && !entity.IsDead)
             {
-                // �ָ�һ��������
+                // 恢复一定量生命
                 float heal = buff.GetProperty<float>(PROP_HEAL_AMOUNT);
                 if (heal >= 0f)
                 {
@@ -42,7 +42,7 @@ namespace MVZ2.GameContent.Buffs.Enemies
                 }
             }
 
-            // Buff����ʱ�߼�
+            // Buff倒计时逻辑
             var timeout = buff.GetProperty<int>(PROP_TIMEOUT);
             timeout--;
             buff.SetProperty(PROP_TIMEOUT, timeout);
@@ -53,8 +53,8 @@ namespace MVZ2.GameContent.Buffs.Enemies
             }
         }
 
-        // PropertyKeyע��
-        public static readonly VanillaBuffPropertyMeta<float> PROP_HEAL_AMOUNT = new VanillaBuffPropertyMeta<float>("HealAmount", 1f); // ÿ�λ�Ѫ��
-        public static readonly VanillaBuffPropertyMeta<int> PROP_TIMEOUT = new VanillaBuffPropertyMeta<int>("Timeout");       // ����ʱ��
+        // PropertyKey注册
+        public static readonly VanillaBuffPropertyMeta<float> PROP_HEAL_AMOUNT = new VanillaBuffPropertyMeta<float>("HealAmount", 1f); // 每次回血量
+        public static readonly VanillaBuffPropertyMeta<int> PROP_TIMEOUT = new VanillaBuffPropertyMeta<int>("Timeout");       // 持续时间
     }
 }

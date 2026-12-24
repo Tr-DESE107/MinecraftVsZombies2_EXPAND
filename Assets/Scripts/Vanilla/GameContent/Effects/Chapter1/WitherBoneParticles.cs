@@ -8,7 +8,7 @@ namespace MVZ2.GameContent.Effects
     public class WitherBoneParticles : EffectBehaviour
     {
 
-        #region ���з���
+        #region 公有方法
         public WitherBoneParticles(string nsp, string name) : base(nsp, name)
         {
         }

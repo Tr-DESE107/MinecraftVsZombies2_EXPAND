@@ -11,56 +11,18 @@ using PVZEngine.Modifiers;
 namespace MVZ2.GameContent.Buffs.Enemies
 {
     /// <summary>
-    /// LeftHandBowBuff��
-    /// ֻ�ṩ�˺�����Ч�����ҵ����ﴦ�ڹ���״̬ʱ������
+    /// LeftHandBowBuff类
+    /// 只提供伤害减免效果，并且当怪物处于攻击状态时触发
     /// </summary>
     [AutoBuffDefinition(VanillaBuffNames.Enemy.LeftHandBowBuff)]
     public class LeftHandBowBuff : BuffDefinition
     {
         public LeftHandBowBuff(string nsp, string name) : base(nsp, name)
         {
-            // ע��ʵ������ǰ�Ļص�������ʵ�ּ��˻���
-            //AddTrigger(VanillaLevelCallbacks.PRE_ENTITY_TAKE_DAMAGE, PreEntityTakeDamageCallback);
-            //���棺���˹����ٶȽ���
+            // 效果：敌方敌怪攻击速度极大幅度增加
             AddModifier(new FloatModifier(VanillaEntityProps.ATTACK_SPEED, NumberOperator.Multiply, 99f));
-
         }
 
-        /// <summary>
-        /// �˺�ǰ�ص����ж��Ƿ�ӵ�и�Buff
-        /// </summary>
-        //private void PreEntityTakeDamageCallback(VanillaLevelCallbacks.PreTakeDamageParams param, CallbackResult<bool> callbackResult)
-        //{
-        //    var damageInfo = param.input;
-        //    var entity = damageInfo.Entity;
-
-        //    if (entity == null)
-        //        return;
-
-
-
-
-
-
-        //    // ��ȡ��ʵ����������LeftHandBowBuffʵ��
-        //    buffBuffer.Clear();
-        //    entity.GetBuffs<LeftHandBowBuff>(buffBuffer);
-        //    if (buffBuffer.Count == 0)
-        //        return;
-
-        //    bool hostile = entity.IsHostile(0);
-        //    // ������1/3������ι������ܵ��˺�
-        //    if (entity.RNG.Next(3) == 0 && hostile)
-        //    {
-        //        damageInfo.Multiply(0f);
-
-        //        return;
-
-        //    }
-
-        //}
-
-        // �������б������ÿ�η��䣬��������
         private List<Buff> buffBuffer = new List<Buff>();
     }
 }

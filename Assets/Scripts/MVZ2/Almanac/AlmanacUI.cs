@@ -139,7 +139,7 @@ namespace MVZ2.Almanacs
             miscs.UpdateDescriptionIcons(viewDatas);
         }
 
-        #region ����
+        #region 缩放
         public void StartZoom()
         {
             zoomPage.Display();

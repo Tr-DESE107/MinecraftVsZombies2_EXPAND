@@ -103,7 +103,7 @@ namespace MVZ2.GameContent.Enemies
                 target.InflictRegenerationBuff(2f, 300, new EntitySourceReference(entity));
             }
         }
-        #region ����
+        #region 常量
         public const int STATE_WALK = LogicEnemyStates.WALK;
         public const int STATE_CAST = LogicEnemyStates.CAST;
         public const int STATE_MELEE_ATTACK = LogicEnemyStates.MELEE_ATTACK;
@@ -115,6 +115,6 @@ namespace MVZ2.GameContent.Enemies
         public static readonly VanillaEntityPropertyMeta<FrameTimer> PROP_STATE_TIMER = new VanillaEntityPropertyMeta<FrameTimer>("StateTimer");
         private Detector shieldDetector;
         private List<Entity> detectBuffer = new List<Entity>();
-        #endregion ����
+        #endregion 常量
     }
 }

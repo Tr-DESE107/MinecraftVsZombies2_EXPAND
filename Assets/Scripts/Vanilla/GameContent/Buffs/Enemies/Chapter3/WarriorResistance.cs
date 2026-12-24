@@ -29,14 +29,14 @@ namespace MVZ2.GameContent.Buffs.Enemies
             if (entity == null)
                 return;
 
-            // ���ʵ�岻���ڽ�ս����״̬,�Ƴ����Buff  
+            // 如果实体不处于近战攻击状态,移除这个Buff  
             if (entity.State != STATE_MELEE_ATTACK)
             {
                 entity.RemoveBuffs<WarriorResistance>();
                 return;
             }
 
-            // ��ȡʵ����������WarriorResistanceʵ��  
+            // 获取实体身上所有WarriorResistance实例  
             buffBuffer.Clear();
             entity.GetBuffs<WarriorResistance>(buffBuffer);
             if (buffBuffer.Count == 0)

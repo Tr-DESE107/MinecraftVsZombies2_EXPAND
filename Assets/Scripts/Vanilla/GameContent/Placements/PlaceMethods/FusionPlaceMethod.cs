@@ -47,7 +47,7 @@ namespace MVZ2.GameContent.Placements
             var fusionResults = entityDef.GetFusionResults();
             var fusionResult = entityDef.GetFusionResult();
 
-            // �������һһ���ģʽ  
+            // 检查是否使用一一对应模式  
             bool useMappingMode = fusionResults != null && fusionResults.Length > 0;
 
             using var checkEntitiesItem = ListPool<Entity>.Rent();
@@ -60,7 +60,7 @@ namespace MVZ2.GameContent.Placements
 
                 if (useMappingMode)
                 {
-                    // һһ���ģʽ������������ fusionTargets �������������fusionResults  
+                    // 一一对应模式：根据目标在 fusionTargets 中的索引，从 fusionResults 中取出对应的结果  
                     var results = fusionResults ?? Array.Empty<NamespaceID>();
                     int targetIndex = Array.IndexOf(fusionTargets, entity.Definition.GetID());
                     if (targetIndex < 0 || targetIndex >= results.Length)
@@ -69,10 +69,10 @@ namespace MVZ2.GameContent.Placements
                 }
                 else
                 {
-                    // ��һģʽ��ʹ����� fusionResult  
+                    // 多对一模式：使用单个 fusionResult  
                     if (!NamespaceID.IsValid(fusionResult))
                         return PlaceOutput.InvalidOutput;
-                    targetResult = fusionResult; // NamespaceID �����ͣ����Ҫ .Value  
+                    targetResult = fusionResult; // NamespaceID 是引用类型，不需要 .Value  
                 }
 
                 bool isCommandBlock = param.IsCommandBlock();

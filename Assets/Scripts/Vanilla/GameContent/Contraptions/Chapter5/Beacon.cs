@@ -99,7 +99,7 @@ namespace MVZ2.GameContent.Contraptions
             timer?.Reset();
 
 
-            // ת�����ежԵ���ʯBuff��
+            // 转化所有敌对的陨石Buff。
             var faction = entity.GetFaction();
             foreach (var enemyBuff in entity.Level.GetBuffs<BeaconMeteorBuff>())
             {
@@ -111,7 +111,7 @@ namespace MVZ2.GameContent.Contraptions
                 BeaconMeteorBuff.SetVariant(enemyBuff, BeaconMeteorBuff.VARIANT_DEFAULT);
             }
 
-            // ������ʯBUFF��
+            // 添加陨石BUFF。
             var buff = entity.Level.NewBuff<BeaconMeteorBuff>();
             BeaconMeteorBuff.SetFaction(buff, faction);
             BeaconMeteorBuff.SetDamage(buff, entity.GetDamage() * EVOCATION_DAMAGE_MULTIPLIER);
@@ -139,12 +139,12 @@ namespace MVZ2.GameContent.Contraptions
 
         public static Vector3[] shootDirections = new Vector3[]
         {
-            new Vector3(1, 0, 0),   // ��ǰ  
-            new Vector3(-1, 0, 0),  // ���  
-            new Vector3(-0.5f, 0, 0.866f).normalized,   // ������  
-            new Vector3(0.5f, 0, 0.866f).normalized,    // ������  
-            new Vector3(-0.5f, 0, -0.866f).normalized,  // ������  
-            new Vector3(0.5f, 0, -0.866f).normalized,   // ������  
+            new Vector3(1, 0, 0),   // 向前  
+            new Vector3(-1, 0, 0),  // 向后  
+            new Vector3(-0.5f, 0, 0.866f).normalized,   // 向左上  
+            new Vector3(0.5f, 0, 0.866f).normalized,    // 向右上  
+            new Vector3(-0.5f, 0, -0.866f).normalized,  // 向左下  
+            new Vector3(0.5f, 0, -0.866f).normalized,   // 向右下  
             //new Vector3(-1, 0, 0), // Back
             //new Vector3(0, 0, 1), // Up
             //new Vector3(0, 0, -1), // Down

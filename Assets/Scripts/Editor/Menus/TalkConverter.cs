@@ -1,4 +1,4 @@
-#nullable enable
+ï»¿#nullable enable
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -11,7 +11,7 @@ using PVZEngine;
 
 public class TalkConverter
 {
-    // ¾²Ì¬»º´æ£¬±ÜÃâÖØ¸´´´½¨
+    // é™æ€ç¼“å­˜ï¼Œé¿å…é‡å¤åˆ›å»º
     private static readonly string UnknownText = "unknown";
     private static readonly NamespaceID UnknownId = new NamespaceID("mvz2", UnknownText);
     private static readonly NamespaceID[] UnknownIdArray = new[] { UnknownId };
@@ -26,7 +26,7 @@ public class TalkConverter
         _defaultNsp = defaultNsp ?? throw new ArgumentNullException(nameof(defaultNsp));
     }
 
-    // ±©Â¶ÉÏÏÂÎÄ£¨ÈçĞèÒª£©µ«±£³ÖÖ»¶Á
+    // æš´éœ²ä¸Šä¸‹æ–‡ï¼ˆå¦‚éœ€è¦ï¼‰ä½†ä¿æŒåªè¯»
     public TalkConvertContext Context => _context;
     public TextReader Reader => _reader;
     public string DefaultNsp => _defaultNsp;
@@ -37,7 +37,7 @@ public class TalkConverter
         while ((line = _reader.ReadLine()) != null)
         {
             if (string.IsNullOrWhiteSpace(line))
-                continue;   // Ìø¹ı¿ÕĞĞ
+                continue;   // è·³è¿‡ç©ºè¡Œ
 
             ReadLine(line);
         }
@@ -68,16 +68,16 @@ public class TalkConverter
             ReadSectionEnd();
             ReadGroupEnd();
             ReadGroupStart(line);
-            return;     // ´¦ÀíÍê±Ï£¬²»ÔÙ¼ì²éÆäËû¹æÔò
+            return;     // å¤„ç†å®Œæ¯•ï¼Œä¸å†æ£€æŸ¥å…¶ä»–è§„åˆ™
         }
 
-        if (line.StartsWith("¡¾") || line.StartsWith("["))
+        if (line.StartsWith("ã€") || line.StartsWith("["))
         {
             ReadSectionEnd();
             ReadSectionStart(line);
             return;
         }
-        if (line.StartsWith("£¨") || line.StartsWith("("))
+        if (line.StartsWith("ï¼ˆ") || line.StartsWith("("))
         {
             ReadDescription(line);
             return;
@@ -88,7 +88,7 @@ public class TalkConverter
 
     private void ReadGroupStart(string line)
     {
-        // È¥³ıÇ°µ¼ '#' ºÍ¿Õ°×¼´Îª±êÌâ
+        // å»é™¤å‰å¯¼ '#' å’Œç©ºç™½å³ä¸ºæ ‡é¢˜
         string title = line.TrimStart('#', ' ', '\t');
         _context.CurrentGroup = new TalkConvertGroup(title);
     }
@@ -100,19 +100,19 @@ public class TalkConverter
     private void ReadSectionStart(string line)
     {
         int start = -1, end = -1;
-        // ²éÕÒ¿ªÀ¨ºÅ
+        // æŸ¥æ‰¾å¼€æ‹¬å·
         for (int i = 0; i < line.Length; i++)
         {
-            if (line[i] == '[' || line[i] == '¡¾')
+            if (line[i] == '[' || line[i] == 'ã€')
             {
                 start = i;
                 break;
             }
         }
-        // ²éÕÒ¶ÔÓ¦µÄ±ÕÀ¨ºÅ
+        // æŸ¥æ‰¾å¯¹åº”çš„é—­æ‹¬å·
         for (int i = start + 1; i < line.Length; i++)
         {
-            if (line[i] == ']' || line[i] == '¡¿')
+            if (line[i] == ']' || line[i] == 'ã€‘')
             {
                 end = i;
                 break;
@@ -127,7 +127,7 @@ public class TalkConverter
                 Name = desc
             };
         }
-        // Èô¸ñÊ½²»ÕıÈ·£¬¾²Ä¬ºöÂÔ
+        // è‹¥æ ¼å¼ä¸æ­£ç¡®ï¼Œé™é»˜å¿½ç•¥
     }
 
     private void ReadSectionEnd()
@@ -143,19 +143,19 @@ public class TalkConverter
     private void ReadDescription(string line)
     {
         int start = -1, end = -1;
-        // ²éÕÒ¿ªÀ¨ºÅ
+        // æŸ¥æ‰¾å¼€æ‹¬å·
         for (int i = 0; i < line.Length; i++)
         {
-            if (line[i] == '(' || line[i] == '£¨')
+            if (line[i] == '(' || line[i] == 'ï¼ˆ')
             {
                 start = i;
                 break;
             }
         }
-        // ²éÕÒ¶ÔÓ¦µÄ±ÕÀ¨ºÅ
+        // æŸ¥æ‰¾å¯¹åº”çš„é—­æ‹¬å·
         for (int i = start + 1; i < line.Length; i++)
         {
-            if (line[i] == ')' || line[i] == '£©')
+            if (line[i] == ')' || line[i] == 'ï¼‰')
             {
                 end = i;
                 break;
@@ -165,13 +165,13 @@ public class TalkConverter
         if (start >= 0 && end > start)
         {
             string desc = line.Substring(start + 1, end - start - 1);
-            desc = $"£¨{desc}£©";
+            desc = $"ï¼ˆ{desc}ï¼‰";
             if (string.IsNullOrEmpty(_context.CurrentDescription))
                 _context.DescriptionStart(desc);
             else
                 _context.DescriptionAdd(desc);
         }
-        // Èô¸ñÊ½²»ÕıÈ·£¬¾²Ä¬ºöÂÔ
+        // è‹¥æ ¼å¼ä¸æ­£ç¡®ï¼Œé™é»˜å¿½ç•¥
     }
 
     private void ReadSentence(string line)
@@ -180,11 +180,11 @@ public class TalkConverter
         string? speakerName = null;
         string text = line;
 
-        // °´µÚÒ»¸öÃ°ºÅ·Ö¸î
+        // æŒ‰ç¬¬ä¸€ä¸ªå†’å·åˆ†å‰²
         int colonIndex = -1;
         for (int i = 0; i < line.Length; i++)
         {
-            if (line[i] == ':' || line[i] == '£º')
+            if (line[i] == ':' || line[i] == 'ï¼š')
             {
                 colonIndex = i;
                 break;
@@ -195,8 +195,8 @@ public class TalkConverter
         {
             speaker = line.Substring(0, colonIndex).Trim();
 
-            var speakerNameStart = speaker.IndexOfAny(new char[] { '(', '£¨' });
-            var speakerNameEnd = speaker.IndexOfAny(new char[] { ')', '£©' });
+            var speakerNameStart = speaker.IndexOfAny(new char[] { '(', 'ï¼ˆ' });
+            var speakerNameEnd = speaker.IndexOfAny(new char[] { ')', 'ï¼‰' });
             if (speakerNameStart >= 0 && speakerNameEnd > speakerNameStart)
             {
                 speakerName = speaker.Substring(0, speakerNameStart);

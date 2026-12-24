@@ -55,22 +55,22 @@ namespace MVZ2.GameContent.Contraptions
             entity.TriggerAnimation("Shoot");
             var arrow = entity.ShootProjectile(param);
 
-            // ���ݻ�����̬���ӵ�ȼ buff  
+            // 根据火焰形态添加点燃 buff  
             if (arrow != null)
             {
                 switch (fireLevel)
                 {
                     case 0:
-                        // ��̬0����ͨ����Ч��  
+                        // 形态0：普通火焰效果  
                         arrow.AddBuff<HellfireIgnitedBuff>();
                         break;
                     case 1:
-                        // ��̬1���������Ч�� 
+                        // 形态1：诅咒火焰效果 
                         var fireBuff = arrow.AddBuff<HellfireIgnitedBuff>();
                         HellfireIgnitedBuff.Curse(fireBuff);
                         break;
                     case 2:
-                        // ��̬2���������Ч��
+                        // 形态2：骨灵冷火效果
                         var fireBuff2 = arrow.AddBuff<HellfireIgnitedBuff>();
                         HellfireIgnitedBuff.SoulFreeze(fireBuff2);
                         break;
@@ -89,13 +89,13 @@ namespace MVZ2.GameContent.Contraptions
 
         public static void SetFireLevel(Entity entity, int level)
         {
-            entity.SetProperty(PROP_FIRELEVEL, level); // ���� Entity ���ԣ����� C# ��ȡ��    
-            entity.SetModelProperty("FIRELEVEL", level); // ���� Model ���ԣ�������ͼ�л���  
+            entity.SetProperty(PROP_FIRELEVEL, level); // 设置 Entity 属性（用于 C# 读取）    
+            entity.SetModelProperty("FIRELEVEL", level); // 设置 Model 属性（用于贴图切换）  
 
             entity.RemoveBuffs<FireDispenserCursedBuff>();
             entity.RemoveBuffs<FireDispenserSoulFireBuff>();
 
-            // ���ݵȼ����Ӷ�Ӧ�� buff  
+            // 根据等级添加对应的 buff  
             switch (level)
             {
                 case 1:
@@ -105,7 +105,7 @@ namespace MVZ2.GameContent.Contraptions
                     entity.AddBuff<FireDispenserSoulFireBuff>();
                     break;
                 case 0:
-                    // ��̬0����Ҫbuff  
+                    // 形态0不需要buff  
                     break;
             }
         }
@@ -130,7 +130,7 @@ namespace MVZ2.GameContent.Contraptions
             evocationTimer.Run();
             if (evocationTimer.PassedInterval(2))
             {
-                // ֱ�ӵ��û��෽��  
+                // 直接调用基类方法  
                 var projectile = Shoot(entity);
                 if (projectile != null)
                     projectile.Velocity *= 2;

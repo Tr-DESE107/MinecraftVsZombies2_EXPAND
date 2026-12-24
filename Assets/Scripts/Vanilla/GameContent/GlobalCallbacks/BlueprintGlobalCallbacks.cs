@@ -33,7 +33,7 @@ namespace MVZ2.GameContent.GlobalCallbacks
             var heldData = param.heldData;
             if (entity == null)
                 return;
-            // »º´æ×´Ì¬£¬·ÀÖ¹TriggerºóHeldItemData¸Ä±äµ¼ÖÂ×´Ì¬¶ªÊ§¡£
+            // ç¼“å­˜çŠ¶æ€ï¼Œé˜²æ­¢TriggeråHeldItemDataæ”¹å˜å¯¼è‡´çŠ¶æ€ä¸¢å¤±ã€‚
             bool instantTrigger = heldData.IsInstantTrigger();
             bool instantEvoke = heldData.IsInstantEvoke();
             if (instantTrigger && entity.CanTrigger())

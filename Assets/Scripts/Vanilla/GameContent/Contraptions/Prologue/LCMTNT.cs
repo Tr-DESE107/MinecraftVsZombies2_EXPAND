@@ -149,7 +149,7 @@ namespace MVZ2.GameContent.Contraptions
                 VanillaDamageEffects.EXPLOSION
             );
 
-            // ��ȡ��ը��Χ��ִ�б�ը
+            // 获取爆炸范围并执行爆炸
             float range = self.GetRange();
             var damageOutputs = self.Explode(
                 self.Position,
@@ -159,7 +159,7 @@ namespace MVZ2.GameContent.Contraptions
                 damageEffects
             );
 
-            // ��ֲTNT�Ļ����߼�
+            // 移植TNT的击飞逻辑
             foreach (var output in damageOutputs)
             {
                 if (output == null)
@@ -174,12 +174,12 @@ namespace MVZ2.GameContent.Contraptions
                 }
             }
 
-            // ͬ��TNT��Ч
+            // 同步TNT特效
             Explosion.Spawn(self, self.GetCenter(), range);
 
             self.Level.Spawn(VanillaEffectID.mineDebris, self.Position, self);
             self.Remove();
-            self.PlaySound(VanillaSoundID.explosion); // ʹ��TNT��ը��Ч
+            self.PlaySound(VanillaSoundID.explosion); // 使用TNT爆炸音效
             self.Level.ShakeScreen(10, 0, 15);
             self.Level.Triggers.RunCallbackFiltered(VanillaLevelCallbacks.POST_CONTRAPTION_DETONATE, new EntityCallbackParams(self), self.GetDefinitionID());
         }

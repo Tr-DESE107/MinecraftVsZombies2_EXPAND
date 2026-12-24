@@ -34,7 +34,7 @@ namespace MVZ2.Vanilla.Detections
             return !entity.IsInvisible();
         }
 
-        #region Xǰ��
+        #region X前方
         public static bool IsInTheFrontOf(this float x1, float x2, bool x2FaceLeft)
         {
             if (x2FaceLeft)
@@ -70,7 +70,7 @@ namespace MVZ2.Vanilla.Detections
         }
         #endregion
 
-        #region ʵ��ǰ��
+        #region 实体前方
         public static bool IsAheadOf(this Entity entity, Entity target, float minDistance = 0)
         {
             if (target.IsFacingLeft())
@@ -95,7 +95,7 @@ namespace MVZ2.Vanilla.Detections
         }
         #endregion
 
-        #region ��ǰ��
+        #region 列前方
         public static bool IsAheadOfColumn(this Entity entity, int column)
         {
             if (entity.IsFacingLeft())
@@ -113,7 +113,7 @@ namespace MVZ2.Vanilla.Detections
         }
         #endregion
 
-        #region X��
+        #region X后方
         public static bool IsInTheRearOf(this float x1, float x2, bool x2FaceLeft)
         {
             if (x2FaceLeft)
@@ -149,7 +149,7 @@ namespace MVZ2.Vanilla.Detections
         }
         #endregion
 
-        #region ʵ���
+        #region 实体后方
         public static bool IsBehindOf(this Entity entity, Entity target, float minDistance = 0)
         {
             if (target.IsFacingLeft())
@@ -174,7 +174,7 @@ namespace MVZ2.Vanilla.Detections
         }
         #endregion
 
-        #region �к�
+        #region 列后方
         public static bool IsBehindOfColumn(this Entity entity, int column)
         {
             if (entity.IsFacingLeft())

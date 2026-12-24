@@ -59,13 +59,13 @@ namespace MVZ2.Editor
 
         #region Resolver Components
         /// <summary>
-        /// �����Prefab���esolver�����
+        /// 更新所有Prefab中的Resolver组件。
         /// </summary>
         public static void UpdateAllResolverComponents()
         {
             Debug.Log("Updating resolver components...");
 
-            // ����Prefabs����У����GameContent���refab��
+            // 搜索所有Prefabs文件夹，以及GameContent中的prefab。
             var prefabsDirectory = Path.Combine(Application.dataPath, "Prefabs");
             var nsp = "mvz2";
             var modelDirectory = Path.Combine(GetGameContentAssetsDirectory(), nsp);
@@ -76,14 +76,14 @@ namespace MVZ2.Editor
             var assetPaths = filePaths.Select(p => AssetsMenu.FileToAssetPath(p).Replace("\\", "/")).ToList();
             filePaths = PrefabHelper.SortPrefabsByNesting(assetPaths);
 
-            // �����Resolver�����
+            // 更新所有Resolver组件。
             var addedResolvers = 0;
             foreach (string path in filePaths)
             {
                 addedResolvers += UpdateResolverComponents(path);
             }
 
-            // ���������esolver�����
+            // 移除所有冗余的Resolver组件。
             var removedResolvers = 0;
             foreach (string path in filePaths)
             {
@@ -92,10 +92,10 @@ namespace MVZ2.Editor
             Debug.Log($"Update resolver components completed: added {addedResolvers}, removed {removedResolvers} duplicated, totally {addedResolvers - removedResolvers}.");
         }
         /// <summary>
-        /// ���·�����refab��esolver�����
+        /// 更新路径上的Prefab的Resolver组件。
         /// </summary>
-        /// <param name="path">Prefab·����</param>
-        /// <returns>��ӵ�esolver��������</returns>
+        /// <param name="path">Prefab路径。</param>
+        /// <returns>添加的Resolver组件数量。</returns>
         private static int UpdateResolverComponents(string path)
         {
             Debug.Log($"{path}: Starting to add resolver components.");
@@ -106,20 +106,20 @@ namespace MVZ2.Editor
             int addedComponents = 0;
             foreach (var transform in transforms)
             {
-                // SpriteRendererResolver��
+                // SpriteRendererResolver。
                 addedComponents += UpdateResolverComponent<SpriteRenderer, SpriteRendererResolver>(transform) ? 1 : 0;
-                // ImageResolver��
+                // ImageResolver。
                 addedComponents += UpdateResolverComponent<Image, ImageResolver>(transform) ? 1 : 0;
-                // SelectableResolver��
+                // SelectableResolver。
                 addedComponents += UpdateResolverComponent<Selectable, SelectableResolver>(transform) ? 1 : 0;
-                // ParticleRendererResolver��
+                // ParticleRendererResolver。
                 addedComponents += UpdateResolverComponent<ParticleSystem, ParticleRendererResolver>(transform) ? 1 : 0;
-                // MeshRendererResolver��
+                // MeshRendererResolver。
                 if (!HasTextComponents(transform))
                 {
                     addedComponents += UpdateResolverComponent<MeshRenderer, MeshRendererResolver>(transform) ? 1 : 0;
                 }
-                // LineRendererResolver��
+                // LineRendererResolver。
                 addedComponents += UpdateResolverComponent<LineRenderer, LineRendererResolver>(transform) ? 1 : 0;
             }
 
@@ -153,17 +153,17 @@ namespace MVZ2.Editor
             int removedComponents = 0;
             foreach (var transform in transforms)
             {
-                // SpriteRendererResolver��
+                // SpriteRendererResolver。
                 removedComponents += CheckRedundantComponent<SpriteRendererResolver>(transform, transform.GetComponent<SpriteRenderer>() ? 1 : 0);
-                // SelectableResolver��
+                // SelectableResolver。
                 removedComponents += CheckRedundantComponent<SelectableResolver>(transform, transform.GetComponent<Selectable>() ? 1 : 0);
-                // ImageResolver��
+                // ImageResolver。
                 removedComponents += CheckRedundantComponent<ImageResolver>(transform, transform.GetComponent<Image>() ? 1 : 0);
-                // ParticleRendererResolver��
+                // ParticleRendererResolver。
                 removedComponents += CheckRedundantComponent<ParticleRendererResolver>(transform, transform.GetComponent<ParticleSystem>() ? 1 : 0);
-                // MeshRendererResolver��
+                // MeshRendererResolver。
                 removedComponents += CheckRedundantComponent<MeshRendererResolver>(transform, transform.GetComponent<MeshRenderer>() && !HasTextComponents(transform) ? 1 : 0);
-                // LineRendererResolver��
+                // LineRendererResolver。
                 removedComponents += CheckRedundantComponent<LineRendererResolver>(transform, transform.GetComponent<LineRenderer>() ? 1 : 0);
             }
 
@@ -204,7 +204,7 @@ namespace MVZ2.Editor
 
         #region Resource Pack
         /// <summary>
-        /// ����Դ������嵥��
+        /// 更新资源包的内容清单。
         /// </summary>
         public static void UpdateResourcePackManifest()
         {
@@ -217,10 +217,10 @@ namespace MVZ2.Editor
             UpdateResourcePackManifestsFromLanguagePack(packDir, factories, resourcePackManifests);
             resourcePackManifests.Write(packDir);
 
-            Debug.Log($"���Դ�����������{packDir}");
+            Debug.Log($"内置资源包清单已更新：{packDir}");
         }
         /// <summary>
-        /// ����Դ���Ľ̳�����
+        /// 更新资源包的教程资源。
         /// </summary>
         public static void UpdateResourcePackTutorialResources()
         {
@@ -234,20 +234,20 @@ namespace MVZ2.Editor
                 Directory.Delete(packDir, true);
             }
 
-            // ��GameContent����ͼ���Ч����ָ����ResourcePack/resources�����С�
+            // 将GameContent中的贴图、音效、音乐复制到ResourcePack/resources文件夹中。
             var gameContentAssetsDirectory = Path.Combine(GetGameContentAssetsDirectory());
             var resourcesDestDirectory = Path.Combine(GetResourcePackResourcesDirectory(), "assets");
             CopyDirectory(gameContentAssetsDirectory, resourcesDestDirectory, "*.*", false, ".png", ".jpg", ".mp3", ".wav", ".ogg");
 
-            // �����ͼ�����ResourcePack/resources/sprites�����С�
+            // 将语言贴图复制到ResourcePack/resources/sprites文件夹中。
             var languagePackDirectory = Path.Combine(LocalizationMenu.GetBuiltinLanguagePackDirectory(), "assets");
             CopyDirectory(languagePackDirectory, resourcesDestDirectory, "*.*" ,false, ".png", ".jpg");
             CopyDirectory(languagePackDirectory, resourcesDestDirectory, "*.*", false, ".mo");
 
-            Debug.Log($"�Դ���Դ������{packDir}");
+            Debug.Log($"资源包资源已复制：{packDir}");
 
 
-            // ����Դ�������
+            // 更新资源包清单。
             var resourcePackManifests = new ResourcePackManifests();
 
             var builtinPackDir = LocalizationMenu.GetBuiltinLanguagePackDirectory();
@@ -256,30 +256,30 @@ namespace MVZ2.Editor
 
             resourcePackManifests.Write(packDir);
 
-            Debug.Log($"�Դ�����������{packDir}");
+            Debug.Log($"资源包清单已更新：{packDir}");
 
-            Debug.Log("�Դ���Դ�����ɡ�");
+            Debug.Log("资源包资源更新完成。");
         }
         /// <summary>
-        /// ����Դ���Ľ̳���塣
+        /// 更新资源包的教程模板。
         /// </summary>
         public static void UpdateResourcePackTutorialTemplates()
         {
             var templatesDir = GetResourcePackTemplatesDirectory();
 
-            // ��*.pot��������LanguagePack\templates\text_templates���
-            Debug.Log("����Դ�����ģ�塭��");
+            // 将*.pot文件复制到LanguagePack\templates\text_templates中。
+            Debug.Log("更新资源包文本模板……");
             var potSource = LocalizationMenu.GetPoTemplateDirectory();
             var potDest = Path.Combine(templatesDir, "catalog_templates");
             CopyDirectory(potSource, potDest, "*.pot");
 
-            // ��Ӣ���.po��������LanguagePack\templates\text_en���
-            Debug.Log("����Դ��Ӣ�����������");
+            // 将英文的*.po文件复制到LanguagePack\templates\text_en中。
+            Debug.Log("更新资源包英文文本翻译……");
             var poSource = LocalizationMenu.GetPoDirectory("en-US");
             var poDest = Path.Combine(templatesDir, "catalog_en");
             CopyDirectory(poSource, poDest, "*.po");
 
-            Debug.Log("�Դ��ʾ�������ɡ�");
+            Debug.Log("资源包示例更新完成。");
         }
         private static void UpdateResourcePackManifestsFromLanguagePack(string packDir, SpriteDataProviderFactories factories, ResourcePackManifests resourcePackManifests)
         {
@@ -291,11 +291,11 @@ namespace MVZ2.Editor
             {
                 var nsp = Path.GetRelativePath(packAssetsDir, nspDir);
 
-                // �ͼ��
+                // 贴图。
                 var spritesDir = Path.Combine(nspDir, "sprites");
                 UpdateResourcePackTextureManifestFromLanguagePack(spritesDir, nsp, factories, resourcePackManifests);
 
-                // ��������
+                // 翻译文本。
                 var catalogsDir = Path.Combine(nspDir, "catalogs");
                 UpdateResourcePackCatalogManifest(catalogsDir, packAssetsDir, resourcePackManifests);
             }
@@ -306,28 +306,28 @@ namespace MVZ2.Editor
                 return;
             var gameContentDir = GetGameContentAssetsDirectory();
 
-            // �ͼ��
+            // 贴图。
             foreach (var spritePath in Directory.EnumerateFiles(spritesDir, "*.*", SearchOption.AllDirectories))
             {
-                // ����ͼ·������prites����е������
+                // 获取贴图路径相对于sprites文件夹的路径。
                 var spriteRelativePath = Path.GetRelativePath(spritesDir, spritePath).Replace("\\", "/");
                 var extension = Path.GetExtension(spriteRelativePath);
                 if (extension != ".png" && extension != ".jpg")
                     continue;
 
-                // ȥ��ļ�����չ���
+                // 去掉文件名的扩展名。
                 var spriteTexturePathWithoutExt = FileHelper.RemoveExtension(spriteRelativePath);
 
-                // �ָ������ag��
+                // 分割路径的tag。
                 SpriteHelper.ParseIDAndTags(spriteTexturePathWithoutExt, out var spriteIDPath, out var tags);
 
-                // ��������exture��������
+                // 获取包中的Texture相对路径。
                 var texturePath = Path.Combine(nsp, "sprites", spriteRelativePath).Replace("\\", "/");
 
-                // Ѱ�GameContent�����ͼ��
+                // 寻找GameContent中的原贴图。
                 var fullPath = Path.Combine(gameContentDir, nsp, "sprites", $"{spriteIDPath}{extension}").Replace("\\", "/");
 
-                // ����ͼID��
+                // 新建贴图ID。
                 var id = new NamespaceID(nsp, spriteIDPath);
 
                 var packTexture = GetResourcePackSpritesFromSpriteAsset(texturePath, fullPath, tags, id, factories);
@@ -372,15 +372,15 @@ namespace MVZ2.Editor
                 UpdateResourcePackManifestsFromFragmentsMeta(gameContentDir, nsp, "fragments.xml", resourcePackManifests);
                 UpdateResourcePackManifestsFromCharactersMeta(gameContentDir, nsp, "talkcharacters.xml", resourcePackManifests);
 
-                // ��֡�
+                // 音乐。
                 var musicDir = Path.Combine(nspDir, "music");
                 UpdateResourcePackAudioManifestFromGameContent(musicDir, gameContentDir, nsp, resourcePackManifests);
 
-                // �Ч��
+                // 音效。
                 var soundDir = Path.Combine(nspDir, "sounds");
                 UpdateResourcePackAudioManifestFromGameContent(soundDir, gameContentDir, nsp, resourcePackManifests);
 
-                // �ͼ��
+                // 贴图。
                 var spritesDir = Path.Combine(nspDir, "sprites");
                 UpdateResourcePackTextureManifestFromGameContent(spritesDir, gameContentDir, nsp, factories, resourcePackManifests);
             }
@@ -391,25 +391,25 @@ namespace MVZ2.Editor
                 return;
             foreach (var spritePath in Directory.EnumerateFiles(spritesDir, "*.*", SearchOption.AllDirectories))
             {
-                // ����ͼ·������prites����е������
+                // 获取贴图路径相对于sprites文件夹的路径。
                 var spriteRelativePath = Path.GetRelativePath(spritesDir, spritePath).Replace("\\", "/");
                 var extension = Path.GetExtension(spriteRelativePath);
                 if (extension != ".png" && extension != ".jpg")
                     continue;
 
-                // ȥ��ļ�����չ���
+                // 去掉文件名的扩展名。
                 var spriteTexturePathWithoutExt = FileHelper.RemoveExtension(spriteRelativePath);
 
-                // �ָ������ag��
+                // 分割路径的tag。
                 SpriteHelper.ParseIDAndTags(spriteTexturePathWithoutExt, out var spriteIDPath, out var tags);
 
-                // ��������exture��������
+                // 获取包中的Texture相对路径。
                 var texturePath = Path.GetRelativePath(gameContentDir, spritePath).Replace("\\", "/");
 
-                // Ѱ�GameContent����ͼ��
+                // 寻找GameContent中的贴图。
                 var fullPath = spritePath.Replace("\\", "/");
 
-                // ����ͼID��
+                // 新建贴图ID。
                 var id = new NamespaceID(nsp, spriteIDPath);
 
                 var packTexture = GetResourcePackSpritesFromSpriteAsset(texturePath, fullPath, tags, id, factories);
@@ -424,7 +424,7 @@ namespace MVZ2.Editor
             var originTexture = AssetDatabase.LoadAssetAtPath<Texture2D>(assetRelativePath);
             int filterMode = originTexture ? (int)originTexture.filterMode : (int)FilterMode.Bilinear;
 
-            // ��ssets����ԭ�ͼ��
+            // 从Assets中导入原贴图。
             List<ResourcePackSprite> resoucePackSprites = new List<ResourcePackSprite>();
             var sprites = SpriteMenu.GetOrderedSpriteSheet(assetRelativePath, factories);
             if (sprites != null)
@@ -530,22 +530,22 @@ namespace MVZ2.Editor
         {
             foreach (var clipPath in Directory.EnumerateFiles(audioDir, "*.*", SearchOption.AllDirectories))
             {
-                // ����Ƶ·������usic����е������
+                // 获取音频路径相对于music文件夹的路径。
                 var audioRelativePath = Path.GetRelativePath(audioDir, clipPath).Replace("\\", "/");
                 var extension = Path.GetExtension(audioRelativePath);
                 if (extension != ".wav" && extension != ".mp3" && extension != ".ogg")
                     continue;
 
-                // ȥ��ļ�����չ���
+                // 去掉文件名的扩展名。
                 var musicRelativePathWithoutExt = FileHelper.RemoveExtension(audioRelativePath);
 
-                // ��������exture��������
+                // 获取包中的Texture相对路径。
                 var audioPathInPack = Path.GetRelativePath(gameContentDir, clipPath).Replace("\\", "/");
 
-                // Ѱ�GameContent����ͼ��
+                // 寻找GameContent中的贴图。
                 var fullPath = clipPath.Replace("\\", "/");
 
-                // ����ͼID��
+                // 新建贴图ID。
                 var id = new NamespaceID(nsp, musicRelativePathWithoutExt);
 
                 var importer = AssetImporter.GetAtPath(fullPath) as AudioImporter;

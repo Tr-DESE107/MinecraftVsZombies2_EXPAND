@@ -58,7 +58,7 @@ namespace MVZ2.GameContent.Buffs.Contraptions
                 }
                 else if (target.Type == EntityTypes.PROJECTILE)
                 {
-                        // �����䵯��������Ӫ��Ϊ��ʵ�����Ӫ��
+                        // 弹回射弹，并将阵营改为该实体的阵营。
                     var velocity = target.GetFacingDirection() * target.Velocity.magnitude;
                     target.Velocity = velocity;
                     target.SetFaction(entity.GetFaction());

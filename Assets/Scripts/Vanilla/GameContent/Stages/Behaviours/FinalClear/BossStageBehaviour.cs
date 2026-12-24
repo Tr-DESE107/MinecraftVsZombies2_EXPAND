@@ -149,7 +149,7 @@ namespace MVZ2.GameContent.Stages
             level.StopMusic();
             if (level.IsFirstAdventure())
             {
-                // 锟斤拷锟斤拷UI锟斤拷锟截憋拷锟斤拷锟斤拷
+                // 隐藏UI，关闭输入
                 DisableUIAndInput(level);
                 level.AddBuff<FinalClearAutoCollectBuff>();
             }

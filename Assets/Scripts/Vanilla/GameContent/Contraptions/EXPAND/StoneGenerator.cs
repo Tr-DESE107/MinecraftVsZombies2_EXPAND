@@ -81,7 +81,7 @@ namespace MVZ2.GameContent.Contraptions
         /// <summary>  
         /// Helper: produce a blueprint pickup for a random stone contraption.  
         /// </summary>  
-        // �غ�Ȩ�����飨һһ��Ӧ��  
+        // 池和权重数组（一一对应）  
         private static readonly NamespaceID[] stonePool = new NamespaceID[]
         {
         VanillaContraptionID.Stone,
