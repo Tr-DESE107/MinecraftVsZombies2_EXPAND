@@ -48,6 +48,9 @@ namespace MVZ2.Vanilla.Entities
 
         public const string elasticCloud_Projectile = "elastic_cloud/projectile";
         public const string elasticCloud_Evocation = "elastic_cloud/evocation";
+
+        // 全局哨兵：带电器械死亡电击触发器(不对应任何实体，仅注册 POST_ENTITY_DEATH 触发器)
+        public const string chargedContraptionDeathShockSentinel = "charged_contraption_death_shock_sentinel";
         public const string skywardBeacon_Trigger = "skyward_beacon/trigger";
         public const string skywardBeacon_Evoke = "skyward_beacon/evoke";
         public const string transfenser_Trigger = "transfenser/trigger";
