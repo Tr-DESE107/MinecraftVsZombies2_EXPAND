@@ -2323,15 +2323,14 @@
         </entry>
         <entry id="mvz2:GlowstoneDust">
             <header>
-                <p><![CDATA[萤石粉能够让一个器械陷入沉睡，醒来后出现一个<ref=[misc]mvz2:starshard.lucid_dream>星之碎片</ref>。]]></p>
+                <p><![CDATA[荧石粉能够立刻解除一个器械上的白天失能、短路或一级魅惑（如反逆者的光球），若该器械正被美梦丝催眠，则会将其提前唤醒，提前唤醒只能概率获得碎片，器械睡眠的时间越长，返还1个星之碎片的概率越高（20%~80%）。]]></p>
             </header>
             <properties>
-                <p>特点：<![CDATA[<color=red>一次性使用</color>]]></p>
+                <p>特点：<![CDATA[<color=red>一次性使用，只能放在处于这些状态的器械上</color>]]></p>
                 <p>技能：<![CDATA[<color=red>无</color>]]></p>
-                <p>睡眠时间：<![CDATA[<color=red>30秒</color>]]></p>
             </properties>
             <flavor>
-                <p>美梦丝是个睡货，她每天睁开眼睛做的第一件事就是睡觉。瞧瞧她睡的，把自己的冷却时间也给睡短了。</p>
+                <p>美梦丝总以为自己的美梦没人能吵醒，直到有人把荧石粉撒在了她的脸上。至于二级魅惑？抱歉，那不在荧石粉的业务范围内。</p>
             </flavor>
         </entry>
 

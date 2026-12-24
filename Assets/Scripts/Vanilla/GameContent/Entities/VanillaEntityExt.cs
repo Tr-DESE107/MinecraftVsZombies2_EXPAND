@@ -1215,7 +1215,7 @@ namespace MVZ2.Vanilla.Entities
             {
                 buff = entity.AddBuff(buffDefinition);
             }
-            CharmBuff.SetPermanent(buff, faction);
+            CharmBuff.SetPermanent(buff, faction, charmLevel);
             buff.Update();
             PostApplyStatusEffect(entity, buff, source);
             return true;
@@ -1250,7 +1250,7 @@ namespace MVZ2.Vanilla.Entities
             {
                 buff = entity.AddBuff(buffDefinition);
             }
-            CharmBuff.SetController(buff, controller);
+            CharmBuff.SetController(buff, controller, charmLevel);
             buff.Update();
             PostApplyStatusEffect(entity, buff, source);
             return true;
