@@ -139,17 +139,24 @@ namespace MVZ2.GameContent.GlobalCallbacks
         private void ApplyElectricalStress(DamageOutput output)
         {
             var entity = output.Entity;
-            // 关键优化：未启用电学计算(ES_Enabled=false)的实体零开销
-            if (!entity.IsESEnabled())
-                return;
-            // 传导命中不结算 ES
-            if (IsConductedDamage(output))
-                return;
             var source = GetLightningSource(output);
             if (source == null)
                 return;
             var sourceEntity = source.GetEntity(entity.Level);
             float vApp = sourceEntity != null ? sourceEntity.GetESAttack() : 1f;
+            // 高施加电压使器械短路(传导命中同样触发，故不判 CONDUCTED)
+            // 注意：不能放在 IsESEnabled 早退之后，否则未启用电学的器械永远到不了这里
+            if (entity.Type == EntityTypes.PLANT)
+            {
+                var threshold = entity.Definition.GetESShortCircuitThreshold();
+                if (threshold > 0 && vApp >= threshold)
+                {
+                    entity.ShortCircuit(150, new EntitySourceReference(entity));
+                }
+            }
+            // ES 累积：未启用电学计算(ES_Enabled=false)的实体零开销；传导命中不结算 ES
+            if (!entity.IsESEnabled() || IsConductedDamage(output))
+                return;
             ElectricalStressBuff.ApplyStress(entity, vApp);
         }
         private static ILevelSourceReference? GetLightningSource(DamageOutput output)

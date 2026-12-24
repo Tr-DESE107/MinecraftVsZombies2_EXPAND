@@ -202,19 +202,14 @@ namespace MVZ2.GameContent.Contraptions
             }
         }
 
-        // 单次电击命中结算(直接命中与传导命中共用，保持原有附带效果一致)
+        // 单次电击命中结算(直接命中与传导命中共用)
+        // 器械短路已改为全局电学机制(ES_SHORT_CIRCUIT_THRESHOLD，见 EntityGlobalCallbacks.ApplyElectricalStress)
         private static void ApplyShockHit(IEntityCollider collider, float damage, DamageEffectList effects, Entity source)
         {
             var entity = collider.Entity;
 
             collider.TakeDamage(damage, effects, source);
 
-            // 只对器械类型的实体使用短路
-            if (entity.Type == EntityTypes.PLANT)
-            {
-                //entity.ShortCircuit(150);
-                entity.ShortCircuit(150, new EntitySourceReference(entity));
-            }
             if (entity.Type == EntityTypes.ENEMY)
             {
                 //entity.ShortCircuit(150);
