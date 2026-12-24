@@ -301,7 +301,7 @@ namespace MVZ2.GameContent.Contraptions
 
         public const float OFF_WORK_CHANCE = 0.1f;                // 死亡时弹出“下！班！”字幕的概率
         public const string OFF_WORK_TEXT = "下！班！";            // 本地化源文本，英文翻译在 Localization/source/en-US/general.po 配
-        public const float EVADE_DAMAGE_THRESHOLD = 299;          // 高于此值的伤害触发逃跑闪避
+        public const float EVADE_DAMAGE_THRESHOLD = 100;          // 高于此值的伤害触发逃跑闪避
         public const int MAX_ESCAPE_COUNT = 30;                   // 最大逃跑次数，耗尽后跑不动了（伤害正常结算）
         public const float EXPLOSION_ESCAPE_MARGIN = 10f;         // 爆炸逃逸安全边距（加在来源 range 上）
         public const int MAX_FLOATING_TEXT = 20;                  // 场上 floatingText 上限（防刷屏）
@@ -311,7 +311,7 @@ namespace MVZ2.GameContent.Contraptions
         public const float DAMAGED_LEVEL1_MAX_HEALTH = 200;       // 最大生命值 ≤200 切第一受损形态
         public const float DAMAGED_LEVEL2_MAX_HEALTH = 100;       // 最大生命值 ≤100 切第二受损形态
         public const float MOVE_EPSILON_SQR = 1f;              // 单帧位移平方阈值（位移超过 1 视为移动）
-        public const int DANGER_RECOVER_FRAMES = 3;              // 危险状态下连续静止该帧数后解除
+        public const int DANGER_RECOVER_FRAMES = 5;              // 危险状态下连续静止该帧数后解除
         public const string HEALTH_LEVEL_PROPERTY = "HEALTHLEVEL"; // 预制体 ModelPropertySpriteSetterInt 的 propertyName 填这个
 
         private static readonly VanillaEntityPropertyMeta<bool> PROP_DANGER = new VanillaEntityPropertyMeta<bool>("danger");

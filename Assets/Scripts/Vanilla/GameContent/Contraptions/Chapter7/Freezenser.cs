@@ -64,8 +64,8 @@ namespace MVZ2.GameContent.Contraptions
             var param = entity.GetShootParams();
             if (form == FORM_VANILLA)
             {
-                // 形态一：原版冰箭（减速）；1/3 概率替换为 ice_bolt（EXP 概率方法）。
-                if (entity.RNG.Next(3) == 0)
+                // 形态一：原版冰箭（减速）；1/2 概率替换为 ice_bolt（EXP 概率方法）。
+                if (entity.RNG.Next(2) == 0)
                 {
                     param.projectileID = VanillaProjectileID.iceBolt;
                     param.damage *= 2f;
@@ -82,9 +82,9 @@ namespace MVZ2.GameContent.Contraptions
             }
             else
             {
-                // 形态二（EXP）：默认 ice_bolt（减速）；1/3 概率替换为 IcedBolt（冻结冰锥）。
+                // 形态二（EXP）：默认 ice_bolt（减速）；1/4 概率替换为 IcedBolt（冻结冰锥）。
                 param.projectileID = VanillaProjectileID.iceBolt;
-                if (entity.RNG.Next(3) == 0)
+                if (entity.RNG.Next(4) == 0)
                 {
                     param.projectileID = VanillaProjectileID.IcedBolt;
                     param.damage *= 2f;

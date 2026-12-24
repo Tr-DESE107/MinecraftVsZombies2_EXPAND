@@ -607,6 +607,7 @@
                 <p>伤害：<![CDATA[<color=red><var id="mvz2:entity_damage" /><tag id="mvz2:damage_type" enum="mvz2:explosion"/></color>]]></p>
                 <p>半径：<![CDATA[<color=red><var id="mvz2:FireRange" />格</color>]]></p>
                 <p>触发：<![CDATA[<color=red>触发后爆炸</color>]]></p>
+                <p>带电：<![CDATA[<color=red>被<tag id="mvz2:damage_type" enum="mvz2:lightning"/>伤害命中后进入充能状态，下次爆炸的范围增加1格</color>]]></p>
                 <p>技能：<![CDATA[<color=red>炸出4个TNT分身</color>]]></p>
             </properties>
             <flavor>
@@ -1513,6 +1514,7 @@
                 <p>攻击速度：<![CDATA[<color=red>1发/<var local="fire_interval" />秒</color>]]></p>
                 <p>伤害：<![CDATA[<color=red><var id="mvz2:entity_damage" /><tag id="mvz2:damage_type" enum="mvz2:slice"/></color>]]></p>
                 <p>特殊：<![CDATA[<color=red>经过枫车的风刃+<var id="mvz2:entity_damage" />伤害</color>]]></p>
+                <p>带电：<![CDATA[<color=red>被<tag id="mvz2:damage_type" enum="mvz2:lightning"/>伤害命中后进入带电状态：经过的金属子弹与风刃会附带带电效果，发射的风刃出膛即自带带电效果</color>]]></p>
                 <p>技能：<![CDATA[<color=red>对所有敌人造成<var local="evocation_damage" /><tag id="mvz2:damage_type" enum="mvz2:slice"/>点伤害X次。（X=场上枫车的数量）</color>]]></p>
             </properties>
             <flavor>
@@ -1521,6 +1523,8 @@
                 <p/>
                 <p>转啊转啊，红白色的风车</p>
                 <p>大伙就在这里</p>
+                <p/>
+                <p>好吧，它其实是用铁做的。</p>
             </flavor>
         </entry>
         <entry id="mvz2:ejector">
@@ -1551,6 +1555,7 @@
                 <p>伤害：<![CDATA[<color=red>根据被投掷的器械的材质和体积而定</color>]]></p>
                 <p>冷却时间：<![CDATA[<color=red><var local="cooldown"/>秒</color>]]></p>
                 <p>特殊：<![CDATA[<color=red>部分材质和器械被投出时会有特殊效果</color>]]></p>
+                <p>带电：<![CDATA[<color=red>被<tag id="mvz2:damage_type" enum="mvz2:lightning"/>伤害命中后进入带电状态，持续65秒；带电期间弹出的器械无论材质都会直接进入带电状态</color>]]></p>
                 <p>技能：<![CDATA[<color=red>刷新冷却时间，并在内部没有器械时，装填一个<ref=[contraptions]mvz2:tnt>TNT</ref></color>]]></p>
             </properties>
             <flavor>
@@ -1585,6 +1590,8 @@
                 <p>点击传送器后，可以将任意地块的<![CDATA[<tag id="mvz2:grid_layer_main" />]]>器械和自身进行交换。</p>
             </header>
             <properties>
+                <p>代价：<![CDATA[<color=red>固定于地面时每次传送会受到100点伤害并降低100点最大生命值，最大生命值耗尽时报废；未固定于地面时进入危险模式，此时传送不产生代价</color>]]></p>
+                <p>闪避：<![CDATA[<color=red>受到超过100点的伤害时传送逃往安全格子（最多逃30次）</color>]]></p>
                 <p>技能：<![CDATA[<color=red>选择一处3x3的区域，将你的自定义战队凭空传送到该区域，然后传送器消失。（可在主界面自定义）</color>]]></p>
             </properties>
             <flavor>
@@ -1612,12 +1619,16 @@
         </entry>
         <entry id="mvz2:freezenser">
             <header>
-                <p>寒冰发射器发射可以使敌人减速的冰箭。</p>
+                <p>寒冰发射器发射可以使敌人减速的冰箭，触发可以切换两种形态。</p>
             </header>
             <properties>
                 <p>攻击速度：<![CDATA[<color=red>1发/1.5秒</color>]]></p>
                 <p>伤害：<![CDATA[<color=red><var id="mvz2:entity_damage" /><tag id="mvz2:damage_type" enum="mvz2:ice"/></color>]]></p>
-                <p>技能：<![CDATA[<color=red>发射一枚致命的冰封球</color>]]></p>
+                <p>触发：<![CDATA[<color=red>在两种形态之间切换</color>]]></p>
+                <p>形态一：<![CDATA[<color=red>发射减速冰箭，1/2概率替换为伤害翻倍的减速冰锥</color>]]></p>
+                <p>形态二：<![CDATA[<color=red>发射减速冰锥，1/4概率替换为伤害翻倍的冻结冰锥</color>]]></p>
+                <p>技能（形态一）：<![CDATA[<color=red>发射一枚致命的冰封球（伤害×10）</color>]]></p>
+                <p>技能（形态二）：<![CDATA[<color=red>连射60发冰锥，并向右延伸一道持续5秒的冰道，被冰道追上的敌人会被冻结30秒；同时刮起持续2秒的向右强风推动本行敌人</color>]]></p>
             </properties>
             <flavor>
                 <p>寒冰发射器最大的愿望是退伍——不是因为它当兵（冰）太久了，而是因为这里的器械都听不懂它讲的冷笑话。</p>
@@ -1639,6 +1650,7 @@
             </header>
             <properties>
                 <p>伤害：<![CDATA[<color=red><var local="trapped_damage"/><tag id="mvz2:damage_type" enum="mvz2:slice"/>（夹取），<var local="continuous_damage"/><tag id="mvz2:damage_type" enum="mvz2:slice"/>/<var local="continuous_interval"/>秒（持续）</color>]]></p>
+                <p>特殊：<![CDATA[<color=red>被<tag id="mvz2:damage_type" enum="mvz2:lightning"/>伤害命中后进入带电状态：夹击附加等量电击伤害，夹取瞬间额外累积100点电应力；释放技能后也会自动进入带电状态</color>]]></p>
                 <p>技能：<![CDATA[<color=red>下一次夹取会直接击杀被困住的目标，并对半径<var local="evoked_range"/>格内的敌人造成<var local="evoked_damage"/>点<tag id="mvz2:damage_type" enum="mvz2:lightning"/>伤害</color>]]></p>
             </properties>
             <flavor>
@@ -1655,6 +1667,7 @@
             <properties>
                 <p>伤害：<![CDATA[<color=red><var id="mvz2:entity_damage" /><tag id="mvz2:damage_type" enum="mvz2:explosion"/></color>]]></p>
                 <p>半径：<![CDATA[<color=red><var local="radius" />格</color>]]></p>
+                <p>带电：<![CDATA[<color=red>被<tag id="mvz2:damage_type" enum="mvz2:lightning"/>伤害命中后进入充能状态，下次爆炸的伤害翻倍</color>]]></p>
                 <p>技能：<![CDATA[<color=red>生成一个最大的套娃TNT的蓝图掉落物</color>]]></p>
             </properties>
             <flavor>
@@ -1665,6 +1678,7 @@
                 <p>从前有座山，山里有座神社，神社里有个TNT，TNT对小TNT说：</p>
                 <p>从前有座山，山里有座神社，神社里有个TNT，TNT对小TNT说：</p>
                 <p>从前有座山，山里有座神社，神社里有个TNT，TNT对小TNT说……</p>
+                <p>break;</p>
             </flavor>
         </entry>
         <entry id="mvz2:loan_sign">
@@ -1774,6 +1788,18 @@
                 <p>他的新名字叫：消炎</p>
             </flavor>
         </entry>
+        <entry id="mvz2:ElectricShockCore">
+            <header>
+                <p><![CDATA[电击核心会在放下后立即对所在的格子释放一次<color=red>无差别电击</color>，对敌我双方造成伤害，随后消散。若落在水面或水渍上，电击还会沿导电格扩散。]]></p>
+            </header>
+            <properties>
+                <p>特点：<![CDATA[<color=red>一次性使用·无差别电击</color>]]></p>
+                <p>伤害：<![CDATA[<color=red>200</color>]]></p>
+            </properties>
+            <flavor>
+                <p>没人知道这颗核心里封存的是什么，只知道千万别用手摸——上一个摸它的家伙现在还在医院里抽搐。</p>
+            </flavor>
+        </entry>
         <entry id="mvz2:RedStoneOre">
             <header>
                 <p>红石矿打碎后可以获得红石</p>
@@ -1838,7 +1864,6 @@
         </entry>
 
 
-        <entry/>
         <entry />
         <entry />
 
@@ -1868,11 +1893,12 @@
                 <tag id="mvz2:placement_AntiGravityPad" />
             </tags>
             <header>
-                <p>反重力板能够吹飞上方怪物，驱动时可使受它影响的怪物的装备极大受损。</p>
+                <p>反重力板能够吹飞上方怪物，触发可切换两种形态并释放小型反重力。</p>
             </header>
             <properties>
-                <p>特点：<![CDATA[<color=red>不会被怪物攻击到，能够吹飞上方怪物，驱动时可使受它影响的怪物的装备极大受损。死亡后移除全场飞行怪物飞行能力。</color>]]></p>
-                <p>技能：<![CDATA[<color=red>移除全场飞行怪物飞行能力、召唤从天而降的铁砧、使全场敌人换行并后退、装备极大受损。</color>]]></p>
+                <p>特点：<![CDATA[<color=red>不会被怪物攻击到，能够吹飞上方怪物，光环内的怪物装备自动摘除并抛飞。死亡后移除全场飞行怪物飞行能力。</color>]]></p>
+                <p>触发：<![CDATA[<color=red>切换形态并释放一次小型反重力（持续3秒，冷却8秒）；形态二额外将范围内己方投射物持续向上抬升，使子弹能够命中空中目标</color>]]></p>
+                <p>技能：<![CDATA[<color=red>移除全场飞行怪物飞行能力、召唤从天而降的铁砧、地震击飞全场敌人并使中量级以下的敌人换行、装备极大受损。</color>]]></p>
             </properties>
             <flavor>
                 <p>反重力板从来不在雨天出门，因为它出门就要挨雷劈。听说它曾经有个朋友，是个雨伞，不过现在貌似被一个叫做SCP的组织收养了。</p>
@@ -2060,15 +2086,22 @@
                 <variable name="cyan_dps">30 / 4 * 20</variable>
                 <variable name="evoked_transform_times">4</variable>
                 <variable name="evoked_split_count">3</variable>
+                <variable name="quota_period">5</variable>
+                <variable name="quota_base">4</variable>
+                <variable name="quota_max_sources">4</variable>
             </variables>
             <tags>
                 <tag id="mvz2:placement_amethyst_pylon" />
             </tags>
             <header>
-                <p>棱晶塔会将经过的友方射弹变为三发具有随机附魔效果的光弹。</p>
+                <p>棱晶塔会将经过的友方射弹转换为一发具有随机附魔效果的光弹。</p>
             </header>
             <properties>
+                <p>转换限制：<![CDATA[<color=red>每<var local="quota_period"/>秒最多转换<var local="quota_base"/>发射弹，每有1个光源照射额外增加<var local="quota_base"/>发（最多统计<var local="quota_max_sources"/>个光源）</color>]]></p>
                 <p>伤害：<![CDATA[<color=red>继承原射弹的伤害<tag id="mvz2:damage_type" enum="mvz2:light"/></color>]]></p>
+                <p>触发：<![CDATA[<color=red>切换底座颜色（白、红、橙、黄、绿、青、蓝、紫循环）</color>]]></p>
+                <p>底座颜色：<![CDATA[<color=red>非白色底座会使对应颜色的光弹出现概率提升至50%，剩余50%由其他六色均分；白色底座为七色均分</color>]]></p>
+                <p>特殊：<![CDATA[<color=red>光弹自带对应颜色的光，能够照亮需要该颜色光照的怨灵</color>]]></p>
                 <p>技能：<![CDATA[<color=red>下<var local="evoked_transform_times"/>发经过的射弹各分裂为<var local="evoked_split_count"/>枚拥有所有附魔效果的光弹</color>]]></p>
                 <p>附魔效果：</p>
                 <p><![CDATA[<#f00>红</color>：复制为两发]]></p>
@@ -2120,12 +2153,14 @@
                 <tag id="mvz2:placement_lily_pad" />
             </tags>
             <header>
-                <p>香蒲II型会向任何敌人发射跟踪尖刺。</p>
+                <p>香蒲II型会向任何敌人发射随机弹种的跟踪弹。</p>
             </header>
             <properties>
                 <p>攻击速度：<![CDATA[<color=red>2发/1.5秒</color>]]></p>
                 <p>伤害：<![CDATA[<color=red><var id="mvz2:entity_damage" /></color>]]></p>
-                <p>特殊：<![CDATA[<color=red>尖刺会跟踪敌人</color>]]></p>
+                <p>特殊：<![CDATA[<color=red>每次发射从尖刺、安山合金尖刺、电能尖刺中随机选择一种；射弹会跟踪敌人；受到的电能伤害会转化为治疗</color>]]></p>
+                <p>触发：<![CDATA[<color=red>消耗50机械能直接进入带电状态</color>]]></p>
+                <p>带电：<![CDATA[<color=red>带电时50%概率射出电能尖刺，射出的安山合金尖刺会附带带电效果；带电状态下每帧会受到1点电能伤害（实际每秒回复30点生命）。</color>]]></p>
                 <p>技能：<![CDATA[<color=red>发射很多在战场上弹跳的彩虹猫！</color>]]></p>
             </properties>
             <flavor>
@@ -2329,19 +2364,6 @@
             </properties>
             <flavor>
                 <p>美梦丝总以为自己的美梦没人能吵醒，直到有人把荧石粉撒在了她的脸上。至于二级魅惑？抱歉，那不在荧石粉的业务范围内。</p>
-            </flavor>
-        </entry>
-
-        <entry id="mvz2:ElectricShockCore">
-            <header>
-                <p><![CDATA[电击核心会在放下后立即对所在的格子释放一次<color=red>无差别电击</color>，对敌我双方造成伤害，随后消散。若落在水面或水渍上，电击还会沿导电格扩散。]]></p>
-            </header>
-            <properties>
-                <p>特点：<![CDATA[<color=red>一次性使用·无差别电击</color>]]></p>
-                <p>伤害：<![CDATA[<color=red>200</color>]]></p>
-            </properties>
-            <flavor>
-                <p>没人知道这颗核心里封存的是什么，只知道千万别用手摸——上一个摸它的家伙现在还在医院里抽搐。</p>
             </flavor>
         </entry>
 

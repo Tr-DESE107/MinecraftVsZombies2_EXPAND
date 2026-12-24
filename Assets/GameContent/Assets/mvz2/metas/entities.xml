@@ -1785,7 +1785,7 @@
                 <id name="mvz2:shell" value="mvz2:metal" />
 
                 <id name="mvz2:placeSound" value="mvz2:metal_break" />
-                <int name="mvz2:cost" value="150" />
+                <int name="mvz2:cost" value="125" />
                 <id name="mvz2:rechargeId" value="mvz2:very_long" />
             </properties>
         </entity>
@@ -2078,7 +2078,7 @@
                 <behaviour operator="add" id="mvz2:leave_lily_pad_when_destroyed_with_protector" />
             </behaviours>
             <properties>
-                <float name="mvz2:damage" value="15" />
+                <float name="mvz2:damage" value="18" />
                 <float name="mvz2:range" value="80000" />
                 <vector3 name="mvz2:shotVelocity" x="20" y="0" z="0" />
                 <vector3 name="mvz2:shotOffset" x="-20" y="30" z="0" />
@@ -2606,7 +2606,7 @@
                 <int name="mvz2:airInteraction" value="0" />
                 <float name="mvz2:gravity" value="-0.25" />
                 <vector3 name="mvz2:size" x="0" y="0" z="0" />
-                <id name="mvz2:shell" value="mvz2:grass" />
+                <id name="mvz2:shell" value="mvz2:sand" />
                 <id name="mvz2:placement" value="mvz2:glowstone_dust" />
                 <id name="mvz2:placeSound" null="true" />
                 <id name="mvz2:deathSound" null="true" />
@@ -2636,7 +2636,7 @@
                 <int name="mvz2:airInteraction" value="0" />
                 <float name="mvz2:gravity" value="-0.25" />
                 <vector3 name="mvz2:size" x="0" y="0" z="0" />
-                <id name="mvz2:shell" value="mvz2:grass" />
+                <id name="mvz2:shell" value="mvz2:metal" />
                 
                 <id name="mvz2:placeSound" null="true" />
                 <id name="mvz2:deathSound" null="true" />
@@ -5261,7 +5261,7 @@
             </properties>
         </entity>
 
-        <entity template="drowned" id="ZombieNautilusJockey" name="僵尸鹦鹉螺骑士" deathMessage="沉入海底">
+        <entity template="drowned" id="ZombieNautilusJockey" name="僵尸鹦鹉螺骑士" deathMessage="今年大赛的冠军非我莫属！">
             <unlock>
                 <condition required="mvz2:level.mountain_2" />
             </unlock>
@@ -5286,7 +5286,7 @@
             </behaviours>
             <properties>
                 <int name="mvz2:waterInteraction" value="3" />
-                <float name="mvz2:WaterFloatThreshold" value="0.18" />
+                <float name="mvz2:WaterFloatThreshold" value="0.24" />
                 <float name="mvz2:WaterDragMultiplier" value="0.5" />
                 <float name="mvz2:maxHealth" value="400" />
                 <vector3 name="mvz2:passengerOffset" x="0" y="18" z="0" />

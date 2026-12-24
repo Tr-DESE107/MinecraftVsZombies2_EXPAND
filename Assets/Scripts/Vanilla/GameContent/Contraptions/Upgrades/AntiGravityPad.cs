@@ -266,7 +266,7 @@ namespace MVZ2.GameContent.Contraptions
         public const int QUAKE_SHAKE_POWER = 30;            // 大招地震屏幕震动强度
 
         public const int TRIGGER_DURATION_FRAMES = 90;     // 触发小反重力持续时间（帧）
-        public const int TRIGGER_COOLDOWN_FRAMES = 300;     // 触发小反重力冷却（帧）
+        public const int TRIGGER_COOLDOWN_FRAMES = 240;     // 触发小反重力冷却（帧）
         public const float TRIGGER_FLOAT_ACCELERATION = 1f; // 触发小反重力每帧向上加速度（原版大招为3）
         public const float TRIGGER_AFFECT_HEIGHT = 320;     // 触发小反重力影响高度（原版大招为640）
 
