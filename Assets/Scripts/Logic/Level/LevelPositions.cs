@@ -105,8 +105,8 @@ namespace MVZ2Logic.Level
 
         public const float PROJECTILE_LEFT_BORDER = LEFT_BORDER - 40;
         public const float PROJECTILE_RIGHT_BORDER = RIGHT_BORDER + 40;
-        public const float PROJECTILE_UP_BORDER = 540;
-        public const float PROJECTILE_DOWN_BORDER = -40;
+        public const float PROJECTILE_UP_BORDER = 600;
+        public const float PROJECTILE_DOWN_BORDER = -100;
         public const float PROJECTILE_TOP_BORDER = 1000;
         public const float PROJECTILE_BOTTOM_BORDER = -1000;
     }
