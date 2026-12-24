@@ -5097,6 +5097,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 3a0134d4d203af14abf17f7b7b17ec7b
+    m_Address: mvz2:enemy/mountain/MutantDrowned
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 3a160010002fa0e4aa91a0996a004497
     m_Address: mvz2:entity/enemy/axolotl_suit_pilot_remote
     m_ReadOnly: 0
@@ -16140,6 +16147,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ba413780c01aaad4e942c82e8e7bbf53
+    m_Address: mvz2:enemy/mountain/DivingDrownedCoach
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: ba5569aa2b21ead42b54d07cfc0631f7
     m_Address: mvz2:entity/ZombieNautilus/Zombienautilus_Dash_Land1
     m_ReadOnly: 0
@@ -16645,6 +16659,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: c0c01de9a3a039d44b91dde68e814643
     m_Address: mvz2:entity/armor/EXPAND_armor/ChiefCannon
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: c0d00853d369d924eadbb448ae19a54b
+    m_Address: mvz2:entity/EXPAND_Enemy/C7/DivingDrownedCoach
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main

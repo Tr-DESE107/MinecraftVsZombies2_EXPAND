@@ -5191,7 +5191,7 @@
 
         <entity template="Drowned_Exp" id="SquidDrowned" name="鱿鱼溺尸" deathMessage="你被鱿鱼缠住了！">
             <unlock>
-                <condition required="mvz2:level.mountain_2" />
+                <condition required="mvz2:level.mountain_4" />
             </unlock>
             <behaviours>
                 <behaviour operator="add" id="mvz2:enemy_melee" />
@@ -5214,7 +5214,7 @@
 
         <entity template="drowned" id="ZombieNautilusJockey" name="僵尸鹦鹉螺骑士" deathMessage="沉入海底">
             <unlock>
-                <condition required="mvz2:level.mountain_4" />
+                <condition required="mvz2:level.mountain_2" />
             </unlock>
             <behaviours>
                 <behaviour operator="replace" source="mvz2:enemy_state" id="mvz2:zombie_nautilus_jockey/state" />
@@ -5229,7 +5229,7 @@
 
         <entity template="enemy" id="ZombieNautilus" name="僵尸鹦鹉螺" deathMessage="我顶死你">
             <unlock>
-                <condition required="mvz2:level.mountain_4" />
+                <condition required="mvz2:level.mountain_2" />
             </unlock>
             <behaviours>
                 <behaviour operator="remove" id="mvz2:enemy_melee" />

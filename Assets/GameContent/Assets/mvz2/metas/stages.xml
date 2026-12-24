@@ -2082,6 +2082,7 @@
             <spawn id="mvz2:hacker" />
             <spawn id="mvz2:bubble_gun_gurgle" />
             <spawn id="mvz2:SnorkelZombie" />
+            <spawn id="mvz2:ZombieNautilusJockey" />
         </spawns>
     </stage>
     <stage id="mountain_4" name="妖怪之山" dayNumber="4">
@@ -2104,6 +2105,7 @@
             <spawn id="mvz2:reflective_barrier_zombie" />
             <spawn id="mvz2:hookshot_drowned" />
             <spawn id="mvz2:SnorkelZombie" />
+            <spawn id="mvz2:ZombieNautilusJockey" />
         </spawns>
     </stage>
     <stage id="mountain_5" name="妖怪之山" dayNumber="5">
@@ -2126,6 +2128,7 @@
             <spawn id="mvz2:bubble_gun_gurgle" />
             <spawn id="mvz2:hookshot_drowned" />
             <spawn id="mvz2:SnorkelZombie" />
+            <spawn id="mvz2:SquidDrowned" />
         </spawns>
     </stage>
     <stage id="mountain_6" name="妖怪之山" dayNumber="6" needBlueprints="false" type="minigame" music="mvz2:minigame">
@@ -2149,6 +2152,8 @@
             <spawn id="mvz2:iron_helmetted_drowned" />
             <spawn id="mvz2:diamond_helmetted_zombie" />
             <spawn id="mvz2:SnorkelZombie" />
+            <spawn id="mvz2:ZombieNautilusJockey" />
+            <spawn id="mvz2:SquidDrowned" />
         </spawns>
         <time firstWave="1" />
         <properties>
