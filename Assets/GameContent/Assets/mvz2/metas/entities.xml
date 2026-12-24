@@ -2635,6 +2635,7 @@
                 <id name="mvz2:deathSound" null="true" />
                 <id name="mvz2:hitSound" null="true" />
                 <idArray name="mvz2:gridLayers" value="" />
+                <id name="mvz2:placement" value="mvz2:any" />
                 <bool name="mvz2:water_displacement_immune" value="true" />
                 <float name="mvz2:damage" value="200" />
                 <float name="mvz2:ES_Attack" value="200" />
