@@ -612,7 +612,7 @@
         <weight base="1500" />
     </entry>
     <entry id="Siren" entity="mvz2:Siren">
-        <spawn level="3" minWave="5" />
+        <spawn level="4" minWave="5" />
         <terrain water="true" />
         <lanes only="water"/>
         <weight base="1250" />

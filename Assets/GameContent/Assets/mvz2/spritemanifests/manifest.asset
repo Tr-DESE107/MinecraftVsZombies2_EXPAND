@@ -966,6 +966,9 @@ MonoBehaviour:
   - name: mobile_blueprint/CopperDropper
     texture: {fileID: 2800000, guid: 02f3e232b88c3ba448492f7765a910f9, type: 3}
     tags: []
+  - name: mobile_blueprint/CoralArmoredDrowned
+    texture: {fileID: 2800000, guid: 5f4b27bf562f9c2488a96abc35d31569, type: 3}
+    tags: []
   - name: mobile_blueprint/creaking
     texture: {fileID: 2800000, guid: 9837050df276de74eae242a0b71970ed, type: 3}
     tags: []
@@ -995,6 +998,9 @@ MonoBehaviour:
     tags: []
   - name: mobile_blueprint/DispenShield
     texture: {fileID: 2800000, guid: 54f5475a618da3d4a9752053e92b7e1d, type: 3}
+    tags: []
+  - name: mobile_blueprint/DivingDrownedCoach
+    texture: {fileID: 2800000, guid: 121343a1d1be4ac43ad1bed28252e7a8, type: 3}
     tags: []
   - name: mobile_blueprint/dream_crystal
     texture: {fileID: 2800000, guid: adecf731c88b78646a29bb745f5ada9b, type: 3}
@@ -1212,6 +1218,9 @@ MonoBehaviour:
   - name: mobile_blueprint/ImpMannequin
     texture: {fileID: 2800000, guid: cff194d91b96447408745e2c876346ba, type: 3}
     tags: []
+  - name: mobile_blueprint/ImpMermaidDrowned
+    texture: {fileID: 2800000, guid: 246068b9c545b3640b40bee1848c89e5, type: 3}
+    tags: []
   - name: mobile_blueprint/infectenser
     texture: {fileID: 2800000, guid: 7ad59fee145905345a3241aca0804d48, type: 3}
     tags: []
@@ -1304,6 +1313,9 @@ MonoBehaviour:
     tags: []
   - name: mobile_blueprint/maplewheel
     texture: {fileID: 2800000, guid: 6395785da2b21484bbcee7985aa14917, type: 3}
+    tags: []
+  - name: mobile_blueprint/MegaCoralArmoredDrowned
+    texture: {fileID: 2800000, guid: 5e72bf699f91a78419253c628e0b9f30, type: 3}
     tags: []
   - name: mobile_blueprint/MegaImpMannequin
     texture: {fileID: 2800000, guid: bdc746737765f4942bf5b16c0bebab7c, type: 3}
@@ -4231,6 +4243,9 @@ MonoBehaviour:
   - name: entity/armor/EXPAND_armor/WealthHat
     texture: {fileID: 2800000, guid: bcbafe97c92af034e908bbba563c22d8, type: 3}
     tags: []
+  - name: entity/armor/EXPAND_Flag/C7Flag
+    texture: {fileID: 2800000, guid: 591c7277f3ee7d44f97238ba73a0b78e, type: 3}
+    tags: []
   - name: entity/armor/EXPAND_shield/IronDoor
     texture: {fileID: 2800000, guid: d5f69c91b35367c409d432fcb781653a, type: 3}
     tags: []
@@ -4648,6 +4663,9 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/C7/AncientZombieNautilus
     texture: {fileID: 2800000, guid: 5832bd8ec2066dd4f91a39162e9ac69b, type: 3}
     tags: []
+  - name: entity/EXPAND_Enemy/C7/CoralArmoredDrowned
+    texture: {fileID: 2800000, guid: 9045be06e3d2c424687dbaaf7010ccf3, type: 3}
+    tags: []
   - name: entity/EXPAND_Enemy/C7/DivingDrownedCoach
     texture: {fileID: 2800000, guid: c0d00853d369d924eadbb448ae19a54b, type: 3}
     tags: []
@@ -4659,6 +4677,9 @@ MonoBehaviour:
     tags: []
   - name: entity/EXPAND_Enemy/C7/Lyre
     texture: {fileID: 2800000, guid: 4bbe9ce5a4d4f0447afffcc22dee9609, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaCoralArmoredDrowned
+    texture: {fileID: 2800000, guid: 9284eb860651a2548a5e01e751689792, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/C7/MegaMutantDrowned
     texture: {fileID: 2800000, guid: 4f37f60ef652ef742bfa0f7929a94fe9, type: 3}
@@ -7084,6 +7105,10 @@ MonoBehaviour:
     index: 0
     sprite: {fileID: 21300000, guid: 02f3e232b88c3ba448492f7765a910f9, type: 3}
     tags: []
+  - name: mobile_blueprint/CoralArmoredDrowned
+    index: 0
+    sprite: {fileID: 21300000, guid: 5f4b27bf562f9c2488a96abc35d31569, type: 3}
+    tags: []
   - name: mobile_blueprint/creaking
     index: 0
     sprite: {fileID: 21300000, guid: 9837050df276de74eae242a0b71970ed, type: 3}
@@ -7123,6 +7148,10 @@ MonoBehaviour:
   - name: mobile_blueprint/DispenShield
     index: 0
     sprite: {fileID: 21300000, guid: 54f5475a618da3d4a9752053e92b7e1d, type: 3}
+    tags: []
+  - name: mobile_blueprint/DivingDrownedCoach
+    index: 0
+    sprite: {fileID: 21300000, guid: 121343a1d1be4ac43ad1bed28252e7a8, type: 3}
     tags: []
   - name: mobile_blueprint/dream_crystal
     index: 0
@@ -7412,6 +7441,10 @@ MonoBehaviour:
     index: 0
     sprite: {fileID: 21300000, guid: cff194d91b96447408745e2c876346ba, type: 3}
     tags: []
+  - name: mobile_blueprint/ImpMermaidDrowned
+    index: 0
+    sprite: {fileID: 21300000, guid: 246068b9c545b3640b40bee1848c89e5, type: 3}
+    tags: []
   - name: mobile_blueprint/infectenser
     index: 0
     sprite: {fileID: 21300000, guid: 7ad59fee145905345a3241aca0804d48, type: 3}
@@ -7535,6 +7568,10 @@ MonoBehaviour:
   - name: mobile_blueprint/maplewheel
     index: 0
     sprite: {fileID: 21300000, guid: 6395785da2b21484bbcee7985aa14917, type: 3}
+    tags: []
+  - name: mobile_blueprint/MegaCoralArmoredDrowned
+    index: 0
+    sprite: {fileID: 21300000, guid: 5e72bf699f91a78419253c628e0b9f30, type: 3}
     tags: []
   - name: mobile_blueprint/MegaImpMannequin
     index: 0
@@ -16246,6 +16283,14 @@ MonoBehaviour:
     index: 2
     sprite: {fileID: 421555711, guid: bcbafe97c92af034e908bbba563c22d8, type: 3}
     tags: []
+  - name: entity/armor/EXPAND_Flag/C7Flag
+    index: 0
+    sprite: {fileID: 748793483, guid: 591c7277f3ee7d44f97238ba73a0b78e, type: 3}
+    tags: []
+  - name: entity/armor/EXPAND_Flag/C7Flag
+    index: 1
+    sprite: {fileID: -1406688418, guid: 591c7277f3ee7d44f97238ba73a0b78e, type: 3}
+    tags: []
   - name: entity/armor/EXPAND_shield/OakDoor
     index: 0
     sprite: {fileID: 1986932640, guid: 6ccf9f2e24fcc0b4c86908d53b865817, type: 3}
@@ -18990,6 +19035,30 @@ MonoBehaviour:
     index: 3
     sprite: {fileID: -592864516, guid: 5832bd8ec2066dd4f91a39162e9ac69b, type: 3}
     tags: []
+  - name: entity/EXPAND_Enemy/C7/CoralArmoredDrowned
+    index: 0
+    sprite: {fileID: -188729365, guid: 9045be06e3d2c424687dbaaf7010ccf3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/CoralArmoredDrowned
+    index: 1
+    sprite: {fileID: 2017006985, guid: 9045be06e3d2c424687dbaaf7010ccf3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/CoralArmoredDrowned
+    index: 2
+    sprite: {fileID: 1940522361, guid: 9045be06e3d2c424687dbaaf7010ccf3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/CoralArmoredDrowned
+    index: 3
+    sprite: {fileID: 697328165, guid: 9045be06e3d2c424687dbaaf7010ccf3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/CoralArmoredDrowned
+    index: 4
+    sprite: {fileID: 2139983980, guid: 9045be06e3d2c424687dbaaf7010ccf3, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/CoralArmoredDrowned
+    index: 5
+    sprite: {fileID: 1136155312, guid: 9045be06e3d2c424687dbaaf7010ccf3, type: 3}
+    tags: []
   - name: entity/EXPAND_Enemy/C7/DivingDrownedCoach
     index: 0
     sprite: {fileID: -1670154941, guid: c0d00853d369d924eadbb448ae19a54b, type: 3}
@@ -19021,6 +19090,10 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/C7/DivingDrownedCoach
     index: 7
     sprite: {fileID: 883618710, guid: c0d00853d369d924eadbb448ae19a54b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/DivingDrownedCoach
+    index: 8
+    sprite: {fileID: 1573411697, guid: c0d00853d369d924eadbb448ae19a54b, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/C7/DrownedJockey
     index: 0
@@ -19073,6 +19146,30 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/C7/Lyre
     index: 0
     sprite: {fileID: 21300000, guid: 4bbe9ce5a4d4f0447afffcc22dee9609, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaCoralArmoredDrowned
+    index: 0
+    sprite: {fileID: 1158680603, guid: 9284eb860651a2548a5e01e751689792, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaCoralArmoredDrowned
+    index: 1
+    sprite: {fileID: 660806036, guid: 9284eb860651a2548a5e01e751689792, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaCoralArmoredDrowned
+    index: 2
+    sprite: {fileID: -1051399306, guid: 9284eb860651a2548a5e01e751689792, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaCoralArmoredDrowned
+    index: 3
+    sprite: {fileID: -1543984617, guid: 9284eb860651a2548a5e01e751689792, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaCoralArmoredDrowned
+    index: 4
+    sprite: {fileID: -374779342, guid: 9284eb860651a2548a5e01e751689792, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/MegaCoralArmoredDrowned
+    index: 5
+    sprite: {fileID: -1564301745, guid: 9284eb860651a2548a5e01e751689792, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/C7/MegaMutantDrowned
     index: 0
@@ -19293,6 +19390,10 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/C7/SnorkelZombie
     index: 6
     sprite: {fileID: 197754928, guid: 7af64587a24633e4bba609954526c216, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/SnorkelZombie
+    index: 7
+    sprite: {fileID: 2105964785, guid: 7af64587a24633e4bba609954526c216, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/C7/SquidDrowned
     index: 0

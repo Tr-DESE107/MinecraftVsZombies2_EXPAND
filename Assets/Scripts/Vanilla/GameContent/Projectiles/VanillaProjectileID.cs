@@ -96,6 +96,7 @@ namespace MVZ2.GameContent.Projectiles
 
         public const string AndesiteAlloySpike = "AndesiteAlloySpike";
         public const string MegaCompellingOrb = "MegaCompellingOrb";
+        public const string SirenNote = "SirenNote";
     }
     public static class VanillaProjectileID
     {
@@ -190,6 +191,7 @@ namespace MVZ2.GameContent.Projectiles
 
         public static readonly NamespaceID AndesiteAlloySpike = Get(VanillaProjectileNames.AndesiteAlloySpike);
         public static readonly NamespaceID MegaCompellingOrb = Get(VanillaProjectileNames.MegaCompellingOrb);
+        public static readonly NamespaceID SirenNote = Get(VanillaProjectileNames.SirenNote);
 
         private static NamespaceID Get(string name)
         {

@@ -4402,7 +4402,7 @@
         </entry>
         <entry id="mvz2:Siren">
             <header>
-                <p>塞壬的歌声会引诱水中和岸上的溺尸向她聚拢，组建起一支溺尸大军。</p>
+                <p>塞壬的歌声会引诱水中和岸上的溺尸向她聚拢，组建起一支溺尸大军。她的歌声会波及周围(范围120)的器械，被歌声波及的器械每隔一段时间就会被随机魅惑，同时她还会发射魅惑音符，命中的器械会被魅惑。生命值低于一半后塞壬进入狂躁状态：听歌声的器械攻击力减半，她发射的音符改为使命中的实体眩晕。塞壬死亡后，被她魅惑的器械会恢复原状。</p>
             </header>
             <properties>
                 <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" /></color>]]></p>
@@ -4463,8 +4463,13 @@
             </flavor>
         </entry>
         <entry id="mvz2:ImpMermaidDrowned">
+            <variables>
+                <variable name="activate_seconds">5</variable>
+                <variable name="taser_damage">250</variable>
+                <variable name="taser_stun_seconds">10</variable>
+            </variables>
             <header>
-                <p>美人鱼小鬼溺尸装备了美人鱼造型的潜水装备，会从水中袭击你的器械。</p>
+                <p>美人鱼小鬼溺尸装备了美人鱼造型的潜水装备，会从水中袭击你的器械。<![CDATA[<color=red><var local="activate_seconds"/>秒</color>]]>后它才会开始使用电击枪索敌，在此之前它正常行走与近战，并且可以被金苹果魅惑。电击枪每次电击造成<![CDATA[<color=red><var local="taser_damage"/>点</color>]]>电击伤害与1000点电应力，被电击的实体会眩晕<![CDATA[<color=red><var local="taser_stun_seconds"/>秒</color>]]>。电击枪激活后它不再被魅惑。</p>
             </header>
             <properties>
                 <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" /></color>]]></p>

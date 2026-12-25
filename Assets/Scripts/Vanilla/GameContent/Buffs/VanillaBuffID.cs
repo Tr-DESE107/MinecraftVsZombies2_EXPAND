@@ -293,6 +293,7 @@ namespace MVZ2.GameContent.Buffs
             public const string HeavyWeaponSelfDestruct = "HeavyWeaponSelfDestruct";
             public const string HeavyWeaponThrowMarker = "HeavyWeaponThrowMarker";
             public const string HeavyWeaponAttackUp = "HeavyWeaponAttackUp";
+            public const string SirenSong = "siren_song";
 
             //EXPAND ChargedContraption
             public const string ChargedContraption = "ChargedContraption";
@@ -761,6 +762,7 @@ namespace MVZ2.GameContent.Buffs
             public static readonly NamespaceID HeavyWeaponSelfDestruct = Get(VanillaBuffNames.Contraption.HeavyWeaponSelfDestruct);
             public static readonly NamespaceID HeavyWeaponThrowMarker = Get(VanillaBuffNames.Contraption.HeavyWeaponThrowMarker);
             public static readonly NamespaceID HeavyWeaponAttackUp = Get(VanillaBuffNames.Contraption.HeavyWeaponAttackUp);
+            public static readonly NamespaceID SirenSong = Get(VanillaBuffNames.Contraption.SirenSong);
 
             //EXPAND ChargedContraption
             public static readonly NamespaceID ChargedContraption = Get(VanillaBuffNames.Contraption.ChargedContraption);

@@ -25,6 +25,7 @@ namespace MVZ2.GameContent.Shells
         public const string ice = "ice";
         public const string apparition = "apparition";
         public const string bubble = "bubble";
+        public const string coral = "coral";
     }
     public static class VanillaShellID
     {
@@ -46,6 +47,7 @@ namespace MVZ2.GameContent.Shells
         public static readonly NamespaceID ice = Get(VanillaShellNames.ice);
         public static readonly NamespaceID apparition = Get(VanillaShellNames.apparition);
         public static readonly NamespaceID bubble = Get(VanillaShellNames.bubble);
+        public static readonly NamespaceID coral = Get(VanillaShellNames.coral);
 
         private static NamespaceID Get(string name)
         {

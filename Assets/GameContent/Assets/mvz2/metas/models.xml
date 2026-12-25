@@ -669,6 +669,9 @@
     <model name="DrownedJockey" type="entity" path="mvz2:enemy/mountain/DrownedJockey" width="96" height="108" xOffset="12" yOffset="-54">
         <armorconfig>mvz2:humanoid</armorconfig>
     </model>
+    <model name="ImpMermaidDrowned" type="entity" path="mvz2:enemy/mountain/ImpMermaidDrowned" width="48" height="56" xOffset="0" yOffset="-28">
+        <armorconfig>mvz2:humanoid</armorconfig>
+    </model>
 
     <!--EXPAND Enemies Villager-->
     <model name="MegaMutantVillager" type="entity" path="mvz2:enemy/EXPAND/MegaMutantVillager" width="200" height="180" xOffset="0" yOffset="-90" />
@@ -1087,6 +1090,7 @@
     <model name="VoltSpike" type="entity" path="mvz2:projectile/EXPAND_projectile/VoltSpike" width="20" height="11" xOffset="0" yOffset="-6" />
     <model name="hell_planet_chaos" type="entity" path="mvz2:projectile/hell_planet_otherworld" width="56" height="56" xOffset="0" yOffset="-26" />
     <model name="MegaCompellingOrb" type="entity" path="mvz2:projectile/EXPAND_projectile/MegaCompellingOrb" width="32" height="32" xOffset="0" yOffset="-12" />
+    <model name="SirenNote" type="entity" path="mvz2:projectile/SirenNote" width="32" height="32" xOffset="0" yOffset="0" />
 
     <!-- Armors -->
     <model name="leather_cap" type="armor" path="mvz2:armor/leather_cap" width="36" height="14" xOffset="0" yOffset="0" />

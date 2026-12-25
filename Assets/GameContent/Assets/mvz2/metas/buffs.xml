@@ -65,6 +65,7 @@
     <buff id="glowstone_evoke" polarity="positive" level="1000" target="contraption" />
     <buff id="stun" polarity="negative" level="0" target="entity" />
     <buff id="glowstone_protected" polarity="positive" level="3000" target="contraption" />
+    <buff id="siren_song" polarity="negative" level="1000" target="contraption" />
     <buff id="punchton_achievement" polarity="none" level="5000" target="enemy" />
     <buff id="tnt_ignited" polarity="none" level="3000" target="contraption" />
     <buff id="tnt_charged" polarity="positive" level="1000" target="contraption" />
