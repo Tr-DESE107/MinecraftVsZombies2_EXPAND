@@ -27,10 +27,14 @@ namespace MVZ2.GameContent.Contraptions
             InitShootTimer(entity);
             SetEvocationTimer(entity, new FrameTimer(120));
             SetRepeatTimer(entity, new FrameTimer(15));
+            SetTriggerCooldownTimer(entity, new FrameTimer(0)); // 初始化为0，放下立即可触发
         }
         protected override void UpdateAI(Entity entity)
         {
             base.UpdateAI(entity);
+            // 更新触发冷却计时器(参考木制/石制投掷器)
+            var cooldownTimer = GetTriggerCooldownTimer(entity);
+            cooldownTimer?.Run(entity.GetAttackSpeed());
             if (!entity.IsEvoked())
             {
                 ShootTick(entity);
@@ -49,6 +53,37 @@ namespace MVZ2.GameContent.Contraptions
             else
             {
                 EvokedUpdate(entity);
+            }
+        }
+        public override bool CanTrigger(Entity entity)
+        {
+            // 触发冷却中无法触发
+            var cooldownTimer = GetTriggerCooldownTimer(entity);
+            if (cooldownTimer != null && !cooldownTimer.Expired)
+                return false;
+            return base.CanTrigger(entity);
+        }
+        protected override void OnTrigger(Entity entity)
+        {
+            base.OnTrigger(entity);
+
+            // 触发后立刻发射两发脉冲箭(上下错开防重叠)
+            for (int i = 0; i < TRIGGER_PULSE_ARROW_COUNT; i++)
+            {
+                var param = entity.GetShootParams();
+                param.projectileID = VanillaProjectileID.PulseArrow;
+                var offset = entity.GetShotOffset();
+                param.position = entity.Position + offset + Vector3.up * ((i - 0.5f) * 2 * TRIGGER_PULSE_ARROW_SPREAD);
+                entity.TriggerAnimation("Shoot");
+                entity.ShootProjectile(param);
+            }
+            entity.PlaySound(VanillaSoundID.launch);
+
+            // 重置触发冷却计时器
+            var cooldownTimer = GetTriggerCooldownTimer(entity);
+            if (cooldownTimer != null)
+            {
+                cooldownTimer.ResetTime(TRIGGER_COOLDOWN);
             }
         }
         public override Entity? Shoot(Entity entity)
@@ -149,6 +184,14 @@ namespace MVZ2.GameContent.Contraptions
         public static void SetRepeatCount(Entity entity, int count) => entity.SetBehaviourField(PROP_REPEAT_COUNT, count);
 
         public const int REPEAT_COUNT = 2;
+        // 触发冷却(参考木制投掷器 120 帧)
+        public const int TRIGGER_COOLDOWN = 120;
+        // 触发发射的脉冲箭数量与上下散布
+        public const int TRIGGER_PULSE_ARROW_COUNT = 2;
+        public const float TRIGGER_PULSE_ARROW_SPREAD = 10f;
+        private static readonly VanillaEntityPropertyMeta<FrameTimer> PROP_TRIGGER_COOLDOWN_TIMER = new VanillaEntityPropertyMeta<FrameTimer>("TriggerCooldownTimer");
+        private static FrameTimer? GetTriggerCooldownTimer(Entity entity) => entity.GetBehaviourField<FrameTimer>(PROP_TRIGGER_COOLDOWN_TIMER);
+        private static void SetTriggerCooldownTimer(Entity entity, FrameTimer timer) => entity.SetBehaviourField(PROP_TRIGGER_COOLDOWN_TIMER, timer);
         public static readonly VanillaEntityPropertyMeta<FrameTimer> PROP_EVOCATION_TIMER = new VanillaEntityPropertyMeta<FrameTimer>("EvocationTimer");
         public static readonly VanillaEntityPropertyMeta<FrameTimer> PROP_REPEAT_TIMER = new VanillaEntityPropertyMeta<FrameTimer>("RepeatTimer");
         public static readonly VanillaEntityPropertyMeta<int> PROP_REPEAT_COUNT = new VanillaEntityPropertyMeta<int>("RepeatCount");
