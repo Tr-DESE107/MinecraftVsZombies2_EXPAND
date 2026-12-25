@@ -2062,6 +2062,7 @@
             <spawn id="mvz2:zombie_cat" />
             <spawn id="mvz2:bubble_gun_gurgle" />
             <spawn id="mvz2:SnorkelZombie" />
+            <spawn id="mvz2:CoralArmoredDrowned" />
         </spawns>
     </stage>
     <stage id="mountain_3" name="妖怪之山" dayNumber="3">
@@ -2106,6 +2107,7 @@
             <spawn id="mvz2:hookshot_drowned" />
             <spawn id="mvz2:SnorkelZombie" />
             <spawn id="mvz2:ZombieNautilusJockey" />
+            <spawn id="mvz2:CoralArmoredDrowned" />
         </spawns>
     </stage>
     <stage id="mountain_5" name="妖怪之山" dayNumber="5">
@@ -2129,6 +2131,7 @@
             <spawn id="mvz2:hookshot_drowned" />
             <spawn id="mvz2:SnorkelZombie" />
             <spawn id="mvz2:SquidDrowned" />
+            <spawn id="mvz2:CoralArmoredDrowned" />
         </spawns>
     </stage>
     <stage id="mountain_6" name="妖怪之山" dayNumber="6" needBlueprints="false" type="minigame" music="mvz2:minigame">
@@ -2141,9 +2144,12 @@
             <talk type="map" value="mvz2:mountain_6_map" />
         </talks>
         <conveyor>
-            <entry id="mvz2:lily_pad" count="4" />
+            <entry id="mvz2:lily_pad" count="6" />
             <entry id="mvz2:ejector" count="6" />
             <entry id="mvz2:teleporter" count="6" />
+            <entry id="mvz2:ElectricShockCore" count="8" />
+            <entry id="mvz2:obsidian" count="4" />
+            <entry id="mvz2:giant_stone" count="2" />
         </conveyor>
         <clear pickupModel="mvz2:entity.blueprint_pickup" pickupContentID="mvz2:freezenser" />
         <spawns flags="2">
@@ -2153,12 +2159,15 @@
             <spawn id="mvz2:diamond_helmetted_zombie" />
             <spawn id="mvz2:SnorkelZombie" />
             <spawn id="mvz2:ZombieNautilusJockey" />
+            <spawn id="mvz2:ZombieNautilus" />
             <spawn id="mvz2:SquidDrowned" />
+            <spawn id="mvz2:CoralArmoredDrowned" />
+            <spawn id="mvz2:MegaMutantDrowned" />
         </spawns>
         <time firstWave="1" />
         <properties>
             <bool name="noEnergy" value="true" />
-            <int name="wavesPerFlag" value="7" />
+            <int name="wavesPerFlag" value="10" />
             <bool name="teleporter_evocation_disabled" value="true" />
         </properties>
     </stage>
@@ -2178,6 +2187,10 @@
             <spawn id="mvz2:bubble_gun_gurgle" />
             <spawn id="mvz2:zombinator" />
             <spawn id="mvz2:SnorkelZombie" />
+            <spawn id="mvz2:CoralArmoredDrowned" />
+            <spawn id="mvz2:SquidDrowned" />
+            <spawn id="mvz2:ZombieNautilus" />
+            <spawn id="mvz2:ZombieNautilusJockey" />
             <fixedSpawn id="mvz2:zombinator" wave="6" count="1" />
         </spawns>
     </stage>
@@ -2200,6 +2213,11 @@
             <spawn id="mvz2:skeleton_statue" />
             <spawn id="mvz2:zombinator" />
             <spawn id="mvz2:SnorkelZombie" />
+            <spawn id="mvz2:SquidDrowned" />
+            <spawn id="mvz2:ZombieNautilus" />
+            <spawn id="mvz2:ZombieNautilusJockey" />
+            <spawn id="mvz2:Siren" />
+            <spawn id="mvz2:MutantDrowned" />
         </spawns>
     </stage>
     <stage id="mountain_9" name="妖怪之山" dayNumber="9">
@@ -2221,6 +2239,8 @@
             <spawn id="mvz2:emperor_zombie" />
             <spawn id="mvz2:axolotl_suit" />
             <spawn id="mvz2:SnorkelZombie" />
+            <spawn id="mvz2:SquidDrowned" />
+            <spawn id="mvz2:CoralArmoredDrowned" />
             <fixedSpawn id="mvz2:axolotl_suit" wave="11" count="1" />
             <fixedSpawn id="mvz2:axolotl_suit" wave="20" count="1" />
         </spawns>
@@ -2245,6 +2265,12 @@
             <spawn id="mvz2:zombinator" />
             <spawn id="mvz2:axolotl_suit" />
             <spawn id="mvz2:SnorkelZombie" />
+            <spawn id="mvz2:SquidDrowned" />
+            <spawn id="mvz2:ZombieNautilus" />
+            <spawn id="mvz2:ZombieNautilusJockey" />
+            <spawn id="mvz2:Siren" />
+            <spawn id="mvz2:MegaMutantDrowned" />
+            <spawn id="mvz2:CoralArmoredDrowned" />
         </spawns>
     </stage>
     <stage id="mountain_11" name="妖怪之山" dayNumber="11" type="boss" needBlueprints="false" music="mvz2:mountain_final">
@@ -2265,6 +2291,7 @@
             <entry id="mvz2:freezenser" count="7" />
             <entry id="mvz2:autotrap" count="4" />
             <entry id="mvz2:nesting_tnt" count="3" minCount="0" />
+            <entry id="mvz2:ElectricShockCore" count="1" />
         </conveyor>
         <clear pickupModel="mvz2:entity.money_chest" />
         <spawns flags="2" pointsMultiplier="3">
@@ -2277,6 +2304,8 @@
             <spawn id="mvz2:zombinator" />
             <spawn id="mvz2:axolotl_suit" />
             <spawn id="mvz2:SnorkelZombie" />
+            <spawn id="mvz2:ZombieNautilus" />
+            <spawn id="mvz2:ZombieNautilusJockey" />
         </spawns>
         <time firstWave="1" />
         <properties>

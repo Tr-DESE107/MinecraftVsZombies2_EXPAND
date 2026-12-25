@@ -2831,7 +2831,7 @@
             <properties>
                 <bool name="mvz2:canDeactive" value="false" />
                 <bool name="mvz2:defensive" value="true" />
-                <float name="mvz2:maxHealth" value="8000" />
+                <float name="mvz2:maxHealth" value="4000" />
                 <vector3 name="mvz2:size" x="58" y="58" z="58" />
                 <bool name="mvz2:instantEvoke" value="false" />
                 <bool name="mvz2:no_evoke" value="true" />
@@ -5409,7 +5409,6 @@
             </properties>
         </entity>
         <entity template="drowned" id="CoralArmoredDrowned" name="珊瑚装甲溺尸" deathMessage="沉入海底">
-            <behaviours includeSelf="false"/>
             <unlock>
                 <condition required="mvz2:level.mountain_1" />
             </unlock>
@@ -5427,7 +5426,6 @@
         </entity>
 
         <entity template="drowned" id="MegaCoralArmoredDrowned" name="超级珊瑚装甲溺尸" deathMessage="沉入海底">
-            <behaviours includeSelf="false"/>
             <unlock>
                 <condition required="mvz2:level.mountain_3" />
             </unlock>

@@ -576,6 +576,11 @@
         <terrain water="true"/>
         <weight base="3000" />
     </entry>
+    <entry id="CoralArmoredDrowned" entity="mvz2:CoralArmoredDrowned">
+        <spawn level="3" />
+        <terrain water="true"/>
+        <weight base="3000" />
+    </entry>
     <entry id="SnorkelZombie" entity="mvz2:SnorkelZombie">
         <spawn level="2" />
         <terrain water="true"/>
@@ -613,7 +618,7 @@
         <weight base="1250" />
     </entry>
     <entry id="MegaMutantDrowned" entity="mvz2:MegaMutantDrowned" noEndless="true">
-        <spawn level="10" minWave="10" />
+        <spawn level="12" minWave="10" />
         <terrain water="true" />
         <weight base="1000" />
     </entry>

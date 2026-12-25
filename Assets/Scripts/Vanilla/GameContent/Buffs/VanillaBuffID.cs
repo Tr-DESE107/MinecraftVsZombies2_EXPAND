@@ -405,6 +405,8 @@ namespace MVZ2.GameContent.Buffs
             public const string CoralPowered = "CoralPowered";
             public const string MegaMutantRated = "MegaMutantRated";
             public const string Pulse = "Pulse";
+            public const string CoralDamageReduction = "CoralDamageReduction";
+            public const string CoralArmoredRated = "CoralArmoredRated";
 
         }
         public static class Obstacle
@@ -865,6 +867,8 @@ namespace MVZ2.GameContent.Buffs
             public static readonly NamespaceID CoralPowered = Get(VanillaBuffNames.Enemy.CoralPowered);
             public static readonly NamespaceID MegaMutantRated = Get(VanillaBuffNames.Enemy.MegaMutantRated);
             public static readonly NamespaceID Pulse = Get(VanillaBuffNames.Enemy.Pulse);
+            public static readonly NamespaceID CoralDamageReduction = Get(VanillaBuffNames.Enemy.CoralDamageReduction);
+            public static readonly NamespaceID CoralArmoredRated = Get(VanillaBuffNames.Enemy.CoralArmoredRated);
 
 
         }
