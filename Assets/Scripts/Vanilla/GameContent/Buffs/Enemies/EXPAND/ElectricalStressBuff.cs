@@ -78,6 +78,9 @@ namespace MVZ2.GameContent.Buffs.Enemies
         {
             if (!entity.IsESEnabled())
                 return;
+            // 脉冲效果：拥有脉冲 buff 的实体受到的 ES ×2(含瞬时击穿判定用的施加电压)
+            if (entity.HasBuff<PulseBuff>())
+                vApp *= PulseBuff.STRESS_MULTIPLIER;
             var buff = entity.GetFirstBuff<ElectricalStressBuff>();
             // 过压损坏态期间完全忽略新的电击：不累积、不刷新计时，损坏态是一个从头再来的固定周期
             if (buff != null && buff.GetProperty<FrameTimer>(PROP_BREAKDOWN_TIMER) != null)

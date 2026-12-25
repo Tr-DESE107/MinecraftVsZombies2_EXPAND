@@ -345,6 +345,14 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: -0.14
       objectReference: {fileID: 0}
+    - target: {fileID: 779250927914720806, guid: a2a566a7ce07850428f426c3406edea6, type: 3}
+      propertyPath: sprites.Array.data[0]
+      value: 
+      objectReference: {fileID: -1406688418, guid: 591c7277f3ee7d44f97238ba73a0b78e, type: 3}
+    - target: {fileID: 779250927914720806, guid: a2a566a7ce07850428f426c3406edea6, type: 3}
+      propertyPath: sprites.Array.data[1]
+      value: 
+      objectReference: {fileID: 748793483, guid: 591c7277f3ee7d44f97238ba73a0b78e, type: 3}
     - target: {fileID: 2032583007545426858, guid: a2a566a7ce07850428f426c3406edea6, type: 3}
       propertyPath: m_Sprite
       value: 
@@ -441,6 +449,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7324147147550593578, guid: a2a566a7ce07850428f426c3406edea6, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -1406688418, guid: 591c7277f3ee7d44f97238ba73a0b78e, type: 3}
     - target: {fileID: 7970115725811556222, guid: a2a566a7ce07850428f426c3406edea6, type: 3}
       propertyPath: sprites.Array.data[0]
       value: 
@@ -448,7 +460,7 @@ PrefabInstance:
     - target: {fileID: 7970115725811556222, guid: a2a566a7ce07850428f426c3406edea6, type: 3}
       propertyPath: sprites.Array.data[1]
       value: 
-      objectReference: {fileID: -261047635, guid: c0d00853d369d924eadbb448ae19a54b, type: 3}
+      objectReference: {fileID: 1573411697, guid: c0d00853d369d924eadbb448ae19a54b, type: 3}
     - target: {fileID: 8157484784736471086, guid: a2a566a7ce07850428f426c3406edea6, type: 3}
       propertyPath: m_IsActive
       value: 1

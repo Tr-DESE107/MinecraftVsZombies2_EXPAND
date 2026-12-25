@@ -404,6 +404,7 @@ namespace MVZ2.GameContent.Buffs
             public const string ElectricalStress = "ElectricalStress";
             public const string CoralPowered = "CoralPowered";
             public const string MegaMutantRated = "MegaMutantRated";
+            public const string Pulse = "Pulse";
 
         }
         public static class Obstacle
@@ -863,6 +864,7 @@ namespace MVZ2.GameContent.Buffs
             public static readonly NamespaceID ElectricalStress = Get(VanillaBuffNames.Enemy.ElectricalStress);
             public static readonly NamespaceID CoralPowered = Get(VanillaBuffNames.Enemy.CoralPowered);
             public static readonly NamespaceID MegaMutantRated = Get(VanillaBuffNames.Enemy.MegaMutantRated);
+            public static readonly NamespaceID Pulse = Get(VanillaBuffNames.Enemy.Pulse);
 
 
         }

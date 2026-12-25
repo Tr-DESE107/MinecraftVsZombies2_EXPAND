@@ -329,7 +329,7 @@ PrefabInstance:
     - target: {fileID: 7970115725811556222, guid: a2a566a7ce07850428f426c3406edea6, type: 3}
       propertyPath: sprites.Array.data[1]
       value: 
-      objectReference: {fileID: -149224281, guid: 7af64587a24633e4bba609954526c216, type: 3}
+      objectReference: {fileID: 2105964785, guid: 7af64587a24633e4bba609954526c216, type: 3}
     - target: {fileID: 8365785606802476641, guid: a2a566a7ce07850428f426c3406edea6, type: 3}
       propertyPath: m_Sprite
       value: 

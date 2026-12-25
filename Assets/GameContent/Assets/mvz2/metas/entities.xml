@@ -1144,7 +1144,7 @@
                 <float name="mvz2:range" value="200" />
                 <float name="mvz2:damage" value="80" />
                 <float name="mvz2:attackSpeed" value="1.5" />
-                <float name="mvz2:ES_Attack" value="160" />
+                <float name="mvz2:ES_Attack" value="100" />
                 <bool name="mvz2:blocksJump" value="true" />
                 <id name="mvz2:shell" value="mvz2:metal" />
                 <id name="mvz2:placeSound" value="mvz2:tesla_construction" />
@@ -1409,6 +1409,9 @@
                 <id name="mvz2:placement" value="mvz2:fusion" />
                 <idArray name="mvz2:fusionTargets" value="mvz2:EXPANDispenser_Silvenser mvz2:EXPANDispenser_Dispenser mvz2:EXPANDispenser_Drivenser mvz2:EXPANDispenser_Pistenser mvz2:EXPANDispenser_Poisonser mvz2:EXPANDispenser_SmallDispenser mvz2:EXPANDispenser_Splitenser mvz2:EXPANDispenser_Totenser mvz2:EXPANDispenser_Triplenser" />
                 <id name="mvz2:fusionResult" value="mvz2:EXPANDispenser" />
+
+                <int name="mvz2:triggerCost" value="25" />
+                <bool name="mvz2:triggerActive" value="true" />
             </properties>
         </entity>
         <entity template="dispenser" id="beacon" name="信标" tooltip="向六个方向发射手里剑">
@@ -3220,15 +3223,6 @@
                 <int name="mvz2:teleporter_cost" value="-100" />
             </properties>
         </entity>
-
-        <!--EXPAND 电学系统：珊瑚号动力甲，佩戴珊瑚头盔开启电学计算(额定工作区增益/过压损坏态需实现 IElectricalStressBehaviour 定制)-->
-        <entity template="zombie" id="CoralPowerArmorZombie" name="珊瑚号动力甲" deathMessage="过压损坏，甲壳报废">
-            <properties>
-                <id name="mvz2:starting_armor" value="mvz2:CoralHelmet" />
-                <int name="mvz2:cost" value="125" />
-            </properties>
-        </entity>
-
 
         <!-- Halloween Enemies -->
         <entity template="Skeleton_Exp" id="skeleton" name="骷髅" deathMessage="被射成刺猬了！">
@@ -5366,7 +5360,7 @@
                 <int name="mvz2:vehicleInteraction" value="2" />
                 <bool name="mvz2:immune_slowing" value="true" />
 
-                <!--EXPAND 电学系统：累积击穿 1000 ES / 瞬时击穿 500 ES / 漏电 60 ES/s / 损坏态 300 帧-->
+                <!--累积击穿 ES_BreakdownVoltage / 瞬时击穿 ES_InstantThreshold / 每秒漏电 ES_LeakRate / 损坏态 ES_BreakdownDuration 帧-->
                 <bool name="mvz2:ES_Enabled" value="true" />
                 <float name="mvz2:ES_BreakdownVoltage" value="1000" />
                 <float name="mvz2:ES_InstantThreshold" value="500" />
@@ -5412,6 +5406,34 @@
                 <id name="mvz2:deathSound" value="mvz2:drowned_death" />
                 <int name="mvz2:waterInteraction" value="3" />
                 <float name="mvz2:maxHealth" value="165" />
+            </properties>
+        </entity>
+        <entity template="drowned" id="CoralArmoredDrowned" name="珊瑚装甲溺尸" deathMessage="沉入海底">
+            <behaviours includeSelf="false"/>
+            <unlock>
+                <condition required="mvz2:level.mountain_1" />
+            </unlock>
+            <properties>
+                <int name="mvz2:cost" value="50" />
+                <float name="mvz2:maxHealth" value="1100" />
+
+                <!--累积击穿 ES_BreakdownVoltage / 瞬时击穿 ES_InstantThreshold / 每秒漏电 ES_LeakRate / 损坏态 ES_BreakdownDuration 帧-->
+                <bool name="mvz2:ES_Enabled" value="true" />
+                <float name="mvz2:ES_BreakdownVoltage" value="600" />
+                <float name="mvz2:ES_InstantThreshold" value="200" />
+                <float name="mvz2:ES_LeakRate" value="15" />
+                <int name="mvz2:ES_BreakdownDuration" value="300" />
+            </properties>
+        </entity>
+
+        <entity template="drowned" id="MegaCoralArmoredDrowned" name="超级珊瑚装甲溺尸" deathMessage="沉入海底">
+            <behaviours includeSelf="false"/>
+            <unlock>
+                <condition required="mvz2:level.mountain_3" />
+            </unlock>
+            <properties>
+                <int name="mvz2:cost" value="50" />
+                <int name="mvz2:teleporter_cost" value="-25" />
             </properties>
         </entity>
 

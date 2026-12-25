@@ -210,7 +210,7 @@ TextureImporter:
       name: SnorkelZombie_4
       rect:
         serializedVersion: 2
-        x: 1
+        x: 0
         y: 2
         width: 19
         height: 36
@@ -231,7 +231,7 @@ TextureImporter:
       name: SnorkelZombie_5
       rect:
         serializedVersion: 2
-        x: 39
+        x: 41
         y: 2
         width: 16
         height: 39
@@ -252,7 +252,7 @@ TextureImporter:
       name: SnorkelZombie_6
       rect:
         serializedVersion: 2
-        x: 57
+        x: 59
         y: 1
         width: 36
         height: 40
@@ -265,6 +265,27 @@ TextureImporter:
       bones: []
       spriteID: f8a97b6ecb16c70438cf1a6b08b3f18f
       internalID: 197754928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnorkelZombie_8
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 2
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de9169b5e3f06c54e8af20ba0f33dd23
+      internalID: 2105964785
       vertices: []
       indices: 
       edges: []
@@ -288,6 +309,7 @@ TextureImporter:
       SnorkelZombie_5: -149224281
       SnorkelZombie_6: -339215445
       SnorkelZombie_7: 197754928
+      SnorkelZombie_8: 2105964785
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

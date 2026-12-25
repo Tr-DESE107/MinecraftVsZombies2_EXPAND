@@ -428,8 +428,8 @@ namespace MVZ2Logic.Entities
             entity.SetProperty(ES_BREAKDOWN_DURATION, value);
         }
 
-        // 器械被电伤害短路的 V_app 阈值(ES)，<=0 表示免疫短路，默认 200
-        public static readonly PropertyMeta<float> ES_SHORT_CIRCUIT_THRESHOLD = Get<float>("es_short_circuit_threshold", 200);
+        // 器械被电伤害短路的 V_app 阈值(ES)，<=0 表示免疫短路
+        public static readonly PropertyMeta<float> ES_SHORT_CIRCUIT_THRESHOLD = Get<float>("es_short_circuit_threshold", 100);
         public static float GetESShortCircuitThreshold(this EntityDefinition definition)
         {
             return definition.GetProperty<float>(ES_SHORT_CIRCUIT_THRESHOLD);
