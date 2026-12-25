@@ -5,6 +5,7 @@ using System.Linq;
 using MVZ2.GameContent.Areas;
 using MVZ2.GameContent.Artifacts;
 using MVZ2.GameContent.Buffs.Entities;
+using MVZ2.GameContent.Buffs.Enemies;
 using MVZ2.GameContent.Customize;
 using MVZ2.GameContent.Enemies;
 using MVZ2.GameContent.HeldItems;
@@ -160,6 +161,7 @@ namespace MVZ2.GameContent.Contraptions
                     var entity = teleporter.Spawn(memberDefinition, grid.GetEntityPosition());
                     if (entity != null)
                     {
+                        CheckAquaticEnemy(entity, grid);
                         entity.AddBuff<TeleporterTeleportDownBuff>();
                         entity.DestroyConflictGridEntities();
                     }
@@ -216,6 +218,17 @@ namespace MVZ2.GameContent.Contraptions
                 e.AddBuff<TeleporterTeleportDownBuff>();
                 e.PlaySound(VanillaSoundID.teleportDown);
             });
+        }
+        // 传送怪物到水面格时，若怪物本身不能在水面漂浮(非 FLOAT 水面交互)，则挂小船 buff 使其能在水面通行
+        // (类比器械分支的 CheckAquatic 自动垫睡莲)
+        public static void CheckAquaticEnemy(Entity entity, LawnGrid grid)
+        {
+            if (!grid.IsWater())
+                return;
+            if (entity.GetWaterInteraction() == WaterInteraction.FLOAT)
+                return;
+            if (!entity.HasBuff<BoatBuff>())
+                entity.AddBuff<BoatBuff>();
         }
         public static TeleporterTeamLevelData CreateDefaultTeleporterTeam()
         {
