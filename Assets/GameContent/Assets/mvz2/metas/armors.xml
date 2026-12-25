@@ -309,7 +309,7 @@
             </behaviours>
             <props>
                 <id name="mvz2:shell" value="mvz2:leather" />
-                <float name="mvz2:maxHealth" value="370" />
+                <float name="mvz2:maxHealth" value="1000" />
                 <float name="mvz2:ES_BreakdownVoltage" value="100" />
                 <float name="mvz2:ES_InstantThreshold" value="50" />
                 <float name="mvz2:ES_LeakRate" value="10" />

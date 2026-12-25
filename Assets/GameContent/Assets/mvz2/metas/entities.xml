@@ -435,7 +435,7 @@
 
         <WitherSkeleton_Exp type="2" parent="humanoid">
             <properties>
-                <id name="mvz2:shell" value="mvz2:nether" />
+                <id name="mvz2:shell" value="mvz2:wither_bone" />
                 <id name="mvz2:crySound" value="mvz2:wither_skeleton_cry" />
                 <id name="mvz2:hitSound" value="mvz2:bone_hit" />
                 <id name="mvz2:deathSound" value="mvz2:wither_skeleton_death" />
@@ -446,7 +446,7 @@
 
         <WINtherSkeleton_Exp type="2" parent="humanoid">
             <properties>
-                <id name="mvz2:shell" value="mvz2:nether" />
+                <id name="mvz2:shell" value="mvz2:wither_bone" />
                 <id name="mvz2:crySound" value="mvz2:wither_skeleton_cry" />
                 <id name="mvz2:hitSound" value="mvz2:bone_hit" />
                 <id name="mvz2:deathSound" value="mvz2:wither_skeleton_death" />
@@ -1144,7 +1144,7 @@
                 <float name="mvz2:range" value="200" />
                 <float name="mvz2:damage" value="80" />
                 <float name="mvz2:attackSpeed" value="1.5" />
-                <float name="mvz2:ES_Attack" value="200" />
+                <float name="mvz2:ES_Attack" value="160" />
                 <bool name="mvz2:blocksJump" value="true" />
                 <id name="mvz2:shell" value="mvz2:metal" />
                 <id name="mvz2:placeSound" value="mvz2:tesla_construction" />
@@ -3605,6 +3605,7 @@
             <properties>
                 <float name="mvz2:maxHealth" value="400" />
                 <int name="mvz2:cost" value="75" />
+                <int name="mvz2:CharmResistanceLevel" value="1" />
             </properties>
         </entity>
         <entity template="zombie" id="wicked_hermit_zombie" name="邪仙僵尸" deathMessage="省得找个铲子来挖坟了。">
@@ -4089,7 +4090,7 @@
                 <condition required="mvz2:level.halloween_14" />
             </unlock>
             <properties>
-                <id name="mvz2:shell" value="mvz2:nether" />
+                <id name="mvz2:shell" value="mvz2:wither_bone" />
                 <id name="mvz2:crySound" value="mvz2:wither_skeleton_cry" />
                 <id name="mvz2:hitSound" value="mvz2:bone_hit" />
                 <id name="mvz2:deathSound" value="mvz2:wither_skeleton_death" />
@@ -4113,7 +4114,7 @@
                 <float name="mvz2:speed" value="0" />
                 <float name="mvz2:maxHealth" value="425" />
                 <vector3 name="mvz2:size" x="80" y="80" z="60" />
-                <id name="mvz2:shell" value="mvz2:nether" />
+                <id name="mvz2:shell" value="mvz2:wither_bone" />
                 <id name="mvz2:shape" value="mvz2:bone_wall" />
                 <id name="mvz2:crySound" null="true" />
                 <id name="mvz2:deathSound" value="mvz2:bone_wall_destroyed" />
@@ -4336,7 +4337,8 @@
                 <vector3 name="mvz2:size" x="64" y="64" z="64" />
                 <vector3 name="mvz2:shotOffset" x="10" y="10" z="0" />
                 <vector3 name="mvz2:shotVelocity" x="10" y="0" z="0" />
-                <id name="mvz2:shell" value="mvz2:nether" />
+                <id name="mvz2:shell" value="mvz2:apparition" />
+                <bool name="mvz2:immune_fire" value="true" />
                 <id name="mvz2:shape" value="mvz2:ghast" />
                 <id name="mvz2:projectileId" value="mvz2:BigFireCharge" />
                 <id name="mvz2:crySound" value="mvz2:ghast_cry" />
@@ -4388,7 +4390,7 @@
             <properties>
                 <int name="mvz2:cost" value="50" />
                 <int name="mvz2:waterInteraction" value="2" />
-                <id name="mvz2:shell" value="mvz2:nether" />
+                <id name="mvz2:shell" value="mvz2:wither_bone" />
                 <id name="mvz2:crySound" value="mvz2:wither_skeleton_cry" />
                 <id name="mvz2:hitSound" value="mvz2:bone_hit" />
                 <id name="mvz2:deathSound" value="mvz2:wither_skeleton_death" />
@@ -4405,7 +4407,7 @@
                 <id name="mvz2:starting_armor" value="mvz2:leather_cap" />
                 <int name="mvz2:cost" value="75" />
                 <int name="mvz2:waterInteraction" value="2" />
-                <id name="mvz2:shell" value="mvz2:nether" />
+                <id name="mvz2:shell" value="mvz2:wither_bone" />
                 <id name="mvz2:crySound" value="mvz2:wither_skeleton_cry" />
                 <id name="mvz2:hitSound" value="mvz2:bone_hit" />
                 <id name="mvz2:deathSound" value="mvz2:wither_skeleton_death" />
@@ -4422,7 +4424,7 @@
                 <id name="mvz2:starting_armor" value="mvz2:iron_helmet" />
                 <int name="mvz2:cost" value="125" />
                 <int name="mvz2:waterInteraction" value="2" />
-                <id name="mvz2:shell" value="mvz2:nether" />
+                <id name="mvz2:shell" value="mvz2:wither_bone" />
                 <id name="mvz2:crySound" value="mvz2:wither_skeleton_cry" />
                 <id name="mvz2:hitSound" value="mvz2:bone_hit" />
                 <id name="mvz2:deathSound" value="mvz2:wither_skeleton_death" />
@@ -4440,7 +4442,7 @@
                 <float name="mvz2:maxHealth" value="500" />
                 <int name="mvz2:waterInteraction" value="2" />
                 <id name="mvz2:starting_armor" value="mvz2:nether_helmet" />
-                <id name="mvz2:shell" value="mvz2:nether" />
+                <id name="mvz2:shell" value="mvz2:wither_bone" />
                 <id name="mvz2:crySound" value="mvz2:wither_skeleton_cry" />
                 <id name="mvz2:hitSound" value="mvz2:bone_hit" />
                 <id name="mvz2:deathSound" value="mvz2:wither_skeleton_death" />
@@ -4457,7 +4459,7 @@
                 <float name="mvz2:range" value="800" />
                 <vector3 name="mvz2:shotOffset" x="30" y="96" z="0" />
                 <vector3 name="mvz2:shotVelocity" x="0" y="0" z="0" />
-                <id name="mvz2:shell" value="mvz2:nether" />
+                <id name="mvz2:shell" value="mvz2:wither_bone" />
                 <id name="mvz2:projectileId" value="mvz2:compelling_orb" />
                 <id name="mvz2:crySound" value="mvz2:wither_skeleton_cry" />
                 <id name="mvz2:hitSound" value="mvz2:bone_hit" />
@@ -4478,7 +4480,7 @@
                 <float name="mvz2:range" value="800" />
                 <vector3 name="mvz2:shotOffset" x="30" y="96" z="0" />
                 <vector3 name="mvz2:shotVelocity" x="0" y="0" z="0" />
-                <id name="mvz2:shell" value="mvz2:nether" />
+                <id name="mvz2:shell" value="mvz2:wither_bone" />
                 <id name="mvz2:projectileId" value="mvz2:compelling_orb" />
                 <id name="mvz2:crySound" value="mvz2:wither_skeleton_cry" />
                 <id name="mvz2:hitSound" value="mvz2:bone_hit" />
@@ -4500,7 +4502,7 @@
                 <id name="mvz2:starting_armor" value="mvz2:nether_helmet" />
                 <id name="mvz2:starting_shield" value="mvz2:NetherBrickShield" />
                 <float name="mvz2:maxHealth" value="600" />
-                <id name="mvz2:shell" value="mvz2:nether" />
+                <id name="mvz2:shell" value="mvz2:wither_bone" />
                 <id name="mvz2:crySound" value="mvz2:wither_skeleton_cry" />
                 <id name="mvz2:deathSound" value="mvz2:wither_skeleton_death" />
                 <id name="mvz2:hitSound" value="mvz2:bone_hit" />
@@ -4518,7 +4520,7 @@
                 <id name="mvz2:starting_armor" value="mvz2:NetherVanguardHelmet" />
                 <id name="mvz2:starting_shield" value="mvz2:nether_vanguard_shield" />
                 <float name="mvz2:maxHealth" value="600" />
-                <id name="mvz2:shell" value="mvz2:nether" />
+                <id name="mvz2:shell" value="mvz2:wither_bone" />
                 <id name="mvz2:crySound" value="mvz2:wither_skeleton_cry" />
                 <id name="mvz2:deathSound" value="mvz2:wither_skeleton_death" />
                 <id name="mvz2:hitSound" value="mvz2:bone_hit" />
@@ -4542,7 +4544,7 @@
                 <float name="mvz2:maxHealth" value="400" />
                 <vector3 name="mvz2:shotOffset" x="10" y="40" z="0" />
                 <vector3 name="mvz2:shotVelocity" x="15" y="0" z="0" />
-                <id name="mvz2:shell" value="mvz2:nether" />
+                <id name="mvz2:shell" value="mvz2:wither_bone" />
                 <id name="mvz2:projectileId" value="mvz2:arrow" />
                 <id name="mvz2:crySound" value="mvz2:wither_skeleton_cry" />
                 <id name="mvz2:deathSound" value="mvz2:wither_skeleton_death" />
@@ -4563,7 +4565,7 @@
             <properties>
                 <float name="mvz2:maxHealth" value="800" />
                 <float name="mvz2:fallResistance" value="15" />
-                <id name="mvz2:shell" value="mvz2:nether" />
+                <id name="mvz2:shell" value="mvz2:wither_bone" />
                 <id name="mvz2:crySound" value="mvz2:skeleton_horse_cry" />
                 <id name="mvz2:deathSound" value="mvz2:skeleton_horse_death" />
                 <id name="mvz2:hitSound" value="mvz2:bone_hit" />
@@ -4584,13 +4586,14 @@
             <properties>
                 <float name="mvz2:maxHealth" value="450" />
 
-                <id name="mvz2:shell" value="mvz2:nether" />
+                <id name="mvz2:shell" value="mvz2:wither_bone" />
                 <id name="mvz2:crySound" value="mvz2:wither_skeleton_cry" />
                 <id name="mvz2:hitSound" value="mvz2:bone_hit" />
                 <id name="mvz2:deathSound" value="mvz2:wither_skeleton_death" />
 
                 <int name="mvz2:cost" value="275" />
                 <id name="mvz2:shape" value="mvz2:dullahan" />
+                <int name="mvz2:CharmResistanceLevel" value="1" />
             </properties>
         </entity>
 
@@ -4603,7 +4606,7 @@
                 <float name="mvz2:mass" value="-1" />
                 <float name="mvz2:speed" value="2" />
                 <float name="mvz2:range" value="40" />
-                <id name="mvz2:shell" value="mvz2:nether" />
+                <id name="mvz2:shell" value="mvz2:wither_bone" />
                 <id name="mvz2:crySound" value="mvz2:wither_skeleton_cry" />
                 <id name="mvz2:hitSound" value="mvz2:bone_hit" />
                 <id name="mvz2:deathSound" value="mvz2:wither_skeleton_death" />
@@ -4621,7 +4624,7 @@
             <properties>
                 <float name="mvz2:mass" value="-1" />
                 <float name="mvz2:speed" value="2" />
-                <id name="mvz2:shell" value="mvz2:nether" />
+                <id name="mvz2:shell" value="mvz2:wither_bone" />
                 <id name="mvz2:crySound" value="mvz2:wither_skeleton_cry" />
                 <id name="mvz2:hitSound" value="mvz2:bone_hit" />
                 <id name="mvz2:deathSound" value="mvz2:wither_skeleton_death" />
@@ -4640,7 +4643,7 @@
             </unlock>
             <properties>
                 <bool name="mvz2:flying_enemy" value="true" />
-                <id name="mvz2:shell" value="mvz2:nether" />
+                <id name="mvz2:shell" value="mvz2:wither_bone" />
                 <id name="mvz2:shape" value="mvz2:anubisand" />
                 <id name="mvz2:crySound" value="mvz2:wither_skeleton_cry" />
                 <id name="mvz2:hitSound" value="mvz2:bone_hit" />
@@ -4669,13 +4672,14 @@
                 <vector3 name="mvz2:shotOffset" x="10" y="40" z="0" />
                 <vector3 name="mvz2:shotVelocity" x="15" y="0" z="0" />
                 <id name="mvz2:projectileId" value="mvz2:arrow" />
-                <id name="mvz2:shell" value="mvz2:nether" />
+                <id name="mvz2:shell" value="mvz2:wither_bone" />
                 <id name="mvz2:crySound" value="mvz2:wither_skeleton_cry" />
                 <id name="mvz2:deathSound" value="mvz2:wither_skeleton_death" />
                 <id name="mvz2:hitSound" value="mvz2:bone_hit" />
                 <vector3 name="mvz2:size" x="38" y="103" z="38" />
                 <float name="mvz2:maxHealth" value="1200" />
                 <float name="mvz2:speed" value="0.8" />
+                <int name="mvz2:CharmResistanceLevel" value="2" />
 
                 <int name="mvz2:cost" value="225" />
             </properties>
@@ -4740,6 +4744,7 @@
                 <id name="mvz2:starting_armor" value="mvz2:leather_cap" />
                 <float name="mvz2:maxHealth" value="300" />
                 <int name="mvz2:cost" value="75" />
+                <int name="mvz2:CharmResistanceLevel" value="1" />
             </properties>
         </entity>
         <entity template="zombie" id="IronMonkZombie" name="武僧铁盔僵尸" deathMessage="洒家今日便要开荤了！">
@@ -4753,6 +4758,7 @@
                 <id name="mvz2:starting_armor" value="mvz2:iron_helmet" />
                 <float name="mvz2:maxHealth" value="300" />
                 <int name="mvz2:cost" value="125" />
+                <int name="mvz2:CharmResistanceLevel" value="1" />
             </properties>
         </entity>
         <entity template="zombie" id="FlagbearerZombie" name="掌旗僵尸" deathMessage="夺旗先登！">
@@ -4768,6 +4774,7 @@
                 <float name="mvz2:maxHealth" value="300" />
                 <float name="mvz2:damage" value="200" />
                 <float name="mvz2:speed" value="1.5" />
+                <int name="mvz2:CharmResistanceLevel" value="1" />
             </properties>
         </entity>
 
@@ -4781,6 +4788,7 @@
                 <float name="mvz2:maxHealth" value="1236" />
                 <float name="mvz2:damage" value="100" />
                 <float name="mvz2:speed" value="0.75" />
+                <int name="mvz2:CharmResistanceLevel" value="1" />
             </properties>
         </entity>
 
@@ -5238,7 +5246,7 @@
                 <float name="mvz2:WaterFloatThreshold" value="0.9" />
                 <float name="mvz2:maxAttackHeight" value="80" />
                 <float name="mvz2:maxHealth" value="350" />
-                <id name="mvz2:starting_armor" value="mvz2:RustedIronHelmet" />
+                <id name="mvz2:starting_armor" value="mvz2:CoralHelmet" />
             </properties>
         </entity>
 
@@ -5760,6 +5768,7 @@
                 <float name="mvz2:range" value="200" />
                 <float name="mvz2:speed" value="1" />
                 <id name="mvz2:shell" value="mvz2:metal" />
+                <bool name="mvz2:immune_fire" value="true" />
                 <vector3 name="mvz2:shotOffset" x="20" y="50" z="0" />
 
                 <bool name="mvz2:isLightSource" value="true" />
@@ -7135,8 +7144,6 @@
             </behaviours>
             <properties>
                 <bool name="mvz2:pointToDirection" value="true" />
-                <!--EXPAND 电学系统：常态不带电不结算，挂 ElectrifiedBuff 后追加的电伤按此施加电压结算-->
-                <float name="mvz2:ES_Attack" value="100" />
                 <vector3 name="mvz2:size" x="32" y="6" z="6" />
                 <idArray name="mvz2:damageEffects" value="mvz2:slice" />
             </properties>
@@ -7780,7 +7787,6 @@
             </behaviours>
             <properties>
                 <bool name="mvz2:pointToDirection" value="true" />
-                <float name="mvz2:ES_Attack" value="100" />
                 <vector3 name="mvz2:size" x="32" y="6" z="2" />
                 <idArray name="damageEffects" value="mvz2:slice" />
             </properties>
@@ -7792,7 +7798,6 @@
             </behaviours>
             <properties>
                 <bool name="mvz2:pointToDirection" value="true" />
-                <float name="mvz2:ES_Attack" value="100" />
                 <vector3 name="mvz2:size" x="32" y="6" z="2" />
                 <idArray name="damageEffects" value="mvz2:slice" />
             </properties>

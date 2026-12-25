@@ -836,6 +836,13 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0950d98e570bc66438a102ab0624761a
+    m_Address: mvz2:mobile_blueprint/leather_capped_drowned
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 0956cac1579b9f0488f0d2efa60181e8
     m_Address: mvz2:dragon/growl3
     m_ReadOnly: 0
@@ -7435,6 +7442,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 536c8dae48cd7124e9bebea251051893
+    m_Address: mvz2:mobile_blueprint/ZombieNautilusJockey
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 536e279bce921ab42bd87878a76e37b0
     m_Address: mvz2:units/humanoid/axolotl_suit_pilot
     m_ReadOnly: 0
@@ -7525,6 +7539,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 543eea1f886e9f24aab42f66a8437856
+    m_Address: mvz2:mobile_blueprint/ZombieNautilus
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 54451624a393f614ab0caaa5a734d505
     m_Address: mvz2:entity/zombinator/cry2
@@ -8360,6 +8381,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 5da060fd0c18d944a99a8898f32280b2
     m_Address: mvz2:entity/EXPAND_Enemy/C2/BloodlustHostZombie
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5da15949e04fe9f4488173159f6caeb0
+    m_Address: mvz2:mobile_blueprint/SnorkelZombie
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -10372,6 +10400,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sound
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 77ccb76f7120a2e48b14b17153742646
+    m_Address: mvz2:mobile_blueprint/iron_helmetted_drowned
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 77d80d60e19bffa44b0283a7f2dbb817
     m_Address: mvz2:projectile/EXPAND_projectile/RocketBullet
@@ -12612,6 +12647,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 90c41dc53ceb5f64488b1f8f233f6dc1
+    m_Address: mvz2:mobile_blueprint/SquidDrowned
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 90cdf51226cc1614bbad8b8d4c8c8b6c
     m_Address: mvz2:entity/terror/terror_death
     m_ReadOnly: 0
@@ -13951,6 +13993,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: a01ab9154c5b1eb4cb185b91c9b505ec
     m_Address: mvz2:options/HeavyWeaponBulletUpgrade
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: a02961fab836d064dbc498b20ffc431d
+    m_Address: mvz2:mobile_blueprint/MegaMutantDrowned
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -16391,6 +16440,13 @@ MonoBehaviour:
     - Main
     - Model
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: bcfdbf6cb086abd4d89abd4487d0e3fa
+    m_Address: mvz2:entity/projectile/EXPAND_projectiles/VoltSpike
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: bd020c04ecf41f542b2e72b0e73bf3d7
     m_Address: mvz2:mainmenu/gold_name_shine
     m_ReadOnly: 0
@@ -18407,6 +18463,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: d427b3190c0b44a4eb6abba06fa5708a
+    m_Address: mvz2:mobile_blueprint/MutantDrowned
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: d4329f3886884fe4cb949dcdd8ec8e10
     m_Address: mvz2:level/dream/EXPAND/DreamNightGround
     m_ReadOnly: 0
@@ -19016,6 +19079,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dc23b511f993e8a43ac00e5c2c85fa84
+    m_Address: mvz2:projectile/EXPAND_projectile/VoltSpike
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: dc26b901fcd7d3b4b9260e080c77f695
     m_Address: mvz2:artifacts/lily_platform
     m_ReadOnly: 0
@@ -19123,6 +19193,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: dd9359faba258ba42ac7467d732aa8ae
     m_Address: mvz2:curses/red_dragons_scale
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: dda23430b00fc8149bf1a43ada87544a
+    m_Address: mvz2:mobile_blueprint/drowned
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -19921,6 +19998,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: e79a71af8e1a608428bbe953db26c4d2
     m_Address: mvz2:ui/almanac/EXPAND_Tag/EXPAND_EnemyCategory
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: e7b623f736339a3459c69022a4e86a8e
+    m_Address: mvz2:mobile_blueprint/Siren
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main

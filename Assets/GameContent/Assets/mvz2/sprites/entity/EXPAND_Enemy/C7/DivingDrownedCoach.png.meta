@@ -269,6 +269,27 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: DivingDrownedCoach_7
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 38
+        width: 19
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ccdf3cb7f7fd2e4c9735d24df65ad01
+      internalID: 883618710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     physicsShape: []
     bones: []
@@ -280,6 +301,7 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
+      DivingDrownedCoach_7: 883618710
       DivingDrownedGuide_0: -1670154941
       DivingDrownedGuide_1: 1698998314
       DivingDrownedGuide_2: -136107789

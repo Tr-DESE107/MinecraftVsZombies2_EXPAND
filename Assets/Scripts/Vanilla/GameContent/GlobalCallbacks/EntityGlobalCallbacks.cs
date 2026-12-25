@@ -135,15 +135,19 @@ namespace MVZ2.GameContent.GlobalCallbacks
             ApplyElectricalStress(output);
         }
         // 电学应力结算：只有带 LIGHTNING 效果的伤害才结算施加电压 V_app
-        // 飞刀常态不带电(无 LIGHTNING 伤害)，挂 ElectrifiedBuff 后追加的电伤才结算其 XML 里的 ES_Attack，天然满足
+        // V_app 默认 = 本次电伤害 × 0.5；来源实体 XML 显式配置了 ES_Attack(>0) 时覆盖默认折算
         private void ApplyElectricalStress(DamageOutput output)
         {
             var entity = output.Entity;
-            var source = GetLightningSource(output);
+            var source = GetLightningSource(output, out var lightningDamage);
             if (source == null)
                 return;
             var sourceEntity = source.GetEntity(entity.Level);
-            float vApp = sourceEntity != null ? sourceEntity.GetESAttack() : 1f;
+            float vApp;
+            if (sourceEntity != null && sourceEntity.GetESAttack() > 0)
+                vApp = sourceEntity.GetESAttack();
+            else
+                vApp = lightningDamage * DEFAULT_VAPP_DAMAGE_RATIO;
             // 高施加电压使器械短路(传导命中同样触发，故不判 CONDUCTED)
             // 注意：不能放在 IsESEnabled 早退之后，否则未启用电学的器械永远到不了这里
             if (entity.Type == EntityTypes.PLANT)
@@ -159,17 +163,29 @@ namespace MVZ2.GameContent.GlobalCallbacks
                 return;
             ElectricalStressBuff.ApplyStress(entity, vApp);
         }
-        private static ILevelSourceReference? GetLightningSource(DamageOutput output)
+        private static ILevelSourceReference? GetLightningSource(DamageOutput output, out float lightningDamage)
         {
-            // 只取一次来源，避免盔甲+本体双重结算
+            // 只取一次来源，避免盔甲+本体双重结算；同时取该部分的结算伤害(用于默认电压折算)
             if (output.BodyResult != null && output.BodyResult.HasEffect(VanillaDamageEffects.LIGHTNING))
+            {
+                lightningDamage = output.BodyResult.Amount;
                 return output.BodyResult.Source;
+            }
             if (output.ArmorResult != null && output.ArmorResult.HasEffect(VanillaDamageEffects.LIGHTNING))
+            {
+                lightningDamage = output.ArmorResult.Amount;
                 return output.ArmorResult.Source;
+            }
             if (output.ShieldResult != null && output.ShieldResult.HasEffect(VanillaDamageEffects.LIGHTNING))
+            {
+                lightningDamage = output.ShieldResult.Amount;
                 return output.ShieldResult.Source;
+            }
+            lightningDamage = 0f;
             return null;
         }
+        // 默认施加电压折算比例：未配置 ES_Attack 的电伤来源，按"伤害 × 此比例"累积 ES
+        public const float DEFAULT_VAPP_DAMAGE_RATIO = 0.5f;
         // 传导命中(经导电格扩散)不结算 ES：只累积到磁暴线圈落点半径内直接命中的敌人
         private static bool IsConductedDamage(DamageOutput output)
         {

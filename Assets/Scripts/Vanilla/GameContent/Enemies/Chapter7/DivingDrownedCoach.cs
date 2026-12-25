@@ -14,6 +14,7 @@ using PVZEngine.Buffs;
 using PVZEngine.Damages;
 using PVZEngine.Definitions;
 using PVZEngine.Entities;
+using PVZEngine.Models;
 
 namespace MVZ2.GameContent.Enemies
 {
@@ -23,6 +24,11 @@ namespace MVZ2.GameContent.Enemies
     {
         public DivingDrownedCoach(string nsp, string name) : base(nsp, name)
         {
+        }
+        public override void Init(Entity entity)
+        {
+            base.Init(entity);
+            entity.SetAnimationBool("HasFlag", true);
         }
         // protected override void UpdateLogic(Entity entity)
         // {

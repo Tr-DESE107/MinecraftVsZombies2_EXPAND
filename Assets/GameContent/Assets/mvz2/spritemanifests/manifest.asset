@@ -1005,6 +1005,9 @@ MonoBehaviour:
   - name: mobile_blueprint/drivenser
     texture: {fileID: 2800000, guid: dc3f43337866cef4c94af92af1159b8f, type: 3}
     tags: []
+  - name: mobile_blueprint/drowned
+    texture: {fileID: 2800000, guid: dda23430b00fc8149bf1a43ada87544a, type: 3}
+    tags: []
   - name: mobile_blueprint/dullahan
     texture: {fileID: 2800000, guid: 8866a258ae8eb3e458f9c444ebdba22c, type: 3}
     tags: []
@@ -1221,6 +1224,9 @@ MonoBehaviour:
   - name: mobile_blueprint/IronWitherSkeleton
     texture: {fileID: 2800000, guid: dffcc3fc6bd2e83478dd86ec84ef8eb0, type: 3}
     tags: []
+  - name: mobile_blueprint/iron_helmetted_drowned
+    texture: {fileID: 2800000, guid: 77ccb76f7120a2e48b14b17153742646, type: 3}
+    tags: []
   - name: mobile_blueprint/iron_helmetted_zombie
     texture: {fileID: 2800000, guid: a2c663f155f7ff44eb88ea0b4b0a285e, type: 3}
     tags: []
@@ -1266,6 +1272,9 @@ MonoBehaviour:
   - name: mobile_blueprint/LeatherWitherSkeleton
     texture: {fileID: 2800000, guid: 36148c7f8f9a53c4d8535a0e7bea00d7, type: 3}
     tags: []
+  - name: mobile_blueprint/leather_capped_drowned
+    texture: {fileID: 2800000, guid: 0950d98e570bc66438a102ab0624761a, type: 3}
+    tags: []
   - name: mobile_blueprint/leather_capped_zombie
     texture: {fileID: 2800000, guid: 682a1f5ec6af4b54d81d95c0fcf56384, type: 3}
     tags: []
@@ -1298,6 +1307,9 @@ MonoBehaviour:
     tags: []
   - name: mobile_blueprint/MegaImpMannequin
     texture: {fileID: 2800000, guid: bdc746737765f4942bf5b16c0bebab7c, type: 3}
+    tags: []
+  - name: mobile_blueprint/MegaMutantDrowned
+    texture: {fileID: 2800000, guid: a02961fab836d064dbc498b20ffc431d, type: 3}
     tags: []
   - name: mobile_blueprint/MegaMutantVillager
     texture: {fileID: 2800000, guid: a80762fb1b45fea47bdec836cc514d2a, type: 3}
@@ -1340,6 +1352,9 @@ MonoBehaviour:
     tags: []
   - name: mobile_blueprint/MusketeerZombie
     texture: {fileID: 2800000, guid: cf9b76e215bcd4b4ca490f046354434e, type: 3}
+    tags: []
+  - name: mobile_blueprint/MutantDrowned
+    texture: {fileID: 2800000, guid: d427b3190c0b44a4eb6abba06fa5708a, type: 3}
     tags: []
   - name: mobile_blueprint/MutantMannequin
     texture: {fileID: 2800000, guid: ab8b500782b9cf24bbc0ddcc4f9c9103, type: 3}
@@ -1542,6 +1557,9 @@ MonoBehaviour:
   - name: mobile_blueprint/silvenser
     texture: {fileID: 2800000, guid: 3c7cacc742c9f154e80d19b1b5b133c2, type: 3}
     tags: []
+  - name: mobile_blueprint/Siren
+    texture: {fileID: 2800000, guid: e7b623f736339a3459c69022a4e86a8e, type: 3}
+    tags: []
   - name: mobile_blueprint/SixQiZombie
     texture: {fileID: 2800000, guid: 0724e3e993f203c4ea23e90ca198e790, type: 3}
     tags: []
@@ -1584,6 +1602,9 @@ MonoBehaviour:
   - name: mobile_blueprint/Snipenser
     texture: {fileID: 2800000, guid: 48f4733abfcc21d4a9d0b71aa00e1967, type: 3}
     tags: []
+  - name: mobile_blueprint/SnorkelZombie
+    texture: {fileID: 2800000, guid: 5da15949e04fe9f4488173159f6caeb0, type: 3}
+    tags: []
   - name: mobile_blueprint/soulsand
     texture: {fileID: 2800000, guid: ee236b9bf29256844b94ea76798c4239, type: 3}
     tags: []
@@ -1598,6 +1619,9 @@ MonoBehaviour:
     tags: []
   - name: mobile_blueprint/splitenser
     texture: {fileID: 2800000, guid: b8020c439faa36e4a93b2a903db60899, type: 3}
+    tags: []
+  - name: mobile_blueprint/SquidDrowned
+    texture: {fileID: 2800000, guid: 90c41dc53ceb5f64488b1f8f233f6dc1, type: 3}
     tags: []
   - name: mobile_blueprint/Stone
     texture: {fileID: 2800000, guid: c854475b201c632478d34d81f1813891, type: 3}
@@ -1736,6 +1760,12 @@ MonoBehaviour:
     tags: []
   - name: mobile_blueprint/ZombieHead
     texture: {fileID: 2800000, guid: acdd6963fa843514b8ebd890b7aa20ce, type: 3}
+    tags: []
+  - name: mobile_blueprint/ZombieNautilus
+    texture: {fileID: 2800000, guid: 543eea1f886e9f24aab42f66a8437856, type: 3}
+    tags: []
+  - name: mobile_blueprint/ZombieNautilusJockey
+    texture: {fileID: 2800000, guid: 536c8dae48cd7124e9bebea251051893, type: 3}
     tags: []
   - name: mobile_blueprint/zombie_cat
     texture: {fileID: 2800000, guid: 9e8b96acd54be694a9e26a07bd64fb2b, type: 3}
@@ -7106,6 +7136,10 @@ MonoBehaviour:
     index: 0
     sprite: {fileID: 21300000, guid: dc3f43337866cef4c94af92af1159b8f, type: 3}
     tags: []
+  - name: mobile_blueprint/drowned
+    index: 0
+    sprite: {fileID: 21300000, guid: dda23430b00fc8149bf1a43ada87544a, type: 3}
+    tags: []
   - name: mobile_blueprint/dullahan
     index: 0
     sprite: {fileID: 21300000, guid: 8866a258ae8eb3e458f9c444ebdba22c, type: 3}
@@ -7394,6 +7428,10 @@ MonoBehaviour:
     index: 0
     sprite: {fileID: 21300000, guid: dffcc3fc6bd2e83478dd86ec84ef8eb0, type: 3}
     tags: []
+  - name: mobile_blueprint/iron_helmetted_drowned
+    index: 0
+    sprite: {fileID: 21300000, guid: 77ccb76f7120a2e48b14b17153742646, type: 3}
+    tags: []
   - name: mobile_blueprint/iron_helmetted_zombie
     index: 0
     sprite: {fileID: 21300000, guid: a2c663f155f7ff44eb88ea0b4b0a285e, type: 3}
@@ -7454,6 +7492,10 @@ MonoBehaviour:
     index: 0
     sprite: {fileID: 21300000, guid: 36148c7f8f9a53c4d8535a0e7bea00d7, type: 3}
     tags: []
+  - name: mobile_blueprint/leather_capped_drowned
+    index: 0
+    sprite: {fileID: 21300000, guid: 0950d98e570bc66438a102ab0624761a, type: 3}
+    tags: []
   - name: mobile_blueprint/leather_capped_zombie
     index: 0
     sprite: {fileID: 21300000, guid: 682a1f5ec6af4b54d81d95c0fcf56384, type: 3}
@@ -7497,6 +7539,10 @@ MonoBehaviour:
   - name: mobile_blueprint/MegaImpMannequin
     index: 0
     sprite: {fileID: 21300000, guid: bdc746737765f4942bf5b16c0bebab7c, type: 3}
+    tags: []
+  - name: mobile_blueprint/MegaMutantDrowned
+    index: 0
+    sprite: {fileID: 21300000, guid: a02961fab836d064dbc498b20ffc431d, type: 3}
     tags: []
   - name: mobile_blueprint/MegaMutantVillager
     index: 0
@@ -7553,6 +7599,10 @@ MonoBehaviour:
   - name: mobile_blueprint/MusketeerZombie
     index: 0
     sprite: {fileID: 21300000, guid: cf9b76e215bcd4b4ca490f046354434e, type: 3}
+    tags: []
+  - name: mobile_blueprint/MutantDrowned
+    index: 0
+    sprite: {fileID: 21300000, guid: d427b3190c0b44a4eb6abba06fa5708a, type: 3}
     tags: []
   - name: mobile_blueprint/MutantMannequin
     index: 0
@@ -7822,6 +7872,10 @@ MonoBehaviour:
     index: 0
     sprite: {fileID: 21300000, guid: 3c7cacc742c9f154e80d19b1b5b133c2, type: 3}
     tags: []
+  - name: mobile_blueprint/Siren
+    index: 0
+    sprite: {fileID: 21300000, guid: e7b623f736339a3459c69022a4e86a8e, type: 3}
+    tags: []
   - name: mobile_blueprint/SixQiZombie
     index: 0
     sprite: {fileID: 21300000, guid: 0724e3e993f203c4ea23e90ca198e790, type: 3}
@@ -7878,6 +7932,10 @@ MonoBehaviour:
     index: 0
     sprite: {fileID: 21300000, guid: 48f4733abfcc21d4a9d0b71aa00e1967, type: 3}
     tags: []
+  - name: mobile_blueprint/SnorkelZombie
+    index: 0
+    sprite: {fileID: 21300000, guid: 5da15949e04fe9f4488173159f6caeb0, type: 3}
+    tags: []
   - name: mobile_blueprint/soulsand
     index: 0
     sprite: {fileID: 21300000, guid: ee236b9bf29256844b94ea76798c4239, type: 3}
@@ -7897,6 +7955,10 @@ MonoBehaviour:
   - name: mobile_blueprint/splitenser
     index: 0
     sprite: {fileID: 21300000, guid: b8020c439faa36e4a93b2a903db60899, type: 3}
+    tags: []
+  - name: mobile_blueprint/SquidDrowned
+    index: 0
+    sprite: {fileID: 21300000, guid: 90c41dc53ceb5f64488b1f8f233f6dc1, type: 3}
     tags: []
   - name: mobile_blueprint/Stone
     index: 0
@@ -8081,6 +8143,14 @@ MonoBehaviour:
   - name: mobile_blueprint/ZombieHead
     index: 0
     sprite: {fileID: 21300000, guid: acdd6963fa843514b8ebd890b7aa20ce, type: 3}
+    tags: []
+  - name: mobile_blueprint/ZombieNautilus
+    index: 0
+    sprite: {fileID: 21300000, guid: 543eea1f886e9f24aab42f66a8437856, type: 3}
+    tags: []
+  - name: mobile_blueprint/ZombieNautilusJockey
+    index: 0
+    sprite: {fileID: 21300000, guid: 536c8dae48cd7124e9bebea251051893, type: 3}
     tags: []
   - name: mobile_blueprint/zombie_cat
     index: 0
@@ -18947,6 +19017,10 @@ MonoBehaviour:
   - name: entity/EXPAND_Enemy/C7/DivingDrownedCoach
     index: 6
     sprite: {fileID: -36815944, guid: c0d00853d369d924eadbb448ae19a54b, type: 3}
+    tags: []
+  - name: entity/EXPAND_Enemy/C7/DivingDrownedCoach
+    index: 7
+    sprite: {fileID: 883618710, guid: c0d00853d369d924eadbb448ae19a54b, type: 3}
     tags: []
   - name: entity/EXPAND_Enemy/C7/DrownedJockey
     index: 0

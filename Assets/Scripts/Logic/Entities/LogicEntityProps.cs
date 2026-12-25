@@ -326,8 +326,9 @@ namespace MVZ2Logic.Entities
 
         #region 电学 (Electrical Stress System)
 
-        // 施加电压 V_app：攻击方单次电攻击携带的电属性值，单位 ES(Electrical Stress unit)，未标注默认 1
-        public static readonly PropertyMeta<float> ES_ATTACK = Get<float>("ES_Attack", 1f);
+        // 施加电压 V_app：攻击方单次电攻击携带的电属性值，单位 ES(Electrical Stress unit)
+        // 0 = 未配置(默认)，此时电伤按"伤害 × 0.5"折算施加电压；XML 显式配置(>0)则覆盖默认折算
+        public static readonly PropertyMeta<float> ES_ATTACK = Get<float>("ES_Attack", 0f);
         public static float GetESAttack(this EntityDefinition definition)
         {
             return definition.GetProperty<float>(ES_ATTACK);
