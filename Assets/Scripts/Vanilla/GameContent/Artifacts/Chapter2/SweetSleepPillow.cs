@@ -20,7 +20,7 @@ namespace MVZ2.GameContent.Artifacts
   
         // 记录每个器械上一帧的血量，用于判断是否刚受到伤害  
         private readonly Dictionary<Entity, float> lastHealth = new Dictionary<Entity, float>();  
-        private const float HealthTolerance = 0.01f;  
+        private const float HealthTolerance = 0.02f;  
   
         public override void PostUpdate(Artifact artifact)  
         {  

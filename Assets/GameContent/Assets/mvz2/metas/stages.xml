@@ -2160,7 +2160,7 @@
             <spawn id="mvz2:ZombieNautilus" />
             <spawn id="mvz2:SquidDrowned" />
             <spawn id="mvz2:CoralArmoredDrowned" />
-            <spawn id="mvz2:MegaMutantDrowned" />
+            <spawn id="mvz2:MutantDrowned" />
         </spawns>
         <time firstWave="1" />
         <properties>

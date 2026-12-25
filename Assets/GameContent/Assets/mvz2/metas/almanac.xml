@@ -320,18 +320,18 @@
             <background sprite="mvz2:ui/almanac/tag_backgrounds[2]" />
         </tag>
         <enum id="charmLevel" type="int">
-            <value value="1" name="一级魅惑" description="可施加 &lt;color=#ff69b4&gt;1&lt;/color&gt; 级魅惑，无法魅惑能抵抗 &lt;color=#ff69b4&gt;1&lt;/color&gt; 级及以上魅惑的实体" sprite="mvz2:ui/almanac/EXPAND_Tag/charmLevel[0]" backgroundColor="#ff69b4" />
-            <value value="2" name="二级魅惑" description="可施加 &lt;color=#ff69b4&gt;2&lt;/color&gt; 级魅惑，可无视 &lt;color=#ff69b4&gt;1&lt;/color&gt; 级魅惑抵抗" sprite="mvz2:ui/almanac/EXPAND_Tag/charmLevel[1]" backgroundColor="#ff1493" />
-            <value value="3" name="三级魅惑" description="可施加 &lt;color=#ff69b4&gt;3&lt;/color&gt; 级魅惑，仅控制免疫实体可以抵抗" sprite="mvz2:ui/almanac/EXPAND_Tag/charmLevel[2]" backgroundColor="#c71585" />
+            <value value="1" name="一级魅惑" description="可施加 &lt;color=#8c00ff&gt;1&lt;/color&gt; 级魅惑" sprite="mvz2:ui/almanac/EXPAND_Tag/charmLevel[0]" backgroundColor="#ff69b4" />
+            <value value="2" name="二级魅惑" description="可施加 &lt;color=#8c00ff&gt;2&lt;/color&gt; 级魅惑" sprite="mvz2:ui/almanac/EXPAND_Tag/charmLevel[1]" backgroundColor="#ff1493" />
+            <value value="3" name="三级魅惑" description="可施加 &lt;color=#8c00ff&gt;3&lt;/color&gt; 级魅惑" sprite="mvz2:ui/almanac/EXPAND_Tag/charmLevel[2]" backgroundColor="#c71585" />
         </enum>
 
         <tag id="charmResistanceLevel" name="魅惑抵抗" enum="mvz2:charmResistanceLevel" priority="3500">
             <background sprite="mvz2:ui/almanac/tag_backgrounds[2]" />
         </tag>
         <enum id="charmResistanceLevel" type="int">
-            <value value="1" name="抵抗一级魅惑" description="可抵抗 &lt;color=#c8a2c8&gt;1&lt;/color&gt; 级魅惑（如反逆者光球），但会被 &lt;color=#c8a2c8&gt;2&lt;/color&gt; 级及以上魅惑命中" sprite="mvz2:ui/almanac/EXPAND_Tag/charmResistanceLevel[0]" backgroundColor="#c8a2c8" />
-            <value value="2" name="抵抗二级魅惑" description="可抵抗 &lt;color=#c8a2c8&gt;2&lt;/color&gt; 级及以下魅惑（如金苹果），但会被 &lt;color=#c8a2c8&gt;3&lt;/color&gt; 级魅惑命中" sprite="mvz2:ui/almanac/EXPAND_Tag/charmResistanceLevel[1]" backgroundColor="#b088b0" />
-            <value value="3" name="抵抗三级魅惑" description="可抵抗任意魅惑（等同控制免疫）" sprite="mvz2:ui/almanac/EXPAND_Tag/charmResistanceLevel[2]" backgroundColor="#996699" />
+            <value value="1" name="抵抗一级魅惑" description="可抵抗 &lt;color=#8c00ff&gt;1&lt;/color&gt; 级魅惑" sprite="mvz2:ui/almanac/EXPAND_Tag/charmResistanceLevel[0]" backgroundColor="#c8a2c8" />
+            <value value="2" name="抵抗二级魅惑" description="可抵抗 &lt;color=#8c00ff&gt;2&lt;/color&gt; 级魅惑" sprite="mvz2:ui/almanac/EXPAND_Tag/charmResistanceLevel[1]" backgroundColor="#b088b0" />
+            <value value="3" name="抵抗三级魅惑" description="可抵抗任意魅惑" sprite="mvz2:ui/almanac/EXPAND_Tag/charmResistanceLevel[2]" backgroundColor="#996699" />
         </enum>
 
 
@@ -362,6 +362,8 @@
             <value value="mvz2:ice" name="冰" description="阻挡锐利物体，但受到20x冲击伤害和2x火焰伤害" sprite="mvz2:ui/almanac/shell_tags[15]" backgroundColor="#1b67a3" />
             <value value="mvz2:apparition" name="灵体" description="无特殊效果" sprite="mvz2:ui/almanac/shell_tags[16]" backgroundColor="#ffffff" />
             <value value="mvz2:bubble" name="泡泡" description="受到20x锐利伤害和冰冷伤害" sprite="mvz2:ui/almanac/shell_tags[17]" backgroundColor="#032947" />
+
+            <value value="mvz2:coral" name="珊瑚" description="无特殊效果" sprite="mvz2:ui/almanac/EXPAND_Tag/EXPAND_Shell[2]" backgroundColor="#2891faff" />
         </enum>
         <enum id="damage_type" type="id">
             <value value="mvz2:normal" name="普通" description="无特殊效果" sprite="mvz2:ui/almanac/damage_type_tags[0]" backgroundColor="#6b6b6b" />
@@ -1791,11 +1793,12 @@
         </entry>
         <entry id="mvz2:ElectricShockCore">
             <header>
-                <p><![CDATA[电击核心会在放下后立即对所在的格子释放一次<color=red>无差别电击</color>，对敌我双方造成伤害，随后消散。若落在水面或水渍上，电击还会沿导电格扩散。]]></p>
+                <p><![CDATA[电击核心会在放下后立即对所在的格子释放一次<color=red>无差别电击</color>，对敌我双方中立性的造成伤害，随后消散。]]></p>
             </header>
             <properties>
                 <p>特点：<![CDATA[<color=red>一次性使用·无差别电击</color>]]></p>
-                <p>伤害：<![CDATA[<color=red>200</color>]]></p>
+                <p>伤害：<![CDATA[<color=red>150</color>]]></p>
+                <p>电应力：<![CDATA[<color=red>210</color>]]></p>
             </properties>
             <flavor>
                 <p>没人知道这颗核心里封存的是什么，只知道千万别用手摸——上一个摸它的家伙现在还在医院里抽搐。</p>
@@ -4236,35 +4239,43 @@
         <group id="mvz2:enemies_c7" name="妖怪之山" order="800">
         <entry id="mvz2:drowned">
             <header>
-                <p>溺尸会在水中潜行，从水面向你的器械发起攻击。</p>
+                <p>溺尸是亚特兰蒂斯最普通的臣民，能在水面游泳并向你的器械发起攻击。</p>
             </header>
             <properties>
                 <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" /></color>]]></p>
             </properties>
             <flavor>
+                <p>溺尸是与僵尸拥有强大的亲缘关系的物种，无论是样貌还是特性，二者都高度相似，但在部分行为上，溺尸表现出了比僵尸更高的智慧</p>
                 <p/>
+                <p><![CDATA[<color=blue>某些东西会与你一同潜入幽暗的深处。在可爱的海豚、缤纷的珊瑚和绝美的热带鱼之下，新的危险在等着你。</color>]]></p>
+                <p><![CDATA[<color=blue>各位■■，我衷心地祝愿你们不会碰见溺尸。</color>]]></p>
             </flavor>
         </entry>
         <entry id="mvz2:leather_capped_drowned">
             <header>
-                <p>溺尸会在水中潜行，从水面向你的器械发起攻击。皮帽能略微保护他的头部。</p>
+                <p>皮帽溺尸能在水面游泳并向你的器械发起攻击。皮帽能略微保护他的头部。</p>
             </header>
             <properties>
                 <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" />+<var id="armor_hp" />（皮帽）</color>]]></p>
             </properties>
             <flavor>
-                <p/>
+                <p>你可能会好奇它在水中哪来的皮革帽子？你把认知滤镜关一下，这其实可以是海豚皮或者鹦鹉螺的皮肤组织</p>
             </flavor>
         </entry>
         <entry id="mvz2:iron_helmetted_drowned">
             <header>
-                <p>溺尸会在水中潜行，从水面向你的器械发起攻击。铁盔能更好地保护他的头部。</p>
+                <p>铁盔溺尸能在水面游泳并向你的器械发起攻击。铁盔能更好地保护他的头部。</p>
             </header>
             <properties>
                 <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" />+<var id="armor_hp" />（铁盔）</color>]]></p>
             </properties>
             <flavor>
+                <p>为什么铁盔并未锈蚀成锈铁盔？</p>
+                <p>答案一：Mc原版并没有锈铁头盔</p>
+                <p>答案二：他们所处地界的物理规律异于常人</p>
+                <p>答案三：干千年，湿万年，不干不湿就半年</p>
                 <p/>
+                <p><![CDATA[<color=white>答案四，作者忘了改他们的头盔了</color>]]></p>
             </flavor>
         </entry>
         <entry id="mvz2:SnorkelZombie">
@@ -4281,7 +4292,8 @@
                 <p>上浮：<![CDATA[<color=red>发起近战攻击时上浮至<var local="surface_threshold" />的水下身位。</color>]]></p>
             </properties>
             <flavor>
-                <p/>
+                <p>僵尸不用呼吸，它们不需要空气。那么，为什么潜水僵尸还需要一根呼吸管来在水下游泳呢？</p>
+                <p>答案：同行压力。</p>
             </flavor>
         </entry>
         <entry id="mvz2:DivingDrownedCoach">
@@ -4290,7 +4302,7 @@
                 <variable name="surface_threshold">0.5</variable>
             </variables>
             <header>
-                <p>潜水溺尸教练是溺尸们的潜水教练，佩戴能够吸收电能的珊瑚头盔，会带领学员们潜入水中发起进攻。</p>
+                <p>潜水溺尸教练的到来意味着一大波溺尸即将到来。</p>
             </header>
             <properties>
                 <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" />+<var id="armor_hp" />（珊瑚头盔）</color>]]></p>
@@ -4298,7 +4310,8 @@
                 <p>上浮：<![CDATA[<color=red>发起近战攻击时上浮至<var local="surface_threshold" />的水下身位。</color>]]></p>
             </properties>
             <flavor>
-                <p/>
+                <p>潜水溺尸教练是僵尸们的潜水教练，相比普通的潜水僵尸，他的装备更好，同时也更加狂热，潜水的技术也更加高超。</p>
+                <p>至于你问为什么僵尸们的潜水教练成了溺尸....我有两个口径的答案，面向他原来到底是哪种怪物。</p>
             </flavor>
         </entry>
         <entry id="mvz2:bubble_gun_gurgle">
@@ -4345,10 +4358,21 @@
                 <p>珊瑚减伤：<![CDATA[<color=red>受到的常规伤害-<var local="reduction_normal"/>%，火焰伤害-<var local="reduction_fire"/>%，冰冻伤害不减免。</color>]]></p>
                 <p>电应力：<![CDATA[<color=red>受到电击时累积电应力，并以<var local="leak_rate"/>点/秒的速度泄放。</color>]]></p>
                 <p>额定工作区：<![CDATA[<color=red>电应力>0且未击穿时，速度与攻击速度×<var local="rated_multiplier"/>，且受到电属性伤害时，伤害的<var local="heal_ratio"/>%转化为生命回复。</color>]]></p>
-                <p>过压击穿：<![CDATA[<color=red>电应力达到<var local="breakdown_voltage"/>点，或单次承受<var local="instant_voltage"/>点以上电压时立即击穿——失去珊瑚减伤，眩晕<var local="breakdown_stun_seconds"/>秒并在其中流失<var local="breakdown_damage"/>点生命，<var local="breakdown_seconds"/>秒后恢复正常并重新获得珊瑚减伤。</color>]]></p>
+                <p>过压击穿：<![CDATA[<color=red>电应力达到<var local="breakdown_voltage"/>点，或单次承受<var local="instant_voltage"/>点以上电应力时立即击穿——失去珊瑚减伤，眩晕<var local="breakdown_stun_seconds"/>秒并在其中流失<var local="breakdown_damage"/>点生命，<var local="breakdown_seconds"/>秒后恢复正常，但珊瑚减伤不再恢复。</color>]]></p>
             </properties>
             <flavor>
+                <p>C.O.R.A.L. 装甲（Coral-Organism Reactive Armor Layer，珊瑚共生体反应装甲层）是一套为溺尸设计的活体防护系统。它以活体珊瑚与宿主组织共生的方式生长，在潮湿环境中持续修补自身，并借助多孔结构分散冲击。Mk.III 是当前部署最广的版本，主要配发给长期驻留水下设施的溺尸卫队。</p>
                 <p/>
+                <p>· 该装甲由活体珊瑚共生体构成，会随宿主行动持续分泌碳酸钙骨架，修补表面裂隙。</p>
+                <p>· 珊瑚的含水多孔层能有效分散常规冲击，碳酸钙外壳对火焰有一定阻隔；但冰晶会直接切断珊瑚组织，因此对冰冻伤害不提供减免。</p>
+                <p>· 珊瑚组织是天然电解质，遭受电击时会在内部累积电应力；脱离电场后，电荷会以固定速率泄放。</p>
+                <p>· 在额定工作区内，微弱电流会刺激共生体进入高代谢状态，使宿主移动与攻击更快，并将部分电击能量转化为生命回复。</p>
+                <p>· 一旦电应力超过击穿阈值，或单次承受电压过高，珊瑚组织会瞬间电灼短路——宿主失去装甲保护，陷入眩晕并持续流失生命，直到共生体重新建立绝缘层。</p>
+                <p>· 因型号所限，无法加装扩展内容。</p>
+                <p/>
+                <p>“珊瑚装甲溺尸：电是它的食物，也是它的天敌。”</p>
+                <p/>
+                <p>“首次给珊瑚装甲溺尸通电时，它会明显变得兴奋，这是很正常的现象。有经验的指挥官会提醒你：别喂太多电。珊瑚不会告诉你它什么时候吃饱了，它只会直接烧穿给你看。”</p>
             </flavor>
         </entry>
         <entry id="mvz2:ZombieNautilusJockey">
@@ -4356,17 +4380,19 @@
                 <p>僵尸鹦鹉螺骑士会骑乘<![CDATA[<ref=[enemies]mvz2:ZombieNautilus>僵尸鹦鹉螺</ref>]]>冲撞你的器械，戴上头盔的鹦鹉螺能撞碎更坚固的防御。</p>
             </header>
             <properties>
-                <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" />+<var id="armor_hp" />（潜水头盔）</color>]]></p>
+                <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" />+<var id="armor_hp" />（潜水头盔）+400(僵尸鹦鹉螺)</color>]]></p>
                 <p>坐骑：<![CDATA[<color=red>出生时自带一只<ref=[enemies]mvz2:ZombieNautilus>僵尸鹦鹉螺</ref>作为坐骑。</color>]]></p>
             </properties>
             <flavor>
-                <p/>
+                <p>这个溺尸是亚特兰蒂斯里的热门赛事运动员。对于溺尸而言，骑乘僵尸鹦鹉螺在水下进行遨游是一项非常热门的赛事，相比海豚来讲，僵尸鹦鹉螺更通尸性，能够跃出水面和冲撞路途碰到的敌人。</p>
+                <p>不过看起来并不是每个运动员都有高超的驭螺技术，不知为何有些僵尸鹦鹉螺骑士会把鹦鹉螺骑到陆地上去...</p>
             </flavor>
         </entry>
         <entry id="mvz2:ZombieNautilus">
             <variables>
                 <variable name="charge_seconds">3</variable>
-                <variable name="damage_min_ratio">40</variable>
+                <variable name="dash_damage_min">property("mvz2:entity/damage") * 0.4</variable>
+                <variable name="dash_damage_max">property("mvz2:entity/damage")</variable>
                 <variable name="stun_seconds">1</variable>
             </variables>
             <header>
@@ -4374,13 +4400,13 @@
             </header>
             <properties>
                 <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" /></color>]]></p>
-                <p>冲撞伤害：<![CDATA[<color=red>以攻击力为基数，随冲撞速度衰减至最低<var local="damage_min_ratio"/>%。</color>]]></p>
+                <p>冲撞伤害：<![CDATA[<color=red><var local="dash_damage_min"/>~<var local="dash_damage_max"/> <tag id="mvz2:damage_type" enum="mvz2:impact"/>（随冲撞速度衰减）。</color>]]></p>
                 <p>跳跃：<![CDATA[<color=red>剩余跳跃次数内（次数随难度提升）遇到前方器械时跳跃越过，落地后需短暂冷却。</color>]]></p>
                 <p>冲撞：<![CDATA[<color=red>跳跃次数耗尽后，原地蓄力<var local="charge_seconds"/>秒后高速冲撞，撞上器械并眩晕<var local="stun_seconds"/>秒，随后弹回原地。</color>]]></p>
                 <p>水性：<![CDATA[<color=red>水中移动速度是陆地上的两倍。</color>]]></p>
             </properties>
             <flavor>
-                <p/>
+                <p>虽然僵尸鹦鹉螺没有表情，但它们的内心世界十分复杂，它们会使用多种特别的声音来表达自己当前的状态，仅是我们见到的僵尸鹦鹉螺就有22种音效</p>
             </flavor>
         </entry>
         <entry id="mvz2:hookshot_drowned">
@@ -4402,18 +4428,20 @@
         </entry>
         <entry id="mvz2:SquidDrowned">
             <variables>
-                <variable name="skill_seconds">16</variable>
+                <variable name="skill_seconds">12</variable>
             </variables>
             <header>
-                <p>鱿鱼溺尸被鱿鱼缠满了全身，会向你的器械投掷出<![CDATA[<tag id="mvz2:shell" enum="mvz2:flesh" />]]>鱿鱼。</p>
+                <p>鱿鱼溺尸被鱿鱼缠满了全身，会向你的器械投掷出缠绕器械的<![CDATA[<tag id="mvz2:shell" enum="mvz2:flesh" />]]>鱿鱼。</p>
             </header>
             <properties>
                 <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" /></color>]]></p>
                 <p>投掷间隔：<![CDATA[<color=red><var local="skill_seconds"/>秒（受攻击速度影响）</color>]]></p>
-                <p>鱿鱼囚笼：<![CDATA[<color=red>被鱿鱼命中的器械会被鱿鱼缠住——休眠且无法被双方攻击，原地生成鱿鱼笼障碍物；摧毁鱿鱼笼即可解放器械。</color>]]></p>
+                <p>鱿鱼囚笼：<![CDATA[<color=red>被鱿鱼命中的器械会被鱿鱼缠住，此时的器械休眠且无法被双方攻击，摧毁鱿鱼可解放器械。</color>]]></p>
             </properties>
             <flavor>
+                <p>事件的起因其实很无厘头。某一天，鱿鱼溺尸决定养一只鱿鱼做宠物。但却由此喜爱得不得了，就养了一只又一只的鱿鱼……不断。接下来你明白的，他成了鱿鱼庇护所的志愿者。而且现在，好吧，没人想直接告诉他，他简直快成了海底世界的猫夫人了。你真该看看他房子养了多少条，真是相当惊人。</p>
                 <p/>
+                <p>听说他还有个远房表亲是养章鱼的，有点难以想象他俩碰面的场景</p>
             </flavor>
         </entry>
         <entry id="mvz2:MutantDrowned">
@@ -4426,10 +4454,10 @@
             <properties>
                 <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" /></color>]]></p>
                 <p>速度：<![CDATA[<color=red><var id="mvz2:entity_speed" /></color>]]></p>
-                <p>投掷小鬼：<![CDATA[<color=red>生命低于<var local="throw_hp_ratio"/>%且越过中场后，会将腹中的<ref=[enemies]mvz2:bubble_gun_gurgle>泡泡枪小鬼</ref>抛向你的器械。</color>]]></p>
+                <p>投掷小鬼：<![CDATA[<color=red>生命低于一半时，会将背后的<ref=[enemies]mvz2:ImpMermaidDrowned>美人鱼小鬼</ref>抛向你的器械。</color>]]></p>
             </properties>
             <flavor>
-                <p/>
+                <p>巨型的溺尸一般会因身材优势被选入皇家卫队，穿戴最强大的珊瑚动力盔甲。在那之前要经历一场跨越七大洋的天途作为考验...这个大块头显然还在修行当中</p>
             </flavor>
         </entry>
         <entry id="mvz2:zombinator">
@@ -4479,7 +4507,9 @@
                 <p>死亡：<![CDATA[<color=red>塞壬死亡后，被她魅惑的器械会恢复原状。</color>]]></p>
             </properties>
             <flavor>
-                <p/>
+                <p>♪♪♪♪♪·♪♪♪♪♩—𝄽 | ♪♪♪♪♪·♪♪♪♪♩—𝄽 | ♪♪♪♪♪·♪♪♪♩♪</p>
+                <p>翻译：</p>
+                <p>（八分）（八分）（八分）（八分）（八分）（附点）（八分）（八分）（八分）（八分）（四分）（延长线）（休止）｜（八分）（八分）（八分）（八分）（八分）（附点）（八分）（八分）（八分）（八分）（四分）（延长线）（休止）｜（八分）（八分）（八分）（八分）（八分）（附点）（八分）（八分）（八分）（四分）（八分）</p>
             </flavor>
         </entry>
         <entry id="mvz2:axolotl_suit">
@@ -4525,6 +4555,8 @@
         <entry id="mvz2:MegaMutantDrowned">
             <variables>
                 <variable name="throw_hp_ratio">50</variable>
+                <variable name="reduction_normal">25</variable>
+                <variable name="reduction_fire">50</variable>
                 <variable name="rated_multiplier">2</variable>
                 <variable name="leak_rate">property("mvz2:entity/ES_LeakRate")</variable>
                 <variable name="breakdown_voltage">property("mvz2:entity/ES_BreakdownVoltage")</variable>
@@ -4539,13 +4571,25 @@
             <properties>
                 <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" /></color>]]></p>
                 <p>速度：<![CDATA[<color=red><var id="mvz2:entity_speed" /></color>]]></p>
-                <p>投掷小鬼：<![CDATA[<color=red>生命低于<var local="throw_hp_ratio"/>%且越过中场后，会将腹中的<ref=[enemies]mvz2:HostIMP>宿主小鬼</ref>抛向你的器械。</color>]]></p>
+                <p>投掷小鬼：<![CDATA[<color=red>生命低于一半时，会将背后的<ref=[enemies]mvz2:ImpMermaidDrowned>美人鱼小鬼</ref>抛向你的器械。</color>]]></p>
+                <p>珊瑚减伤：<![CDATA[<color=red>受到的常规伤害-<var local="reduction_normal"/>%，火焰伤害-<var local="reduction_fire"/>%，冰冻伤害不减免。</color>]]></p>
                 <p>电应力：<![CDATA[<color=red>受到电击时累积电应力，并以<var local="leak_rate"/>点/秒的速度泄放。</color>]]></p>
                 <p>额定工作区：<![CDATA[<color=red>电应力>0且未击穿时，速度与攻击速度×<var local="rated_multiplier"/>。</color>]]></p>
-                <p>过压击穿：<![CDATA[<color=red>电应力达到<var local="breakdown_voltage"/>点，或单次承受<var local="instant_voltage"/>点以上电压时立即击穿——受到<var local="breakdown_damage"/>点固定伤害并眩晕<var local="breakdown_stun_seconds"/>秒，进入过压损坏状态：期间无视一切电击，<var local="breakdown_seconds"/>秒后电应力清零并恢复正常。</color>]]></p>
+                <p>过压击穿：<![CDATA[<color=red>电应力达到<var local="breakdown_voltage"/>点，或单次承受<var local="instant_voltage"/>点以上电应力时立即击穿——失去珊瑚减伤，受到<var local="breakdown_damage"/>点固定伤害并眩晕<var local="breakdown_stun_seconds"/>秒，进入过压损坏状态：期间无视一切电击，<var local="breakdown_seconds"/>秒后电应力清零，恢复正常并重新获得珊瑚减伤。</color>]]></p>
             </properties>
             <flavor>
+                <p>M.E.G.A.M.U.T.A.N.T. 装甲（Marine Exoskeletal Guard Armor — Massively Upgraded Tactical Assault Naval Trooper，海军外骨骼卫队装甲——大规模升级型战术突击海军陆战队员）是亚特兰蒂斯皇家卫队的制式动力甲，专为王室成员与核心设施的近身护卫而设计。它与宿主共生的珊瑚层中寄宿着高密度生物电能，使其既能作为独立作战单元，也能充当一座会走路的充电站。</p>
                 <p/>
+                <p>· 该装甲与宿主神经及生物电系统深度耦合，珊瑚层与宿主肌体之间形成导电回路。</p>
+                <p>· 体内寄宿着强大的生物电能；外界电击会刺激这些能量进入过载状态，使宿主的速度与攻击速度大幅提升。</p>
+                <p>· 背后腔体可容纳一只宿主小鬼，在生命垂危且越过中场时将其抛向敌方器械。</p>
+                <p>· 若电应力持续累积超过击穿阈值，或单次承受电压过高，生物电回路会瞬间短路——宿主遭受重创并陷入长时间眩晕，其珊瑚层在过压损坏期间对一切电击免疫。</p>
+                <p>· 过压损坏状态结束后，电应力清零，装甲恢复正常。至于宿主为什么还能站起来，目前没有文献给出过令人满意的解释。</p>
+                <p>· 因型号所限，无法加装扩展内容。</p>
+                <p/>
+                <p>“超级突变溺尸：皇家卫队从不后退，只是偶尔会被电得原地转圈。”</p>
+                <p/>
+                <p>“首次给超级突变溺尸通电时，它会明显变得亢奋且危险，这是很正常的现象。有经验的指挥官会告诉你：'我先跑路了'”</p>
             </flavor>
         </entry>
         <entry id="mvz2:ImpMermaidDrowned">
@@ -4561,18 +4605,20 @@
             </header>
             <properties>
                 <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" /></color>]]></p>
-                <p>攻击范围：<![CDATA[<color=red><var id="mvz2:entity_range_in_tiles" />格（使用电击枪时会站定在原地）</color>]]></p>
-                <p>电击枪：<![CDATA[<color=red>激活后<var local="activate_seconds"/>秒才开始索敌，在此之前它正常行走与近战，并且可以被金苹果魅惑；携带<var local="taser_ammo" />发弹药，每次电击造成<var local="taser_damage"/>点电击伤害与<var local="es_attack"/>点电应力，被电击的实体会眩晕<var local="taser_stun_seconds"/>秒；弹药耗尽后回归正常的行走与近战。</color>]]></p>
+                <p>攻击范围：<![CDATA[<color=red><var id="mvz2:entity_range_in_tiles" />格</color>]]></p>
+                <p>电击枪：<![CDATA[<color=red>携带<var local="taser_ammo" />发弹药，每次电击造成<var local="taser_damage"/>点电击伤害与<var local="es_attack"/>点电应力，被电击的实体会眩晕<var local="taser_stun_seconds"/>秒；弹药耗尽后回归正常的行走与近战。</color>]]></p>
             </properties>
             <flavor>
-                <p/>
+                <p>嗯...看起来对每个美人鱼小鬼来说电击枪是必须携带的随身道具。</p>
+                <p>我觉得那枪应该不是他们的文具，或许是用在其他情况下。</p>
             </flavor>
         </entry>
         <!-- 古代僵尸鹦鹉螺暂未实装，图鉴条目暂时注释
         <entry id="mvz2:AncientZombieNautilus">
             <variables>
                 <variable name="charge_seconds">3</variable>
-                <variable name="damage_min_ratio">40</variable>
+                <variable name="dash_damage_min">property("mvz2:entity/damage") * 0.4</variable>
+                <variable name="dash_damage_max">property("mvz2:entity/damage")</variable>
                 <variable name="stun_seconds">1</variable>
                 <variable name="jump_bonus">1</variable>
             </variables>
@@ -4581,7 +4627,7 @@
             </header>
             <properties>
                 <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" /></color>]]></p>
-                <p>冲撞伤害：<![CDATA[<color=red>以攻击力为基数，随冲撞速度衰减至最低<var local="damage_min_ratio"/>%。</color>]]></p>
+                <p>冲撞伤害：<![CDATA[<color=red><var local="dash_damage_min"/>~<var local="dash_damage_max"/> 点（随冲撞速度衰减，蓄力后全力冲撞伤害最高）。</color>]]></p>
                 <p>觉醒跳跃：<![CDATA[<color=red>跳跃次数比普通鹦鹉螺多<var local="jump_bonus" />，且落地无需冷却，可以连续跳跃；跳跃撞上高器械也不会被阻挡停下。</color>]]></p>
                 <p>冲撞：<![CDATA[<color=red>跳跃次数耗尽后，原地蓄力<var local="charge_seconds"/>秒后高速冲撞，撞上器械并眩晕<var local="stun_seconds"/>秒，随后弹回原地。</color>]]></p>
                 <p>水性：<![CDATA[<color=red>水中移动速度是陆地上的两倍。</color>]]></p>
@@ -4990,7 +5036,7 @@
                 <p><![CDATA[<ref=[misc]mvz2:doremy>哆来咪</ref>赠予的奇妙枕头，能够让人无忧的安眠。]]></p>
             </header>
             <properties>
-                <p>效果：<![CDATA[<color=red>友方器械在不受伤时每秒钟恢复10点耐久</color>]]></p>
+                <p>效果：<![CDATA[<color=red>友方器械在不受伤时每秒钟恢复20点耐久</color>]]></p>
             </properties>
             <flavor>
                 <p>好困啊，先不写趣文了。</p>

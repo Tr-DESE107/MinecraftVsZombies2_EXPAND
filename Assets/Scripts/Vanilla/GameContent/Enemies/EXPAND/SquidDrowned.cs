@@ -113,6 +113,6 @@ namespace MVZ2.GameContent.Enemies
 
         private static readonly NamespaceID ID = VanillaEnemyID.SquidDrowned;
         public static readonly VanillaEntityPropertyMeta<float> PROP_SKILL_COOLDOWN = new VanillaEntityPropertyMeta<float>("SkillCooldown");
-        public const float SKILL_COOLDOWN = 480f; // 8秒冷却
+        public const float SKILL_COOLDOWN = 360f; // 12秒冷却
     }
 }

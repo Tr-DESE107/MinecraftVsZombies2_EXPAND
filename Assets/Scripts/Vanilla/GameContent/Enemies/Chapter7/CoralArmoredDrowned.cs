@@ -15,7 +15,7 @@ namespace MVZ2.Vanilla.Enemies
 {
     // 珊瑚装甲溺尸：常规状态拥有珊瑚减伤 buff(常规 -25% / 火 -50% / 冰不减)
     // ES 额定工作区(S>0 且未击穿)：挂 CoralArmoredRatedBuff——速度攻速 ×1.5 + 电伤一半转回血
-    // ES 击穿(过载)时移除减伤 buff 与额定 buff，眩晕 5 秒并在 5 秒内均摊掉 150 血；损坏态结束后重新加载减伤 buff
+    // ES 击穿(过载)时移除减伤 buff 与额定 buff，眩晕 5 秒并在 5 秒内均摊掉 150 血；减伤一经击穿即永久失去，损坏态结束后不再恢复
     // ES 属性(U_B 600 / U_inst 200 / λ 15 / 损坏 300 帧)由 entities.xml 配置
     [AutoEntityBehaviourDefinition(VanillaEnemyNames.CoralArmoredDrowned)]
     public class CoralArmoredDrowned : EntityBehaviourDefinition, IElectricalStressBehaviour
@@ -67,10 +67,10 @@ namespace MVZ2.Vanilla.Enemies
             entity.SetProperty(PROP_DRAIN_TIMER, timer);
         }
 
-        // 过压损坏态结束：损坏态期间电应力与残余电荷已由 ElectricalStressBuff 清零，重新加载珊瑚减伤 buff
+        // 过压损坏态结束：损坏态期间电应力与残余电荷已由 ElectricalStressBuff 清零。
+        // 注：珊瑚减伤一经击穿即永久失去，损坏态结束后不再恢复。
         public void OnBreakdownEnd(Entity entity)
         {
-            LoadDamageReductionBuff(entity);
         }
 
         public override void Update(Entity entity)

@@ -17,11 +17,17 @@ namespace MVZ2.Vanilla.Enemies
     {
         public MegaMutantDrowned(string nsp, string name) : base(nsp, name)
         {
-            SetImpID(VanillaEnemyID.HostIMP);
+            SetImpID(VanillaEnemyID.ImpMermaidDrowned);
         }
 
         // ===== 电学系统(Electrical Stress System)差异化效果 =====
         // 额定工作区(S>0 且未击穿)：速度与攻击速度 ×2，由增益 buff 的修正器驱动
+
+        public override void Init(Entity entity)
+        {
+            base.Init(entity);
+            LoadDamageReductionBuff(entity);
+        }
 
         // 额定工作区每帧结算：确保增益 buff 存在
         public void OnRatedRange(Entity entity, float stress)
@@ -38,16 +44,18 @@ namespace MVZ2.Vanilla.Enemies
             entity.RemoveBuffs<MegaMutantRatedBuff>();
         }
 
-        // 进入过压损坏态：眩晕 300 帧 + 无来源直伤本体 1000 点(不带 LIGHTNING 效果，不会二次触发 ES)
+        // 进入过压损坏态：眩晕 300 帧 + 无来源直伤本体 1000 点(不带 LIGHTNING 效果，不会二次触发 ES)，同时失去珊瑚减伤
         public void OnBreakdown(Entity entity, float residual)
         {
+            entity.RemoveBuffs<CoralDamageReductionBuff>();
             entity.Stun(BREAKDOWN_STUN_FRAME);
             entity.TakeDamageNoSource(SELF_BREAKDOWN_DAMAGE, new DamageEffectList());
         }
 
-        // 过压损坏态结束：损坏态期间电应力与残余电荷已由 ElectricalStressBuff 清零，周期从头再来
+        // 过压损坏态结束：损坏态期间电应力与残余电荷已由 ElectricalStressBuff 清零，重新获得珊瑚减伤
         public void OnBreakdownEnd(Entity entity)
         {
+            LoadDamageReductionBuff(entity);
         }
 
         // 击穿眩晕帧数
@@ -55,35 +63,16 @@ namespace MVZ2.Vanilla.Enemies
         // 击穿时对自身造成的伤害
         public const float SELF_BREAKDOWN_DAMAGE = 1000;
 
-        // public override void Init(Entity entity)
-        // {
-        //     base.Init(entity);
+        // ===== 珊瑚减伤（常规 -25% / 火 -50% / 冰不减）=====
+        // 出生时获得珊瑚减伤；击穿时失去，过压损坏态结束后重新获得
 
-        //     // 添加持续回血 Buff
-        //     entity.InflictRegenerationBuff(1f, 60000, new EntitySourceReference(entity));
-
-        //     // 初始化记录血量（用于掉血检测）
-        //     HealthLossSpawnHelper.Init(entity, ID);
-        // }
-
-        // protected override void UpdateLogic(Entity entity)
-        // {
-        //     base.UpdateLogic(entity);
-        //     // 每损失 800 血，从内置池生成一个单位，最多 2 次
-        //     HealthLossSpawnHelper.CheckHealthLossTrigger(entity, ID, 800f, 2,
-        //         e => HealthLossSpawnHelper.SpawnWeightedRandom(e, RandomEntity, RandomEntityWeights));
-        // }
-
-        // // 可召唤单位列表（怪物出怪）
-        // private static NamespaceID[] RandomEntity = new NamespaceID[]
-        // {
-        //     VanillaEnemyID.HostZombie,
-        // };
-
-        // private static int[] RandomEntityWeights = new int[]
-        // {
-        //     1,
-        // };
+        private static void LoadDamageReductionBuff(Entity entity)
+        {
+            if (!entity.HasBuff<CoralDamageReductionBuff>())
+            {
+                entity.AddBuff<CoralDamageReductionBuff>();
+            }
+        }
 
         private static readonly NamespaceID ID = VanillaEnemyID.MegaMutantDrowned;
     }

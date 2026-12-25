@@ -4,6 +4,7 @@ using MVZ2.GameContent.Buffs.Enemies;
 using MVZ2.Vanilla.Enemies;
 using MVZ2.Vanilla.Entities;
 using MVZ2.Vanilla.Properties;
+using MVZ2Logic.Entities;
 using PVZEngine.Buffs;
 using PVZEngine.Definitions;
 using PVZEngine.Entities;
@@ -23,6 +24,8 @@ namespace MVZ2.GameContent.Buffs
             AddModifier(new BooleanModifier(VanillaEntityProps.AI_FROZEN, true));
             // 让器械被所有碰撞检测忽略（双方无视）
             AddModifier(new IntModifier(EngineEntityProps.COLLISION_DETECTION, IntegerOperator.Set, EntityCollisionHelper.DETECTION_DISABLED));
+            // 被缠住的器械无法使用铁镐挖掉
+            AddModifier(new BooleanModifier(LogicContraptionProps.CANNOT_DIG, true));
         }
 
         public override void PostAdd(Buff buff)

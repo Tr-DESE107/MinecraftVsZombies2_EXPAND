@@ -1791,7 +1791,7 @@
 
                 <id name="mvz2:placeSound" value="mvz2:metal_break" />
                 <int name="mvz2:cost" value="125" />
-                <id name="mvz2:rechargeId" value="mvz2:very_long" />
+                <id name="mvz2:rechargeId" value="mvz2:long" />
             </properties>
         </entity>
         <entity template="contraption" id="onbashira" name="御柱" tooltip="从天而降的坚实壁垒">
@@ -5233,6 +5233,7 @@
                 <float name="mvz2:WaterFloatThreshold" value="0.9" />
                 <float name="mvz2:maxAttackHeight" value="80" />
                 <float name="mvz2:maxHealth" value="350" />
+                <float name="mvz2:speed" value="0.9" />
             </properties>
         </entity>
         <entity template="Drowned_Exp" id="DivingDrownedCoach" name="潜水溺尸教练" deathMessage="潜水区传来噩耗">
@@ -5245,6 +5246,8 @@
                 <float name="mvz2:maxAttackHeight" value="80" />
                 <float name="mvz2:maxHealth" value="350" />
                 <id name="mvz2:starting_armor" value="mvz2:CoralHelmet" />
+                <float name="mvz2:damage" value="150" />
+                <float name="mvz2:speed" value="1.2" />
             </properties>
         </entity>
 
@@ -5405,7 +5408,7 @@
             </properties>
         </entity>
 
-        <entity template="imp" id="ImpMermaidDrowned" name="美人鱼小鬼溺尸" deathMessage="电死你！">
+        <entity template="imp" id="ImpMermaidDrowned" name="美人鱼小鬼" deathMessage="电死你！">
             <unlock>
                 <condition requiredGroups="mvz2:enemy.bubble_gun_gurgle" />
             </unlock>
@@ -6709,6 +6712,8 @@
                 <int name="mvz2:faction" value="1" />
                 <id name="mvz2:fragmentId" value="mvz2:dispenser" />
                 <id name="mvz2:model" value="mvz2:SquidCage" />
+                <!-- 可在水面上正常存在 -->
+                <int name="mvz2:waterInteraction" value="3" />
             </properties>
         </entity>
 
@@ -7141,6 +7146,8 @@
             <properties>
                 <vector3 name="mvz2:size" x="24" y="24" z="24" />
                 <float name="mvz2:gravity" value="1" />
+                <!-- 落水后漂浮在水面而非被移除(淹死) -->
+                <int name="mvz2:waterInteraction" value="3" />
             </properties>
         </entity>
         <entity template="projectile" id="large_snowball">

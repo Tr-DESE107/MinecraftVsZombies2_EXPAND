@@ -17,7 +17,7 @@ namespace MVZ2.Vanilla.Enemies
     {
         public MutantDrowned(string nsp, string name) : base(nsp, name)
         {
-            SetImpID(VanillaEnemyID.bubbleGunGurgle);
+            SetImpID(VanillaEnemyID.ImpMermaidDrowned);
         }
     }
 }
