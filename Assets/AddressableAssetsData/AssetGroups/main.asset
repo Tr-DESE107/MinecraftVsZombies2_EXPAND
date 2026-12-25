@@ -1564,6 +1564,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 121343a1d1be4ac43ad1bed28252e7a8
+    m_Address: mvz2:mobile_blueprint/DivingDrownedCoach
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 123080f471c7a22479f120e85b388165
     m_Address: mvz2:bones/spider
     m_ReadOnly: 0
@@ -2705,6 +2712,13 @@ MonoBehaviour:
     - Main
     - Sound
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 1eb489250c9a53841be58051733ea8eb
+    m_Address: mvz2:enemy/mountain/CoralArmoredDrowned
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 1ed844f7c5f88cb44aa76e99a837948e
     m_Address: mvz2:enemy/mountain/AncientZombieNautilusJockey
     m_ReadOnly: 0
@@ -3271,6 +3285,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sound
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 246068b9c545b3640b40bee1848c89e5
+    m_Address: mvz2:mobile_blueprint/ImpMermaidDrowned
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 246bf4383058f29459ba61df6b57ff55
     m_Address: mvz2:mainmenu/quit
@@ -5064,6 +5085,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 3948499a4aba6874da51b8a013304ee0
     m_Address: mvz2:entity/effect/aura
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 397258247b7160545a252235dd71198c
+    m_Address: mvz2:ui/almanac/EXPAND_Tag/Contraption_C7
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -7995,6 +8023,13 @@ MonoBehaviour:
     - Main
     - Meta
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 591c7277f3ee7d44f97238ba73a0b78e
+    m_Address: mvz2:entity/armor/EXPAND_Flag/C7Flag
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 5944025fda4d2094b8cf2f64c041365a
     m_Address: mvz2:mobile_blueprint/time_bomb
     m_ReadOnly: 0
@@ -8456,6 +8491,13 @@ MonoBehaviour:
     - Main
     - Meta
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5e72bf699f91a78419253c628e0b9f30
+    m_Address: mvz2:mobile_blueprint/MegaCoralArmoredDrowned
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 5e80c4b0252f73b46ad933e98ae3b234
     m_Address: mvz2:random/candle/break1
     m_ReadOnly: 0
@@ -8528,6 +8570,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 5f3a092b11f65cc4a954e2922bb956f4
     m_Address: mvz2:entity/EXPAND_Enemy/Mannequin/DESE107
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 5f4b27bf562f9c2488a96abc35d31569
+    m_Address: mvz2:mobile_blueprint/CoralArmoredDrowned
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -9781,6 +9830,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 6f3005b429b67674fb729744f0f2a46e
     m_Address: mvz2:projectile/explosive_soul
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 6f3a2c9d81e74b5f9c2a40d17e8b6352
+    m_Address: mvz2:projectile/SirenNote
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -12592,6 +12648,13 @@ MonoBehaviour:
     - Main
     - Sound
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9045be06e3d2c424687dbaaf7010ccf3
+    m_Address: mvz2:entity/EXPAND_Enemy/C7/CoralArmoredDrowned
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 904706dca625dc84db7ba9432de30ec2
     m_Address: mvz2:mobile_blueprint/thunder_drum
     m_ReadOnly: 0
@@ -12796,6 +12859,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 9274a6de61534f940b4da30c3fffcb67
     m_Address: mvz2:entity/effect/star
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9284eb860651a2548a5e01e751689792
+    m_Address: mvz2:entity/EXPAND_Enemy/C7/MegaCoralArmoredDrowned
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main
@@ -13297,6 +13367,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Model
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 9880c86b7431b4742a852a1aa16e6453
+    m_Address: mvz2:ui/almanac/EXPAND_Tag/EXPAND_Shell
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 9882d1787bbe2ba4c8577e34f6706a6e
     m_Address: mvz2:enemy/library/VampireBat

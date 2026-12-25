@@ -9,6 +9,7 @@ using PVZEngine.Buffs;
 using PVZEngine.Definitions;
 using PVZEngine.Entities;
 using PVZEngine.Modifiers;
+using UnityEngine;
 
 namespace MVZ2.GameContent.Contraptions
 {
@@ -28,9 +29,11 @@ namespace MVZ2.GameContent.Contraptions
         {
             var buff = entity.AddBuff<WhirlwindAttackBuff>();
             WhirlwindAttackBuff.SetTimes(buff, entity.Level.GetEntityCount(VanillaContraptionID.maplewheel));
-            WhirlwindAttackBuff.SetDamage(buff, entity.GetDamage() * DAMAGE_MULTIPLIER);
+            // 大招伤害上限：1200
+            WhirlwindAttackBuff.SetDamage(buff, Mathf.Min(entity.GetDamage() * DAMAGE_MULTIPLIER, MAX_DAMAGE));
             entity.PlaySound(VanillaSoundID.whirlwindAttackStart);
         }
         public const float DAMAGE_MULTIPLIER = 2.5f;
+        public const float MAX_DAMAGE = 1200;
     }
 }

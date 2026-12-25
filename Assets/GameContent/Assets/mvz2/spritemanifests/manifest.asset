@@ -4897,6 +4897,9 @@ MonoBehaviour:
   - name: ui/almanac/EXPAND_Tag/Contraption_C6
     texture: {fileID: 2800000, guid: 8ec9f9a62f18733418c6698e2b0cf802, type: 3}
     tags: []
+  - name: ui/almanac/EXPAND_Tag/Contraption_C7
+    texture: {fileID: 2800000, guid: 397258247b7160545a252235dd71198c, type: 3}
+    tags: []
   - name: ui/almanac/EXPAND_Tag/Contraption_EXPAND
     texture: {fileID: 2800000, guid: 8dcc2690d2c749b4ea16902b528af25c, type: 3}
     tags: []
@@ -4911,6 +4914,9 @@ MonoBehaviour:
     tags: []
   - name: ui/almanac/EXPAND_Tag/EXPAND_EnemyCategory
     texture: {fileID: 2800000, guid: e79a71af8e1a608428bbe953db26c4d2, type: 3}
+    tags: []
+  - name: ui/almanac/EXPAND_Tag/EXPAND_Shell
+    texture: {fileID: 2800000, guid: 9880c86b7431b4742a852a1aa16e6453, type: 3}
     tags: []
   - name: ui/almanac/EXPAND_Tag/lightLevel
     texture: {fileID: 2800000, guid: 45fa75a2fd2faf34298c3a83332f9035, type: 3}
@@ -20339,6 +20345,10 @@ MonoBehaviour:
     index: 10
     sprite: {fileID: 392385281, guid: 8ec9f9a62f18733418c6698e2b0cf802, type: 3}
     tags: []
+  - name: ui/almanac/EXPAND_Tag/Contraption_C7
+    index: 0
+    sprite: {fileID: 21300000, guid: 397258247b7160545a252235dd71198c, type: 3}
+    tags: []
   - name: ui/almanac/EXPAND_Tag/Contraption_EXPAND
     index: 0
     sprite: {fileID: 845616925, guid: 8dcc2690d2c749b4ea16902b528af25c, type: 3}
@@ -20598,6 +20608,30 @@ MonoBehaviour:
   - name: ui/almanac/EXPAND_Tag/EXPAND_EnemyCategory
     index: 29
     sprite: {fileID: 1567586790, guid: e79a71af8e1a608428bbe953db26c4d2, type: 3}
+    tags: []
+  - name: ui/almanac/EXPAND_Tag/EXPAND_Shell
+    index: 0
+    sprite: {fileID: 138543253, guid: 9880c86b7431b4742a852a1aa16e6453, type: 3}
+    tags: []
+  - name: ui/almanac/EXPAND_Tag/EXPAND_Shell
+    index: 1
+    sprite: {fileID: -860124670, guid: 9880c86b7431b4742a852a1aa16e6453, type: 3}
+    tags: []
+  - name: ui/almanac/EXPAND_Tag/EXPAND_Shell
+    index: 2
+    sprite: {fileID: 185130819, guid: 9880c86b7431b4742a852a1aa16e6453, type: 3}
+    tags: []
+  - name: ui/almanac/EXPAND_Tag/EXPAND_Shell
+    index: 3
+    sprite: {fileID: -671214521, guid: 9880c86b7431b4742a852a1aa16e6453, type: 3}
+    tags: []
+  - name: ui/almanac/EXPAND_Tag/EXPAND_Shell
+    index: 4
+    sprite: {fileID: -1568248864, guid: 9880c86b7431b4742a852a1aa16e6453, type: 3}
+    tags: []
+  - name: ui/almanac/EXPAND_Tag/EXPAND_Shell
+    index: 5
+    sprite: {fileID: -538817916, guid: 9880c86b7431b4742a852a1aa16e6453, type: 3}
     tags: []
   - name: ui/almanac/EXPAND_Tag/lightLevel
     index: 0

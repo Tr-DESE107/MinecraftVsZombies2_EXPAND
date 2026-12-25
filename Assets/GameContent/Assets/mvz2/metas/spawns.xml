@@ -577,7 +577,7 @@
         <weight base="3000" />
     </entry>
     <entry id="CoralArmoredDrowned" entity="mvz2:CoralArmoredDrowned">
-        <spawn level="3" />
+        <spawn level="3" minWave="5"/>
         <terrain water="true"/>
         <weight base="3000" />
     </entry>

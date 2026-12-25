@@ -8,7 +8,6 @@ using MVZ2Logic.Entities;
 using PVZEngine.Buffs;
 using PVZEngine.Definitions;
 using PVZEngine.Entities;
-using PVZEngine.Timing;
 using PVZEngine.Tools.Timing;
 using UnityEngine;
 
@@ -37,15 +36,29 @@ namespace MVZ2.GameContent.Buffs.Enemies
                 buff.Remove();
                 return;
             }
-            // 漏电衰减：S -= λ·dt(线性，λ 单位 ES/s)
-            var leakPerFrame = Ticks.FromPerSecond(entity.GetESLeakRate());
+            // 漏电衰减：每 30 帧结算一次，一次性扣除 λ(λ 单位 ES/s)
+            var leakTimer = buff.GetProperty<FrameTimer>(PROP_LEAK_TIMER);
+            if (leakTimer == null)
+            {
+                leakTimer = new FrameTimer(LEAK_INTERVAL);
+                buff.SetProperty(PROP_LEAK_TIMER, leakTimer);
+            }
+            var leak = entity.GetESLeakRate();
+            var leakTick = leakTimer.RunToExpired();
+            if (leakTick)
+            {
+                leakTimer.ResetTime(LEAK_INTERVAL);
+            }
             var breakdownTimer = buff.GetProperty<FrameTimer>(PROP_BREAKDOWN_TIMER);
             if (breakdownTimer != null)
             {
                 // 过压损坏态：电应力为 0，残余电荷持续放电，损坏计时到期后恢复
-                var residual = Mathf.Max(0, buff.GetProperty<float>(PROP_RESIDUAL) - leakPerFrame);
-                buff.SetProperty(PROP_RESIDUAL, residual);
-                entity.SetESStress(residual);
+                if (leakTick)
+                {
+                    var residual = Mathf.Max(0, buff.GetProperty<float>(PROP_RESIDUAL) - leak);
+                    buff.SetProperty(PROP_RESIDUAL, residual);
+                    entity.SetESStress(residual);
+                }
                 breakdownTimer.Run();
                 if (breakdownTimer.Expired)
                 {
@@ -57,18 +70,21 @@ namespace MVZ2.GameContent.Buffs.Enemies
                 }
                 return;
             }
-            var stress = Mathf.Max(0, entity.GetESStress() - leakPerFrame);
-            entity.SetESStress(stress);
-            if (stress > 0)
+            if (leakTick)
             {
-                // 额定工作区：电应力低于增益区间上限，按实体差异化行为结算增益
-                InvokeRatedRange(entity, stress);
-            }
-            else
-            {
-                // 电应力泄放完毕：离开额定工作区，移除 buff
-                InvokeRatedRangeEnd(entity);
-                buff.Remove();
+                var stress = Mathf.Max(0, entity.GetESStress() - leak);
+                entity.SetESStress(stress);
+                if (stress > 0)
+                {
+                    // 额定工作区：电应力低于增益区间上限，按实体差异化行为结算增益
+                    InvokeRatedRange(entity, stress);
+                }
+                else
+                {
+                    // 电应力泄放完毕：离开额定工作区，移除 buff
+                    InvokeRatedRangeEnd(entity);
+                    buff.Remove();
+                }
             }
         }
 
@@ -172,5 +188,10 @@ namespace MVZ2.GameContent.Buffs.Enemies
         public static readonly VanillaBuffPropertyMeta<float> PROP_RESIDUAL = new VanillaBuffPropertyMeta<float>("Residual");
         // 过压损坏态计时器(非 null 表示处于过压损坏态)
         public static readonly VanillaBuffPropertyMeta<FrameTimer> PROP_BREAKDOWN_TIMER = new VanillaBuffPropertyMeta<FrameTimer>("BreakdownTimer");
+        // 漏电结算计时器：每 30 帧一次性扣除 λ
+        public static readonly VanillaBuffPropertyMeta<FrameTimer> PROP_LEAK_TIMER = new VanillaBuffPropertyMeta<FrameTimer>("LeakTimer");
+
+        // 漏电结算间隔(帧)
+        public const int LEAK_INTERVAL = 30;
     }
 }

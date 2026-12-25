@@ -4268,22 +4268,34 @@
             </flavor>
         </entry>
         <entry id="mvz2:SnorkelZombie">
+            <variables>
+                <variable name="deep_threshold">property("mvz2:entity/WaterFloatThreshold")</variable>
+                <variable name="surface_threshold">0.5</variable>
+            </variables>
             <header>
                 <p>潜水僵尸会携带潜水装备潜入水中，以更深的身位潜行接近并攻击你的器械。</p>
             </header>
             <properties>
                 <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" /></color>]]></p>
+                <p>潜行：<![CDATA[<color=red>深潜至<var local="deep_threshold" />的水下身位潜行接近，潜行期间不会显示生命条。</color>]]></p>
+                <p>上浮：<![CDATA[<color=red>发起近战攻击时上浮至<var local="surface_threshold" />的水下身位。</color>]]></p>
             </properties>
             <flavor>
                 <p/>
             </flavor>
         </entry>
         <entry id="mvz2:DivingDrownedCoach">
+            <variables>
+                <variable name="deep_threshold">property("mvz2:entity/WaterFloatThreshold")</variable>
+                <variable name="surface_threshold">0.5</variable>
+            </variables>
             <header>
                 <p>潜水溺尸教练是溺尸们的潜水教练，佩戴能够吸收电能的珊瑚头盔，会带领学员们潜入水中发起进攻。</p>
             </header>
             <properties>
                 <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" />+<var id="armor_hp" />（珊瑚头盔）</color>]]></p>
+                <p>潜行：<![CDATA[<color=red>深潜至<var local="deep_threshold" />的水下身位潜行接近，潜行期间不会显示生命条。</color>]]></p>
+                <p>上浮：<![CDATA[<color=red>发起近战攻击时上浮至<var local="surface_threshold" />的水下身位。</color>]]></p>
             </properties>
             <flavor>
                 <p/>
@@ -4312,23 +4324,60 @@
                 <p>泡泡真的把他带到了天上。</p>
             </flavor>
         </entry>
+        <entry id="mvz2:CoralArmoredDrowned">
+            <variables>
+                <variable name="reduction_normal">25</variable>
+                <variable name="reduction_fire">50</variable>
+                <variable name="rated_multiplier">1.5</variable>
+                <variable name="heal_ratio">50</variable>
+                <variable name="leak_rate">property("mvz2:entity/ES_LeakRate")</variable>
+                <variable name="breakdown_voltage">property("mvz2:entity/ES_BreakdownVoltage")</variable>
+                <variable name="instant_voltage">property("mvz2:entity/ES_InstantThreshold")</variable>
+                <variable name="breakdown_seconds">property("mvz2:entity/ES_BreakdownDuration") / 30</variable>
+                <variable name="breakdown_damage">150</variable>
+                <variable name="breakdown_stun_seconds">5</variable>
+            </variables>
+            <header>
+                <p>珊瑚装甲溺尸身披活体珊瑚构成的装甲，能够削减多种伤害，而装甲独特的电气特性让它在额定电压下如虎添翼。</p>
+            </header>
+            <properties>
+                <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" /></color>]]></p>
+                <p>珊瑚减伤：<![CDATA[<color=red>受到的常规伤害-<var local="reduction_normal"/>%，火焰伤害-<var local="reduction_fire"/>%，冰冻伤害不减免。</color>]]></p>
+                <p>电应力：<![CDATA[<color=red>受到电击时累积电应力，并以<var local="leak_rate"/>点/秒的速度泄放。</color>]]></p>
+                <p>额定工作区：<![CDATA[<color=red>电应力>0且未击穿时，速度与攻击速度×<var local="rated_multiplier"/>，且受到电属性伤害时，伤害的<var local="heal_ratio"/>%转化为生命回复。</color>]]></p>
+                <p>过压击穿：<![CDATA[<color=red>电应力达到<var local="breakdown_voltage"/>点，或单次承受<var local="instant_voltage"/>点以上电压时立即击穿——失去珊瑚减伤，眩晕<var local="breakdown_stun_seconds"/>秒并在其中流失<var local="breakdown_damage"/>点生命，<var local="breakdown_seconds"/>秒后恢复正常并重新获得珊瑚减伤。</color>]]></p>
+            </properties>
+            <flavor>
+                <p/>
+            </flavor>
+        </entry>
         <entry id="mvz2:ZombieNautilusJockey">
             <header>
                 <p>僵尸鹦鹉螺骑士会骑乘<![CDATA[<ref=[enemies]mvz2:ZombieNautilus>僵尸鹦鹉螺</ref>]]>冲撞你的器械，戴上头盔的鹦鹉螺能撞碎更坚固的防御。</p>
             </header>
             <properties>
                 <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" />+<var id="armor_hp" />（潜水头盔）</color>]]></p>
+                <p>坐骑：<![CDATA[<color=red>出生时自带一只<ref=[enemies]mvz2:ZombieNautilus>僵尸鹦鹉螺</ref>作为坐骑。</color>]]></p>
             </properties>
             <flavor>
                 <p/>
             </flavor>
         </entry>
         <entry id="mvz2:ZombieNautilus">
+            <variables>
+                <variable name="charge_seconds">3</variable>
+                <variable name="damage_min_ratio">40</variable>
+                <variable name="stun_seconds">1</variable>
+            </variables>
             <header>
                 <p>僵尸鹦鹉螺会在水中高速游动，驮着<![CDATA[<ref=[enemies]mvz2:ZombieNautilusJockey>骑士</ref>]]>顶撞你的器械。</p>
             </header>
             <properties>
                 <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" /></color>]]></p>
+                <p>冲撞伤害：<![CDATA[<color=red>以攻击力为基数，随冲撞速度衰减至最低<var local="damage_min_ratio"/>%。</color>]]></p>
+                <p>跳跃：<![CDATA[<color=red>剩余跳跃次数内（次数随难度提升）遇到前方器械时跳跃越过，落地后需短暂冷却。</color>]]></p>
+                <p>冲撞：<![CDATA[<color=red>跳跃次数耗尽后，原地蓄力<var local="charge_seconds"/>秒后高速冲撞，撞上器械并眩晕<var local="stun_seconds"/>秒，随后弹回原地。</color>]]></p>
+                <p>水性：<![CDATA[<color=red>水中移动速度是陆地上的两倍。</color>]]></p>
             </properties>
             <flavor>
                 <p/>
@@ -4352,22 +4401,32 @@
             </flavor>
         </entry>
         <entry id="mvz2:SquidDrowned">
+            <variables>
+                <variable name="skill_seconds">16</variable>
+            </variables>
             <header>
                 <p>鱿鱼溺尸被鱿鱼缠满了全身，会向你的器械投掷出<![CDATA[<tag id="mvz2:shell" enum="mvz2:flesh" />]]>鱿鱼。</p>
             </header>
             <properties>
                 <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" /></color>]]></p>
+                <p>投掷间隔：<![CDATA[<color=red><var local="skill_seconds"/>秒（受攻击速度影响）</color>]]></p>
+                <p>鱿鱼囚笼：<![CDATA[<color=red>被鱿鱼命中的器械会被鱿鱼缠住——休眠且无法被双方攻击，原地生成鱿鱼笼障碍物；摧毁鱿鱼笼即可解放器械。</color>]]></p>
             </properties>
             <flavor>
                 <p/>
             </flavor>
         </entry>
         <entry id="mvz2:MutantDrowned">
+            <variables>
+                <variable name="throw_hp_ratio">50</variable>
+            </variables>
             <header>
                 <p>突变溺尸的身躯被畸变的水生生物挤满，庞大的体型让他难以被常规手段击退。</p>
             </header>
             <properties>
                 <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" /></color>]]></p>
+                <p>速度：<![CDATA[<color=red><var id="mvz2:entity_speed" /></color>]]></p>
+                <p>投掷小鬼：<![CDATA[<color=red>生命低于<var local="throw_hp_ratio"/>%且越过中场后，会将腹中的<ref=[enemies]mvz2:bubble_gun_gurgle>泡泡枪小鬼</ref>抛向你的器械。</color>]]></p>
             </properties>
             <flavor>
                 <p/>
@@ -4401,11 +4460,23 @@
             </flavor>
         </entry>
         <entry id="mvz2:Siren">
+            <variables>
+                <variable name="aura_range">120</variable>
+                <variable name="charm_interval">10</variable>
+                <variable name="charm_chance">25</variable>
+                <variable name="shoot_interval">9</variable>
+                <variable name="frenzy_stun_seconds">5</variable>
+                <variable name="frenzy_damage_multiplier">50</variable>
+            </variables>
             <header>
-                <p>塞壬的歌声会引诱水中和岸上的溺尸向她聚拢，组建起一支溺尸大军。她的歌声会波及周围(范围120)的器械，被歌声波及的器械每隔一段时间就会被随机魅惑，同时她还会发射魅惑音符，命中的器械会被魅惑。生命值低于一半后塞壬进入狂躁状态：听歌声的器械攻击力减半，她发射的音符改为使命中的实体眩晕。塞壬死亡后，被她魅惑的器械会恢复原状。</p>
+                <p>塞壬的歌声会引诱水中和岸上的溺尸向她聚拢，组建起一支溺尸大军。当生命值低于一半时，她会进入狂躁状态，歌声变得刺耳而危险。</p>
             </header>
             <properties>
                 <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" /></color>]]></p>
+                <p>歌声光环：<![CDATA[<color=red>以自身为中心范围<var local="aura_range" />内的器械会听到塞壬的歌声，每隔<var local="charm_interval"/>秒，听歌声的器械有<var local="charm_chance"/>%概率被魅惑。</color>]]></p>
+                <p>魅惑音符：<![CDATA[<color=red>每隔<var local="shoot_interval"/>秒发射一枚魅惑音符，命中的器械会被魅惑。</color>]]></p>
+                <p>狂躁：<![CDATA[<color=red>生命值低于一半后，听歌声的器械攻击力降低<var local="frenzy_damage_multiplier"/>%，魅惑音符改为使命中的实体眩晕<var local="frenzy_stun_seconds"/>秒。</color>]]></p>
+                <p>死亡：<![CDATA[<color=red>塞壬死亡后，被她魅惑的器械会恢复原状。</color>]]></p>
             </properties>
             <flavor>
                 <p/>
@@ -4452,11 +4523,26 @@
             </flavor>
         </entry>
         <entry id="mvz2:MegaMutantDrowned">
+            <variables>
+                <variable name="throw_hp_ratio">50</variable>
+                <variable name="rated_multiplier">2</variable>
+                <variable name="leak_rate">property("mvz2:entity/ES_LeakRate")</variable>
+                <variable name="breakdown_voltage">property("mvz2:entity/ES_BreakdownVoltage")</variable>
+                <variable name="instant_voltage">property("mvz2:entity/ES_InstantThreshold")</variable>
+                <variable name="breakdown_seconds">property("mvz2:entity/ES_BreakdownDuration") / 30</variable>
+                <variable name="breakdown_damage">1000</variable>
+                <variable name="breakdown_stun_seconds">10</variable>
+            </variables>
             <header>
                 <p>超级突变溺尸的体内寄宿着强大的生物电能，电击会让它进入过载的高能状态，持续电击则会将其彻底击穿。</p>
             </header>
             <properties>
                 <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" /></color>]]></p>
+                <p>速度：<![CDATA[<color=red><var id="mvz2:entity_speed" /></color>]]></p>
+                <p>投掷小鬼：<![CDATA[<color=red>生命低于<var local="throw_hp_ratio"/>%且越过中场后，会将腹中的<ref=[enemies]mvz2:HostIMP>宿主小鬼</ref>抛向你的器械。</color>]]></p>
+                <p>电应力：<![CDATA[<color=red>受到电击时累积电应力，并以<var local="leak_rate"/>点/秒的速度泄放。</color>]]></p>
+                <p>额定工作区：<![CDATA[<color=red>电应力>0且未击穿时，速度与攻击速度×<var local="rated_multiplier"/>。</color>]]></p>
+                <p>过压击穿：<![CDATA[<color=red>电应力达到<var local="breakdown_voltage"/>点，或单次承受<var local="instant_voltage"/>点以上电压时立即击穿——受到<var local="breakdown_damage"/>点固定伤害并眩晕<var local="breakdown_stun_seconds"/>秒，进入过压损坏状态：期间无视一切电击，<var local="breakdown_seconds"/>秒后电应力清零并恢复正常。</color>]]></p>
             </properties>
             <flavor>
                 <p/>
@@ -4465,30 +4551,47 @@
         <entry id="mvz2:ImpMermaidDrowned">
             <variables>
                 <variable name="activate_seconds">5</variable>
+                <variable name="taser_ammo">3</variable>
                 <variable name="taser_damage">250</variable>
+                <variable name="es_attack">property("mvz2:entity/ES_Attack")</variable>
                 <variable name="taser_stun_seconds">10</variable>
             </variables>
             <header>
-                <p>美人鱼小鬼溺尸装备了美人鱼造型的潜水装备，会从水中袭击你的器械。<![CDATA[<color=red><var local="activate_seconds"/>秒</color>]]>后它才会开始使用电击枪索敌，在此之前它正常行走与近战，并且可以被金苹果魅惑。电击枪每次电击造成<![CDATA[<color=red><var local="taser_damage"/>点</color>]]>电击伤害与1000点电应力，被电击的实体会眩晕<![CDATA[<color=red><var local="taser_stun_seconds"/>秒</color>]]>。电击枪激活后它不再被魅惑。</p>
+                <p>美人鱼小鬼溺尸装备了美人鱼造型的潜水装备，会从水中袭击你的器械。</p>
             </header>
             <properties>
                 <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" /></color>]]></p>
+                <p>攻击范围：<![CDATA[<color=red><var id="mvz2:entity_range_in_tiles" />格（使用电击枪时会站定在原地）</color>]]></p>
+                <p>电击枪：<![CDATA[<color=red>激活后<var local="activate_seconds"/>秒才开始索敌，在此之前它正常行走与近战，并且可以被金苹果魅惑；携带<var local="taser_ammo" />发弹药，每次电击造成<var local="taser_damage"/>点电击伤害与<var local="es_attack"/>点电应力，被电击的实体会眩晕<var local="taser_stun_seconds"/>秒；弹药耗尽后回归正常的行走与近战。</color>]]></p>
             </properties>
             <flavor>
                 <p/>
             </flavor>
         </entry>
+        <!-- 古代僵尸鹦鹉螺暂未实装，图鉴条目暂时注释
         <entry id="mvz2:AncientZombieNautilus">
+            <variables>
+                <variable name="charge_seconds">3</variable>
+                <variable name="damage_min_ratio">40</variable>
+                <variable name="stun_seconds">1</variable>
+                <variable name="jump_bonus">1</variable>
+            </variables>
             <header>
                 <p>远古之力觉醒的僵尸鹦鹉螺，比它的同类更加坚固迅捷。</p>
             </header>
             <properties>
                 <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" /></color>]]></p>
+                <p>冲撞伤害：<![CDATA[<color=red>以攻击力为基数，随冲撞速度衰减至最低<var local="damage_min_ratio"/>%。</color>]]></p>
+                <p>觉醒跳跃：<![CDATA[<color=red>跳跃次数比普通鹦鹉螺多<var local="jump_bonus" />，且落地无需冷却，可以连续跳跃；跳跃撞上高器械也不会被阻挡停下。</color>]]></p>
+                <p>冲撞：<![CDATA[<color=red>跳跃次数耗尽后，原地蓄力<var local="charge_seconds"/>秒后高速冲撞，撞上器械并眩晕<var local="stun_seconds"/>秒，随后弹回原地。</color>]]></p>
+                <p>水性：<![CDATA[<color=red>水中移动速度是陆地上的两倍。</color>]]></p>
             </properties>
             <flavor>
                 <p/>
             </flavor>
         </entry>
+        -->
+
         
         </group>
         

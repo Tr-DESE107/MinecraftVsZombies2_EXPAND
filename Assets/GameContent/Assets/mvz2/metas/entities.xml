@@ -1410,7 +1410,7 @@
                 <idArray name="mvz2:fusionTargets" value="mvz2:EXPANDispenser_Silvenser mvz2:EXPANDispenser_Dispenser mvz2:EXPANDispenser_Drivenser mvz2:EXPANDispenser_Pistenser mvz2:EXPANDispenser_Poisonser mvz2:EXPANDispenser_SmallDispenser mvz2:EXPANDispenser_Splitenser mvz2:EXPANDispenser_Totenser mvz2:EXPANDispenser_Triplenser" />
                 <id name="mvz2:fusionResult" value="mvz2:EXPANDispenser" />
 
-                <int name="mvz2:triggerCost" value="25" />
+                <int name="mvz2:triggerCost" value="50" />
                 <bool name="mvz2:triggerActive" value="true" />
             </properties>
         </entity>
@@ -1739,6 +1739,7 @@
                 <id name="mvz2:hitSound" value="mvz2:metal" />
                 <id name="mvz2:deathSound" value="mvz2:metal" />
                 <id name="mvz2:shell" value="mvz2:metal" />
+                <float name="mvz2:ES_Attack" value="15" />
 
                 <float name="mvz2:range" value="80000" />
                 <float name="mvz2:damage" value="20" />
@@ -2652,11 +2653,12 @@
                 <id name="mvz2:placement" value="mvz2:any" />
                 <bool name="mvz2:water_displacement_immune" value="true" />
                 <float name="mvz2:damage" value="150" />
-                <float name="mvz2:ES_Attack" value="200" />
+                <float name="mvz2:ES_Attack" value="210" />
                 <int name="mvz2:cost" value="75" />
                 <int name="mvz2:hp_bar_visibility" value="-1" />
                 <int name="mvz2:teleporter_team_spawn_order" value="1" />
-                <id name="mvz2:rechargeId" value="mvz2:medium" />
+
+                <id name="mvz2:rechargeId" value="mvz2:short" />
             </properties>
         </entity>
 
@@ -4247,6 +4249,7 @@
 
                 <int name="mvz2:cost" value="800" />
                 <int name="mvz2:waterInteraction" value="3" />
+                <bool name="mvz2:immune_instakill" value="true" />
             </properties>
         </entity>
         <entity template="Imp_Exp" id="HostIMP" name="宿主小鬼僵尸" deathMessage="每秒120回复？">
@@ -4291,6 +4294,7 @@
                 <id name="mvz2:deathSound" value="mvz2:skeleton_death" />
                 <bool name="mvz2:immune_slowing" value="true" />
                 <float name="mvz2:maxHealth" value="800" />
+                <bool name="mvz2:immune_instakill" value="true" />
 
                 <int name="mvz2:cost" value="800" />
             </properties>
@@ -5363,6 +5367,7 @@
                 <bool name="mvz2:immuneVortex" value="true" />
                 <int name="mvz2:vehicleInteraction" value="2" />
                 <bool name="mvz2:immune_slowing" value="true" />
+                <id name="mvz2:shell" value="mvz2:coral" />
 
                 <!--累积击穿 ES_BreakdownVoltage / 瞬时击穿 ES_InstantThreshold / 每秒漏电 ES_LeakRate / 损坏态 ES_BreakdownDuration 帧-->
                 <bool name="mvz2:ES_Enabled" value="true" />
@@ -5375,6 +5380,7 @@
 
                 <int name="mvz2:cost" value="800" />
                 <int name="mvz2:waterInteraction" value="3" />
+                <bool name="mvz2:immune_instakill" value="true" />
             </properties>
         </entity>
 
@@ -5428,6 +5434,7 @@
             <properties>
                 <int name="mvz2:cost" value="50" />
                 <float name="mvz2:maxHealth" value="1100" />
+                <id name="mvz2:shell" value="mvz2:coral" />
 
                 <!--累积击穿 ES_BreakdownVoltage / 瞬时击穿 ES_InstantThreshold / 每秒漏电 ES_LeakRate / 损坏态 ES_BreakdownDuration 帧-->
                 <bool name="mvz2:ES_Enabled" value="true" />

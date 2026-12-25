@@ -2054,12 +2054,10 @@
             <talk type="map" value="mvz2:mountain_2_map" />
         </talks>
         <clear pickupModel="mvz2:entity.blueprint_pickup" pickupContentID="mvz2:ejector" />
-        <spawns flags="2" pointsPower="1.02">
+        <spawns flags="2" pointsPower="1.1">
             <spawn id="mvz2:drowned" />
             <spawn id="mvz2:leather_capped_drowned" />
-            <spawn id="mvz2:mummy" />
             <spawn id="mvz2:pop_captain" />
-            <spawn id="mvz2:zombie_cat" />
             <spawn id="mvz2:bubble_gun_gurgle" />
             <spawn id="mvz2:SnorkelZombie" />
             <spawn id="mvz2:CoralArmoredDrowned" />
@@ -2075,7 +2073,7 @@
             <talk type="map" value="mvz2:mountain_3_map" />
         </talks>
         <clear pickupModel="mvz2:entity.blueprint_pickup" pickupContentID="mvz2:teleporter" />
-        <spawns flags="2" pointsPower="1.02">
+        <spawns flags="2" pointsPower="1.1">
             <spawn id="mvz2:drowned" />
             <spawn id="mvz2:leather_capped_drowned" />
             <spawn id="mvz2:iron_helmetted_drowned" />

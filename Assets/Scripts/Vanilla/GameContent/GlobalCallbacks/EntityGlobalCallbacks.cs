@@ -135,7 +135,7 @@ namespace MVZ2.GameContent.GlobalCallbacks
             ApplyElectricalStress(output);
         }
         // 电学应力结算：只有带 LIGHTNING 效果的伤害才结算施加电压 V_app
-        // V_app 默认 = 本次电伤害 × 0.5；来源实体 XML 显式配置了 ES_Attack(>0) 时覆盖默认折算
+        // V_app 默认 = 本次电伤害 × 1；来源实体 XML 显式配置了 ES_Attack(>0) 时覆盖默认折算
         private void ApplyElectricalStress(DamageOutput output)
         {
             var entity = output.Entity;
@@ -185,7 +185,7 @@ namespace MVZ2.GameContent.GlobalCallbacks
             return null;
         }
         // 默认施加电压折算比例：未配置 ES_Attack 的电伤来源，按"伤害 × 此比例"累积 ES
-        public const float DEFAULT_VAPP_DAMAGE_RATIO = 0.5f;
+        public const float DEFAULT_VAPP_DAMAGE_RATIO = 1f;
         // 传导命中(经导电格扩散)不结算 ES：只累积到磁暴线圈落点半径内直接命中的敌人
         private static bool IsConductedDamage(DamageOutput output)
         {
