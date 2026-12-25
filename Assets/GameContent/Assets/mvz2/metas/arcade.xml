@@ -32,11 +32,6 @@
             <condition required="mvz2:level.ship_11"/>
         </hiddenUntil>
     </minigame>
-    <minigame id="krakens_revenge" stage="mvz2:krakens_revenge" area="mvz2:mountain" icon="mvz2:arcade/krakens_revenge">
-        <hiddenUntil>
-            <condition required="mvz2:level.mountain_11"/>
-        </hiddenUntil>
-    </minigame>
     
     <minigame id="locked_chests_revenge" stage="mvz2:locked_chests_revenge" area="mvz2:palace" icon="mvz2:arcade/locked_chests_revenge">
         <hiddenUntil>
@@ -49,6 +44,12 @@
         </hiddenUntil>
     </minigame>
 
+    <minigame id="krakens_revenge" stage="mvz2:krakens_revenge" area="mvz2:mountain" icon="mvz2:arcade/krakens_revenge">
+        <hiddenUntil>
+            <condition required="mvz2:level.mountain_11"/>
+        </hiddenUntil>
+    </minigame>
+
     <minigame id="BlueprintBossRush" stage="mvz2:BlueprintBossRush" area="mvz2:day" icon="mvz2:arcade/BlueprintBossRush" />
 
     <minigame id="whack_a_ghost" stage="mvz2:whack_a_ghost" area="mvz2:halloween" icon="mvz2:arcade/whack_a_ghost" />
@@ -57,7 +58,6 @@
     <minigame id="ufo_blitz" stage="mvz2:ufo_blitz" area="mvz2:ship" icon="mvz2:arcade/ufo_blitz" />
     <minigame id="heavy_weapon" stage="mvz2:heavy_weapon" area="mvz2:palace" icon="mvz2:arcade/heavy_weapon" />
     <minigame id="primal_force" stage="mvz2:primal_force" area="mvz2:mountain" icon="mvz2:arcade/primal_force" />
-    <minigame />
     <minigame />
     <minigame />
     <minigame />

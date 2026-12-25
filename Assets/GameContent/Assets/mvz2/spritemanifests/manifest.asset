@@ -1026,6 +1026,9 @@ MonoBehaviour:
   - name: mobile_blueprint/elastic_cloud
     texture: {fileID: 2800000, guid: 22f0f8968ce066b4daa774bc72595ce1, type: 3}
     tags: []
+  - name: mobile_blueprint/ElectricShockCore
+    texture: {fileID: 2800000, guid: 0046e64a0dec42146b9c508a20bc2d9a, type: 3}
+    tags: []
   - name: mobile_blueprint/emperor_zombie
     texture: {fileID: 2800000, guid: d018395fbcf32f44c92a79b061e11d83, type: 3}
     tags: []
@@ -1100,6 +1103,9 @@ MonoBehaviour:
     tags: []
   - name: mobile_blueprint/glowstone
     texture: {fileID: 2800000, guid: eb5396e8d49b71b4b899a73dae8c9ce9, type: 3}
+    tags: []
+  - name: mobile_blueprint/GlowstoneDust
+    texture: {fileID: 2800000, guid: 021e6e40cb7b5394ab982ee80a1912c0, type: 3}
     tags: []
   - name: mobile_blueprint/golden_apple
     texture: {fileID: 2800000, guid: 03a01e1df2865d441a9fa227eab6a1f6, type: 3}
@@ -7191,6 +7197,10 @@ MonoBehaviour:
     index: 0
     sprite: {fileID: 21300000, guid: 22f0f8968ce066b4daa774bc72595ce1, type: 3}
     tags: []
+  - name: mobile_blueprint/ElectricShockCore
+    index: 0
+    sprite: {fileID: 21300000, guid: 0046e64a0dec42146b9c508a20bc2d9a, type: 3}
+    tags: []
   - name: mobile_blueprint/emperor_zombie
     index: 0
     sprite: {fileID: 21300000, guid: d018395fbcf32f44c92a79b061e11d83, type: 3}
@@ -7290,6 +7300,10 @@ MonoBehaviour:
   - name: mobile_blueprint/glowstone
     index: 0
     sprite: {fileID: 21300000, guid: eb5396e8d49b71b4b899a73dae8c9ce9, type: 3}
+    tags: []
+  - name: mobile_blueprint/GlowstoneDust
+    index: 0
+    sprite: {fileID: 21300000, guid: 021e6e40cb7b5394ab982ee80a1912c0, type: 3}
     tags: []
   - name: mobile_blueprint/golden_apple
     index: 0
