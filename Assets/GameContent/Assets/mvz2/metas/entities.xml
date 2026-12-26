@@ -3178,6 +3178,9 @@
             <unlock>
                 <condition requiredGroups="mvz2:enemy.flag_zombie" />
             </unlock>
+            <behaviours includeSelf="false">
+                <behaviour operator="add" id="mvz2:boated_enemy" />
+            </behaviours>
             <properties>
                 <float name="mvz2:speed" value="3" />
                 <int name="mvz2:cost" value="300" />
@@ -6301,6 +6304,7 @@
                 <int name="mvz2:cost" value="1000" />
 
                 <id name="mvz2:Category" value="mvz2:WINtherSkeleton_Exp" />
+                <bool name="mvz2:immune_instakill" value="true" />
             </properties>
         </entity>
         <entity template="Skeleton_Exp" id="skeleton_warrior" name="骷髅战士" deathMessage="骸死我了">
@@ -6607,6 +6611,7 @@
                 <id name="mvz2:shape" value="mvz2:cow" />
 
                 <int name="mvz2:cost" value="25" />
+                <id name="mvz2:Category" value="mvz2:Animal_Exp" />
             </properties>
         </entity>
         <entity template="specialEnemy" id="bubble" name="泡泡" deathMessage="啪">

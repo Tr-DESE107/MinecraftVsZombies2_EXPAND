@@ -96,7 +96,7 @@ namespace MVZ2.GameContent.Enemies
                 return;
 
             var contraptionID = validContraptions.Random(rng);
-            if (contraptionID == VanillaContraptionID.devourer || contraptionID == VanillaContraptionID.jeweledPagoda)
+            if (contraptionID == VanillaContraptionID.devourer || contraptionID == VanillaContraptionID.jeweledPagoda || contraptionID == VanillaContraptionID.loanSign)
                 contraptionID = VanillaContraptionID.dispenser;
 
             var spawned = entity.SpawnWithParams(contraptionID, entity.Position);
