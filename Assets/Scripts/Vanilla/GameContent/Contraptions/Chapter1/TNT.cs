@@ -55,10 +55,13 @@ namespace MVZ2.GameContent.Contraptions
         public static DamageOutput[] Explode(Entity entity, float range, float damage)
         {
             // 受电充能：爆炸半径提升一格(实体属性 mvz2:range 120 = 1.5格，+40 为一格 → 2.5格)
+            // 充能爆炸附加：范围内电弧圈(视觉) + 范围内敌人额外受到一次带电伤害(LIGHTNING + 无视护甲 + 眩晕科学怪人)
             if (IsCharged(entity))
             {
                 range += CHARGED_RANGE_BONUS;
                 entity.PlaySound(VanillaSoundID.thunder);
+                ExplodeArcs(entity, entity.Position, range);
+                ChargedExplode(entity, damage, range);
             }
             var damageEffects = new DamageEffectList(VanillaDamageEffects.MUTE, VanillaDamageEffects.DAMAGE_BODY_AFTER_ARMOR_BROKEN, VanillaDamageEffects.EXPLOSION);
             var damageOutputs = entity.Explode(entity.Position, range, entity.GetFaction(), damage, damageEffects);

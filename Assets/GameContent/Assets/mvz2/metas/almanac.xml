@@ -29,7 +29,7 @@
             <icon sprite="mvz2:ui/almanac/placement_tags_upgrade_new[0]" />
             <background sprite="mvz2:ui/almanac/tag_backgrounds[0]" color="#ff00ff" />
         </tag>
-        <tag id="placement_AntiGravityPad" name="升级器械：反重力板" description="必须放置在反重力板上" priority="0">
+        <tag id="placement_AntiGravityPad" name="升级器械：重力板" description="必须放置在重力板上" priority="0">
             <icon sprite="mvz2:ui/almanac/placement_tags_upgrade_new[1]" />
             <background sprite="mvz2:ui/almanac/tag_backgrounds[0]" color="#ff00ff" />
         </tag>
@@ -2030,7 +2030,7 @@
         </entry>
         <entry id="mvz2:force_pad">
             <tags>
-                <tag id="mvz2:placement_gravity_pad" />
+                <tag id="mvz2:placement_force_pad" />
             </tags>
             <header>
                 <p>传动力板可以通过触发更改力的方向，以此改变上方怪物的移动轨迹，并加强上方的子弹。</p>

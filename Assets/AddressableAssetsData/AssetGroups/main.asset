@@ -38,6 +38,13 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 0046e64a0dec42146b9c508a20bc2d9a
+    m_Address: mvz2:mobile_blueprint/ElectricShockCore
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 0061d2308c839d540a3775902506913f
     m_Address: mvz2:entity/effect/EXPAND_Effects/VanguardResistanceShield
     m_ReadOnly: 0
@@ -173,6 +180,13 @@ MonoBehaviour:
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 020720984bfa2524988207b5d9153337
     m_Address: mvz2:curses/EXPAND_Curse/FrankensteinBrain
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: 021e6e40cb7b5394ab982ee80a1912c0
+    m_Address: mvz2:mobile_blueprint/GlowstoneDust
     m_ReadOnly: 0
     m_SerializedLabels:
     - Main

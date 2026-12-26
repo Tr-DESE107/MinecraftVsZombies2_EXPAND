@@ -644,6 +644,8 @@
                 <id name="mvz2:deathSound" value="mvz2:grass" />
                 <vector3 name="mvz2:size" x="48" y="24" z="48" />
                 <idArray name="mvz2:gridLayers" value="mvz2:main mvz2:carrier" />
+                <int name="mvz2:collision_mask_hostile" value="2" />
+                <float name="mvz2:fallResistance" value="10000" />
 
                 <int name="mvz2:cost" value="75" />
                 <id name="mvz2:rechargeId" value="mvz2:long" />
@@ -3902,6 +3904,7 @@
                 <id name="mvz2:crySound" value="mvz2:drowned_cry" />
                 <id name="mvz2:deathSound" value="mvz2:drowned_death" />
                 <int name="mvz2:waterInteraction" value="3" />
+                <id name="mvz2:Category" value="mvz2:Drowned_Exp" />
             </properties>
         </entity>
         <entity template="drowned" id="hookshot_drowned" name="抓钩溺尸" deathMessage="上钩了！">
@@ -3914,6 +3917,7 @@
             <properties>
                 <id name="mvz2:starting_armor" value="mvz2:mountaineering_helmet" />
                 <int name="mvz2:cost" value="75" />
+                <id name="mvz2:Category" value="mvz2:Drowned_Exp" />
             </properties>
         </entity>
         <entity template="zombie" id="zombinator" name="僵尸终结者" deathMessage="目标已终结">
@@ -3966,6 +3970,7 @@
                 <bool name="mvz2:blocksJump" value="true" />
 
                 <int name="mvz2:cost" value="300" />
+                <id name="mvz2:Category" value="mvz2:Vehicle_Exp" />
             </properties>
         </entity>
         <entity template="drowned" id="axolotl_suit_pilot" name="美西螈号驾驶员" deathMessage="沉入海底">
@@ -3974,6 +3979,7 @@
             </unlock>
             <properties>
                 <int name="mvz2:cost" value="125" />
+                <id name="mvz2:Category" value="mvz2:Drowned_Exp" />
             </properties>
         </entity>
 
@@ -5271,10 +5277,11 @@
                 <vector3 name="mvz2:shotOffset" x="30" y="100" z="0" />
                 <int name="mvz2:cost" value="400" />
                 <int name="mvz2:waterInteraction" value="3" />
+                <id name="mvz2:shell" value="mvz2:coral" />
             </properties>
         </entity>
 
-        <entity template="drowned" id="ZombieNautilusJockey" name="僵尸鹦鹉螺骑士" deathMessage="今年大赛的冠军非我莫属！">
+        <entity template="Drowned_Exp" id="ZombieNautilusJockey" name="僵尸鹦鹉螺骑士" deathMessage="今年大赛的冠军非我莫属！">
             <unlock>
                 <condition required="mvz2:level.mountain_2" />
             </unlock>
@@ -5307,6 +5314,8 @@
                 <vector3 name="mvz2:size" x="60" y="48" z="60" />
                 <id name="mvz2:crySound" value="mvz2:ZombieNautilus_Ambient" />
                 <id name="mvz2:deathSound" value="mvz2:ZombieNautilus_Death" />
+                <id name="mvz2:shell" value="mvz2:coral" />
+                <id name="mvz2:Category" value="mvz2:Animal_Exp" />
             </properties>
         </entity>
 
@@ -5335,7 +5344,7 @@
             </properties>
         </entity>
 
-        <entity template="enemy" id="Siren" name="塞壬" deathMessage="看人不能只看脸">
+        <entity template="Drowned_Exp" id="Siren" name="塞壬" deathMessage="看人不能只看脸">
             <unlock>
                 <condition required="mvz2:level.mountain_7" />
             </unlock>
@@ -5405,6 +5414,8 @@
                 <vector3 name="mvz2:size" x="60" y="48" z="60" />
                 <id name="mvz2:crySound" value="mvz2:ZombieNautilus_Ambient" />
                 <id name="mvz2:deathSound" value="mvz2:ZombieNautilus_Death" />
+                <id name="mvz2:shell" value="mvz2:coral" />
+                <id name="mvz2:Category" value="mvz2:Animal_Exp" />
             </properties>
         </entity>
 
@@ -5428,9 +5439,10 @@
                 <float name="mvz2:ES_Attack" value="1000" />
                 <float name="mvz2:range" value="200" />
                 <vector3 name="mvz2:shotOffset" x="10" y="20" z="0" />
+                <id name="mvz2:Category" value="mvz2:Drowned_Exp" />
             </properties>
         </entity>
-        <entity template="drowned" id="CoralArmoredDrowned" name="珊瑚装甲溺尸" deathMessage="沉入海底">
+        <entity template="Drowned_Exp" id="CoralArmoredDrowned" name="珊瑚装甲溺尸" deathMessage="沉入海底">
             <unlock>
                 <condition required="mvz2:level.mountain_1" />
             </unlock>
@@ -5448,7 +5460,7 @@
             </properties>
         </entity>
 
-        <entity template="drowned" id="MegaCoralArmoredDrowned" name="超级珊瑚装甲溺尸" deathMessage="沉入海底">
+        <entity template="Drowned_Exp" id="MegaCoralArmoredDrowned" name="超级珊瑚装甲溺尸" deathMessage="沉入海底">
             <unlock>
                 <condition required="mvz2:level.mountain_3" />
             </unlock>
@@ -6643,6 +6655,7 @@
             <properties>
                 <int name="mvz2:cost" value="50" />
                 <int name="mvz2:teleporter_cost" value="-25" />
+                <id name="mvz2:Category" value="mvz2:Drowned_Exp" />
             </properties>
         </entity>
         <entity template="drowned" id="leather_capped_drowned" name="皮帽溺尸" deathMessage="沉入海底">
@@ -6654,6 +6667,7 @@
                 <id name="mvz2:starting_armor" value="mvz2:leather_cap" />
                 <int name="mvz2:cost" value="75" />
                 <int name="mvz2:teleporter_cost" value="-50" />
+                <id name="mvz2:Category" value="mvz2:Drowned_Exp" />
             </properties>
         </entity>
         <entity template="drowned" id="iron_helmetted_drowned" name="铁盔溺尸" deathMessage="沉入海底">
@@ -6665,6 +6679,7 @@
                 <id name="mvz2:starting_armor" value="mvz2:iron_helmet" />
                 <int name="mvz2:cost" value="125" />
                 <int name="mvz2:teleporter_cost" value="-75" />
+                <id name="mvz2:Category" value="mvz2:Drowned_Exp" />
             </properties>
         </entity>
 
