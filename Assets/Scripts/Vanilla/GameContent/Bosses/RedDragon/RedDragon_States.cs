@@ -1972,7 +1972,8 @@ namespace MVZ2.GameContent.Bosses
                         using var gridEntitiesItem = grid.GetEntitiesDisposeable();
                         foreach (var gridEntity in gridEntitiesItem.Value)
                         {
-                            if (gridEntity.Type != EntityTypes.PLANT || !entity.IsHostile(gridEntity))
+                            // 只对敌对阵营的实体生效（同阵营怪物不受甩尾影响）。
+                            if (!entity.IsHostile(gridEntity))
                                 continue;
 
                             // 遇到稳固器械就不移动。

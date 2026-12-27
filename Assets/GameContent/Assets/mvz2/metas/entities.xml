@@ -2740,7 +2740,7 @@
                 <condition required="mvz2:contraption.Eviltombstone" />
             </unlock>
             <properties>
-                <bool name="mvz2:nocturnal" value="true" />
+                <bool name="mvz2:anchored_contraption" value="true" />
                 <id name="mvz2:fragmentId" value="mvz2:furnace" />
 
                 <vector3 name="mvz2:size" x="48" y="48" z="48" />
@@ -2760,6 +2760,7 @@
                 <condition requiredGroups="mvz2:EXPAND_Completed" required="mvz2:goods.EXPAND_Completed"/>
             </unlock>
             <properties>
+                <bool name="mvz2:anchored_contraption" value="true" />
                 <bool name="mvz2:nocturnal" value="true" />
                 <id name="mvz2:fragmentId" value="mvz2:furnace" />
 
@@ -6172,7 +6173,7 @@
                 <vector3 name="mvz2:size" x="20" y="64" z="20" />
 
                 <int name="mvz2:cost" value="25" />
-                <id name="mvz2:Category" value="mvz2:Special_Enemy" />
+                <id name="mvz2:Category" value="mvz2:SpecialEnemy_Exp" />
             </properties>
         </entity>
         <entity template="enemy" id="skeleton_horse" name="骷髅马" deathMessage="死因：死马">
@@ -6812,7 +6813,8 @@
             <properties>
                 <bool name="mvz2:undead" value="true" />
                 <int name="mvz2:waterInteraction" value="1" />
-                <int name="mvz2:collision_mask_hostile" value="5" />
+                <!-- 7 = PLANT|ENEMY|BOSS：敌对阵营的怪物也会触发冲撞碰撞，同阵营怪物不碰撞不受伤害 -->
+                <int name="mvz2:collision_mask_hostile" value="7" />
                 <float name="mvz2:maxHealth" value="12000" />
                 <float name="mvz2:gravity" value="0" />
                 <id name="mvz2:shell" value="mvz2:wither_bone" />

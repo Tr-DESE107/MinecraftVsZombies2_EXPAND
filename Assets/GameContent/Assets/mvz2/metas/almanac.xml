@@ -1933,6 +1933,7 @@
         <entry id="mvz2:Eviltombstone">
             <tags>
                 <tag id="mvz2:placement_necrotombstone" />
+                <tag id="mvz2:placement_buried" value="true" />
             </tags>
             <header>
                 <p>邪灵墓碑会召唤各种凋零骷髅为你作战。</p>
@@ -2282,6 +2283,7 @@
         <entry id="mvz2:Randombstone">
             <tags>
                 <tag id="mvz2:placement_Eviltombstone" />
+                <tag id="mvz2:placement_buried" value="true" />
             </tags>
             <header>
                 <p>随机墓碑能够召唤随机系列怪物。</p>
@@ -3247,7 +3249,7 @@
 
         <entry id="mvz2:NetherVanguard">
             <header>
-                <p>下界冲锋者的盾牌和战斧提供了恐怖的防御力与攻击力</p>
+                <p>下界冲锋者的盾牌和剑提供了恐怖的防御力与攻击力</p>
             </header>
             <properties>
                 <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" />+<var id="helmet_hp" />（头盔）+<var id="shield_hp" />（盾）</color>]]></p>
@@ -3471,6 +3473,7 @@
             <properties>
                 <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" />+<var id="armor_hp" /></color>]]></p>
                 <p>速度：<![CDATA[<color=red><var id="mvz2:entity_speed" /></color>]]></p>
+                <p>特点：<![CDATA[<color=red>每发射两发精神球体，下一发发射的精神球体会是2级心控。</color>]]></p>
             </properties>
             <flavor>
                 <p>与大多数凋零骷髅不同，你现在所看到的敌怪反逆者之王并未收编到下界骑士团的战斗序列当中。他们是独立为战的军事单位，曾属于扎赉特的厄普西隆。</p>

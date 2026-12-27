@@ -81,9 +81,8 @@ namespace MVZ2.GameContent.Bosses
             base.PostCollision(collision, state);
             var other = collision.Other;
             var self = collision.Entity;
+            // 同阵营实体（包括其他怪物）不触发碰撞伤害，敌对阵营实体（植物/器械/被魅惑的怪物等）正常受伤。
             if (!other.IsHostile(self))
-                return;
-            if (other.Type != EntityTypes.PLANT && other.Type != EntityTypes.OBSTACLE)
                 return;
             var otherCollider = collision.OtherCollider;
             var entityState = stateMachine.GetStateNumber(self);
