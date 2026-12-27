@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 
 "Project-Id-Version: MinecraftVSZombies2\n"
-"POT-Creation-Date: 2026-10-02 05:42+0800\n"
+"POT-Creation-Date: 2026-12-27 03:54+0800\n"
 "Language-Team: Cuerzor\n"
 "Language: zh_CN\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -59,13 +59,37 @@ msgctxt "almanac_tag.description"
 msgid "不依赖于承载者便可放置在特殊格子上"
 msgstr ""
 
-#. Name for almanac tag placement_infectenser
+#. Name for almanac tag placement_amphibious
+#: Almanac meta file
+msgctxt "almanac_tag.name"
+msgid "两栖器械"
+msgstr ""
+
+#. Description for almanac tag placement_amphibious
+#: Almanac meta file
+msgctxt "almanac_tag.description"
+msgid "可以放置在水中或者陆地上"
+msgstr ""
+
+#. Name for almanac tag placement_onbashira
+#: Almanac meta file
+msgctxt "almanac_tag.name"
+msgid "从天而降"
+msgstr ""
+
+#. Description for almanac tag placement_onbashira
+#: Almanac meta file
+msgctxt "almanac_tag.description"
+msgid "可以放置在任意格子上，从天而降！"
+msgstr ""
+
+#. Name for almanac tag placement_small_dispenser
 #: Almanac meta file
 msgctxt "almanac_tag.name"
 msgid "升级器械：小型发射器"
 msgstr ""
 
-#. Description for almanac tag placement_infectenser
+#. Description for almanac tag placement_small_dispenser
 #: Almanac meta file
 msgctxt "almanac_tag.description"
 msgid "必须放置在小型发射器上"
@@ -83,16 +107,28 @@ msgctxt "almanac_tag.description"
 msgid "必须放置在重力板上"
 msgstr ""
 
-#. Name for almanac tag placement_golden_dropper
+#. Name for almanac tag placement_wooden_dropper
 #: Almanac meta file
 msgctxt "almanac_tag.name"
 msgid "升级器械：木制投掷器"
 msgstr ""
 
-#. Description for almanac tag placement_golden_dropper
+#. Description for almanac tag placement_wooden_dropper
 #: Almanac meta file
 msgctxt "almanac_tag.description"
 msgid "必须放置在木制投掷器上"
+msgstr ""
+
+#. Name for almanac tag placement_amethyst_pylon
+#: Almanac meta file
+msgctxt "almanac_tag.name"
+msgid "升级器械：紫晶塔"
+msgstr ""
+
+#. Description for almanac tag placement_amethyst_pylon
+#: Almanac meta file
+msgctxt "almanac_tag.description"
+msgid "必须放置在紫晶塔上"
 msgstr ""
 
 #. Name for almanac tag placement_repeatenser
@@ -107,13 +143,25 @@ msgctxt "almanac_tag.description"
 msgid "必须放置在连射发射器上"
 msgstr ""
 
-#. Name for almanac tag placement_diamond_spikes
+#. Name for almanac tag placement_lily_pad
+#: Almanac meta file
+msgctxt "almanac_tag.name"
+msgid "升级器械：睡莲"
+msgstr ""
+
+#. Description for almanac tag placement_lily_pad
+#: Almanac meta file
+msgctxt "almanac_tag.description"
+msgid "必须放置在睡莲上"
+msgstr ""
+
+#. Name for almanac tag placement_spike_block
 #: Almanac meta file
 msgctxt "almanac_tag.name"
 msgid "升级器械：尖刺方块"
 msgstr ""
 
-#. Description for almanac tag placement_diamond_spikes
+#. Description for almanac tag placement_spike_block
 #: Almanac meta file
 msgctxt "almanac_tag.description"
 msgid "必须放置在尖刺方块上"
@@ -243,6 +291,12 @@ msgstr ""
 #: Almanac meta file
 msgctxt "almanac_tag.name"
 msgid "马质量"
+msgstr ""
+
+#. Name for almanac tag damage_type
+#: Almanac meta file
+msgctxt "almanac_tag.name"
+msgid "伤害类型"
 msgstr ""
 
 #. Name for almanac tag light_source
@@ -399,6 +453,54 @@ msgstr ""
 #: Almanac meta file
 msgctxt "almanac_tag.description"
 msgid "不是亡灵生物"
+msgstr ""
+
+#. Name for almanac tag fire_immunity
+#: Almanac meta file
+msgctxt "almanac_tag.name"
+msgid "火焰免疫"
+msgstr ""
+
+#. Description for almanac tag fire_immunity
+#: Almanac meta file
+msgctxt "almanac_tag.description"
+msgid "免疫火焰伤害"
+msgstr ""
+
+#. Name for almanac tag stable
+#: Almanac meta file
+msgctxt "almanac_tag.name"
+msgid "稳固"
+msgstr ""
+
+#. Description for almanac tag stable
+#: Almanac meta file
+msgctxt "almanac_tag.description"
+msgid "免疫位移"
+msgstr ""
+
+#. Name for almanac tag lightning_immunity
+#: Almanac meta file
+msgctxt "almanac_tag.name"
+msgid "闪电免疫"
+msgstr ""
+
+#. Description for almanac tag lightning_immunity
+#: Almanac meta file
+msgctxt "almanac_tag.description"
+msgid "免疫闪电伤害"
+msgstr ""
+
+#. Name for almanac tag cold
+#: Almanac meta file
+msgctxt "almanac_tag.name"
+msgid "寒冷"
+msgstr ""
+
+#. Description for almanac tag cold
+#: Almanac meta file
+msgctxt "almanac_tag.description"
+msgid "可冻结物体"
 msgstr ""
 
 #. Name for almanac tag placement_stone_dropper
@@ -585,6 +687,18 @@ msgstr ""
 #: Almanac meta file
 msgctxt "almanac_tag.name"
 msgid "需要频率"
+msgstr ""
+
+#. Name for almanac tag charmLevel
+#: Almanac meta file
+msgctxt "almanac_tag.name"
+msgid "魅惑等级"
+msgstr ""
+
+#. Name for almanac tag charmResistanceLevel
+#: Almanac meta file
+msgctxt "almanac_tag.name"
+msgid "魅惑抵抗"
 msgstr ""
 
 #. Name for almanac tag enum value mvz2:Imp_Exp of enum Category
@@ -1091,6 +1205,78 @@ msgctxt "almanac_tag_enum.description"
 msgid "需要频率等级 <color=purple>7</color>，被<color=purple>紫</color>光照亮时显形"
 msgstr ""
 
+#. Name for almanac tag enum value 1 of enum charmLevel
+#: Almanac meta file
+msgctxt "almanac_tag_enum.name"
+msgid "一级魅惑"
+msgstr ""
+
+#. Description for almanac tag enum value 1 of enum charmLevel
+#: Almanac meta file
+msgctxt "almanac_tag_enum.description"
+msgid "可施加 <color=#8c00ff>1</color> 级魅惑"
+msgstr ""
+
+#. Name for almanac tag enum value 2 of enum charmLevel
+#: Almanac meta file
+msgctxt "almanac_tag_enum.name"
+msgid "二级魅惑"
+msgstr ""
+
+#. Description for almanac tag enum value 2 of enum charmLevel
+#: Almanac meta file
+msgctxt "almanac_tag_enum.description"
+msgid "可施加 <color=#8c00ff>2</color> 级魅惑"
+msgstr ""
+
+#. Name for almanac tag enum value 3 of enum charmLevel
+#: Almanac meta file
+msgctxt "almanac_tag_enum.name"
+msgid "三级魅惑"
+msgstr ""
+
+#. Description for almanac tag enum value 3 of enum charmLevel
+#: Almanac meta file
+msgctxt "almanac_tag_enum.description"
+msgid "可施加 <color=#8c00ff>3</color> 级魅惑"
+msgstr ""
+
+#. Name for almanac tag enum value 1 of enum charmResistanceLevel
+#: Almanac meta file
+msgctxt "almanac_tag_enum.name"
+msgid "抵抗一级魅惑"
+msgstr ""
+
+#. Description for almanac tag enum value 1 of enum charmResistanceLevel
+#: Almanac meta file
+msgctxt "almanac_tag_enum.description"
+msgid "可抵抗 <color=#8c00ff>1</color> 级魅惑"
+msgstr ""
+
+#. Name for almanac tag enum value 2 of enum charmResistanceLevel
+#: Almanac meta file
+msgctxt "almanac_tag_enum.name"
+msgid "抵抗二级魅惑"
+msgstr ""
+
+#. Description for almanac tag enum value 2 of enum charmResistanceLevel
+#: Almanac meta file
+msgctxt "almanac_tag_enum.description"
+msgid "可抵抗 <color=#8c00ff>2</color> 级魅惑"
+msgstr ""
+
+#. Name for almanac tag enum value 3 of enum charmResistanceLevel
+#: Almanac meta file
+msgctxt "almanac_tag_enum.name"
+msgid "抵抗三级魅惑"
+msgstr ""
+
+#. Description for almanac tag enum value 3 of enum charmResistanceLevel
+#: Almanac meta file
+msgctxt "almanac_tag_enum.description"
+msgid "可抵抗任意魅惑"
+msgstr ""
+
 #. Name for almanac tag enum value -2 of enum mass
 #: Almanac meta file
 msgctxt "almanac_tag_enum.name"
@@ -1172,7 +1358,7 @@ msgstr ""
 #. Description for almanac tag enum value mvz2:grass of enum shell
 #: Almanac meta file
 msgctxt "almanac_tag_enum.description"
-msgid "会被锐利物体穿透，受到2x火焰伤害"
+msgid "受到2x锐利和火焰伤害"
 msgstr ""
 
 #. Name for almanac tag enum value mvz2:flesh of enum shell
@@ -1184,7 +1370,7 @@ msgstr ""
 #. Description for almanac tag enum value mvz2:flesh of enum shell
 #: Almanac meta file
 msgctxt "almanac_tag_enum.description"
-msgid "会被锐利物体穿透"
+msgid "受到2x锐利伤害"
 msgstr ""
 
 #. Name for almanac tag enum value mvz2:leather of enum shell
@@ -1229,13 +1415,13 @@ msgctxt "almanac_tag_enum.description"
 msgid "受到2x火焰伤害"
 msgstr ""
 
-#. Name for almanac tag enum value mvz2:nether of enum shell
+#. Name for almanac tag enum value mvz2:wither_bone of enum shell
 #: Almanac meta file
 msgctxt "almanac_tag_enum.name"
-msgid "下界"
+msgid "凋灵骨"
 msgstr ""
 
-#. Description for almanac tag enum value mvz2:nether of enum shell
+#. Description for almanac tag enum value mvz2:wither_bone of enum shell
 #: Almanac meta file
 msgctxt "almanac_tag_enum.description"
 msgid "免疫火焰伤害"
@@ -1317,6 +1503,138 @@ msgstr ""
 #: Almanac meta file
 msgctxt "almanac_tag_enum.name"
 msgid "普通"
+msgstr ""
+
+#. Description for almanac tag enum value mvz2:ice of enum shell
+#: Almanac meta file
+msgctxt "almanac_tag_enum.description"
+msgid "阻挡锐利物体，但受到20x冲击伤害和2x火焰伤害"
+msgstr ""
+
+#. Name for almanac tag enum value mvz2:apparition of enum shell
+#: Almanac meta file
+msgctxt "almanac_tag_enum.name"
+msgid "灵体"
+msgstr ""
+
+#. Name for almanac tag enum value mvz2:bubble of enum shell
+#: Almanac meta file
+msgctxt "almanac_tag_enum.name"
+msgid "泡泡"
+msgstr ""
+
+#. Description for almanac tag enum value mvz2:bubble of enum shell
+#: Almanac meta file
+msgctxt "almanac_tag_enum.description"
+msgid "受到20x锐利伤害和冰冷伤害"
+msgstr ""
+
+#. Name for almanac tag enum value mvz2:coral of enum shell
+#: Almanac meta file
+msgctxt "almanac_tag_enum.name"
+msgid "珊瑚"
+msgstr ""
+
+#. Name for almanac tag enum value mvz2:explosion of enum damage_type
+#: Almanac meta file
+msgctxt "almanac_tag_enum.name"
+msgid "爆炸"
+msgstr ""
+
+#. Description for almanac tag enum value mvz2:explosion of enum damage_type
+#: Almanac meta file
+msgctxt "almanac_tag_enum.description"
+msgid "爆炸伤害"
+msgstr ""
+
+#. Name for almanac tag enum value mvz2:slice of enum damage_type
+#: Almanac meta file
+msgctxt "almanac_tag_enum.name"
+msgid "锐利"
+msgstr ""
+
+#. Description for almanac tag enum value mvz2:slice of enum damage_type
+#: Almanac meta file
+msgctxt "almanac_tag_enum.description"
+msgid "锐利伤害"
+msgstr ""
+
+#. Name for almanac tag enum value mvz2:impact of enum damage_type
+#: Almanac meta file
+msgctxt "almanac_tag_enum.name"
+msgid "冲击"
+msgstr ""
+
+#. Description for almanac tag enum value mvz2:impact of enum damage_type
+#: Almanac meta file
+msgctxt "almanac_tag_enum.description"
+msgid "冲击伤害"
+msgstr ""
+
+#. Name for almanac tag enum value mvz2:fire of enum damage_type
+#: Almanac meta file
+msgctxt "almanac_tag_enum.name"
+msgid "火焰"
+msgstr ""
+
+#. Description for almanac tag enum value mvz2:fire of enum damage_type
+#: Almanac meta file
+msgctxt "almanac_tag_enum.description"
+msgid "火焰伤害"
+msgstr ""
+
+#. Name for almanac tag enum value mvz2:ice of enum damage_type
+#: Almanac meta file
+msgctxt "almanac_tag_enum.name"
+msgid "寒冰"
+msgstr ""
+
+#. Description for almanac tag enum value mvz2:ice of enum damage_type
+#: Almanac meta file
+msgctxt "almanac_tag_enum.description"
+msgid "寒冰伤害"
+msgstr ""
+
+#. Description for almanac tag enum value mvz2:lightning of enum damage_type
+#: Almanac meta file
+msgctxt "almanac_tag_enum.description"
+msgid "闪电伤害"
+msgstr ""
+
+#. Name for almanac tag enum value mvz2:light of enum damage_type
+#: Almanac meta file
+msgctxt "almanac_tag_enum.name"
+msgid "光明"
+msgstr ""
+
+#. Description for almanac tag enum value mvz2:light of enum damage_type
+#: Almanac meta file
+msgctxt "almanac_tag_enum.description"
+msgid "光明伤害"
+msgstr ""
+
+#. Name for almanac tag enum value mvz2:ignore_armor of enum damage_type
+#: Almanac meta file
+msgctxt "almanac_tag_enum.name"
+msgid "穿甲"
+msgstr ""
+
+#. Description for almanac tag enum value mvz2:ignore_armor of enum damage_type
+#: Almanac meta file
+msgctxt "almanac_tag_enum.description"
+msgid "穿过敌人的头盔"
+msgstr ""
+
+#. Name for almanac tag enum value mvz2:gold of enum damage_type
+#: Almanac meta file
+msgctxt "almanac_tag_enum.name"
+msgid "金"
+msgstr ""
+
+#. Description for almanac tag enum value mvz2:gold of enum damage_type
+#: Almanac meta file
+msgctxt "almanac_tag_enum.description"
+msgid "金物体造成的伤害"
 msgstr ""
 
 #. Header for contraptions mvz2:dispenser
@@ -1449,7 +1767,7 @@ msgctxt "contraptions.description"
 msgid ""
 "耐久：<color=red><var id=\"mvz2:entity_health\" /></color>\n"
 "准备时间：<color=red>15秒</color>\n"
-"伤害：<color=red><var id=\"mvz2:entity_damage\" /></color>\n"
+"伤害：<color=red><var id=\"mvz2:entity_damage\" /><tag id=\"mvz2:damage_type\" enum=\"mvz2:explosion\"/></color>\n"
 "半径：<color=red><var id=\"mvz2:FireRange\" />格</color>\n"
 "技能：<color=red>立即准备完毕，并向最前方投掷两个新的地雷TNT</color>"
 msgstr ""
@@ -1570,9 +1888,9 @@ msgstr ""
 #: Almanac meta file
 msgctxt "contraptions.description"
 msgid ""
-"伤害：<color=red><var id=\"mvz2:entity_damage\" />（无视护甲）</color>\n"
+"伤害：<color=red>100<tag id=\"mvz2:damage_type\" enum=\"mvz2:impact\"/><tag id=\"mvz2:damage_type\" enum=\"mvz2:ignore_armor\"/></color>\n"
 "修复时间：<color=red>20秒</color>\n"
-"技能：<color=red>对前方的所有敌人造成500点伤害，并将其击退至最右侧</color>"
+"技能：<color=red>对前方的所有敌人造成500点<tag id=\"mvz2:damage_type\" enum=\"mvz2:impact\"/><tag id=\"mvz2:damage_type\" enum=\"mvz2:ignore_armor\"/>伤害，并将其击退至最右侧</color>"
 msgstr ""
 
 #. Flavor for contraptions mvz2:punchton
@@ -1599,9 +1917,10 @@ msgstr ""
 #: Almanac meta file
 msgctxt "contraptions.description"
 msgid ""
-"伤害：<color=red><var id=\"mvz2:entity_damage\" /></color>\n"
+"伤害：<color=red><var id=\"mvz2:entity_damage\" /><tag id=\"mvz2:damage_type\" enum=\"mvz2:explosion\"/></color>\n"
 "半径：<color=red><var id=\"mvz2:FireRange\" />格</color>\n"
 "触发：<color=red>触发后爆炸</color>\n"
+"带电：<color=red>被<tag id=\"mvz2:damage_type\" enum=\"mvz2:lightning\"/>伤害命中后进入充能状态，下次爆炸的范围增加1格</color>\n"
 "技能：<color=red>炸出4个TNT分身</color>"
 msgstr ""
 
@@ -1627,8 +1946,8 @@ msgstr ""
 #: Almanac meta file
 msgctxt "contraptions.description"
 msgid ""
-"伤害：<color=red><var id=\"mvz2:entity_damage\" /></color>\n"
-"溅射伤害：<color=red><var local=\"splash_damage\" />（不伤害直接目标）</color>\n"
+"伤害：<color=red><var id=\"mvz2:entity_damage\" /><tag id=\"mvz2:damage_type\" enum=\"mvz2:fire\"/></color>\n"
+"溅射伤害：<color=red><var local=\"splash_damage\" /><tag id=\"mvz2:damage_type\" enum=\"mvz2:fire\"/>（不伤害直接目标）</color>\n"
 "特点：<color=red>需要烧毁本格的器械补充燃料</color>\n"
 "燃料上限：<color=red>60</color>\n"
 "技能：<color=red>消耗所有燃料，每有一发燃料被消耗，便随机对一个敌人发射爆炸灵魂火球，单次技能时间过长会导致不分敌我的自爆</color>"
@@ -1764,7 +2083,7 @@ msgstr ""
 #: Almanac meta file
 msgctxt "contraptions.description"
 msgid ""
-"有时<ref=[contraptions]mvz2:AntiGravityPad>反重力板</ref>会坐在他的脸上，让他释然这个世界为什么不尊重重力。\n"
+"有时<ref=[contraptions]mvz2:anti_gravity_pad>反重力板</ref>会坐在他的脸上，让他释然这个世界为什么不尊重重力。\n"
 "Bgm：关羽之歌"
 msgstr ""
 
@@ -1772,7 +2091,7 @@ msgstr ""
 #: Almanac meta file
 msgctxt "contraptions.description"
 msgid ""
-"<ref=[contraptions]mvz2:force_pad>传动力板</ref>有时会坐在<ref=[contraptions]mvz2:AntiGravityPad>反重力板</ref>的脸上，让承受了两份力的他不想要重力了。\n"
+"<ref=[contraptions]mvz2:force_pad>传动力板</ref>有时会坐在<ref=[contraptions]mvz2:anti_gravity_pad>反重力板</ref>的脸上，让承受了两份力的他不想要重力了。\n"
 "Bgm：大石碎胸口"
 msgstr ""
 
@@ -1823,7 +2142,7 @@ msgid ""
 "攻击间隔：<color=red><var id=\"mvz2:AttackInterval\" />秒</color>\n"
 "伤害：<color=red><var id=\"mvz2:entity_damage\" /></color>\n"
 "特点：<color=red>能够攻击高处的敌人，尖刺能够穿透3个敌人</color>\n"
-"技能：<color=red>向至多10个敌人发射穿甲的巨型尖刺</color>"
+"技能：<color=red>向所有敌人发射巨型尖刺，造成180点<tag id=\"mvz2:damage_type\" enum=\"mvz2:ignore_armor\"/>伤害</color>"
 msgstr ""
 
 #. Flavor for contraptions mvz2:pistenser
@@ -1838,7 +2157,7 @@ msgstr ""
 #. Flavor for contraptions mvz2:pistenser
 #: Almanac meta file
 msgctxt "contraptions.description"
-msgid "问<ref=[contraptions]mvz2:AntiGravityPad>反重力板</ref>，他能给出实证。"
+msgid "问<ref=[contraptions]mvz2:anti_gravity_pad>反重力板</ref>，他能给出实证。"
 msgstr ""
 
 #. Flavor for contraptions mvz2:pistenser
@@ -2104,7 +2423,6 @@ msgctxt "contraptions.description"
 msgid ""
 "攻击速度：<color=red>2秒</color>\n"
 "半径：<color=red><var id=\"mvz2:FireRange\" />格</color>\n"
-"伤害：<color=red><var id=\"mvz2:entity_damage\" /></color>\n"
 "特殊：<color=red>被攻击的怪物会停顿1秒；常规状态下不可以攻击空中怪物；电击水域会对周围水域也造成伤害；经过磁暴线圈的金属子弹会带电</color>\n"
 "技能：<color=red>召唤闪电风暴，劈击一定范围内的随机位置</color>"
 msgstr ""
@@ -2138,8 +2456,8 @@ msgstr ""
 #: Almanac meta file
 msgctxt "contraptions.description"
 msgid ""
-"生产时间：<color=red>60秒</color>\n"
-"存储上限：<color=red>5</color>\n"
+"生产时间：<color=red><var local=\"produce_time\"/>秒</color>\n"
+"存储上限：<color=red><var local=\"store_limit\"/></color>\n"
 "技能：<color=red>向内部存储一颗<ref=[misc]mvz2:starshard.miracle_mallet>星之碎片</ref></color>"
 msgstr ""
 
@@ -2230,7 +2548,7 @@ msgid ""
 "“我发射更快，理应当哥哥！”\n"
 "“那大部分时候还是我把前面的敌人干掉的嘞！”\n"
 "……\n"
-"幸好他邻居是<ref=[contraptions]mvz2:lightning_orb>闪电之珠</ref>，不然就又有人要来投诉了。"
+"幸好它邻居是<ref=[contraptions]mvz2:lightning_orb>闪电之珠</ref>，不然就又有人要来投诉了。"
 msgstr ""
 
 #. Header for contraptions mvz2:devourer
@@ -2277,8 +2595,7 @@ msgstr ""
 msgctxt "contraptions.description"
 msgid ""
 "耐久：<color=red><var id=\"mvz2:entity_health\" /></color>\n"
-"伤害增幅：<color=red>+100%火焰伤害，+66%溅射伤害</color>\n"
-"技能：<color=red>变为诅咒火焰，为箭矢+200%火焰伤害，+133%溅射伤害</color>"
+"技能：<color=red>变为诅咒火焰，为箭矢+200%<tag id=\"mvz2:damage_type\" enum=\"mvz2:fire\"/>伤害，+133%溅射伤害</color>"
 msgstr ""
 
 #. Flavor for contraptions mvz2:hellfire
@@ -2361,7 +2678,7 @@ msgstr ""
 #: Almanac meta file
 msgctxt "contraptions.description"
 msgid ""
-"技能：<color=red>将最后方的两张充能完毕的的蓝图复制为掉落物，然后重置它们的充能</color>\n"
+"技能：<color=red>将最后方的两张充能完毕的蓝图复制为掉落物，然后重置它们的充能</color>\n"
 "特点：<color=red>被摧毁时会变成随机器械。</color>"
 msgstr ""
 
@@ -2386,7 +2703,7 @@ msgstr ""
 #: Almanac meta file
 msgctxt "contraptions.description"
 msgid ""
-"爆炸伤害：<color=red>100（简单）、150（普通）、300（困难及以上）</color>\n"
+"爆炸伤害：<color=red>100（简单）、150（普通）、300（困难及以上）<tag id=\"mvz2:damage_type\" enum=\"mvz2:explosion\"/></color>\n"
 "爆炸半径：<color=red><var id=\"mvz2:FireRange\" />格</color>\n"
 "生产时间：<color=red>30秒</color>\n"
 "提供能量：<color=red><var local=\"gunpowder_value\" /></color>\n"
@@ -2536,6 +2853,7 @@ msgctxt "contraptions.description"
 msgid ""
 "耐久：<color=red><var id=\"mvz2:entity_health\" /></color>\n"
 "耐久消耗：<color=red>300（怪物），450（怪物，困难难度），20（子弹）</color>\n"
+"带电：<color=red>被<tag id=\"mvz2:damage_type\" enum=\"mvz2:lightning\"/>伤害命中后进入永久带电状态：每秒受到5点电能伤害，反弹的敌方子弹会附带带电效果，反弹敌方怪物时对其造成150点<tag id=\"mvz2:damage_type\" enum=\"mvz2:lightning\"/>电击伤害</color>\n"
 "技能：<color=red>击退并弹飞半径2.5格内的所有敌方怪物</color>"
 msgstr ""
 
@@ -2581,14 +2899,14 @@ msgctxt "contraptions.description"
 msgid ""
 "特点：<color=red>发光的敌人额外受到25%伤害，额外受到100%的火焰伤害。</color>\n"
 "射击模式：\n"
-"  伤害：<color=red><var id=\"mvz2:entity_damage\" /></color>\n"
-"  发射间隔：<color=red><var local=\"fire_interval\" />秒</color>\n"
+"  伤害：<color=red><var id=\"mvz2:entity_damage\" /><tag id=\"mvz2:damage_type\" enum=\"mvz2:light\"/></color>\n"
+"  攻击速度：<color=red>1发/<var local=\"fire_interval\" />秒</color>\n"
 "  发光时长：<color=red><var local=\"glowing_duration\" />秒</color>\n"
 "  技能：<color=red>射出<var local=\"evocation_arrow_count\" />支光灵箭</color>\n"
 "激光模式：\n"
-"  伤害：<color=red><var local=\"laser_dps\" />/秒</color>\n"
+"  伤害：<color=red><var local=\"laser_dps\" /><tag id=\"mvz2:damage_type\" enum=\"mvz2:light\"/>/秒</color>\n"
 "  发光时长：<color=red>瞬间</color>\n"
-"  技能：<color=red>对前方的所有敌人造成<var local=\"evocation_laser_damage\" />点伤害并使其发光<var local=\"evocation_glowing_duration\" />秒</color>"
+"  技能：<color=red>对前方的所有敌人造成<var local=\"evocation_laser_damage\" />点<tag id=\"mvz2:damage_type\" enum=\"mvz2:light\"/>伤害并使其发光<var local=\"evocation_glowing_duration\" />秒</color>"
 msgstr ""
 
 #. Flavor for contraptions mvz2:transfenser
@@ -2610,7 +2928,7 @@ msgstr ""
 msgctxt "contraptions.description"
 msgid ""
 "伤害：<color=red><var id=\"mvz2:entity_damage\" />（燧石），<var local=\"gravel_damage\" />（沙砾）+30/s(窒息伤害)</color>\n"
-"投掷间隔：<color=red>3秒</color>\n"
+"攻击速度：<color=red>1发/3秒</color>\n"
 "定身时长：<color=red>5秒</color>\n"
 "沙砾概率：<color=red>25%</color>\n"
 "技能：<color=red>向每个敌人投出一块沙砾</color>"
@@ -2649,7 +2967,7 @@ msgstr ""
 msgctxt "contraptions.description"
 msgid ""
 "火焰伤害：<color=red>40/秒</color>\n"
-"爆炸伤害：<color=red>900</color>\n"
+"爆炸伤害：<color=red>900<tag id=\"mvz2:damage_type\" enum=\"mvz2:explosion\"/></color>\n"
 "爆炸半径：<color=red>1.5格</color>\n"
 "特点：<color=red>受诅咒的怪物会不停受到火焰伤害并减速，并在死亡后自爆并留下辐射地块。</color>\n"
 "技能：<color=red>插在蛋糕上，怪物自爆时半径和伤害翻倍并留下3*3的辐射地块</color>"
@@ -2729,7 +3047,7 @@ msgstr ""
 msgctxt "contraptions.description"
 msgid ""
 "伤害：<color=red>15（无光源），30（1光源），60（2光源），90（3光源及以上）</color>\n"
-"攻击间隔：<color=red>3秒</color>\n"
+"攻击速度：<color=red>1发/3秒</color>\n"
 "光源等级：<color=red>受照射光源等级之和与驱动档位影响，取8的余数，输出对应等级的光照</color>\n"
 "驱动：<color=red>驱动后驱动档位+1（0–7循环），改变激光颜色</color>\n"
 "技能：<color=red>发射一道贯穿三行的白色细激光，1.5秒后展开为大功率光束，持续6.2秒，期间以250/秒造成伤害，之后紫晶塔短路30秒</color>\n"
@@ -2780,9 +3098,9 @@ msgstr ""
 msgctxt "contraptions.description"
 msgid ""
 "结构：<color=red><color=black>X</color>为下界反应核，A和<color=blue>B</color>为两种不同的器械</color>\n"
-"<color=red>A<color=blue>B</color>A</color>\n"
-"<color=blue>B<color=black>X</color>B</color>\n"
-"<color=red>A<color=blue>B</color>A</color>\n"
+"<align=\"center\"><color=red>A<color=blue>B</color>A</color></align>\n"
+"<align=\"center\"><color=blue>B<color=black>X</color>B</color></align>\n"
+"<align=\"center\"><color=red>A<color=blue>B</color>A</color></align>\n"
 "生产时间：<color=red><var local=\"min_produce_time\"/>-<var local=\"max_produce_time\"/>秒（根据器械A和B的花费和充能时间而定）</color>\n"
 "技能：<color=red>召唤4个随机的友方的凋零骷髅</color>\n"
 "特点：<color=red>产出星之碎片时还会将作用范围内的黑曜石转化为发光的黑曜石，并有概率产出一张爆炸核心蓝图。</color>"
@@ -2795,6 +3113,231 @@ msgid ""
 "传说在先古时期，有人用一种蓝色的东西作为核心，创造了一座尖塔。\n"
 "尖塔中存在着各式各样的宝物，也有着四个生物。\n"
 "有一天，这座尖塔就被杀戮了，它在之后再也没有出现过。"
+msgstr ""
+
+#. Header for contraptions mvz2:maplewheel
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid "枫车会向前发射风刃。风刃如果经过其他枫车，其伤害会增加。"
+msgstr ""
+
+#. Properties for contraptions mvz2:maplewheel
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid ""
+"攻击速度：<color=red>1发/<var local=\"fire_interval\" />秒</color>\n"
+"伤害：<color=red><var id=\"mvz2:entity_damage\" /><tag id=\"mvz2:damage_type\" enum=\"mvz2:slice\"/></color>\n"
+"特殊：<color=red>经过枫车的风刃+<var id=\"mvz2:entity_damage\" />伤害</color>\n"
+"带电：<color=red>被<tag id=\"mvz2:damage_type\" enum=\"mvz2:lightning\"/>伤害命中后进入带电状态：经过的金属子弹与风刃会附带带电效果，发射的风刃出膛即自带带电效果</color>\n"
+"技能：<color=red>对所有敌人造成<var local=\"evocation_damage\" /><tag id=\"mvz2:damage_type\" enum=\"mvz2:slice\"/>点伤害X次。（X=场上枫车的数量）</color>"
+msgstr ""
+
+#. Flavor for contraptions mvz2:maplewheel
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid ""
+"用红白枫叶做的小风车\n"
+"掉在<ref=[misc]mvz2:youkai_mountain>妖怪之山</ref>的瀑布下\n"
+"\n"
+"转啊转啊，红白色的风车\n"
+"大伙就在这里\n"
+"\n"
+"好吧，它其实是用铁做的。"
+msgstr ""
+
+#. Header for contraptions mvz2:ejector
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid "弹射器内部可以放置其他器械。触发弹射器可以将内部的器械抛投至任意位置并砸伤敌人。被投出的器械也会因此受到摔落伤害。"
+msgstr ""
+
+#. Properties for contraptions mvz2:ejector
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid ""
+"伤害：<color=red>根据被投掷的器械的材质和体积而定</color>\n"
+"冷却时间：<color=red><var local=\"cooldown\"/>秒</color>\n"
+"特殊：<color=red>部分材质和器械被投出时会有特殊效果</color>\n"
+"带电：<color=red>被<tag id=\"mvz2:damage_type\" enum=\"mvz2:lightning\"/>伤害命中后进入带电状态，持续65秒；带电期间弹出的器械无论材质都会直接进入带电状态</color>\n"
+"技能：<color=red>刷新冷却时间，并在内部没有器械时，装填一个<ref=[contraptions]mvz2:tnt>TNT</ref></color>"
+msgstr ""
+
+#. Flavor for contraptions mvz2:ejector
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid ""
+"“你实在是太暴力了！你就不能和其他器械们和平共处吗？”\n"
+"“你离我近一点，我来告诉你我能不能。”\n"
+"\n"
+"<b>附录：</b>\n"
+"<tag id=\"mvz2:shell\" enum=\"mvz2:metal\" />：<color=red><var local=\"metal_density\"/>%</color>\n"
+"<tag id=\"mvz2:shell\" enum=\"mvz2:diamond\" />：<color=red><var local=\"diamond_density\"/>%</color>\n"
+"<tag id=\"mvz2:shell\" enum=\"mvz2:stone\" />：<color=red><var local=\"stone_density\"/>%</color>\n"
+"<tag id=\"mvz2:shell\" enum=\"mvz2:netherrack\" />：<color=red><var local=\"netherrack_density\"/>%（在周围产生火焰）</color>\n"
+"<tag id=\"mvz2:shell\" enum=\"mvz2:wither_bone\" />：<color=red><var local=\"wither_bone_density\"/>%</color>\n"
+"<tag id=\"mvz2:shell\" enum=\"mvz2:bone\" />：<color=red><var local=\"bone_density\"/>%</color>\n"
+"<tag id=\"mvz2:shell\" enum=\"mvz2:sand\" />：<color=red><var local=\"sand_density\"/>%</color>\n"
+"<tag id=\"mvz2:shell\" enum=\"mvz2:flesh\" />：<color=red><var local=\"flesh_density\"/>%</color>\n"
+"<tag id=\"mvz2:shell\" enum=\"mvz2:leather\" />：<color=red><var local=\"leather_density\"/>%</color>\n"
+"<tag id=\"mvz2:shell\" enum=\"mvz2:grass\" />：<color=red><var local=\"grass_density\"/>%</color>\n"
+"<tag id=\"mvz2:shell\" enum=\"mvz2:ice\" />：<color=red><var local=\"ice_density\"/>%（发射冰锥并冻结怪物）</color>\n"
+"<tag id=\"mvz2:shell\" enum=\"mvz2:wood\" />：<color=red><var local=\"wood_density\"/>%</color>\n"
+"<tag id=\"mvz2:shell\" enum=\"mvz2:shadow\" />：<color=red><var local=\"shadow_density\"/>%</color>\n"
+"<tag id=\"mvz2:shell\" enum=\"mvz2:cloud\" />：<color=red><var local=\"cloud_density\"/>%（震飞周围敌怪）</color>\n"
+"<tag id=\"mvz2:shell\" enum=\"mvz2:lightning\" />：<color=red><var local=\"lightning_density\"/>%（电击周围敌怪）</color>\n"
+"<tag id=\"mvz2:shell\" enum=\"mvz2:apparition\" />：<color=red><var local=\"apparition_density\"/>%</color>\n"
+"<tag id=\"mvz2:shell\" enum=\"mvz2:bubble\" />：<color=red><var local=\"bubble_density\"/>%</color>"
+msgstr ""
+
+#. Header for contraptions mvz2:teleporter
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid "点击传送器后，可以将任意地块的<tag id=\"mvz2:grid_layer_main\" />器械和自身进行交换。"
+msgstr ""
+
+#. Properties for contraptions mvz2:teleporter
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid ""
+"代价：<color=red>固定于地面时每次传送会受到100点伤害并降低100点最大生命值，最大生命值耗尽时报废；未固定于地面时进入危险模式，此时传送不产生代价</color>\n"
+"闪避：<color=red>受到超过100点的伤害时传送逃往安全格子（最多逃30次）</color>\n"
+"技能：<color=red>选择一处3x3的区域，将你的自定义战队凭空传送到该区域，然后传送器消失。（可在主界面自定义）</color>"
+msgstr ""
+
+#. Flavor for contraptions mvz2:teleporter
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid ""
+"它最喜欢在队友就快击杀敌人的时候把队友传送回基地。\n"
+"\n"
+"传送器实际上很强，据说他本来就能做到传送时自身不破损——但他太懒了，总是想办法找理由跑路摸鱼。为了正大光明的退休，他每次传送时会把自己的血条调短，让人无法下手阻止他跑路。\n"
+"当然，要真遇到什么麻烦，他会认真起来，不搞这样的小把戏。"
+msgstr ""
+
+#. Header for contraptions mvz2:onbashira
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid "御柱从天而降，砸碎落点的任何器械和怪物，然后变为难以移动的高墙。"
+msgstr ""
+
+#. Properties for contraptions mvz2:onbashira
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid ""
+"耐久：<color=red><var id=\"mvz2:entity_health\" /></color>\n"
+"坠落伤害：<color=red><var local=\"fall_damage\" /><tag id=\"mvz2:damage_type\" enum=\"mvz2:impact\"/></color>\n"
+"技能：<color=red>召唤御柱填满本列（注意：会砸坏器械！）</color>"
+msgstr ""
+
+#. Flavor for contraptions mvz2:onbashira
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid "你看，它们就是柱子。"
+msgstr ""
+
+#. Header for contraptions mvz2:freezenser
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid "寒冰发射器发射可以使敌人减速的冰箭，触发可以切换两种形态。"
+msgstr ""
+
+#. Properties for contraptions mvz2:freezenser
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid ""
+"攻击速度：<color=red>1发/1.5秒</color>\n"
+"伤害：<color=red><var id=\"mvz2:entity_damage\" /><tag id=\"mvz2:damage_type\" enum=\"mvz2:ice\"/></color>\n"
+"触发：<color=red>在两种形态之间切换</color>\n"
+"形态一：<color=red>发射减速冰箭，1/2概率替换为伤害翻倍的减速冰锥</color>\n"
+"形态二：<color=red>发射减速冰锥，1/4概率替换为伤害翻倍的冻结冰锥</color>\n"
+"技能（形态一）：<color=red>发射一枚致命的冰封球（伤害×10）</color>\n"
+"技能（形态二）：<color=red>连射60发冰锥，并向右延伸一道持续5秒的冰道，被冰道追上的敌人会被冻结30秒；同时刮起持续2秒的向右强风推动本行敌人</color>"
+msgstr ""
+
+#. Flavor for contraptions mvz2:freezenser
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid ""
+"寒冰发射器最大的愿望是退伍——不是因为它当兵（冰）太久了，而是因为这里的器械都听不懂它讲的冷笑话。\n"
+"\n"
+"听起来可能有点凡尔赛，但是寒冰发射器其实并不想这么早的打赢复活赛，这么冷的天他想窝在expg的温暖老家里，那里有红温的<ref=[contraptions]mvz2:Snipenser>狙击发射器</ref>和<ref=[enemies]mvz2:Werewolf>狼人</ref>，以及各色各样牢论画饼说要带到expu的其他器械和怪物，有他们在整个冬天都暖洋洋的。\n"
+"好吧，不能和他们久待，不然自己就要化掉了。"
+msgstr ""
+
+#. Header for contraptions mvz2:autotrap
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid "自动兽夹会夹住踩到它的第一个敌人，将其困住并持续造成伤害直到其死亡。之后自动兽夹便可以再次被使用。"
+msgstr ""
+
+#. Properties for contraptions mvz2:autotrap
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid ""
+"伤害：<color=red><var local=\"trapped_damage\"/><tag id=\"mvz2:damage_type\" enum=\"mvz2:slice\"/>（夹取），<var local=\"continuous_damage\"/><tag id=\"mvz2:damage_type\" enum=\"mvz2:slice\"/>/<var local=\"continuous_interval\"/>秒（持续）</color>\n"
+"特殊：<color=red>被<tag id=\"mvz2:damage_type\" enum=\"mvz2:lightning\"/>伤害命中后进入带电状态：夹击附加等量电击伤害，夹取瞬间额外累积100点电应力；释放技能后也会自动进入带电状态</color>\n"
+"技能：<color=red>下一次夹取会直接击杀被困住的目标，并对半径<var local=\"evoked_range\"/>格内的敌人造成<var local=\"evoked_damage\"/>点<tag id=\"mvz2:damage_type\" enum=\"mvz2:lightning\"/>伤害</color>"
+msgstr ""
+
+#. Flavor for contraptions mvz2:autotrap
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid "别看自动兽夹对付怪物时如此凶猛，它其实很会和人辩论，出口成章。很多被它驳倒过的器械都自叹不如，夸它“铁齿铜牙”。然而它自己并不认同这是种夸赞——因为它是用高强度合金钢做的。"
+msgstr ""
+
+#. Header for contraptions mvz2:nesting_tnt
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid "套娃TNT在触发后会爆炸，并生成一个更小的套娃TNT的蓝图掉落物，使得它可以连续爆炸三次。"
+msgstr ""
+
+#. Properties for contraptions mvz2:nesting_tnt
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid ""
+"伤害：<color=red><var id=\"mvz2:entity_damage\" /><tag id=\"mvz2:damage_type\" enum=\"mvz2:explosion\"/></color>\n"
+"半径：<color=red><var local=\"radius\" />格</color>\n"
+"带电：<color=red>被<tag id=\"mvz2:damage_type\" enum=\"mvz2:lightning\"/>伤害命中后进入充能状态，下次爆炸的伤害翻倍</color>\n"
+"技能：<color=red>生成一个最大的套娃TNT的蓝图掉落物</color>"
+msgstr ""
+
+#. Flavor for contraptions mvz2:nesting_tnt
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid ""
+"从前有座山，山里有座神社，神社里有个TNT，TNT对小TNT说：\n"
+"从前有座山，山里有座神社，神社里有个TNT，TNT对小TNT说：\n"
+"从前有座山，山里有座神社，神社里有个TNT，TNT对小TNT说：\n"
+"从前有座山，山里有座神社，神社里有个TNT，TNT对小TNT说：\n"
+"从前有座山，山里有座神社，神社里有个TNT，TNT对小TNT说：\n"
+"从前有座山，山里有座神社，神社里有个TNT，TNT对小TNT说：\n"
+"从前有座山，山里有座神社，神社里有个TNT，TNT对小TNT说……\n"
+"break;"
+msgstr ""
+
+#. Header for contraptions mvz2:loan_sign
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid "借贷告示牌在被放置时会立即借给你<ref=[misc]mvz2:starshard.power_cell>星之碎片</ref>并要求你偿还，逾期偿还可能有不好的后果。"
+msgstr ""
+
+#. Properties for contraptions mvz2:loan_sign
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid ""
+"借出星之碎片：<color=red><var local=\"lend_count\"/></color>\n"
+"偿还星之碎片：<color=red><var local=\"repay_count\"/></color>\n"
+"特殊：<color=red>如果在<var local=\"max_seconds\"/>秒内未偿还星之碎片，会生成一个<ref=[misc]mvz2:creaking>嘎枝</ref>，并且下次生成嘎枝的时间减半（最低<var local=\"min_seconds\"/>秒）。被摧毁则会生成一列嘎枝。</color>\n"
+"技能：<color=red>偿还一个星之碎片，重置嘎枝生成时间并使生成的嘎枝消失。偿还完毕后告示牌自动消失。</color>"
+msgstr ""
+
+#. Flavor for contraptions mvz2:loan_sign
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid ""
+"朋友，不要碰贷。\n"
+"有问题我们可以好好<color=red>交涉</color>。\n"
+"<b>但是绝对不要碰高利贷。</b>"
 msgstr ""
 
 #. Header for contraptions mvz2:small_dispenser
@@ -2841,6 +3384,27 @@ msgctxt "contraptions.description"
 msgid ""
 "火焰发射器掌握着多种火焰，他磅礴的火系能量经常溢出到空气当中，有时让其他器械感到温暖，有时候让其他器械感到阴森，在导致了大量的器械同胞过热之后，他给自己取了个新名字，希望能让大家不再过热。\n"
 "他的新名字叫：消炎"
+msgstr ""
+
+#. Header for contraptions mvz2:ElectricShockCore
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid "电击核心会在放下后立即对所在的格子释放一次<color=red>无差别电击</color>，对敌我双方中立性的造成伤害，随后消散。"
+msgstr ""
+
+#. Properties for contraptions mvz2:ElectricShockCore
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid ""
+"特点：<color=red>一次性使用·无差别电击</color>\n"
+"伤害：<color=red>150</color>\n"
+"电应力：<color=red>210</color>"
+msgstr ""
+
+#. Flavor for contraptions mvz2:ElectricShockCore
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid "没人知道这颗核心里封存的是什么，只知道千万别用手摸——上一个摸它的家伙现在还在医院里抽搐。"
 msgstr ""
 
 #. Header for contraptions mvz2:RedStoneOre
@@ -2936,24 +3500,25 @@ msgctxt "contraptions.description"
 msgid ""
 "狙击发射器酷爱玩FPS类游戏，它是个金枪黑百合，而他最喜欢的一把枪是AWP。村民曾夸它是“八百里开外一枪干掉僵尸的狙击手”……这一条只不过是胡诌罢了。\n"
 "\n"
-"<color=red><ref=[contraptions]mvz2:AntiGravityPad>反重力方块</ref>在哪？？？？！！？！？！？！？！？？！？！</color>"
+"<color=red><ref=[contraptions]mvz2:anti_gravity_pad>反重力方块</ref>在哪？？？？！！？！？！？！？！？？！？！</color>"
 msgstr ""
 
-#. Header for contraptions mvz2:AntiGravityPad
+#. Header for contraptions mvz2:anti_gravity_pad
 #: Almanac meta file
 msgctxt "contraptions.description"
-msgid "反重力板能够吹飞上方怪物，驱动时可使受它影响的怪物的装备极大受损。"
+msgid "反重力板能够吹飞上方怪物，触发可切换两种形态并释放小型反重力。"
 msgstr ""
 
-#. Properties for contraptions mvz2:AntiGravityPad
+#. Properties for contraptions mvz2:anti_gravity_pad
 #: Almanac meta file
 msgctxt "contraptions.description"
 msgid ""
-"特点：<color=red>不会被怪物攻击到，能够吹飞上方怪物，驱动时可使受它影响的怪物的装备极大受损。死亡后移除全场飞行怪物飞行能力。</color>\n"
-"技能：<color=red>移除全场飞行怪物飞行能力、召唤从天而降的铁砧、使全场敌人换行并后退、装备极大受损。</color>"
+"特点：<color=red>不会被怪物攻击到，能够吹飞上方怪物，光环内的怪物装备自动摘除并抛飞。死亡后移除全场飞行怪物飞行能力。</color>\n"
+"触发：<color=red>切换形态并释放一次小型反重力（持续3秒，冷却8秒）；形态二额外将范围内己方投射物持续向上抬升，使子弹能够命中空中目标</color>\n"
+"技能：<color=red>移除全场飞行怪物飞行能力、召唤从天而降的铁砧、地震击飞全场敌人并使中量级以下的敌人换行、装备极大受损。</color>"
 msgstr ""
 
-#. Flavor for contraptions mvz2:AntiGravityPad
+#. Flavor for contraptions mvz2:anti_gravity_pad
 #: Almanac meta file
 msgctxt "contraptions.description"
 msgid ""
@@ -3096,7 +3661,7 @@ msgctxt "contraptions.description"
 msgid ""
 "射程：<color=red><var id=\"mvz2:FireRange\" />格</color>\n"
 "伤害：<color=red><var id=\"mvz2:entity_damage\" />，蚀毒效果36/s，持续7s</color>\n"
-"技能：<color=red>使所有寄生中的机器人自爆</color>"
+"技能：<color=red>使所有寄生中的机器人自爆，造成<var local=\"evocation_damage\" />点<tag id=\"mvz2:damage_type\" enum=\"mvz2:explosion\"/>伤害</color>"
 msgstr ""
 
 #. Flavor for contraptions mvz2:infectenser
@@ -3137,7 +3702,7 @@ msgstr ""
 msgctxt "contraptions.description"
 msgid ""
 "攻击间隔：<color=red><var id=\"mvz2:AttackInterval\" />秒</color>\n"
-"伤害：<color=red><var id=\"mvz2:entity_damage\" />，每次反弹后减半</color>\n"
+"伤害：<color=red><var id=\"mvz2:entity_damage\" /><tag id=\"mvz2:damage_type\" enum=\"mvz2:gold\"/>，每次反弹后减半</color>\n"
 "宝石概率：<color=red>25%</color>\n"
 "技能：<color=red>立即喷射30发金球</color>"
 msgstr ""
@@ -3159,8 +3724,8 @@ msgstr ""
 msgctxt "contraptions.description"
 msgid ""
 "攻击间隔：<color=red>1发/3秒</color>\n"
-"伤害：<color=red><var id=\"mvz2:entity_damage\" /></color>\n"
-"技能：<color=red>展开一片星空，将场地临时变为黑夜，空中会掉落总共300颗星星子弹，每颗星星造成55点伤害，持续30秒。</color>"
+"伤害：<color=red><var id=\"mvz2:entity_damage\" /><tag id=\"mvz2:damage_type\" enum=\"mvz2:light\"/></color>\n"
+"技能：<color=red>展开一片星空，将场地临时变为黑夜，空中会掉落总共300颗星星子弹，每颗星星造成55点伤害，持续30秒</color>"
 msgstr ""
 
 #. Flavor for contraptions mvz2:skyward_beacon
@@ -3171,6 +3736,40 @@ msgid ""
 "在舞台上，它随手就能展开一片星空，让所有人在台下为这绚丽的景象欢呼，炒热现场气氛之后再来上一曲。演唱会的主办方都赚麻了。\n"
 "它喜欢研究各种剑，最喜欢的颜色是黄色，最喜欢的数字是1437。它和<ref=[contraptions]mvz2:stone_dropper>石制投掷器</ref>算是不错的朋友，但它也非常讨厌骷髅头。\n"
 "不过它有一个坏毛病：喜欢不懂装懂。（比如谎称自己在无尽模式中达到了多少多少轮。）"
+msgstr ""
+
+#. Header for contraptions mvz2:prismatic_pylon
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid "棱晶塔会将经过的友方射弹转换为一发具有随机附魔效果的光弹。"
+msgstr ""
+
+#. Properties for contraptions mvz2:prismatic_pylon
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid ""
+"转换限制：<color=red>每<var local=\"quota_period\"/>秒最多转换<var local=\"quota_base\"/>发射弹，每有1个光源照射额外增加<var local=\"quota_base\"/>发（最多统计<var local=\"quota_max_sources\"/>个光源）</color>\n"
+"伤害：<color=red>继承原射弹的伤害<tag id=\"mvz2:damage_type\" enum=\"mvz2:light\"/></color>\n"
+"触发：<color=red>切换底座颜色（白、红、橙、黄、绿、青、蓝、紫循环）</color>\n"
+"底座颜色：<color=red>非白色底座会使对应颜色的光弹出现概率提升至50%，剩余50%由其他六色均分；白色底座为七色均分</color>\n"
+"特殊：<color=red>光弹自带对应颜色的光，能够照亮需要该颜色光照的怨灵</color>\n"
+"技能：<color=red>下<var local=\"evoked_transform_times\"/>发经过的射弹各分裂为<var local=\"evoked_split_count\"/>枚拥有所有附魔效果的光弹</color>\n"
+"附魔效果：\n"
+"<#f00>红</color>：复制为两发\n"
+"<#f80>橙</color>：+<var local=\"orange_pierce_count\"/>穿透数量，击中后弹向另一个敌人\n"
+"<#ff0>黄</color>：消失时产生爆炸，造成<var local=\"yellow_explosion_damage\"/>%<tag id=\"mvz2:damage_type\" enum=\"mvz2:explosion\"/>伤害\n"
+"<#0f0>绿</color>：击中后分裂为两个<var local=\"green_split_damage\"/>%伤害的射弹\n"
+"<#0ff>青</color>：每秒持续造成<var local=\"cyan_dps\"/>%范围伤害\n"
+"<#00f>蓝</color>：+<var local=\"blue_pierce_count\"/>穿透数量\n"
+"<#f0f>紫</color>：追踪"
+msgstr ""
+
+#. Flavor for contraptions mvz2:prismatic_pylon
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid ""
+"<#f00>棱<#f80>晶<#ff0>塔<#0f0>喜<#0ff>欢<#00f>把<#f0f>所<#f00>有<#f80>可<#ff0>能<#0f0>的<#0ff>事<#00f>物<#f0f>都<#f00>变<#f80>成<#ff0>彩<#0f0>色<#0ff>，<#00f>即<#f0f>使<#f00>那<#f80>样<#ff0>会<#0f0>变<#0ff>得<#00f>很<#f0f>难<#f00>看<#f80>。\n"
+"<#ff0>我<#0f0>真<#0ff>是<#00f>瞎<#f0f>了<#f00>一<#f80>辈<#ff0>子<#0f0>眼<#0ff>睛<#00f>才<#f0f>能<#f00>写<#f80>出<#ff0>来<#0f0>这<#0ff>种<#00f>东<#f0f>西<#f00>。"
 msgstr ""
 
 #. Header for contraptions mvz2:high_frequency_pulse_dispenser
@@ -3197,6 +3796,35 @@ msgid ""
 "高频脉冲发射器的队伍是一支训练有素的队伍，它们的入队要求十分严格，包括——每句话都要说四遍。\n"
 "高频脉冲发射器的队伍是一支训练有素的队伍，它们的入队要求十分严格，包括——每句话都要说四遍。\n"
 "高——闭嘴吧。"
+msgstr ""
+
+#. Header for contraptions mvz2:cat_tl_mk_ii
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid "香蒲II型会向任何敌人发射随机弹种的跟踪弹。"
+msgstr ""
+
+#. Properties for contraptions mvz2:cat_tl_mk_ii
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid ""
+"攻击速度：<color=red>2发/1.5秒</color>\n"
+"伤害：<color=red><var id=\"mvz2:entity_damage\" /></color>\n"
+"特殊：<color=red>每次发射从尖刺、安山合金尖刺、电能尖刺中随机选择一种；射弹会跟踪敌人；受到的电能伤害会转化为治疗</color>\n"
+"触发：<color=red>消耗50机械能直接进入带电状态</color>\n"
+"带电：<color=red>带电时50%概率射出电能尖刺，射出的安山合金尖刺会附带带电效果；带电状态下每帧会受到1点电能伤害（实际每秒回复30点生命）。</color>\n"
+"技能：<color=red>发射很多在战场上弹跳的彩虹猫！</color>"
+msgstr ""
+
+#. Flavor for contraptions mvz2:cat_tl_mk_ii
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid ""
+"未来世界的一片垃圾场中，有一些拾荒者找到了一台外观尚算完好的旧电脑。这台机器显然历经沧桑，少说已有几十年历史。\n"
+"这台电脑几经辗转，最后被送到研究部门改造成了一款发射追踪尖刺的哨戒武器。创造者为了纪念自己亡故的爱猫，为它加装了一块显示屏，并将其命名为——露娜。\n"
+"露娜睁开眼，她看到了眼前的人类，调取着尘封的存储信息，以此构筑对这个世界的认知。不久，她成为了她的主人最忠诚的伙伴兼守护者。\n"
+"然而，有一个她无法识别的名字，始终深植于数据库底层，困扰着她：\n"
+"黛安娜。"
 msgstr ""
 
 #. Header for contraptions mvz2:diamond_spikes
@@ -3234,10 +3862,10 @@ msgstr ""
 #: Almanac meta file
 msgctxt "contraptions.description"
 msgid ""
-"伤害：<color=red><var id=\"mvz2:entity_damage\" /></color>\n"
+"伤害：<color=red><var id=\"mvz2:entity_damage\" /><tag id=\"mvz2:damage_type\" enum=\"mvz2:explosion\"/></color>\n"
 "装载时间：<color=red>30秒</color>\n"
 "特殊：<color=red>占两格地块；被炸死的怪物不会触发死亡效果</color>\n"
-"技能：<color=red>立即装载导弹，且下一发导弹会炸出36个火焰弹，每个造成135爆炸伤害</color>"
+"技能：<color=red>立即装载导弹，且下一发导弹会炸出36个火焰弹，每个造成135<tag id=\"mvz2:damage_type\" enum=\"mvz2:explosion\"/>伤害</color>"
 msgstr ""
 
 #. Flavor for contraptions mvz2:brick_cannon
@@ -3276,29 +3904,6 @@ msgid ""
 "让他本人多思考会吧，等他想出来了希望不会要求其他器械把他的名字念6遍\n"
 "\n"
 "嗯，顺带一提这个大概算帅气的中文名字是■■■给他取的。真是中二少女啊。"
-msgstr ""
-
-#. Header for contraptions mvz2:Freezenser
-#: Almanac meta file
-msgctxt "contraptions.description"
-msgid "寒冰发射器能发射减速敌人的冰锥。"
-msgstr ""
-
-#. Properties for contraptions mvz2:Freezenser
-#: Almanac meta file
-msgctxt "contraptions.description"
-msgid ""
-"伤害：<color=red>普通冰锥<var id=\"mvz2:entity_damage\" />，冻结冰锥30</color>\n"
-"特点：<color=red>每次发射时，有1/4概率发射能够冻结敌人150帧的冰锥。</color>\n"
-"技能：<color=red>快速发射60支冰锥</color>"
-msgstr ""
-
-#. Flavor for contraptions mvz2:Freezenser
-#: Almanac meta file
-msgctxt "contraptions.description"
-msgid ""
-"听起来可能有点凡尔赛，但是寒冰发射器其实并不想这么早的打赢复活赛，这么冷的天他想窝在expg的温暖老家里，那里有红温的<ref=[contraptions]mvz2:Snipenser>狙击发射器</ref>和<ref=[enemies]mvz2:Werewolf>狼人</ref>，以及各色各样牢论画饼说要带到expu的其他器械和怪物，有他们在整个冬天都暖洋洋的。\n"
-"好吧，不能和他们久待，不然自己就要化掉了。"
 msgstr ""
 
 #. Header for contraptions mvz2:PermanentIce
@@ -3453,6 +4058,26 @@ msgctxt "contraptions.description"
 msgid "施工中"
 msgstr ""
 
+#. Header for contraptions mvz2:GlowstoneDust
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid "荧石粉能够立刻解除一个器械上的白天失能、短路或一级魅惑（如反逆者的光球），若该器械正被美梦丝催眠，则会将其提前唤醒，提前唤醒只能概率获得碎片，器械睡眠的时间越长，返还1个星之碎片的概率越高（20%~80%）。"
+msgstr ""
+
+#. Properties for contraptions mvz2:GlowstoneDust
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid ""
+"特点：<color=red>一次性使用，只能放在处于这些状态的器械上</color>\n"
+"技能：<color=red>无</color>"
+msgstr ""
+
+#. Flavor for contraptions mvz2:GlowstoneDust
+#: Almanac meta file
+msgctxt "contraptions.description"
+msgid "美梦丝总以为自己的美梦没人能吵醒，直到有人把荧石粉撒在了她的脸上。至于二级魅惑？抱歉，那不在荧石粉的业务范围内。"
+msgstr ""
+
 #. Header for contraptions mvz2:command_block
 #: Almanac meta file
 msgctxt "contraptions.description"
@@ -3472,6 +4097,12 @@ msgstr ""
 #: Almanac meta file
 msgctxt "contraptions.description"
 msgid "你这样搞是要被踢出服务器的。"
+msgstr ""
+
+#. Name for almanac group mvz2:enemies_c0
+#: Almanac meta file
+msgctxt "almanac.group_name"
+msgid "常规怪物"
 msgstr ""
 
 #. Header for enemies mvz2:zombie
@@ -3594,6 +4225,30 @@ msgid ""
 "哦对，这个世界的亡灵白天不知怎么回事不会燃烧，所以你还是要被这帮小僵尸追着屁股咬"
 msgstr ""
 
+#. Header for enemies mvz2:mega_mutant_zombie
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid "超级突变僵尸可以粉碎你的器械，并在血量低至一半时投掷小鬼僵尸"
+msgstr ""
+
+#. Flavor for enemies mvz2:mega_mutant_zombie
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"超级突变僵尸生来就是力量的二倍化身，他以自己的二倍力量为荣，他徒手便能手撕二个黑曜石，他是无数二倍器械和二倍玩家的梦魇。如此强大的怪物，谁能想到他在背地里很喜欢二倍的小猫咪？\n"
+"可是被他抱过二倍的猫咪不知为何都去世了。\n"
+"\n"
+"呃，上述文本我没在抖机灵啊(存疑)，超级突变僵尸可是古早换皮怪，就是换了个眼睛就有二倍血量！\n"
+"\n"
+"<color=white>红瞳真可爱。</color>"
+msgstr ""
+
+#. Name for almanac group mvz2:enemies_c1
+#: Almanac meta file
+msgctxt "almanac.group_name"
+msgid "永夜沼泽"
+msgstr ""
+
 #. Header for enemies mvz2:FlagSkeleton
 #: Almanac meta file
 msgctxt "enemies.description"
@@ -3671,7 +4326,7 @@ msgstr ""
 msgctxt "enemies.description"
 msgid ""
 "生命：<color=red><var id=\"mvz2:entity_health\" /></color>\n"
-"箭矢伤害：<color=red>每发<var id=\"mvz2:entity_damage\" /></color>\n"
+"箭矢伤害：<color=red><var id=\"mvz2:entity_damage\" />/发</color>\n"
 "特点：<color=red>无法射中并无视低矮器械</color>"
 msgstr ""
 
@@ -3903,6 +4558,12 @@ msgctxt "enemies.description"
 msgid "理论上而言<ref=[enemies]mvz2:SkeletonHead>骷髅头</ref>才是模仿的地牢守卫，但就血量而言红眼僵尸头才是模仿的最像的。"
 msgstr ""
 
+#. Name for almanac group mvz2:enemies_c2
+#: Almanac meta file
+msgctxt "almanac.group_name"
+msgid "梦境世界"
+msgstr ""
+
 #. Header for enemies mvz2:HostZombie
 #: Almanac meta file
 msgctxt "enemies.description"
@@ -3972,6 +4633,15 @@ msgstr ""
 #: Almanac meta file
 msgctxt "enemies.description"
 msgid "恶魂能够飞在天上并对你的器械进行轰炸。"
+msgstr ""
+
+#. Properties for enemies mvz2:ghast
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"生命：<color=red><var id=\"mvz2:entity_health\" /></color>\n"
+"速度：<color=red><var id=\"mvz2:entity_speed\" /></color>\n"
+"伤害：<color=red><var local=\"fire_charge_damage\" />，<var local=\"fire_charge_damage_hard\" />（困难）<tag id=\"mvz2:damage_type\" enum=\"mvz2:explosion\"/></color>"
 msgstr ""
 
 #. Flavor for enemies mvz2:ghast
@@ -4227,6 +4897,12 @@ msgid ""
 "据说这种恶魂曾经在地狱里非常常见。"
 msgstr ""
 
+#. Name for almanac group mvz2:enemies_c3
+#: Almanac meta file
+msgctxt "almanac.group_name"
+msgid "辉针城"
+msgstr ""
+
 #. Header for enemies mvz2:WitherSkeleton
 #: Almanac meta file
 msgctxt "enemies.description"
@@ -4365,7 +5041,8 @@ msgctxt "enemies.description"
 msgid ""
 "生命：<color=red><var id=\"mvz2:entity_health\" />+<var id=\"armor_hp\" /></color>\n"
 "速度：<color=red><var id=\"entity_speed\" /></color>\n"
-"爆炸伤害：<color=red>300</color>"
+"半径：<color=red><var id=\"mvz2:FireRange\" />格</color>\n"
+"爆炸伤害：<color=red><var local=\"explosion_damage\" /><tag id=\"mvz2:damage_type\" enum=\"mvz2:explosion\"/></color>"
 msgstr ""
 
 #. Flavor for enemies mvz2:berserker
@@ -4404,10 +5081,10 @@ msgstr ""
 msgctxt "enemies.description"
 msgid ""
 "生命：<color=red><var local=\"horse_hp\" />（马），<var id=\"mvz2:entity_health\" />（身体），<var local=\"head_hp\" />（头）</color>\n"
-"马速度：<color=red>2（跳跃前），1（跳跃后）</color>\n"
+"马速度：<color=red><var local=\"horse_speed\" />（跳跃前），<var local=\"horse_speed_jumped\" />（跳跃后）</color>\n"
 "身体速度：<color=red><var id=\"mvz2:entity_speed\" /></color>\n"
 "头颅速度：<color=red><var local=\"head_speed\" /></color>\n"
-"弱点：<color=red>金质物品，无法跳过<tag id=\"mvz2:tall\" />高器械</color>\n"
+"弱点：<color=red><tag id=\"mvz2:damage_type\" enum=\"mvz2:gold\"/>金质物品，无法跳过<tag id=\"mvz2:tall\" />高器械</color>\n"
 "特点：<color=red>身体攻击时持续对小范围内的器械造成伤害。</color>"
 msgstr ""
 
@@ -4438,7 +5115,7 @@ msgstr ""
 #. Header for enemies mvz2:NetherVanguard
 #: Almanac meta file
 msgctxt "enemies.description"
-msgid "下界冲锋者的盾牌和战斧提供了恐怖的防御力与攻击力"
+msgid "下界冲锋者的盾牌和剑提供了恐怖的防御力与攻击力"
 msgstr ""
 
 #. Properties for enemies mvz2:NetherVanguard
@@ -4673,7 +5350,8 @@ msgctxt "enemies.description"
 msgid ""
 "生命：<color=red><var id=\"mvz2:entity_health\" /></color>\n"
 "速度：<color=red><var id=\"mvz2:entity_speed\" /></color>\n"
-"伤害：<color=red>100，爆炸伤害600</color>"
+"伤害：<color=red>100，爆炸伤害600</color>\n"
+"半径：<color=red><var id=\"mvz2:FireRange\" />格</color>"
 msgstr ""
 
 #. Flavor for enemies mvz2:BerserkerHead
@@ -4716,6 +5394,15 @@ msgctxt "enemies.description"
 msgid "反逆者之王能不时召唤凋零骷髅军队，并能发射使器械反叛的精神球体。"
 msgstr ""
 
+#. Properties for enemies mvz2:KingofReverser
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"生命：<color=red><var id=\"mvz2:entity_health\" />+<var id=\"armor_hp\" /></color>\n"
+"速度：<color=red><var id=\"mvz2:entity_speed\" /></color>\n"
+"特点：<color=red>每发射两发精神球体，下一发发射的精神球体会是2级心控。</color>"
+msgstr ""
+
 #. Flavor for enemies mvz2:KingofReverser
 #: Almanac meta file
 msgctxt "enemies.description"
@@ -4724,6 +5411,12 @@ msgid ""
 "扎赉特作古后，这些单位并没有向下界骑士团投降，在逃离围剿之后，这些反逆者各自找到了不同的扎赉特复制体，虽然主体已死，但克隆人和反逆者们并不打算就此作罢，他们利用自己的控制能力重新拉起了一支军队并各自为战。迄今仍是地狱中不可忽视的不稳定因素。\n"
 "\n"
 "<color=grey>我想之后你要做好与厄普西隆作战的准备。</color>"
+msgstr ""
+
+#. Name for almanac group mvz2:enemies_c4
+#: Almanac meta file
+msgctxt "almanac.group_name"
+msgid "梦殿大祀庙"
 msgstr ""
 
 #. Header for enemies mvz2:MonkZombie
@@ -4894,7 +5587,7 @@ msgid ""
 "生命：<color=red><var id=\"mvz2:entity_health\" /></color>\n"
 "竹杖耐久：<color=red><var local=\"staff_hp\" /></color>\n"
 "特点：<color=red>生命低于50%时将竹杖插入地面，竹杖会以自己的耐久为代价复活周围死亡并倒下的怪物</color>\n"
-"弱点：<color=red>火焰会直接烧掉竹杖</color>"
+"弱点：<color=red><tag id=\"mvz2:damage_type\" enum=\"mvz2:fire\"/>伤害会直接烧掉竹杖</color>"
 msgstr ""
 
 #. Flavor for enemies mvz2:shikaisen_zombie
@@ -5044,6 +5737,12 @@ msgctxt "enemies.description"
 msgid "他同样不是什么大国的皇帝，只是个有点闲钱的僵尸演员，这身衣服看着很霸气，实际上造价不出50个绿宝石，而他掏了8000个钻石买了这件衣服。"
 msgstr ""
 
+#. Name for almanac group mvz2:enemies_c6_ship
+#: Almanac meta file
+msgctxt "almanac.group_name"
+msgid "圣辇船"
+msgstr ""
+
 #. Header for enemies mvz2:PirateZombie
 #: Almanac meta file
 msgctxt "enemies.description"
@@ -5176,7 +5875,7 @@ msgstr ""
 msgctxt "enemies.description"
 msgid ""
 "生命：<color=red><var id=\"mvz2:entity_health\" /></color>\n"
-"特点：<color=red>被闪电和冰冷伤害攻击会转换为对应的形态</color>"
+"特点：<color=red>被<tag id=\"mvz2:damage_type\" enum=\"mvz2:lightning\"/>和<tag id=\"mvz2:damage_type\" enum=\"mvz2:ice\"/>伤害攻击会转换为对应的形态</color>"
 msgstr ""
 
 #. Flavor for enemies mvz2:zombie_cloud
@@ -5297,7 +5996,7 @@ msgstr ""
 msgctxt "enemies.description"
 msgid ""
 "生命：<color=red><var id=\"mvz2:entity_health\" /></color>\n"
-"伤害：<color=red><var id=\"mvz2:entity_damage\" />（冲击）</color>\n"
+"伤害：<color=red><var id=\"mvz2:entity_damage\" /><tag id=\"mvz2:damage_type\" enum=\"mvz2:impact\"/></color>\n"
 "速度：<color=red><var id=\"mvz2:entity_speed\" /></color>\n"
 "特殊：<color=red>若被移动的器械移动到已有器械的位置，原来的器械将直接被摧毁。</color>"
 msgstr ""
@@ -5380,6 +6079,12 @@ msgstr ""
 #: Almanac meta file
 msgctxt "enemies.description"
 msgid "啊呀，骇死我力！"
+msgstr ""
+
+#. Name for almanac group mvz2:enemies_c6_palace
+#: Almanac meta file
+msgctxt "almanac.group_name"
+msgid "地灵殿"
 msgstr ""
 
 #. Header for enemies mvz2:LeatherGhost
@@ -5558,6 +6263,8 @@ msgctxt "enemies.description"
 msgid ""
 "生命：<color=red><var id=\"mvz2:entity_health\" />+<var id=\"helmet_hp\" />（头盔）</color>\n"
 "速度：<color=red><var id=\"mvz2:entity_speed\" /></color>\n"
+"爆炸伤害：<color=red><var local=\"explosion_damage\" /><tag id=\"mvz2:damage_type\" enum=\"mvz2:explosion\"/></color>\n"
+"半径：<color=red><var id=\"mvz2:FireRange\" />格</color>\n"
 "特点：<color=red>需要等级为<color=grey>0</color>和<color=orange>2</color>的（<color=grey>白色</color>或<color=orange>橙色</color>）光照亮才能被正常伤害</color>"
 msgstr ""
 
@@ -5632,6 +6339,7 @@ msgctxt "enemies.description"
 msgid ""
 "生命：<color=red><var id=\"mvz2:entity_health\" /></color>\n"
 "速度：<color=red><var id=\"mvz2:entity_speed\" /></color>\n"
+"召唤概率：<color=red><var local=\"summon_chance_normal\" />%，困难难度下<var local=\"summon_chance_hard\" />%</color>\n"
 "特点：<color=red>能复活8次</color>\n"
 "概率：<color=red>25%（简单），50%（普通和困难），75%（EXPAND）</color>"
 msgstr ""
@@ -5645,7 +6353,7 @@ msgstr ""
 #. Header for enemies mvz2:wisp_fly
 #: Almanac meta file
 msgctxt "enemies.description"
-msgid "鬼火苍蝇会冲向你的器械，并产生一次小型自爆，造成<tag id=\"mvz2:fire\" />火焰伤害。"
+msgid "鬼火苍蝇会冲向你的器械，并产生一次小型自爆。"
 msgstr ""
 
 #. Properties for enemies mvz2:wisp_fly
@@ -5654,7 +6362,7 @@ msgctxt "enemies.description"
 msgid ""
 "生命：<color=red><var id=\"mvz2:entity_health\" /></color>\n"
 "速度：<color=red><var id=\"mvz2:entity_speed\" /></color>\n"
-"自爆伤害：<color=red><var local=\"easy_damage\"/>（简单），<var local=\"normal_damage\"/>（普通），<var local=\"hard_damage\"/>（困难）</color>"
+"自爆伤害：<color=red><var local=\"easy_damage\"/>（简单），<var local=\"normal_damage\"/>（普通），<var local=\"hard_damage\"/>（困难）<tag id=\"mvz2:damage_type\" enum=\"mvz2:fire\"/></color>"
 msgstr ""
 
 #. Flavor for enemies mvz2:wisp_fly
@@ -5695,22 +6403,510 @@ msgid ""
 "<color=#C6D1C5>那这些家伙是哪来的？</color>"
 msgstr ""
 
-#. Header for enemies mvz2:mega_mutant_zombie
+#. Header for enemies mvz2:KoishiSkeleton
 #: Almanac meta file
 msgctxt "enemies.description"
-msgid "超级突变僵尸可以粉碎你的器械，并在血量低至一半时投掷小鬼僵尸"
+msgid "古明地恋骷髅入场后会完全隐身地穿行一段时间，随后才逐渐显形。"
 msgstr ""
 
-#. Flavor for enemies mvz2:mega_mutant_zombie
+#. Properties for enemies mvz2:KoishiSkeleton
 #: Almanac meta file
 msgctxt "enemies.description"
 msgid ""
-"超级突变僵尸生来就是力量的二倍化身，他以自己的二倍力量为荣，他徒手便能手撕二个黑曜石，他是无数二倍器械和二倍玩家的梦魇。如此强大的怪物，谁能想到他在背地里很喜欢二倍的小猫咪？\n"
-"可是被他抱过二倍的猫咪不知为何都去世了。\n"
+"生命：<color=red><var id=\"mvz2:entity_health\" />+<var id=\"armor_hp\" /></color>\n"
+"速度：<color=red><var id=\"mvz2:entity_speed\" /></color>\n"
+"特点：<color=red>入场后完全隐身 2 秒：任何光照都无法让它显形，免疫冻结与晕眩，并且会穿过器械。随后用 1.25 秒淡入显形。显形后处于「无意识状态」，器械不会主动索敌，只有它被冻结或晕眩时才会被重新锁定。</color>"
+msgstr ""
+
+#. Flavor for enemies mvz2:KoishiSkeleton
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"一个穿上古明地恋衣服的骷髅，所作所为皆如同那个封闭了内心的觉妖怪一般。封闭了内心之后，它只留下操纵无意识的力量。\n"
+"它对一切都漫不经心，甚至不觉得自己正在拆解防线——可刚摆好的器械，确实正一件件地倒下去。"
+msgstr ""
+
+#. Header for enemies mvz2:SatoriSkeleton
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid "古明地觉骷髅会在蓄力片刻后，持续发射5秒的随机子弹。"
+msgstr ""
+
+#. Properties for enemies mvz2:SatoriSkeleton
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"生命：<color=red><var id=\"mvz2:entity_health\" /></color>\n"
+"速度：<color=red><var id=\"mvz2:entity_speed\" /></color>\n"
+"伤害：<color=red><var id=\"mvz2:entity_damage\" /></color>\n"
+"特殊：<color=red>蓄力3秒后持续射击5秒；前方没有目标时不会开火；近身时会直接破坏器械</color>"
+msgstr ""
+
+#. Flavor for enemies mvz2:SatoriSkeleton
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"……你的心思，我全都听得见。\n"
 "\n"
-"呃，上述文本我没在抖机灵啊(存疑)，超级突变僵尸可是古早换皮怪，就是换了个眼睛就有二倍血量！\n"
+"这个骷髅是个古明地觉厨，不知为何，它弄到了一件古明地觉的衣服。更奇怪的是，它甚至还能模仿其他怪物和器械的子弹。\n"
 "\n"
-"<color=white>红瞳真可爱。</color>"
+"如果在他面前想“这里没有器械”，他会不会真以为没有，然后继续往前走？"
+msgstr ""
+
+#. Name for almanac group mvz2:enemies_c7
+#: Almanac meta file
+msgctxt "almanac.group_name"
+msgid "妖怪之山"
+msgstr ""
+
+#. Header for enemies mvz2:drowned
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid "溺尸是亚特兰蒂斯最普通的臣民，能在水面游泳并向你的器械发起攻击。"
+msgstr ""
+
+#. Properties for enemies mvz2:drowned
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid "生命：<color=red><var id=\"mvz2:entity_health\" /></color>"
+msgstr ""
+
+#. Flavor for enemies mvz2:drowned
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"溺尸是与僵尸拥有强大的亲缘关系的物种，无论是样貌还是特性，二者都高度相似，但在部分行为上，溺尸表现出了比僵尸更高的智慧\n"
+"\n"
+"<color=blue>某些东西会与你一同潜入幽暗的深处。在可爱的海豚、缤纷的珊瑚和绝美的热带鱼之下，新的危险在等着你。</color>\n"
+"<color=blue>各位■■，我衷心地祝愿你们不会碰见溺尸。</color>"
+msgstr ""
+
+#. Header for enemies mvz2:leather_capped_drowned
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid "皮帽溺尸能在水面游泳并向你的器械发起攻击。皮帽能略微保护他的头部。"
+msgstr ""
+
+#. Properties for enemies mvz2:leather_capped_drowned
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid "生命：<color=red><var id=\"mvz2:entity_health\" />+<var id=\"armor_hp\" />（皮帽）</color>"
+msgstr ""
+
+#. Flavor for enemies mvz2:leather_capped_drowned
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid "你可能会好奇它在水中哪来的皮革帽子？你把认知滤镜关一下，这其实可以是海豚皮或者鹦鹉螺的皮肤组织"
+msgstr ""
+
+#. Header for enemies mvz2:iron_helmetted_drowned
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid "铁盔溺尸能在水面游泳并向你的器械发起攻击。铁盔能更好地保护他的头部。"
+msgstr ""
+
+#. Properties for enemies mvz2:iron_helmetted_drowned
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid "生命：<color=red><var id=\"mvz2:entity_health\" />+<var id=\"armor_hp\" />（铁盔）</color>"
+msgstr ""
+
+#. Flavor for enemies mvz2:iron_helmetted_drowned
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"为什么铁盔并未锈蚀成锈铁盔？\n"
+"答案一：Mc原版并没有锈铁头盔\n"
+"答案二：他们所处地界的物理规律异于常人\n"
+"答案三：干千年，湿万年，不干不湿就半年\n"
+"\n"
+"<color=white>答案四，作者忘了改他们的头盔了</color>"
+msgstr ""
+
+#. Header for enemies mvz2:SnorkelZombie
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid "潜水僵尸会携带潜水装备潜入水中，以更深的身位潜行接近并攻击你的器械。"
+msgstr ""
+
+#. Properties for enemies mvz2:SnorkelZombie
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"生命：<color=red><var id=\"mvz2:entity_health\" /></color>\n"
+"潜行：<color=red>深潜至<var local=\"deep_threshold\" />的水下身位潜行接近，潜行期间不会显示生命条。</color>\n"
+"上浮：<color=red>发起近战攻击时上浮至<var local=\"surface_threshold\" />的水下身位。</color>"
+msgstr ""
+
+#. Flavor for enemies mvz2:SnorkelZombie
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"僵尸不用呼吸，它们不需要空气。那么，为什么潜水僵尸还需要一根呼吸管来在水下游泳呢？\n"
+"答案：同行压力。"
+msgstr ""
+
+#. Header for enemies mvz2:DivingDrownedCoach
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid "潜水溺尸教练的到来意味着一大波溺尸即将到来。"
+msgstr ""
+
+#. Properties for enemies mvz2:DivingDrownedCoach
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"生命：<color=red><var id=\"mvz2:entity_health\" />+<var id=\"armor_hp\" />（珊瑚头盔）</color>\n"
+"潜行：<color=red>深潜至<var local=\"deep_threshold\" />的水下身位潜行接近，潜行期间不会显示生命条。</color>\n"
+"上浮：<color=red>发起近战攻击时上浮至<var local=\"surface_threshold\" />的水下身位。</color>"
+msgstr ""
+
+#. Flavor for enemies mvz2:DivingDrownedCoach
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"潜水溺尸教练是僵尸们的潜水教练，相比普通的潜水僵尸，他的装备更好，同时也更加狂热，潜水的技术也更加高超。\n"
+"至于你问为什么僵尸们的潜水教练成了溺尸....我有两个口径的答案，面向他原来到底是哪种怪物。"
+msgstr ""
+
+#. Header for enemies mvz2:bubble_gun_gurgle
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid "泡泡枪小鬼会发射<tag id=\"mvz2:shell\" enum=\"mvz2:bubble\" />泡泡，泡泡会裹住碰到的较轻的怪物，并携带它们。"
+msgstr ""
+
+#. Properties for enemies mvz2:bubble_gun_gurgle
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"生命：<color=red><var id=\"mvz2:entity_health\" /></color>\n"
+"泡泡生命：<color=red><var local=\"bubble_hp\" /></color>\n"
+"泡泡速度：<color=red><var local=\"bubble_speed\" /></color>\n"
+"泡泡时长：<color=red><var local=\"bubble_timeout\" />秒</color>\n"
+"发射间隔：<color=red><var local=\"fire_seconds\"/>秒（受攻击速度影响）</color>"
+msgstr ""
+
+#. Flavor for enemies mvz2:bubble_gun_gurgle
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"他生前是个喜欢吹泡泡的小孩，那时的他有个天真的梦想：让泡泡把他带到天空中，漫游世界。\n"
+"后来他不幸早夭，却也因此实现了自己的梦想。\n"
+"泡泡真的把他带到了天上。"
+msgstr ""
+
+#. Header for enemies mvz2:CoralArmoredDrowned
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid "珊瑚装甲溺尸身披活体珊瑚构成的装甲，能够削减多种伤害，而装甲独特的电气特性让它在额定电压下如虎添翼。"
+msgstr ""
+
+#. Properties for enemies mvz2:CoralArmoredDrowned
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"生命：<color=red><var id=\"mvz2:entity_health\" /></color>\n"
+"珊瑚减伤：<color=red>受到的常规伤害-<var local=\"reduction_normal\"/>%，火焰伤害-<var local=\"reduction_fire\"/>%，冰冻伤害不减免。</color>\n"
+"电应力：<color=red>受到电击时累积电应力，并以<var local=\"leak_rate\"/>点/秒的速度泄放。</color>\n"
+"额定工作区：<color=red>电应力>0且未击穿时，速度与攻击速度×<var local=\"rated_multiplier\"/>，且受到电属性伤害时，伤害的<var local=\"heal_ratio\"/>%转化为生命回复。</color>\n"
+"过压击穿：<color=red>电应力达到<var local=\"breakdown_voltage\"/>点，或单次承受<var local=\"instant_voltage\"/>点以上电应力时立即击穿——失去珊瑚减伤，眩晕<var local=\"breakdown_stun_seconds\"/>秒并在其中流失<var local=\"breakdown_damage\"/>点生命，<var local=\"breakdown_seconds\"/>秒后恢复正常，但珊瑚减伤不再恢复。</color>"
+msgstr ""
+
+#. Flavor for enemies mvz2:CoralArmoredDrowned
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"C.O.R.A.L. 装甲（Coral-Organism Reactive Armor Layer，珊瑚共生体反应装甲层）是一套为溺尸设计的活体防护系统。它以活体珊瑚与宿主组织共生的方式生长，在潮湿环境中持续修补自身，并借助多孔结构分散冲击。Mk.III 是当前部署最广的版本，主要配发给长期驻留水下设施的溺尸卫队。\n"
+"\n"
+"· 该装甲由活体珊瑚共生体构成，会随宿主行动持续分泌碳酸钙骨架，修补表面裂隙。\n"
+"· 珊瑚的含水多孔层能有效分散常规冲击，碳酸钙外壳对火焰有一定阻隔；但冰晶会直接切断珊瑚组织，因此对冰冻伤害不提供减免。\n"
+"· 珊瑚组织是天然电解质，遭受电击时会在内部累积电应力；脱离电场后，电荷会以固定速率泄放。\n"
+"· 在额定工作区内，微弱电流会刺激共生体进入高代谢状态，使宿主移动与攻击更快，并将部分电击能量转化为生命回复。\n"
+"· 一旦电应力超过击穿阈值，或单次承受电压过高，珊瑚组织会瞬间电灼短路——宿主失去装甲保护，陷入眩晕并持续流失生命，直到共生体重新建立绝缘层。\n"
+"· 因型号所限，无法加装扩展内容。\n"
+"\n"
+"“珊瑚装甲溺尸：电是它的食物，也是它的天敌。”\n"
+"\n"
+"“首次给珊瑚装甲溺尸通电时，它会明显变得兴奋，这是很正常的现象。有经验的指挥官会提醒你：别喂太多电。珊瑚不会告诉你它什么时候吃饱了，它只会直接烧穿给你看。”"
+msgstr ""
+
+#. Header for enemies mvz2:ZombieNautilusJockey
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid "僵尸鹦鹉螺骑士会骑乘<ref=[enemies]mvz2:ZombieNautilus>僵尸鹦鹉螺</ref>冲撞你的器械，戴上头盔的鹦鹉螺能撞碎更坚固的防御。"
+msgstr ""
+
+#. Properties for enemies mvz2:ZombieNautilusJockey
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"生命：<color=red><var id=\"mvz2:entity_health\" />+<var id=\"armor_hp\" />（潜水头盔）+400(僵尸鹦鹉螺)</color>\n"
+"坐骑：<color=red>出生时自带一只<ref=[enemies]mvz2:ZombieNautilus>僵尸鹦鹉螺</ref>作为坐骑。</color>"
+msgstr ""
+
+#. Flavor for enemies mvz2:ZombieNautilusJockey
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"这个溺尸是亚特兰蒂斯里的热门赛事运动员。对于溺尸而言，骑乘僵尸鹦鹉螺在水下进行遨游是一项非常热门的赛事，相比海豚来讲，僵尸鹦鹉螺更通尸性，能够听从命令（或自行）跃出水面和冲撞路途碰到的敌人。\n"
+"不过看起来并不是每个运动员都有高超的驭螺技术，不知为何有些僵尸鹦鹉螺骑士会把鹦鹉螺骑到陆地上去..."
+msgstr ""
+
+#. Header for enemies mvz2:ZombieNautilus
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid "僵尸鹦鹉螺会在水中高速游动，驮着<ref=[enemies]mvz2:ZombieNautilusJockey>骑士</ref>顶撞你的器械。"
+msgstr ""
+
+#. Properties for enemies mvz2:ZombieNautilus
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"生命：<color=red><var id=\"mvz2:entity_health\" /></color>\n"
+"冲撞伤害：<color=red><var local=\"dash_damage_min\"/>~<var local=\"dash_damage_max\"/> <tag id=\"mvz2:damage_type\" enum=\"mvz2:impact\"/>（随冲撞速度衰减）。</color>\n"
+"跳跃：<color=red>剩余跳跃次数内（次数随难度提升）遇到前方器械时跳跃越过，落地后需短暂冷却。</color>\n"
+"冲撞：<color=red>跳跃次数耗尽后，原地蓄力<var local=\"charge_seconds\"/>秒后高速冲撞，撞上器械并眩晕<var local=\"stun_seconds\"/>秒，随后弹回原地。</color>\n"
+"水性：<color=red>水中移动速度是陆地上的两倍。</color>"
+msgstr ""
+
+#. Flavor for enemies mvz2:ZombieNautilus
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid "虽然僵尸鹦鹉螺没有表情，但它们的内心世界十分复杂，它们会使用多种特别的声音来表达自己当前的状态，仅是我们见到的僵尸鹦鹉螺就有22种音效"
+msgstr ""
+
+#. Header for enemies mvz2:hookshot_drowned
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid "抓钩溺尸会用它的抓钩枪强行移动你的器械。"
+msgstr ""
+
+#. Properties for enemies mvz2:hookshot_drowned
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"生命：<color=red><var id=\"mvz2:entity_health\" />+<var id=\"armor_hp\" />（登山头盔）</color>\n"
+"抓钩间隔：<color=red><var local=\"hookshot_seconds\"/>秒（受攻击速度影响）</color>"
+msgstr ""
+
+#. Flavor for enemies mvz2:hookshot_drowned
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"他生前是个登山家，直到他有一次失足摔下山，掉进了山下的湖里。\n"
+"他死后，依然孜孜不倦地向山奔去，哪怕腐烂的身体让他寸步难行，他也从来没选择过放弃。\n"
+"他为什么如此执着？因为山就在那里。"
+msgstr ""
+
+#. Header for enemies mvz2:SquidDrowned
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid "鱿鱼溺尸被鱿鱼缠满了全身，会向你的器械投掷出缠绕器械的<tag id=\"mvz2:shell\" enum=\"mvz2:flesh\" />鱿鱼。"
+msgstr ""
+
+#. Properties for enemies mvz2:SquidDrowned
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"生命：<color=red><var id=\"mvz2:entity_health\" /></color>\n"
+"投掷间隔：<color=red><var local=\"skill_seconds\"/>秒（受攻击速度影响）</color>\n"
+"鱿鱼囚笼：<color=red>被鱿鱼命中的器械会被鱿鱼缠住，此时的器械休眠且无法被双方攻击，摧毁鱿鱼可解放器械。</color>"
+msgstr ""
+
+#. Flavor for enemies mvz2:SquidDrowned
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"事件的起因其实很无厘头。某一天，鱿鱼溺尸决定养一只鱿鱼做宠物。但却由此喜爱得不得了，就养了一只又一只的鱿鱼……不断。接下来你明白的，他成了鱿鱼庇护所的志愿者。而且现在，好吧，没人想直接告诉他，他简直快成了海底世界的猫夫人了。你真该看看他房子养了多少条，真是相当惊人。\n"
+"\n"
+"听说他还有个远房表亲是养章鱼的，有点难以想象他俩碰面的场景"
+msgstr ""
+
+#. Header for enemies mvz2:MutantDrowned
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid "突变溺尸的身躯被畸变的水生生物挤满，庞大的体型让他难以被常规手段击退。"
+msgstr ""
+
+#. Properties for enemies mvz2:MutantDrowned
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"生命：<color=red><var id=\"mvz2:entity_health\" /></color>\n"
+"速度：<color=red><var id=\"mvz2:entity_speed\" /></color>\n"
+"投掷小鬼：<color=red>生命低于一半时，会将背后的<ref=[enemies]mvz2:ImpMermaidDrowned>美人鱼小鬼</ref>抛向你的器械。</color>"
+msgstr ""
+
+#. Flavor for enemies mvz2:MutantDrowned
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid "巨型的溺尸一般会因身材优势被选入皇家卫队，穿戴最强大的珊瑚动力盔甲。在那之前要经历一场跨越七大洋的天途作为考验...这个大块头显然还在修行当中"
+msgstr ""
+
+#. Header for enemies mvz2:zombinator
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid "僵尸终结者伪装成<ref=[enemies]mvz2:zombie>僵尸</ref>，并在被击破后暴露，最后变为彻底的机器僵尸。"
+msgstr ""
+
+#. Properties for enemies mvz2:zombinator
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"第一阶段：<tag id=\"mvz2:shell\" enum=\"mvz2:flesh\" />\n"
+"  生命：<color=red><var local=\"hp_phase_1\" /></color>\n"
+"  移速：<color=red><var local=\"speed_phase_1\" /></color>\n"
+"第二阶段：<tag id=\"mvz2:shell\" enum=\"mvz2:metal\" /><tag id=\"mvz2:not_undead\" />\n"
+"  生命：<color=red><var local=\"hp_phase_2\" /></color>\n"
+"  移速：<color=red><var local=\"speed_phase_2\" /></color>\n"
+"第三阶段：<tag id=\"mvz2:shell\" enum=\"mvz2:metal\" /><tag id=\"mvz2:not_undead\" />\n"
+"  生命：<color=red><var local=\"hp_phase_3\" /></color>\n"
+"  移速：<color=red><var local=\"speed_phase_3\" /></color>"
+msgstr ""
+
+#. Flavor for enemies mvz2:zombinator
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid "它需要你的衣服，你的脑子，以及你的小推车。"
+msgstr ""
+
+#. Header for enemies mvz2:Siren
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid "塞壬的歌声会引诱水中和岸上的溺尸向她聚拢，组建起一支溺尸大军。当生命值低于一半时，她会进入狂躁状态，歌声变得刺耳而危险。"
+msgstr ""
+
+#. Properties for enemies mvz2:Siren
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"生命：<color=red><var id=\"mvz2:entity_health\" /></color>\n"
+"歌声光环：<color=red>以自身为中心范围<var local=\"aura_range\" />内的器械会听到塞壬的歌声，每隔<var local=\"charm_interval\"/>秒，听歌声的器械有<var local=\"charm_chance\"/>%概率被魅惑。</color>\n"
+"魅惑音符：<color=red>每隔<var local=\"shoot_interval\"/>秒发射一枚魅惑音符，命中的器械会被魅惑。</color>\n"
+"狂躁：<color=red>生命值低于一半后，听歌声的器械攻击力降低<var local=\"frenzy_damage_multiplier\"/>%，魅惑音符改为使命中的实体眩晕<var local=\"frenzy_stun_seconds\"/>秒。</color>\n"
+"死亡：<color=red>塞壬死亡后，被她魅惑的器械会恢复原状。</color>"
+msgstr ""
+
+#. Flavor for enemies mvz2:Siren
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"♪♪♪♪♪·♪♪♪♪♩—𝄽 | ♪♪♪♪♪·♪♪♪♪♩—𝄽 | ♪♪♪♪♪·♪♪♪♩♪\n"
+"翻译：\n"
+"（八分）（八分）（八分）（八分）（八分）（附点）（八分）（八分）（八分）（八分）（四分）（延长线）（休止）｜（八分）（八分）（八分）（八分）（八分）（附点）（八分）（八分）（八分）（八分）（四分）（延长线）（休止）｜（八分）（八分）（八分）（八分）（八分）（附点）（八分）（八分）（八分）（四分）（八分）"
+msgstr ""
+
+#. Header for enemies mvz2:axolotl_suit
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid "美西螈号机甲碾压路上的一切器械。在被摧毁后，它的<ref=[enemies]mvz2:axolotl_suit_pilot>驾驶员</ref>会弹射逃生。"
+msgstr ""
+
+#. Flavor for enemies mvz2:axolotl_suit
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"水下勘探全向步行观测与地形移动机甲(A.X.O.L.O.T.L. Suit)是一系列旨在保护驾驶员免受极端环境伤害的机械装置。Mk.II 是最新版本，到目前为止，只有亚特兰蒂斯（Atlantis）将其用于自身高价值的水下设施相关操作。\n"
+"\n"
+"· 该装甲与外界环境完全隔绝。\n"
+"· 强大的液压四肢允许操纵物体和在复杂环境中移动。\n"
+"· 后置推进器在水中环境中提供机动性。\n"
+"· 因型号所限，无法加装扩展内容。\n"
+"\n"
+"“美西螈号机甲：它让你重获新生。”\n"
+"\n"
+"“首次进入美西螈号动力机甲会觉得自己瞬间变得无所不能，所向披靡，这是很正常的现象。专业的机甲操作员往往要接受数周的培训来治疗这种心理现象。尽量不要自大得上头了。”"
+msgstr ""
+
+#. Header for enemies mvz2:axolotl_suit_pilot
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid "美西螈号驾驶员会在一定时间后重新召唤它的<ref=[enemies]mvz2:axolotl_suit>机甲</ref>。"
+msgstr ""
+
+#. Properties for enemies mvz2:axolotl_suit_pilot
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"生命：<color=red><var id=\"mvz2:entity_health\" /></color>\n"
+"速度：<color=red><var id=\"mvz2:entity_speed\" /></color>\n"
+"再召唤间隔：<color=red><var local=\"recall_seconds\"/>秒（受攻击速度影响）</color>"
+msgstr ""
+
+#. Flavor for enemies mvz2:axolotl_suit_pilot
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"有个倒霉蛋遭遇了事故，被迫困在恐怖的水世界，他尝试通过吃铅糖喝漂白剂水来维持生命体征。\n"
+"但他的运气很好，他在海底找到了一堆美西螈号机甲碎片，后来他通过神奇的逆向科技和更高等级的工作台重新造了一台机甲出来，最终使用火箭逃出了那颗星球。\n"
+"\n"
+"你问他后来怎么变成溺尸的？呃——我刚才讲的是这个家伙的一名同事的故事。"
+msgstr ""
+
+#. Header for enemies mvz2:MegaMutantDrowned
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid "超级突变溺尸的体内寄宿着强大的生物电能，电击会让它进入过载的高能状态，持续电击则会将其彻底击穿。"
+msgstr ""
+
+#. Properties for enemies mvz2:MegaMutantDrowned
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"生命：<color=red><var id=\"mvz2:entity_health\" /></color>\n"
+"速度：<color=red><var id=\"mvz2:entity_speed\" /></color>\n"
+"投掷小鬼：<color=red>生命低于一半时，会将背后的<ref=[enemies]mvz2:ImpMermaidDrowned>美人鱼小鬼</ref>抛向你的器械。</color>\n"
+"珊瑚减伤：<color=red>受到的常规伤害-<var local=\"reduction_normal\"/>%，火焰伤害-<var local=\"reduction_fire\"/>%，冰冻伤害不减免。</color>\n"
+"电应力：<color=red>受到电击时累积电应力，并以<var local=\"leak_rate\"/>点/秒的速度泄放。</color>\n"
+"额定工作区：<color=red>电应力>0且未击穿时，速度与攻击速度×<var local=\"rated_multiplier\"/>。</color>\n"
+"过压击穿：<color=red>电应力达到<var local=\"breakdown_voltage\"/>点，或单次承受<var local=\"instant_voltage\"/>点以上电应力时立即击穿——失去珊瑚减伤，受到<var local=\"breakdown_damage\"/>点固定伤害并眩晕<var local=\"breakdown_stun_seconds\"/>秒，进入过压损坏状态：期间无视一切电击，<var local=\"breakdown_seconds\"/>秒后电应力清零，恢复正常并重新获得珊瑚减伤。</color>"
+msgstr ""
+
+#. Flavor for enemies mvz2:MegaMutantDrowned
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"M.E.G.A.M.U.T.A.N.T. 装甲（Marine Exoskeletal Guard Armor — Massively Upgraded Tactical Assault Naval Trooper，海军外骨骼卫队装甲——大规模升级型战术突击海军陆战队员）是亚特兰蒂斯皇家卫队的制式动力甲，专为王室成员与核心设施的近身护卫而设计。它与宿主共生的珊瑚层中寄宿着高密度生物电能，使其既能作为独立作战单元，也能充当一座会走路的充电站。\n"
+"\n"
+"· 该装甲与宿主神经及生物电系统深度耦合，珊瑚层与宿主肌体之间形成导电回路。\n"
+"· 体内寄宿着强大的生物电能；外界电击会刺激这些能量进入过载状态，使宿主的速度与攻击速度大幅提升。\n"
+"· 背后腔体可容纳一只宿主小鬼，在生命垂危且越过中场时将其抛向敌方器械。\n"
+"· 若电应力持续累积超过击穿阈值，或单次承受电压过高，生物电回路会瞬间短路——宿主遭受重创并陷入长时间眩晕，其珊瑚层在过压损坏期间对一切电击免疫。\n"
+"· 过压损坏状态结束后，电应力清零，装甲恢复正常。至于宿主为什么还能站起来，目前没有文献给出过令人满意的解释。\n"
+"· 因型号所限，无法加装扩展内容。\n"
+"\n"
+"“超级突变溺尸：皇家卫队从不后退，只是偶尔会被电得原地转圈。”\n"
+"\n"
+"“首次给超级突变溺尸通电时，它会明显变得亢奋且危险，这是很正常的现象。有经验的指挥官会告诉你：'我先跑路了'”"
+msgstr ""
+
+#. Header for enemies mvz2:ImpMermaidDrowned
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid "美人鱼小鬼溺尸装备了美人鱼造型的潜水装备，会从水中袭击你的器械。"
+msgstr ""
+
+#. Properties for enemies mvz2:ImpMermaidDrowned
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"生命：<color=red><var id=\"mvz2:entity_health\" /></color>\n"
+"攻击范围：<color=red><var id=\"mvz2:entity_range_in_tiles\" />格</color>\n"
+"电击枪：<color=red>携带<var local=\"taser_ammo\" />发弹药，每次电击造成<var local=\"taser_damage\"/>点电击伤害与<var local=\"es_attack\"/>点电应力，被电击的实体会眩晕<var local=\"taser_stun_seconds\"/>秒；弹药耗尽后回归正常的行走与近战。</color>"
+msgstr ""
+
+#. Flavor for enemies mvz2:ImpMermaidDrowned
+#: Almanac meta file
+msgctxt "enemies.description"
+msgid ""
+"嗯...看起来对每个美人鱼小鬼来说电击枪是必须携带的随身道具。\n"
+"我觉得那枪应该不是他们的文具，或许是用在其他情况下。"
+msgstr ""
+
+#. Name for almanac group mvz2:enemies_ex
+#: Almanac meta file
+msgctxt "almanac.group_name"
+msgid "其他怪物"
 msgstr ""
 
 #. Header for enemies mvz2:TeslaTrooper
@@ -5739,6 +6935,12 @@ msgid ""
 "<s>4.问能不能换一个最小的电</s>\n"
 "\n"
 "我为什么会觉得这些家伙是库尔咒训练的。"
+msgstr ""
+
+#. Name for almanac group mvz2:enemies_villager
+#: Almanac meta file
+msgctxt "almanac.group_name"
+msgid "村民"
 msgstr ""
 
 #. Header for enemies mvz2:MutantVillager
@@ -5785,6 +6987,12 @@ msgid ""
 "这种东西的存在真是对人生理上和心理上的双重亵渎.\n"
 "\n"
 "不过他们掉的钱倒是挺有用的就是了。"
+msgstr ""
+
+#. Name for almanac group mvz2:enemies_Mannequin
+#: Almanac meta file
+msgctxt "almanac.group_name"
+msgid "玩家模型"
 msgstr ""
 
 #. Header for enemies mvz2:Mannequin
@@ -5936,6 +7144,12 @@ msgid ""
 "但这没法解释他为什么跟在小鬼玩家模型和超级小鬼玩家模型背后。"
 msgstr ""
 
+#. Name for almanac group mvz2:enemies_random
+#: Almanac meta file
+msgctxt "almanac.group_name"
+msgid "随机怪物"
+msgstr ""
+
 #. Header for enemies mvz2:RandomZombie
 #: Almanac meta file
 msgctxt "enemies.description"
@@ -6073,7 +7287,7 @@ msgstr ""
 #. Properties for artifacts mvz2:hoe
 #: Almanac meta file
 msgctxt "artifacts.description"
-msgid "效果：<color=red>每场战斗中，击杀最先出场的怪物</color>"
+msgid "效果：<color=red>消灭每场战斗的前三只敌方怪物</color>"
 msgstr ""
 
 #. Flavor for artifacts mvz2:hoe
@@ -6134,7 +7348,7 @@ msgstr ""
 #. Properties for artifacts mvz2:sweet_sleep_pillow
 #: Almanac meta file
 msgctxt "artifacts.description"
-msgid "效果：<color=red>友方器械在不受伤时每秒钟恢复10点耐久</color>"
+msgid "效果：<color=red>友方器械在不受伤时每秒钟恢复20点耐久</color>"
 msgstr ""
 
 #. Flavor for artifacts mvz2:sweet_sleep_pillow
@@ -6271,15 +7485,13 @@ msgstr ""
 #. Properties for artifacts mvz2:miracle_mallet_replica
 #: Almanac meta file
 msgctxt "artifacts.description"
-msgid "效果：<color=red>+15%友方器械伤害</color>"
+msgid "效果：<color=red>召唤万宝槌仆从击晕最前方的敌怪</color>"
 msgstr ""
 
 #. Flavor for artifacts mvz2:miracle_mallet_replica
 #: Almanac meta file
 msgctxt "artifacts.description"
 msgid ""
-"万宝槌的仿制品，没有什么魔力，只能普通地造成物理伤害。\n"
-"\n"
 "却说那<ref=[misc]mvz2:seija>小人</ref>参见<ref=[misc]mvz2:shinmyoumaru>小人</ref>，图谋以小搏大。蚍蜉欲撼参天木，终作金靴踏下尘。\n"
 "<ref=[misc]mvz2:shinmyoumaru>小人</ref>遭缚，<ref=[misc]mvz2:seija>小人</ref>遁形。小人间彼此算计，最终却成了知己。\n"
 "然族民百姓叫苦不迭，城内苍生忧心忡忡。\n"
@@ -6334,7 +7546,7 @@ msgstr ""
 #. Properties for artifacts mvz2:manipulative_talismans
 #: Almanac meta file
 msgctxt "artifacts.description"
-msgid "效果：<color=red>敌方怪物死亡并倒下时，有10%的概率复活并变为友方</color>"
+msgid "效果：<color=red>敌方怪物死亡并倒下时，有25%的概率复活并变为友方</color>"
 msgstr ""
 
 #. Flavor for artifacts mvz2:manipulative_talismans
@@ -6377,7 +7589,7 @@ msgstr ""
 #. Properties for artifacts mvz2:lightbomb
 #: Almanac meta file
 msgctxt "artifacts.description"
-msgid "效果：<color=red>友方器械自爆时，对所有敌人额外造成等同于该器械能量消耗的伤害</color>"
+msgid "效果：<color=red>友方器械自爆时，对所有敌人额外造成等同于该器械能量消耗的<tag id=\"mvz2:damage_type\" enum=\"mvz2:light\"/><tag id=\"mvz2:damage_type\" enum=\"mvz2:ignore_armor\"/>伤害</color>"
 msgstr ""
 
 #. Flavor for artifacts mvz2:lightbomb
@@ -6407,7 +7619,7 @@ msgstr ""
 #. Properties for artifacts mvz2:eye_of_the_giant
 #: Almanac meta file
 msgctxt "artifacts.description"
-msgid "效果：<color=red>友方器械x250%伤害，但x50%攻击速度</color>"
+msgid "效果：<color=red>友方器械x200%伤害，但x60%攻击速度</color>"
 msgstr ""
 
 #. Flavor for artifacts mvz2:eye_of_the_giant
@@ -6480,9 +7692,9 @@ msgstr ""
 msgctxt "artifacts.description"
 msgid ""
 "效果：<color=red>星之碎片的效果改为格斗术</color>\n"
-"横向拖动：<color=red>冲拳，对一整行内的敌人造成1200点伤害并将其击飞</color>\n"
-"向下拖动：<color=red>俯冲，对半径1.5格内的敌人造成1800点伤害</color>\n"
-"向上拖动：<color=red>上勾拳，对半径2.5格内的敌人造成400点伤害并将其击飞</color>"
+"横向拖动：<color=red>冲拳，对一整行内的敌人造成1200点<tag id=\"mvz2:damage_type\" enum=\"mvz2:impact\"/>伤害并将其击飞</color>\n"
+"向下拖动：<color=red>俯冲，对半径1.5格内的敌人造成1800点<tag id=\"mvz2:damage_type\" enum=\"mvz2:explosion\"/>伤害</color>\n"
+"向上拖动：<color=red>上勾拳，对半径2.5格内的敌人造成400点<tag id=\"mvz2:damage_type\" enum=\"mvz2:impact\"/>伤害并将其击飞</color>"
 msgstr ""
 
 #. Flavor for artifacts mvz2:sorcerers_scroll
@@ -6515,6 +7727,24 @@ msgid ""
 "而如今，少年举起孩子的牙齿，助其解脱。\n"
 "这最后的“仿制品”你也拿到了。它的主人完全没有它母亲那般仁慈，口中喷出的满是残暴，对于弱者毫无任何慈悲之心。\n"
 "此仇，永世无法平息。"
+msgstr ""
+
+#. Header for artifacts mvz2:cow_horn
+#: Almanac meta file
+msgctxt "artifacts.description"
+msgid "<ref=[misc]mvz2:zombie_cow>僵尸牛</ref>的牛角。"
+msgstr ""
+
+#. Properties for artifacts mvz2:cow_horn
+#: Almanac meta file
+msgctxt "artifacts.description"
+msgid "效果：<color=red>一大波敌人来临后，充能所有蓝图，并使其免费15秒</color>"
+msgstr ""
+
+#. Flavor for artifacts mvz2:cow_horn
+#: Almanac meta file
+msgctxt "artifacts.description"
+msgid "我去，它们真的偷牛！"
 msgstr ""
 
 #. Header for artifacts mvz2:control_rod
@@ -6606,13 +7836,119 @@ msgstr ""
 #. Properties for artifacts mvz2:magma_stone
 #: Almanac meta file
 msgctxt "artifacts.description"
-msgid "效果：<color=red>敌人受到的火焰伤害+50%</color>"
+msgid "效果：<color=red>敌人受到的<tag id=\"mvz2:damage_type\" enum=\"mvz2:fire\"/>伤害+50%</color>"
 msgstr ""
 
 #. Flavor for artifacts mvz2:magma_stone
 #: Almanac meta file
 msgctxt "artifacts.description"
 msgid "都说了不要在地下引发地震！！！"
+msgstr ""
+
+#. Header for artifacts mvz2:bunbunmaru_newspaper
+#: Almanac meta file
+msgctxt "artifacts.description"
+msgid "<ref=[misc]mvz2:aya>射命丸 文</ref>赠送的一叠报纸。"
+msgstr ""
+
+#. Properties for artifacts mvz2:bunbunmaru_newspaper
+#: Almanac meta file
+msgctxt "artifacts.description"
+msgid "效果：<color=red>每30秒，将所有蓝图的消耗在0-300之间随机</color>"
+msgstr ""
+
+#. Flavor for artifacts mvz2:bunbunmaru_newspaper
+#: Almanac meta file
+msgctxt "artifacts.description"
+msgid "添油加醋，胡言乱语，山呼海啸，狗血淋头，如同往常一样。"
+msgstr ""
+
+#. Header for artifacts mvz2:lily_platform
+#: Almanac meta file
+msgctxt "artifacts.description"
+msgid "河童们制造的一种水中作业用的地基平台。"
+msgstr ""
+
+#. Properties for artifacts mvz2:lily_platform
+#: Almanac meta file
+msgctxt "artifacts.description"
+msgid "效果：<color=red>占据承载位的器械耗能-25</color>"
+msgstr ""
+
+#. Flavor for artifacts mvz2:lily_platform
+#: Almanac meta file
+msgctxt "artifacts.description"
+msgid ""
+"<align=\"center\"><b>简易河童水下基地建设指南</b></align>\n"
+"1. 制造一把建造枪，并准备足够的建筑材料。\n"
+"2. 使用建造枪建造一个I型走廊，并在走廊上建造一个舱门。\n"
+"3. 在走廊房间上方建造一个太阳能板。\n"
+"4. 进入基地内部，建造基地内部组件。\n"
+"\n"
+"<align=\"center\"><b>简易Minecraft水下基地建设指南</b></align>\n"
+"1. 在海底放个门。"
+msgstr ""
+
+#. Header for artifacts mvz2:extending_arm
+#: Almanac meta file
+msgctxt "artifacts.description"
+msgid "<ref=[misc]mvz2:nitori>河城 荷取</ref>赠予的河童常用的工具。"
+msgstr ""
+
+#. Properties for artifacts mvz2:extending_arm
+#: Almanac meta file
+msgctxt "artifacts.description"
+msgid "效果：<color=red>友方器械伤害x75%，射程+50%</color>"
+msgstr ""
+
+#. Flavor for artifacts mvz2:extending_arm
+#: Almanac meta file
+msgctxt "artifacts.description"
+msgid "非常适合用于把远方物体拉过来，但是不适合用来射击靶子来把你自己拉过去。"
+msgstr ""
+
+#. Header for artifacts mvz2:krakens_tentacle
+#: Almanac meta file
+msgctxt "artifacts.description"
+msgid "从<ref=[misc]mvz2:kraken>克拉肯</ref>身上切断的机械触手。"
+msgstr ""
+
+#. Properties for artifacts mvz2:krakens_tentacle
+#: Almanac meta file
+msgctxt "artifacts.description"
+msgid "效果：<color=red>友方器械攻击速度x150%，但会向随机方向发射子弹</color>"
+msgstr ""
+
+#. Flavor for artifacts mvz2:krakens_tentacle
+#: Almanac meta file
+msgctxt "artifacts.description"
+msgid ""
+"克拉肯——不知由何人、于何时何地建造的巨型钢铁怪物。\n"
+"它常常潜入水中，趁人不备将人拉入水中溺死，甚至残忍地啃食活人。\n"
+"\n"
+"它的蓝色眼睛能发射致命魔弹，绿色眼睛能喷射诅咒火焰。\n"
+"而头顶那只激光眼一旦睁开，等待目标的便只有死亡。\n"
+"\n"
+"它那重量级外壳，无论多么强大的力量都无法将其打穿；唯有能量超过几十万K的高能激光武器，才是它为数不多的弱点。\n"
+"而由于某些设计缺陷，克拉肯一旦机身受损，排水需求便会大幅增加。这也成了它最大的弱点之一。"
+msgstr ""
+
+#. Header for artifacts mvz2:gale_leaf
+#: Almanac meta file
+msgctxt "artifacts.description"
+msgid "<ref=[misc]mvz2:youkai_mountain>妖怪之山</ref>上的一片寄宿了风之力的树叶。"
+msgstr ""
+
+#. Properties for artifacts mvz2:gale_leaf
+#: Almanac meta file
+msgctxt "artifacts.description"
+msgid "效果：<color=red>所有敌怪持续向右缓慢移动</color>"
+msgstr ""
+
+#. Flavor for artifacts mvz2:gale_leaf
+#: Almanac meta file
+msgctxt "artifacts.description"
+msgid "狂风，听我号令！"
 msgstr ""
 
 #. Header for artifacts mvz2:ShrunkenHead
@@ -6695,120 +8031,6 @@ msgid ""
 "\n"
 "<b><color=red>附录 MCP-EXP-82-A：</color></b>部分受试者在连续贴身佩戴该物体后，报告拥有将其放置于“工作台”（尚不明确哪种工作台）上配合盐制成名为“土星糖”的调味品的冲动。\n"
 "<b><color=red>附录 MCP-EXP-82-B：</color></b>据卡莱姆提的信息源显示，MCP-EXP-82在远古时期为合成Auric Tesla Armor的必要材料之一。"
-msgstr ""
-
-#. Header for artifacts mvz2:FrankensteinBrain
-#: Almanac meta file
-msgctxt "artifacts.description"
-msgid "科学怪人的大脑。"
-msgstr ""
-
-#. Properties for artifacts mvz2:FrankensteinBrain
-#: Almanac meta file
-msgctxt "artifacts.description"
-msgid "效果：<color=red>场上每有一个同类器械，该器械的能量消耗增加10，所有器械的冷却时间+33%，最大血量+25%</color>"
-msgstr ""
-
-#. Flavor for artifacts mvz2:FrankensteinBrain
-#: Almanac meta file
-msgctxt "artifacts.description"
-msgid ""
-"即使肉体已经死亡，这个大脑也在不断汲取能量并活跃。\n"
-"希望这不意味着他知道发生了什么。"
-msgstr ""
-
-#. Header for artifacts mvz2:NightmareMask
-#: Almanac meta file
-msgctxt "artifacts.description"
-msgid "梦魇的面具。"
-msgstr ""
-
-#. Properties for artifacts mvz2:NightmareMask
-#: Almanac meta file
-msgctxt "artifacts.description"
-msgid "效果：<color=red>敌人的攻击速度下降20%，但有33%概率不受到本次伤害。</color>"
-msgstr ""
-
-#. Flavor for artifacts mvz2:NightmareMask
-#: Almanac meta file
-msgctxt "artifacts.description"
-msgid "你确定你在攻击敌人吗？"
-msgstr ""
-
-#. Header for artifacts mvz2:WitherHeartShield
-#: Almanac meta file
-msgctxt "artifacts.description"
-msgid "凋灵护心盾。"
-msgstr ""
-
-#. Properties for artifacts mvz2:WitherHeartShield
-#: Almanac meta file
-msgctxt "artifacts.description"
-msgid "效果：<color=red>使敌方非飞行怪物常态减少受到的75%伤害，但在攻击时额外受到25%的伤害，使我方怪物额外受到75%的伤害。</color>"
-msgstr ""
-
-#. Flavor for artifacts mvz2:WitherHeartShield
-#: Almanac meta file
-msgctxt "artifacts.description"
-msgid "这面盾牌以不公平的形式护卫着凋灵的\"心脏\"。"
-msgstr ""
-
-#. Header for artifacts mvz2:ShadowCellCore
-#: Almanac meta file
-msgctxt "artifacts.description"
-msgid "暗影细胞核心。"
-msgstr ""
-
-#. Properties for artifacts mvz2:ShadowCellCore
-#: Almanac meta file
-msgctxt "artifacts.description"
-msgid "效果：<color=red>敌人死亡时会生成各种各样的头颅。</color>"
-msgstr ""
-
-#. Flavor for artifacts mvz2:ShadowCellCore
-#: Almanac meta file
-msgctxt "artifacts.description"
-msgid "暗影细胞核心能够唤醒怪物的有效部分。尸体复活不可怕，尸体的单独一部分复活才可怕。"
-msgstr ""
-
-#. Properties for artifacts mvz2:LeftHandBow
-#: Almanac meta file
-msgctxt "artifacts.description"
-msgid "效果：<color=red>使得怪物拥有难以置信的攻击速度。</color>"
-msgstr ""
-
-#. Flavor for artifacts mvz2:LeftHandBow
-#: Almanac meta file
-msgctxt "artifacts.description"
-msgid ""
-"吓哭了\n"
-"<color=blue>正在播放：恋人を射ち堕とした日 (射杀恋人的那天)</color>\n"
-"\n"
-"<color=white>有这个后我们就可以不用出左弓版了！</color>"
-msgstr ""
-
-#. Flavor for artifacts mvz2:HerobrineSkull
-#: Almanac meta file
-msgctxt "artifacts.description"
-msgid "<color=red><size=300%><b>    面对我</b></size></color>"
-msgstr ""
-
-#. Header for artifacts mvz2:LightBlock
-#: Almanac meta file
-msgctxt "artifacts.description"
-msgid "光源方块。"
-msgstr ""
-
-#. Properties for artifacts mvz2:LightBlock
-#: Almanac meta file
-msgctxt "artifacts.description"
-msgid "效果：<color=red>使得场地变得极度昏暗。</color>"
-msgstr ""
-
-#. Flavor for artifacts mvz2:LightBlock
-#: Almanac meta file
-msgctxt "artifacts.description"
-msgid "好黑啊，你没交电费吗"
 msgstr ""
 
 #. Header for artifacts mvz2:InfiniteCore
@@ -7062,6 +8284,43 @@ msgid ""
 "骑士沉思了。"
 msgstr ""
 
+#. Name for misc mvz2:kraken
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "克拉肯"
+msgstr ""
+
+#. Header for misc mvz2:kraken
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "克拉肯是一台机械巨兽，装载了不可思议的军火与毁灭性的武器。"
+msgstr ""
+
+#. Properties for misc mvz2:kraken
+#: Almanac meta file
+msgctxt "misc.description"
+msgid ""
+"生命：<color=red><var local=\"hp\" />+<var local=\"tentacle_hp\"/>x6（触手）</color>\n"
+"阶段1：<color=red>召唤两只触手；触手会使用：机关枪、导弹、激光、召唤、砸击</color>\n"
+"阶段2：<color=red>本体出现，再召唤两只触手；本体会使用：吼叫、死亡射线、魔焰与魔弹、吸取、排水</color>\n"
+"阶段3：<color=red>用触手封锁陆地，再召唤两只触手；本体会使用：魔焰与魔弹、命令怒吼、定时炸弹</color>"
+msgstr ""
+
+#. Flavor for misc mvz2:kraken
+#: Almanac meta file
+msgctxt "misc.description"
+msgid ""
+"骑士一行人来到一片湖区，他们这次的目标是一只巨型水妖。\n"
+"那水妖名为克拉肯，是一头巨大而柔韧的章鱼怪物，常出没于湖泊和河流中。每当它出现，总会破坏岸旁的所有建筑，受到它攻击的人无一幸免。\n"
+"他们正准备发起进攻，却收到了国王要求召回他们的旨意。骑士有一种不祥的预感。\n"
+"回到王宫后，等着他们的却是国王“赏赐”他们的一长串罪名。什么“谋反”啊、“诽谤”啊，不计其数。他们就这样入了狱。\n"
+"骑士不甘心，问狱卒到底发生了什么。狱卒冷笑道：“这件事，你应该比我们更清楚。你们这么强大还受人欢迎，谁看了都眼红啊。”\n"
+"“还有，以后别想着对国王的宠物动手，那头章鱼可是国王用来处理他的敌人的！”\n"
+"之后，狱卒便离开了。\n"
+"骑士坐回牢里，握着脖子上黑色的骷髅护身符。似乎若有所思。\n"
+"有那么一瞬间，骑士笑了一下。"
+msgstr ""
+
 #. Name for almanac group mvz2:misc_entities
 #: Almanac meta file
 msgctxt "almanac.group_name"
@@ -7246,7 +8505,7 @@ msgstr ""
 #. Flavor for misc mvz2:tainted_sun
 #: Almanac meta file
 msgctxt "misc.description"
-msgid "梦魇来到梦境世界之后，开始对梦境世界进行污染，并将整个世界伪装成什么都没有发生过的样子，然而这受污染的太阳便是它唯一的疏忽。"
+msgid "<ref=[misc]mvz2:nightmare_boss>梦魇</ref>来到梦境世界之后，开始对梦境世界进行污染，并将整个世界伪装成什么都没有发生过的样子，然而这受污染的太阳便是它唯一的疏忽。"
 msgstr ""
 
 #. Name for misc mvz2:nyaightmare
@@ -7403,6 +8662,32 @@ msgctxt "misc.description"
 msgid "危险动作，<ref=[enemies]mvz2:imp>小鬼僵尸</ref>请勿轻易尝试。"
 msgstr ""
 
+#. Name for misc mvz2:zombie_cow
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "僵尸牛"
+msgstr ""
+
+#. Header for misc mvz2:zombie_cow
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "僵尸牛被黑色的<ref=[enemies]mvz2:undead_flying_object>不死飞行物</ref>召唤，并掉落<ref=[artifacts]mvz2:cow_horn>牛角</ref>。"
+msgstr ""
+
+#. Properties for misc mvz2:zombie_cow
+#: Almanac meta file
+msgctxt "misc.description"
+msgid ""
+"生命：<color=red><var local=\"hp\"/></color>\n"
+"速度：<color=red><var local=\"speed\"/></color>"
+msgstr ""
+
+#. Flavor for misc mvz2:zombie_cow
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "这里没有奶牛关！"
+msgstr ""
+
 #. Name for misc mvz2:corpse_cart
 #: Almanac meta file
 msgctxt "misc.name"
@@ -7472,13 +8757,120 @@ msgctxt "misc.description"
 msgid ""
 "耐久：<color=red><var local=\"hp\"/></color>\n"
 "伤害：<color=red><var local=\"damage\"/></color>\n"
-"射速：<color=red>1支/<var local=\"fire_interval\"/>秒</color>"
+"攻击速度：<color=red>1发/<var local=\"fire_interval\"/>秒</color>"
 msgstr ""
 
 #. Flavor for misc mvz2:MegaSnipenser
 #: Almanac meta file
 msgctxt "misc.description"
 msgid "他没有消失。他只是累了，想休息了。"
+msgstr ""
+
+#. Name for misc mvz2:pool_cleaner
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "泳池清洁器"
+msgstr ""
+
+#. Header for misc mvz2:pool_cleaner
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "泳池清洁器在接触到敌人后会“清理”一整行的敌怪，并且可以在水中移动。"
+msgstr ""
+
+#. Flavor for misc mvz2:pool_cleaner
+#: Almanac meta file
+msgctxt "misc.description"
+msgid ""
+"眼熟吗？眼熟就对了。\n"
+"游戏作者又在水小推车了。"
+msgstr ""
+
+#. Name for misc mvz2:giant_stone
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "巨型石块"
+msgstr ""
+
+#. Header for misc mvz2:giant_stone
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "巨型石块只有在<ref=[misc]mvz2:youkai_mountain>妖怪之山</ref>的某些意外事件发生时才会偶尔出现。"
+msgstr ""
+
+#. Properties for misc mvz2:giant_stone
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "耐久：<color=red><var local=\"hp\"/></color>"
+msgstr ""
+
+#. Flavor for misc mvz2:giant_stone
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "被它砸过的人都没喊疼，由此可见这东西其实并不重。"
+msgstr ""
+
+#. Name for misc mvz2:giant_ice
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "巨型冰块"
+msgstr ""
+
+#. Header for misc mvz2:giant_ice
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "巨大的冰块。"
+msgstr ""
+
+#. Flavor for misc mvz2:giant_ice
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "这是这个东西该在的季节吗？"
+msgstr ""
+
+#. Name for misc mvz2:giant_magma_block
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "巨型岩浆块"
+msgstr ""
+
+#. Header for misc mvz2:giant_magma_block
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "巨大的岩浆块。"
+msgstr ""
+
+#. Flavor for misc mvz2:giant_magma_block
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "别再塞小垃圾了！！！"
+msgstr ""
+
+#. Name for misc mvz2:creaking
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "嘎枝"
+msgstr ""
+
+#. Header for misc mvz2:creaking
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "嘎枝由<ref=[contraptions]mvz2:loan_sign>借贷告示牌</ref>生成，用来向你催债。"
+msgstr ""
+
+#. Properties for misc mvz2:creaking
+#: Almanac meta file
+msgctxt "misc.description"
+msgid ""
+"生命：<color=red><var local=\"hp\"/></color>\n"
+"速度：<color=red><var local=\"speed\"/></color>\n"
+"特殊：<color=red>每秒受到<var local=\"self_dps\"/>点伤害；免疫其他所有伤害；免疫秒杀</color>"
+msgstr ""
+
+#. Flavor for misc mvz2:creaking
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "藤蔓根须遮蔽了它们的眼睛，即使是视线也无法阻止它们。"
 msgstr ""
 
 #. Name for almanac group mvz2:characters
@@ -7957,6 +9349,68 @@ msgid ""
 "周围的人也会因为她的能力而难以察觉她的存在。觉能够感知到她的存在，但是无法读取她的内心。"
 msgstr ""
 
+#. Name for misc mvz2:nitori
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "河城 荷取"
+msgstr ""
+
+#. Header for misc mvz2:nitori
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "发明家河童，居住于<ref=[misc]mvz2:youkai_mountain>妖怪之山</ref>中，是河童们的领袖人物之一。"
+msgstr ""
+
+#. Flavor for misc mvz2:nitori
+#: Almanac meta file
+msgctxt "misc.description"
+msgid ""
+"居住于山中的河童们的领袖。河童们擅长在水中活动，同样也是著名的发明家、工匠、工程师——这种称呼怎么叫都好。\n"
+"河童们处事相当谨慎，荷取也非常怕生，见到陌生人会主动避让或者逃跑。但如果能和她混熟，她也会展现自己活泼的一面。\n"
+"非常贪财。"
+msgstr ""
+
+#. Name for misc mvz2:aya
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "射命丸 文"
+msgstr ""
+
+#. Header for misc mvz2:aya
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "<ref=[misc]mvz2:youkai_mountain>妖怪之山</ref>的天狗记者。"
+msgstr ""
+
+#. Flavor for misc mvz2:aya
+#: Almanac meta file
+msgctxt "misc.description"
+msgid ""
+"以超级飞行速度，以及满口胡话的报道而臭名昭著的鸦天狗记者。\n"
+"谨慎而狡猾，喜欢说谎。在编写报道时甚至完全不在乎报道的真实性。"
+msgstr ""
+
+#. Name for misc mvz2:reimu
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "博丽 灵梦"
+msgstr ""
+
+#. Header for misc mvz2:reimu
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "<ref=[misc]mvz2:hakurei_shrine>博丽神社</ref>的巫女，负责解决幻想乡异变的主要人物。"
+msgstr ""
+
+#. Flavor for misc mvz2:reimu
+#: Almanac meta file
+msgctxt "misc.description"
+msgid ""
+"神社的巫女，人脉很广，<ref=[misc]mvz2:marisa>魔理沙</ref>的挚友之一。\n"
+"是治理异变的专家，曾解决过无数大大小小的幻想乡异变，因此而广受人类尊敬。\n"
+"也曾尝试过解决这场持续了三年的异变，然而实际需求远远超出了她的能力范围，因此也逐渐开始放弃了。"
+msgstr ""
+
 #. Name for almanac group mvz2:areas
 #: Almanac meta file
 msgctxt "almanac.group_name"
@@ -8037,7 +9491,7 @@ msgstr ""
 #. Header for misc mvz2:nightmare_world
 #: Almanac meta file
 msgctxt "misc.description"
-msgid "噩梦世界是被<ref=[misc]mvz2:nightmare>梦魇</ref>所腐化的<ref=[misc]mvz2:dream_world>梦境世界</ref>。"
+msgid "噩梦世界是被<ref=[misc]mvz2:nightmare_boss>梦魇</ref>所腐化的<ref=[misc]mvz2:dream_world>梦境世界</ref>。"
 msgstr ""
 
 #. Flavor for misc mvz2:nightmare_world
@@ -8188,6 +9642,90 @@ msgid ""
 "这里如果发生地震……好吧。"
 msgstr ""
 
+#. Name for misc mvz2:youkai_mountain
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "妖怪之山"
+msgstr ""
+
+#. Header for misc mvz2:youkai_mountain
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "幻想乡中最具代表性的一座古老而又巨大的山。"
+msgstr ""
+
+#. Flavor for misc mvz2:youkai_mountain
+#: Almanac meta file
+msgctxt "misc.description"
+msgid ""
+"妖怪之山是一座火山，早在人类出现之前，此地便已有众多妖怪居住。\n"
+"千年之前，妖怪之山经历了最后一次喷发，之后它再也没有活动过。随着时间流逝，这里发生了很多变迁。到现在为止，这里的居民有河童、天狗和一些神明。\n"
+"\n"
+"现在是深秋时节，落叶遍地。不过好像有一片奇特的魔法叶子，始终挂在一棵枯树上，不愿落下。\n"
+"仿佛在等待它真正的主人。"
+msgstr ""
+
+#. Name for misc mvz2:kappa_base
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "河童基地"
+msgstr ""
+
+#. Header for misc mvz2:kappa_base
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "<ref=[misc]mvz2:youkai_mountian>妖怪之山</ref>瀑布后面的一处隐藏洞穴，里面是河童们的一处分基地。"
+msgstr ""
+
+#. Flavor for misc mvz2:kappa_base
+#: Almanac meta file
+msgctxt "misc.description"
+msgid ""
+"河童们的一处分基地，藏在九天瀑布后面。\n"
+"在前些年里，这里安置的是一片农田，用于种植河童们喜爱的食物——黄瓜。\n"
+"不过随着时间流逝，经过各种复杂的事物流转，农田被搬到了其他地方，而这里则变成了一处工坊。"
+msgstr ""
+
+#. Flavor for misc mvz2:kappa_base
+#: Almanac meta file
+msgctxt "misc.description"
+msgid ""
+"经由<ref=[misc]mvz2:nitori>荷取</ref>确认，<ref=[misc]mvz2:explosion_before_3_years>三年前的那场爆炸</ref>就发生在这里的一个房间内。\n"
+"如今这个房间已经被贤者们封锁了。她们下令，只有“真正能解决这场异变”的人才能够来到这个房间。"
+msgstr ""
+
+#. Name for misc mvz2:misty_lake
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "雾之湖"
+msgstr ""
+
+#. Header for misc mvz2:misty_lake
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "幻想乡里的一片大型湖泊，位于<ref=[misc]mvz2:youkai_mountain>妖怪之山</ref>山脚。"
+msgstr ""
+
+#. Flavor for misc mvz2:misty_lake
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "这片湖泊充满雾气，非常寒冷，能见度非常低。"
+msgstr ""
+
+#. Flavor for misc mvz2:misty_lake
+#: Almanac meta file
+msgctxt "misc.description"
+msgid ""
+"根据报纸上的传闻，三年前，这里似乎曾有一种幽灵一样的存在在附近游荡。\n"
+"那种存在似乎会尝试将岸旁的人拖入水中。"
+msgstr ""
+
+#. Flavor for misc mvz2:misty_lake
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "史蒂夫在妖怪之山被<ref=[misc]mvz2:kraken>克拉肯</ref>抓住后，落入水中，醒来时却发现已经来到了这片湖泊附近。"
+msgstr ""
+
 #. Name for almanac group mvz2:starshards
 #: Almanac meta file
 msgctxt "almanac.group_name"
@@ -8317,6 +9855,32 @@ msgid ""
 "（这张纸条上什么也没有写，并且被暴力地扯烂了。）"
 msgstr ""
 
+#. Name for misc mvz2:starshard.power_cell
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "星之碎片：动力电池"
+msgstr ""
+
+#. Flavor for misc mvz2:starshard.power_cell
+#: Almanac meta file
+msgctxt "misc.description"
+msgid ""
+"未知人士留下了一些记录。\n"
+"\n"
+"星之记录 其七：\n"
+"我还是不敢相信那个家伙居然也来到了这里。\n"
+"那个把我坑害到如此地步的家伙！\n"
+"……冷静。\n"
+"<s>他是我的朋友。</s>\n"
+"<s>他是我的朋友。</s>\n"
+"<s>他是我的朋友。</s>\n"
+"<s>他是我的朋友。</s>\n"
+"<s>他是我的朋友。</s>\n"
+"<s>他是我的朋友。</s>\n"
+"他凭什么是！\n"
+"我在这里受罪的时候，他在哪里！"
+msgstr ""
+
 #. Name for almanac group mvz2:important
 #: Almanac meta file
 msgctxt "almanac.group_name"
@@ -8352,7 +9916,7 @@ msgstr ""
 #. Header for misc mvz2:nightmare_box
 #: Almanac meta file
 msgctxt "misc.description"
-msgid "梦魇魔盒是将<ref=[misc]mvz2:nightmare>梦魇</ref>的黑魔法收集起来制作而成，并可以使<ref=[misc]mvz2:dream_world>梦境世界</ref>变成<ref=[misc]mvz2:nightmare_world>噩梦世界</ref>的容器。"
+msgid "梦魇魔盒是将<ref=[misc]mvz2:nightmare_boss>梦魇</ref>的黑魔法收集起来制作而成，并可以使<ref=[misc]mvz2:dream_world>梦境世界</ref>变成<ref=[misc]mvz2:nightmare_world>噩梦世界</ref>的容器。"
 msgstr ""
 
 #. Flavor for misc mvz2:nightmare_box
@@ -8474,7 +10038,7 @@ msgstr ""
 #. Header for misc mvz2:grave_in_dream
 #: Almanac meta file
 msgctxt "misc.description"
-msgid "<ref=[misc]mvz2:kourindou>哆来咪</ref>提到史蒂夫曾在梦中看到过一座坟墓，而且是史蒂夫很小时候就已经见过的墓。"
+msgid "<ref=[misc]mvz2:doremy>哆来咪</ref>提到史蒂夫曾在梦中看到过一座坟墓，而且是史蒂夫很小时候就已经见过的墓。"
 msgstr ""
 
 #. Flavor for misc mvz2:grave_in_dream
@@ -8509,7 +10073,21 @@ msgstr ""
 #. Flavor for misc mvz2:explosion_before_3_years
 #: Almanac meta file
 msgctxt "misc.description"
-msgid "根据<ref=[misc]mvz2:satori>觉</ref>所说，三年前爆炸的位置位于妖怪之山上，大概是河童基地的位置。"
+msgid "根据<ref=[misc]mvz2:satori>觉</ref>所说，三年前爆炸的位置位于<ref=[misc]mvz2:youkai_mountain>妖怪之山</ref>上，大概是<ref=[misc]mvz2:kappa_base>河童基地</ref>的位置。"
+msgstr ""
+
+#. Flavor for misc mvz2:explosion_before_3_years
+#: Almanac meta file
+msgctxt "misc.description"
+msgid ""
+"经由<ref=[misc]mvz2:nitori>荷取</ref>确认，这场爆炸就发生在<ref=[misc]mvz2:kappa_base>河童基地</ref>的一个房间内。\n"
+"如今这个房间已经被贤者们封锁了。她们下令，只有“真正能解决这场异变”的人才能够来到这个房间。"
+msgstr ""
+
+#. Flavor for misc mvz2:explosion_before_3_years
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "奇怪的是，辉针城那边都能听到巨响，但是实际上的爆炸范围好像并没有那么大。"
 msgstr ""
 
 #. Name for misc mvz2:two_travelers
@@ -8555,6 +10133,18 @@ msgstr ""
 #: Almanac meta file
 msgctxt "misc.description"
 msgid "细节尚不知情。"
+msgstr ""
+
+#. Flavor for misc mvz2:murder
+#: Almanac meta file
+msgctxt "misc.description"
+msgid ""
+"在三年前的人类村庄，发生了一件匪夷所思的杀人案。\n"
+"多名被害者接连在光天化日，众目睽睽之下突然被杀死，现场的目击者没有一人目击到真正的凶手是谁。\n"
+"那些目击者只看到了被害者致命部位受伤，随后倒地的惨象，这引起了大范围的恐慌。\n"
+"被杀死的五名被害者，以及一位幸存下来的受害者，全部都是伪装成人类居住在村庄里的妖怪。\n"
+"最后，有一名人类的尸体在运河中被发现，旁边找到了他亲自写下的遗书。\n"
+"在遗书的内容中，他承认了自己的罪行，以及自己对妖怪的憎恨与咒骂。"
 msgstr ""
 
 #. Name for misc mvz2:abandoned_house
@@ -8616,6 +10206,404 @@ msgstr ""
 #: Almanac meta file
 msgctxt "misc.description"
 msgid "据<ref=[misc]mvz2:rin>燐</ref>和<ref=[misc]mvz2:tokiko>朱鹭子</ref>称，地灵殿中曾出现过一位特殊的凋灵骷髅黑客，它控制了燐和朱鹭子。"
+msgstr ""
+
+#. Name for misc mvz2:nitoris_machine
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "荷取的机器"
+msgstr ""
+
+#. Header for misc mvz2:nitoris_machine
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "<ref=[misc]mvz2:nitori>河城 荷取</ref>在三年前制作过的，用于测试末影珍珠的机器。"
+msgstr ""
+
+#. Flavor for misc mvz2:nitoris_machine
+#: Almanac meta file
+msgctxt "misc.description"
+msgid ""
+"在三年前，爆炸发生之前的前些时间，荷取在山上捡到了一颗末影珍珠。\n"
+"它引起了河童们很大的兴趣，于是就对它进行了研究。\n"
+"然后他们以末影珍珠为核心制造了一台测试用的机器，结果在机器启动后，却发生了<ref=[misc]mvz2:explosion_before_3_years>意外的爆炸</ref>。"
+msgstr ""
+
+#. Flavor for misc mvz2:nitoris_machine
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "末影珍珠是来自史蒂夫世界的物品，它是怎么出现在这里的？"
+msgstr ""
+
+#. Flavor for misc mvz2:nitoris_machine
+#: Almanac meta file
+msgctxt "misc.description"
+msgid ""
+"荷取坦白了自己曾经见过的恐怖画面：\n"
+"在机器启动后，机器上突然张开了一只巨大的眼睛盯着她。\n"
+"在下一个瞬间，机器就发生了爆炸。"
+msgstr ""
+
+#. Name for almanac group mvz2:curses
+#: Almanac meta file
+msgctxt "almanac.group_name"
+msgid "诅咒"
+msgstr ""
+
+#. Name for misc mvz2:the_creatures_brain
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "怪物的大脑"
+msgstr ""
+
+#. Header for misc mvz2:the_creatures_brain
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "怪物的大脑。"
+msgstr ""
+
+#. Properties for misc mvz2:the_creatures_brain
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "效果：<color=red>怪物生成数量+50%</color>"
+msgstr ""
+
+#. Flavor for misc mvz2:the_creatures_brain
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "众所周知，僵尸的第一目的都是吃掉你的大脑，所以携带这个脑子可以让你更加引人注目。"
+msgstr ""
+
+#. Name for misc mvz2:nightmares_tentacle
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "梦魇的触手"
+msgstr ""
+
+#. Header for misc mvz2:nightmares_tentacle
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "梦魇的触手。"
+msgstr ""
+
+#. Properties for misc mvz2:nightmares_tentacle
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "效果：<color=red>星之碎片槽位-2</color>"
+msgstr ""
+
+#. Flavor for misc mvz2:nightmares_tentacle
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "梦魇的触手覆盖一切，遮蔽了光明的希望。"
+msgstr ""
+
+#. Name for misc mvz2:withers_skull
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "凋灵的头颅"
+msgstr ""
+
+#. Header for misc mvz2:withers_skull
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "凋灵的头颅。"
+msgstr ""
+
+#. Properties for misc mvz2:withers_skull
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "效果：<color=red>所有器械的最大生命值×60%</color>"
+msgstr ""
+
+#. Flavor for misc mvz2:withers_skull
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "仅是注视着这个头颅就让人感受到生命被剥夺一般..."
+msgstr ""
+
+#. Name for misc mvz2:the_giants_flesh
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "巨人的肉块"
+msgstr ""
+
+#. Header for misc mvz2:the_giants_flesh
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "巨人的肉块。"
+msgstr ""
+
+#. Properties for misc mvz2:the_giants_flesh
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "效果：<color=red>所有敌怪的最大生命值+25%</color>"
+msgstr ""
+
+#. Flavor for misc mvz2:the_giants_flesh
+#: Almanac meta file
+msgctxt "misc.description"
+msgid ""
+"一块野蛮增殖的肉块，据说只是碰到他就可以让自己的血肉野蛮的生长起来。\n"
+"离他远一点。"
+msgstr ""
+
+#. Name for misc mvz2:red_dragons_scale
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "红龙的鳞片"
+msgstr ""
+
+#. Header for misc mvz2:red_dragons_scale
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "红龙的鳞片。"
+msgstr ""
+
+#. Properties for misc mvz2:red_dragons_scale
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "效果：<color=red>敌怪受到的爆炸和火焰伤害×75%</color>"
+msgstr ""
+
+#. Flavor for misc mvz2:red_dragons_scale
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "龙鳞是上好的防具材料，使用其制成的护甲可以减少物理冲击和法术伤害。在某些地区，智慧生物会将龙的鳞片作为圣物崇拜。"
+msgstr ""
+
+#. Name for misc mvz2:locked_chests_chains
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "上锁箱子的锁链"
+msgstr ""
+
+#. Header for misc mvz2:locked_chests_chains
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "上锁箱子的锁链。"
+msgstr ""
+
+#. Properties for misc mvz2:locked_chests_chains
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "效果：<color=red>能量大于500时持续流失</color>"
+msgstr ""
+
+#. Flavor for misc mvz2:locked_chests_chains
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "这条锁链似乎连着一把无形的锁，锁住了一些重要的东西。"
+msgstr ""
+
+#. Name for misc mvz2:krakens_backplate
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "克拉肯的护板"
+msgstr ""
+
+#. Header for misc mvz2:krakens_backplate
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "克拉肯的护板。"
+msgstr ""
+
+#. Properties for misc mvz2:krakens_backplate
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "效果：<color=red>所有敌怪的重量提升一级</color>"
+msgstr ""
+
+#. Flavor for misc mvz2:krakens_backplate
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "你都不敢想象克拉肯到底有多重，也不知道他怎么浮起来的。"
+msgstr ""
+
+#. Name for misc mvz2:FrankensteinBrain
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "科学怪人之脑"
+msgstr ""
+
+#. Header for misc mvz2:FrankensteinBrain
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "科学怪人的大脑。"
+msgstr ""
+
+#. Properties for misc mvz2:FrankensteinBrain
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "效果：<color=red>场上每有一个同类器械，该器械的能量消耗增加10，所有器械的冷却时间+33%，最大血量+25%</color>"
+msgstr ""
+
+#. Flavor for misc mvz2:FrankensteinBrain
+#: Almanac meta file
+msgctxt "misc.description"
+msgid ""
+"即使肉体已经死亡，这个大脑也在不断汲取能量并活跃。\n"
+"希望这不意味着他知道发生了什么。"
+msgstr ""
+
+#. Name for misc mvz2:NightmareMask
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "梦魇之面"
+msgstr ""
+
+#. Header for misc mvz2:NightmareMask
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "梦魇的面具。"
+msgstr ""
+
+#. Properties for misc mvz2:NightmareMask
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "效果：<color=red>敌人的攻击速度下降20%，但有33%概率不受到本次伤害。</color>"
+msgstr ""
+
+#. Flavor for misc mvz2:NightmareMask
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "你确定你在攻击敌人吗？"
+msgstr ""
+
+#. Name for misc mvz2:WitherHeartShield
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "凋灵护心盾"
+msgstr ""
+
+#. Header for misc mvz2:WitherHeartShield
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "凋灵护心盾。"
+msgstr ""
+
+#. Properties for misc mvz2:WitherHeartShield
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "效果：<color=red>使敌方非飞行怪物常态减少受到的75%伤害，但在攻击时额外受到25%的伤害，使我方怪物额外受到75%的伤害。</color>"
+msgstr ""
+
+#. Flavor for misc mvz2:WitherHeartShield
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "这面盾牌以不公平的形式护卫着凋灵的\"心脏\"。"
+msgstr ""
+
+#. Name for misc mvz2:ShadowCellCore
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "暗影细胞核心"
+msgstr ""
+
+#. Header for misc mvz2:ShadowCellCore
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "暗影细胞核心。"
+msgstr ""
+
+#. Properties for misc mvz2:ShadowCellCore
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "效果：<color=red>敌人死亡时会生成各种各样的头颅。</color>"
+msgstr ""
+
+#. Flavor for misc mvz2:ShadowCellCore
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "暗影细胞核心能够唤醒怪物的有效部分。尸体复活不可怕，尸体的单独一部分复活才可怕。"
+msgstr ""
+
+#. Name for misc mvz2:RedDragonsSeveredWing
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "红龙的断翼"
+msgstr ""
+
+#. Header for misc mvz2:RedDragonsSeveredWing
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "红龙的断翼。"
+msgstr ""
+
+#. Properties for misc mvz2:RedDragonsSeveredWing
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "效果：<color=red>全体敌怪持续缓慢向左漂移，原本进入玩家家中不会导致失败的无害怪物也会导致失败</color>"
+msgstr ""
+
+#. Flavor for misc mvz2:RedDragonsSeveredWing
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "有人以物尽其用的名义砍下了死亡红龙的断翼，现在这个有魔力的断翼将发挥它复仇的功效。"
+msgstr ""
+
+#. Name for misc mvz2:LeftHandBow
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "左弓"
+msgstr ""
+
+#. Header for misc mvz2:LeftHandBow
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "左弓。"
+msgstr ""
+
+#. Properties for misc mvz2:LeftHandBow
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "效果：<color=red>使得怪物拥有难以置信的攻击速度。</color>"
+msgstr ""
+
+#. Flavor for misc mvz2:LeftHandBow
+#: Almanac meta file
+msgctxt "misc.description"
+msgid ""
+"吓哭了\n"
+"<color=blue>正在播放：恋人を射ち堕とした日 (射杀恋人的那天)</color>\n"
+"\n"
+"<color=white>有这个后我们就可以不用出左弓版了！</color>"
+msgstr ""
+
+#. Name for misc mvz2:HerobrineSkull
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "邪神头颅"
+msgstr ""
+
+#. Flavor for misc mvz2:HerobrineSkull
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "<color=red><size=300%><b>    面对我</b></size></color>"
+msgstr ""
+
+#. Name for misc mvz2:LightBlock
+#: Almanac meta file
+msgctxt "misc.name"
+msgid "光源方块"
+msgstr ""
+
+#. Header for misc mvz2:LightBlock
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "光源方块。"
+msgstr ""
+
+#. Properties for misc mvz2:LightBlock
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "效果：<color=red>使得场地变得极度昏暗。</color>"
+msgstr ""
+
+#. Flavor for misc mvz2:LightBlock
+#: Almanac meta file
+msgctxt "misc.description"
+msgid "好黑啊，你没交电费吗？"
 msgstr ""
 
 #. Name for entity counter mvz2:low_enemy
@@ -8825,7 +10813,7 @@ msgstr ""
 #. Tooltip for entity mvz2:vortex_hopper
 #: Entity meta file
 msgctxt "entity.tooltip"
-msgid "把附近的僵尸拉入水底"
+msgid "把附近的敌怪拉入水底"
 msgstr ""
 
 #. Name for entity mvz2:pistenser
@@ -8849,7 +10837,7 @@ msgstr ""
 #. Tooltip for entity mvz2:totenser
 #: Entity meta file
 msgctxt "entity.tooltip"
-msgid "发射虚弱的飞镖并灼烧前方的僵尸"
+msgid "发射虚弱的飞镖并灼烧前方的敌人"
 msgstr ""
 
 #. Name for entity mvz2:dream_crystal
@@ -9260,6 +11248,126 @@ msgctxt "entity.tooltip"
 msgid "在特殊阵型中持续提供星之碎片"
 msgstr ""
 
+#. Name for entity mvz2:maplewheel
+#: Entity meta file
+msgctxt "entity.name"
+msgid "枫车"
+msgstr ""
+
+#. Tooltip for entity mvz2:maplewheel
+#: Entity meta file
+msgctxt "entity.tooltip"
+msgid "发射风刃，并强化穿过它的风刃"
+msgstr ""
+
+#. Name for entity mvz2:ejector
+#: Entity meta file
+msgctxt "entity.name"
+msgid "弹射器"
+msgstr ""
+
+#. Tooltip for entity mvz2:ejector
+#: Entity meta file
+msgctxt "entity.tooltip"
+msgid "触发后投掷内部的器械"
+msgstr ""
+
+#. Name for entity mvz2:teleporter
+#: Entity meta file
+msgctxt "entity.name"
+msgid "传送器"
+msgstr ""
+
+#. Tooltip for entity mvz2:teleporter
+#: Entity meta file
+msgctxt "entity.tooltip"
+msgid "点击与器械交换位置"
+msgstr ""
+
+#. Name for entity mvz2:onbashira
+#: Entity meta file
+msgctxt "entity.name"
+msgid "御柱"
+msgstr ""
+
+#. Tooltip for entity mvz2:onbashira
+#: Entity meta file
+msgctxt "entity.tooltip"
+msgid "从天而降的坚实壁垒"
+msgstr ""
+
+#. Name for entity mvz2:freezenser
+#: Entity meta file
+msgctxt "entity.name"
+msgid "寒冰发射器"
+msgstr ""
+
+#. Tooltip for entity mvz2:freezenser
+#: Entity meta file
+msgctxt "entity.tooltip"
+msgid "发射减速的冰箭"
+msgstr ""
+
+#. Name for entity mvz2:autotrap
+#: Entity meta file
+msgctxt "entity.name"
+msgid "自动兽夹"
+msgstr ""
+
+#. Tooltip for entity mvz2:autotrap
+#: Entity meta file
+msgctxt "entity.tooltip"
+msgid "夹住怪物并撕扯"
+msgstr ""
+
+#. Name for entity mvz2:nesting_tnt
+#: Entity meta file
+msgctxt "entity.name"
+msgid "套娃TNT"
+msgstr ""
+
+#. Tooltip for entity mvz2:nesting_tnt
+#: Entity meta file
+msgctxt "entity.tooltip"
+msgid "触发后爆炸，可以触发三次"
+msgstr ""
+
+#. Name for entity mvz2:nesting_tnt_medium
+#: Entity meta file
+msgctxt "entity.name"
+msgid "套娃TNT（中）"
+msgstr ""
+
+#. Tooltip for entity mvz2:nesting_tnt_medium
+#: Entity meta file
+msgctxt "entity.tooltip"
+msgid "触发后爆炸，可以触发两次"
+msgstr ""
+
+#. Name for entity mvz2:nesting_tnt_small
+#: Entity meta file
+msgctxt "entity.name"
+msgid "套娃TNT（小）"
+msgstr ""
+
+#. Tooltip for entity mvz2:nesting_tnt_small
+#: Entity meta file
+msgctxt "entity.tooltip"
+msgid "触发后爆炸"
+msgstr ""
+
+#. Name for entity mvz2:loan_sign
+#: Entity meta file
+msgctxt "entity.name"
+msgid "借贷告示牌"
+msgstr ""
+
+#. Tooltip for entity mvz2:loan_sign
+#: Entity meta file
+msgctxt "entity.tooltip"
+msgid "立即借出星之碎片，但需要偿还"
+msgstr ""
+
 #. Name for entity mvz2:infectenser
 #: Entity meta file
 msgctxt "entity.name"
@@ -9316,6 +11424,20 @@ msgid ""
 "使用光柱定点打击位置"
 msgstr ""
 
+#. Name for entity mvz2:prismatic_pylon
+#: Entity meta file
+msgctxt "entity.name"
+msgid "棱晶塔"
+msgstr ""
+
+#. Tooltip for entity mvz2:prismatic_pylon
+#: Entity meta file
+msgctxt "entity.tooltip"
+msgid ""
+"（需要紫晶塔）\n"
+"将穿过的射弹变为随机光弹"
+msgstr ""
+
 #. Name for entity mvz2:high_frequency_pulse_dispenser
 #: Entity meta file
 msgctxt "entity.name"
@@ -9328,6 +11450,20 @@ msgctxt "entity.tooltip"
 msgid ""
 "（需要连射发射器）\n"
 "一次射出四支箭矢"
+msgstr ""
+
+#. Name for entity mvz2:cat_tl_mk_ii
+#: Entity meta file
+msgctxt "entity.name"
+msgid "香蒲II型"
+msgstr ""
+
+#. Tooltip for entity mvz2:cat_tl_mk_ii
+#: Entity meta file
+msgctxt "entity.tooltip"
+msgid ""
+"（需要睡莲）\n"
+"发射跟踪尖刺"
 msgstr ""
 
 #. Name for entity mvz2:diamond_spikes
@@ -9518,18 +11654,6 @@ msgctxt "entity.tooltip"
 msgid "发射火焰箭，驱动改变发射的箭矢"
 msgstr ""
 
-#. Name for entity mvz2:Freezenser
-#: Entity meta file
-msgctxt "entity.name"
-msgid "寒冰发射器"
-msgstr ""
-
-#. Tooltip for entity mvz2:Freezenser
-#: Entity meta file
-msgctxt "entity.tooltip"
-msgid "射出能够减速和冻结敌人的冰锥"
-msgstr ""
-
 #. Name for entity mvz2:PermanentIce
 #: Entity meta file
 msgctxt "entity.name"
@@ -9596,6 +11720,30 @@ msgctxt "entity.name"
 msgid "爆炸核心_发光的黑曜石"
 msgstr ""
 
+#. Name for entity mvz2:GlowstoneDust
+#: Entity meta file
+msgctxt "entity.name"
+msgid "荧石粉"
+msgstr ""
+
+#. Tooltip for entity mvz2:GlowstoneDust
+#: Entity meta file
+msgctxt "entity.tooltip"
+msgid "让失灵的器械恢复工作"
+msgstr ""
+
+#. Name for entity mvz2:ElectricShockCore
+#: Entity meta file
+msgctxt "entity.name"
+msgid "电击核心"
+msgstr ""
+
+#. Tooltip for entity mvz2:ElectricShockCore
+#: Entity meta file
+msgctxt "entity.tooltip"
+msgid "放下后立即电击本格的所有单位"
+msgstr ""
+
 #. Name for entity mvz2:Snipenser
 #: Entity meta file
 msgctxt "entity.name"
@@ -9608,20 +11756,6 @@ msgctxt "entity.tooltip"
 msgid ""
 "（需要发射器）\n"
 "攻击全场敌人"
-msgstr ""
-
-#. Name for entity mvz2:AntiGravityPad
-#: Entity meta file
-msgctxt "entity.name"
-msgid "反重力板"
-msgstr ""
-
-#. Tooltip for entity mvz2:AntiGravityPad
-#: Entity meta file
-msgctxt "entity.tooltip"
-msgid ""
-"（需要重力板）\n"
-"反转上方物体的重力"
 msgstr ""
 
 #. Name for entity mvz2:DispenShield
@@ -9690,6 +11824,50 @@ msgstr ""
 #: Entity meta file
 msgctxt "entity.tooltip"
 msgid "打碎后产出钻石"
+msgstr ""
+
+#. Name for entity mvz2:giant_stone
+#: Entity meta file
+msgctxt "entity.name"
+msgid "巨型石块"
+msgstr ""
+
+#. Name for entity mvz2:giant_ice
+#: Entity meta file
+msgctxt "entity.name"
+msgid "巨型冰块"
+msgstr ""
+
+#. Name for entity mvz2:giant_magma_block
+#: Entity meta file
+msgctxt "entity.name"
+msgid "巨型岩浆块"
+msgstr ""
+
+#. Name for entity mvz2:anti_gravity_pad
+#: Entity meta file
+msgctxt "entity.name"
+msgid "反重力板"
+msgstr ""
+
+#. Tooltip for entity mvz2:anti_gravity_pad
+#: Entity meta file
+msgctxt "entity.tooltip"
+msgid ""
+"（需要重力板）\n"
+"吹飞上方怪物的头盔，并反转上方物体的重力"
+msgstr ""
+
+#. Name for entity mvz2:time_bomb
+#: Entity meta file
+msgctxt "entity.name"
+msgid "定时炸弹"
+msgstr ""
+
+#. Tooltip for entity mvz2:time_bomb
+#: Entity meta file
+msgctxt "entity.tooltip"
+msgid "一定时间后爆炸"
 msgstr ""
 
 #. Name for entity mvz2:SuperFireworkDispenser
@@ -10198,6 +12376,60 @@ msgstr ""
 #: Entity meta file
 msgctxt "death_message"
 msgid "嗡嗡嗡嗡嗡嗡嗡嗡嗡嗡"
+msgstr ""
+
+#. Name for entity mvz2:bubble_gun_gurgle
+#: Entity meta file
+msgctxt "entity.name"
+msgid "泡泡枪小鬼"
+msgstr ""
+
+#. Death message for entity mvz2:bubble_gun_gurgle
+#: Entity meta file
+msgctxt "death_message"
+msgid "啪"
+msgstr ""
+
+#. Name for entity mvz2:hookshot_drowned
+#: Entity meta file
+msgctxt "entity.name"
+msgid "抓钩溺尸"
+msgstr ""
+
+#. Death message for entity mvz2:hookshot_drowned
+#: Entity meta file
+msgctxt "death_message"
+msgid "上钩了！"
+msgstr ""
+
+#. Name for entity mvz2:zombinator
+#: Entity meta file
+msgctxt "entity.name"
+msgid "僵尸终结者"
+msgstr ""
+
+#. Death message for entity mvz2:zombinator
+#: Entity meta file
+msgctxt "death_message"
+msgid "目标已终结"
+msgstr ""
+
+#. Name for entity mvz2:axolotl_suit
+#: Entity meta file
+msgctxt "entity.name"
+msgid "美西螈号机甲"
+msgstr ""
+
+#. Death message for entity mvz2:axolotl_suit
+#: Entity meta file
+msgctxt "death_message"
+msgid "沉入海底"
+msgstr ""
+
+#. Name for entity mvz2:axolotl_suit_pilot
+#: Entity meta file
+msgctxt "entity.name"
+msgid "美西螈号驾驶员"
 msgstr ""
 
 #. Name for entity mvz2:mutant_zombie
@@ -10781,18 +13013,6 @@ msgctxt "death_message"
 msgid "你不要过来啊!"
 msgstr ""
 
-#. Name for entity mvz2:SquidDrowned
-#: Entity meta file
-msgctxt "entity.name"
-msgid "鱿鱼溺尸"
-msgstr ""
-
-#. Death message for entity mvz2:SquidDrowned
-#: Entity meta file
-msgctxt "death_message"
-msgid "你被鱿鱼缠住了！"
-msgstr ""
-
 #. Name for entity mvz2:PirateBomb
 #: Entity meta file
 msgctxt "entity.name"
@@ -10959,6 +13179,150 @@ msgstr ""
 #: Entity meta file
 msgctxt "entity.name"
 msgid "锈铁盔幽灵"
+msgstr ""
+
+#. Name for entity mvz2:SnorkelZombie
+#: Entity meta file
+msgctxt "entity.name"
+msgid "潜水僵尸"
+msgstr ""
+
+#. Death message for entity mvz2:SnorkelZombie
+#: Entity meta file
+msgctxt "death_message"
+msgid "你要试试无装备潜水吗"
+msgstr ""
+
+#. Name for entity mvz2:DivingDrownedCoach
+#: Entity meta file
+msgctxt "entity.name"
+msgid "潜水溺尸教练"
+msgstr ""
+
+#. Death message for entity mvz2:DivingDrownedCoach
+#: Entity meta file
+msgctxt "death_message"
+msgid "潜水区传来噩耗"
+msgstr ""
+
+#. Name for entity mvz2:SquidDrowned
+#: Entity meta file
+msgctxt "entity.name"
+msgid "鱿鱼溺尸"
+msgstr ""
+
+#. Death message for entity mvz2:SquidDrowned
+#: Entity meta file
+msgctxt "death_message"
+msgid "你被鱿鱼缠住了！"
+msgstr ""
+
+#. Name for entity mvz2:ZombieNautilusJockey
+#: Entity meta file
+msgctxt "entity.name"
+msgid "僵尸鹦鹉螺骑士"
+msgstr ""
+
+#. Death message for entity mvz2:ZombieNautilusJockey
+#: Entity meta file
+msgctxt "death_message"
+msgid "今年大赛的冠军非我莫属！"
+msgstr ""
+
+#. Name for entity mvz2:ZombieNautilus
+#: Entity meta file
+msgctxt "entity.name"
+msgid "僵尸鹦鹉螺"
+msgstr ""
+
+#. Death message for entity mvz2:ZombieNautilus
+#: Entity meta file
+msgctxt "death_message"
+msgid "我顶死你"
+msgstr ""
+
+#. Name for entity mvz2:MutantDrowned
+#: Entity meta file
+msgctxt "entity.name"
+msgid "突变溺尸"
+msgstr ""
+
+#. Name for entity mvz2:Siren
+#: Entity meta file
+msgctxt "entity.name"
+msgid "塞壬"
+msgstr ""
+
+#. Death message for entity mvz2:Siren
+#: Entity meta file
+msgctxt "death_message"
+msgid "看人不能只看脸"
+msgstr ""
+
+#. Name for entity mvz2:MegaMutantDrowned
+#: Entity meta file
+msgctxt "entity.name"
+msgid "超级突变溺尸"
+msgstr ""
+
+#. Name for entity mvz2:AncientZombieNautilus
+#: Entity meta file
+msgctxt "entity.name"
+msgid "古代僵尸鹦鹉螺"
+msgstr ""
+
+#. Death message for entity mvz2:AncientZombieNautilus
+#: Entity meta file
+msgctxt "death_message"
+msgid "远古之力觉醒"
+msgstr ""
+
+#. Name for entity mvz2:ImpMermaidDrowned
+#: Entity meta file
+msgctxt "entity.name"
+msgid "美人鱼小鬼"
+msgstr ""
+
+#. Death message for entity mvz2:ImpMermaidDrowned
+#: Entity meta file
+msgctxt "death_message"
+msgid "电死你！"
+msgstr ""
+
+#. Name for entity mvz2:CoralArmoredDrowned
+#: Entity meta file
+msgctxt "entity.name"
+msgid "珊瑚装甲溺尸"
+msgstr ""
+
+#. Name for entity mvz2:MegaCoralArmoredDrowned
+#: Entity meta file
+msgctxt "entity.name"
+msgid "超级珊瑚装甲溺尸"
+msgstr ""
+
+#. Name for entity mvz2:SatoriSkeleton
+#: Entity meta file
+msgctxt "entity.name"
+msgid "古明地觉骷髅"
+msgstr ""
+
+#. Death message for entity mvz2:SatoriSkeleton
+#: Entity meta file
+msgctxt "death_message"
+msgid "你的心中所想，我全部都听得见……"
+msgstr ""
+
+#. Name for entity mvz2:KoishiSkeleton
+#: Entity meta file
+msgctxt "entity.name"
+msgid "古明地恋骷髅"
+msgstr ""
+
+#. Death message for entity mvz2:KoishiSkeleton
+#: Entity meta file
+msgctxt "death_message"
+msgid "好危险呐，哪天从这个世界的深处掉下去也说不定呢。"
 msgstr ""
 
 #. Name for entity mvz2:VillagerGhast
@@ -11411,6 +13775,54 @@ msgctxt "entity.name"
 msgid "滚石"
 msgstr ""
 
+#. Name for entity mvz2:creaking
+#: Entity meta file
+msgctxt "entity.name"
+msgid "嘎枝"
+msgstr ""
+
+#. Death message for entity mvz2:creaking
+#: Entity meta file
+msgctxt "death_message"
+msgid "负债累累"
+msgstr ""
+
+#. Name for entity mvz2:zombie_cow
+#: Entity meta file
+msgctxt "entity.name"
+msgid "僵尸牛"
+msgstr ""
+
+#. Death message for entity mvz2:zombie_cow
+#: Entity meta file
+msgctxt "death_message"
+msgid "你牛大了"
+msgstr ""
+
+#. Name for entity mvz2:bubble
+#: Entity meta file
+msgctxt "entity.name"
+msgid "泡泡"
+msgstr ""
+
+#. Name for entity mvz2:drowned
+#: Entity meta file
+msgctxt "entity.name"
+msgid "溺尸"
+msgstr ""
+
+#. Name for entity mvz2:leather_capped_drowned
+#: Entity meta file
+msgctxt "entity.name"
+msgid "皮帽溺尸"
+msgstr ""
+
+#. Name for entity mvz2:iron_helmetted_drowned
+#: Entity meta file
+msgctxt "entity.name"
+msgid "铁盔溺尸"
+msgstr ""
+
 #. Name for entity mvz2:gargoyle_statue
 #: Entity meta file
 msgctxt "entity.name"
@@ -11489,6 +13901,18 @@ msgctxt "entity.name"
 msgid "粉红凋灵"
 msgstr ""
 
+#. Name for entity mvz2:kraken
+#: Entity meta file
+msgctxt "entity.name"
+msgid "克拉肯"
+msgstr ""
+
+#. Name for entity mvz2:kraken_tentacle
+#: Entity meta file
+msgctxt "entity.name"
+msgid "克拉肯的触手"
+msgstr ""
+
 #. Name for entity mvz2:minecart
 #: Entity meta file
 msgctxt "entity.name"
@@ -11529,6 +13953,12 @@ msgstr ""
 #: Entity meta file
 msgctxt "entity.name"
 msgid "尸体推车"
+msgstr ""
+
+#. Name for entity mvz2:pool_cleaner
+#: Entity meta file
+msgctxt "entity.name"
+msgid "泳池清洁器"
 msgstr ""
 
 #. Name for entity mvz2:redstone
@@ -11625,6 +14055,12 @@ msgstr ""
 #: Entity meta file
 msgctxt "entity.name"
 msgid "梦魇碾压墙"
+msgstr ""
+
+#. Name for entity mvz2:kraken_land_tentacle
+#: Entity meta file
+msgctxt "entity.name"
+msgid "克拉肯的陆地触手"
 msgstr ""
 
 #. Name for character mvz2:steve
@@ -11753,6 +14189,24 @@ msgctxt "character.name"
 msgid "空"
 msgstr ""
 
+#. Name for character mvz2:nitori
+#: Character meta file
+msgctxt "character.name"
+msgid "荷取"
+msgstr ""
+
+#. Name for character mvz2:aya
+#: Character meta file
+msgctxt "character.name"
+msgid "文"
+msgstr ""
+
+#. Name for character mvz2:reimu
+#: Character meta file
+msgctxt "character.name"
+msgid "灵梦"
+msgstr ""
+
 #. Name for artifact mvz2:almanac
 #: Artifact meta file
 msgctxt "artifact.name"
@@ -11774,7 +14228,7 @@ msgstr ""
 #. Tooltip for artifact mvz2:hoe
 #: Artifact meta file
 msgctxt "artifact.tooltip"
-msgid "消灭每场战斗的第一个敌方怪物"
+msgid "消灭每场战斗的前三只敌方怪物"
 msgstr ""
 
 #. Name for artifact mvz2:dream_key
@@ -11894,7 +14348,7 @@ msgstr ""
 #. Tooltip for artifact mvz2:miracle_mallet_replica
 #: Artifact meta file
 msgctxt "artifact.tooltip"
-msgid "+15%友方器械伤害"
+msgid "召唤万宝槌仆从击晕最前方的敌怪"
 msgstr ""
 
 #. Name for artifact mvz2:nether_star
@@ -11930,7 +14384,7 @@ msgstr ""
 #. Tooltip for artifact mvz2:manipulative_talismans
 #: Artifact meta file
 msgctxt "artifact.tooltip"
-msgid "怪物死亡并倒下时有10%的概率复活，并变为友方"
+msgid "怪物死亡并倒下时有25%的概率复活，并变为友方"
 msgstr ""
 
 #. Name for artifact mvz2:greedy_vacuum
@@ -11966,7 +14420,7 @@ msgstr ""
 #. Tooltip for artifact mvz2:eye_of_the_giant
 #: Artifact meta file
 msgctxt "artifact.tooltip"
-msgid "友方器械x250%伤害，但x50%攻击速度"
+msgid "友方器械x200%伤害，但x60%攻击速度"
 msgstr ""
 
 #. Name for artifact mvz2:ufo_toy
@@ -12015,6 +14469,18 @@ msgstr ""
 #: Artifact meta file
 msgctxt "artifact.tooltip"
 msgid "生命值为50%或以下的敌人受到的伤害x200%"
+msgstr ""
+
+#. Name for artifact mvz2:cow_horn
+#: Artifact meta file
+msgctxt "artifact.name"
+msgid "牛角"
+msgstr ""
+
+#. Tooltip for artifact mvz2:cow_horn
+#: Artifact meta file
+msgctxt "artifact.tooltip"
+msgid "一大波敌人来临后，充能所有蓝图，并使其免费15秒"
 msgstr ""
 
 #. Name for artifact mvz2:control_rod
@@ -12077,6 +14543,66 @@ msgctxt "artifact.tooltip"
 msgid "敌人受到的火焰伤害+50%"
 msgstr ""
 
+#. Name for artifact mvz2:bunbunmaru_newspaper
+#: Artifact meta file
+msgctxt "artifact.name"
+msgid "文文。新闻"
+msgstr ""
+
+#. Tooltip for artifact mvz2:bunbunmaru_newspaper
+#: Artifact meta file
+msgctxt "artifact.tooltip"
+msgid "每30秒，将所有蓝图的消耗在0-300之间随机"
+msgstr ""
+
+#. Name for artifact mvz2:lily_platform
+#: Artifact meta file
+msgctxt "artifact.name"
+msgid "睡莲平台"
+msgstr ""
+
+#. Tooltip for artifact mvz2:lily_platform
+#: Artifact meta file
+msgctxt "artifact.tooltip"
+msgid "占据承载位的器械耗能-25"
+msgstr ""
+
+#. Name for artifact mvz2:extending_arm
+#: Artifact meta file
+msgctxt "artifact.name"
+msgid "延展手臂"
+msgstr ""
+
+#. Tooltip for artifact mvz2:extending_arm
+#: Artifact meta file
+msgctxt "artifact.tooltip"
+msgid "友方器械伤害x75%，射程+50%"
+msgstr ""
+
+#. Name for artifact mvz2:krakens_tentacle
+#: Artifact meta file
+msgctxt "artifact.name"
+msgid "克拉肯的触手"
+msgstr ""
+
+#. Tooltip for artifact mvz2:krakens_tentacle
+#: Artifact meta file
+msgctxt "artifact.tooltip"
+msgid "友方器械攻击速度x150%，但会向随机方向发射子弹"
+msgstr ""
+
+#. Name for artifact mvz2:gale_leaf
+#: Artifact meta file
+msgctxt "artifact.name"
+msgid "强风叶"
+msgstr ""
+
+#. Tooltip for artifact mvz2:gale_leaf
+#: Artifact meta file
+msgctxt "artifact.tooltip"
+msgid "所有敌怪持续向右缓慢移动"
+msgstr ""
+
 #. Name for artifact mvz2:ShrunkenHead
 #: Artifact meta file
 msgctxt "artifact.name"
@@ -12123,90 +14649,6 @@ msgstr ""
 #: Artifact meta file
 msgctxt "artifact.tooltip"
 msgid "我方器械受到的辐射伤害和核扩散效果-80%"
-msgstr ""
-
-#. Name for artifact mvz2:FrankensteinBrain
-#: Artifact meta file
-msgctxt "artifact.name"
-msgid "<color=red>科学怪人之脑</color>"
-msgstr ""
-
-#. Tooltip for artifact mvz2:FrankensteinBrain
-#: Artifact meta file
-msgctxt "artifact.tooltip"
-msgid "场上每有一个同类器械，该器械的能量消耗增加10，所有器械的冷却时间+33%，最大血量+25%"
-msgstr ""
-
-#. Name for artifact mvz2:NightmareMask
-#: Artifact meta file
-msgctxt "artifact.name"
-msgid "<color=red>梦魇之面</color>"
-msgstr ""
-
-#. Tooltip for artifact mvz2:NightmareMask
-#: Artifact meta file
-msgctxt "artifact.tooltip"
-msgid "敌人的攻击速度下降20%，但有33%概率不受到本次伤害"
-msgstr ""
-
-#. Name for artifact mvz2:WitherHeartShield
-#: Artifact meta file
-msgctxt "artifact.name"
-msgid "<color=red>凋灵护心盾</color>"
-msgstr ""
-
-#. Tooltip for artifact mvz2:WitherHeartShield
-#: Artifact meta file
-msgctxt "artifact.tooltip"
-msgid "使敌方怪物常态减伤，攻击时额外受到伤害，并使我方怪物常态额外受到伤害"
-msgstr ""
-
-#. Name for artifact mvz2:ShadowCellCore
-#: Artifact meta file
-msgctxt "artifact.name"
-msgid "<color=red>暗影细胞核心</color>"
-msgstr ""
-
-#. Tooltip for artifact mvz2:ShadowCellCore
-#: Artifact meta file
-msgctxt "artifact.tooltip"
-msgid "敌人死亡时会生成各种各样的头颅。"
-msgstr ""
-
-#. Name for artifact mvz2:LeftHandBow
-#: Artifact meta file
-msgctxt "artifact.name"
-msgid "<color=red>左弓</color>"
-msgstr ""
-
-#. Tooltip for artifact mvz2:LeftHandBow
-#: Artifact meta file
-msgctxt "artifact.tooltip"
-msgid "<color=red>使得怪物拥有难以置信的攻击速度</color>"
-msgstr ""
-
-#. Name for artifact mvz2:HerobrineSkull
-#: Artifact meta file
-msgctxt "artifact.name"
-msgid "<color=red>邪神头颅</color>"
-msgstr ""
-
-#. Tooltip for artifact mvz2:HerobrineSkull
-#: Artifact meta file
-msgctxt "artifact.tooltip"
-msgid "<color=red>面对我</color>"
-msgstr ""
-
-#. Name for artifact mvz2:LightBlock
-#: Artifact meta file
-msgctxt "artifact.name"
-msgid "<color=red>光源方块</color>"
-msgstr ""
-
-#. Tooltip for artifact mvz2:LightBlock
-#: Artifact meta file
-msgctxt "artifact.tooltip"
-msgid "<color=red>让场地变得黑暗</color>"
 msgstr ""
 
 #. Name for artifact mvz2:InfiniteCore
@@ -12513,5 +14955,185 @@ msgstr ""
 #: Blueprints meta file
 msgctxt "entity.name"
 msgid "下界法师（电）"
+msgstr ""
+
+#. Name for curse mvz2:the_creatures_brain
+#: Curses meta file
+msgctxt "curse.name"
+msgid "怪物的大脑"
+msgstr ""
+
+#. Tooltip for curse mvz2:the_creatures_brain
+#: Curses meta file
+msgctxt "curse.tooltip"
+msgid "怪物生成数量+50%"
+msgstr ""
+
+#. Name for curse mvz2:nightmares_tentacle
+#: Curses meta file
+msgctxt "curse.name"
+msgid "梦魇的触手"
+msgstr ""
+
+#. Tooltip for curse mvz2:nightmares_tentacle
+#: Curses meta file
+msgctxt "curse.tooltip"
+msgid "星之碎片槽位-2"
+msgstr ""
+
+#. Name for curse mvz2:withers_skull
+#: Curses meta file
+msgctxt "curse.name"
+msgid "凋灵的头颅"
+msgstr ""
+
+#. Tooltip for curse mvz2:withers_skull
+#: Curses meta file
+msgctxt "curse.tooltip"
+msgid "器械生命x60%"
+msgstr ""
+
+#. Name for curse mvz2:the_giants_flesh
+#: Curses meta file
+msgctxt "curse.name"
+msgid "巨人的肉块"
+msgstr ""
+
+#. Tooltip for curse mvz2:the_giants_flesh
+#: Curses meta file
+msgctxt "curse.tooltip"
+msgid "敌怪生命+25%"
+msgstr ""
+
+#. Name for curse mvz2:red_dragons_scale
+#: Curses meta file
+msgctxt "curse.name"
+msgid "红龙的鳞片"
+msgstr ""
+
+#. Tooltip for curse mvz2:red_dragons_scale
+#: Curses meta file
+msgctxt "curse.tooltip"
+msgid "敌怪受到75%爆炸和火焰伤害"
+msgstr ""
+
+#. Name for curse mvz2:locked_chests_chains
+#: Curses meta file
+msgctxt "curse.name"
+msgid "上锁箱子的锁链"
+msgstr ""
+
+#. Tooltip for curse mvz2:locked_chests_chains
+#: Curses meta file
+msgctxt "curse.tooltip"
+msgid "能量大于500时持续减少"
+msgstr ""
+
+#. Name for curse mvz2:krakens_backplate
+#: Curses meta file
+msgctxt "curse.name"
+msgid "克拉肯的护板"
+msgstr ""
+
+#. Tooltip for curse mvz2:krakens_backplate
+#: Curses meta file
+msgctxt "curse.tooltip"
+msgid "敌怪重量提升一级"
+msgstr ""
+
+#. Name for curse mvz2:FrankensteinBrain
+#: Curses meta file
+msgctxt "curse.name"
+msgid "<color=red>科学怪人之脑</color>"
+msgstr ""
+
+#. Tooltip for curse mvz2:FrankensteinBrain
+#: Curses meta file
+msgctxt "curse.tooltip"
+msgid "场上每有一个同类器械，该器械的能量消耗增加10；所有器械的冷却时间+33%，最大血量+25%"
+msgstr ""
+
+#. Name for curse mvz2:NightmareMask
+#: Curses meta file
+msgctxt "curse.name"
+msgid "<color=red>梦魇之面</color>"
+msgstr ""
+
+#. Tooltip for curse mvz2:NightmareMask
+#: Curses meta file
+msgctxt "curse.tooltip"
+msgid "敌人的攻击速度下降20%，但有33%概率不受到本次伤害"
+msgstr ""
+
+#. Name for curse mvz2:WitherHeartShield
+#: Curses meta file
+msgctxt "curse.name"
+msgid "<color=red>凋灵护心盾</color>"
+msgstr ""
+
+#. Tooltip for curse mvz2:WitherHeartShield
+#: Curses meta file
+msgctxt "curse.tooltip"
+msgid "使敌方怪物常态减伤，攻击时额外受到伤害，并使我方怪物常态额外受到伤害"
+msgstr ""
+
+#. Name for curse mvz2:ShadowCellCore
+#: Curses meta file
+msgctxt "curse.name"
+msgid "<color=red>暗影细胞核心</color>"
+msgstr ""
+
+#. Tooltip for curse mvz2:ShadowCellCore
+#: Curses meta file
+msgctxt "curse.tooltip"
+msgid "敌人死亡时会生成各种各样的头颅"
+msgstr ""
+
+#. Name for curse mvz2:RedDragonsSeveredWing
+#: Curses meta file
+msgctxt "curse.name"
+msgid "<color=red>红龙的断翼</color>"
+msgstr ""
+
+#. Tooltip for curse mvz2:RedDragonsSeveredWing
+#: Curses meta file
+msgctxt "curse.tooltip"
+msgid "全体敌怪持续缓慢向左移动，原本进入玩家家中不会导致失败的无害怪物也会导致失败"
+msgstr ""
+
+#. Name for curse mvz2:LeftHandBow
+#: Curses meta file
+msgctxt "curse.name"
+msgid "<color=red>左弓</color>"
+msgstr ""
+
+#. Tooltip for curse mvz2:LeftHandBow
+#: Curses meta file
+msgctxt "curse.tooltip"
+msgid "<color=red>使得怪物拥有难以置信的攻击速度</color>"
+msgstr ""
+
+#. Name for curse mvz2:LightBlock
+#: Curses meta file
+msgctxt "curse.name"
+msgid "<color=red>光源方块</color>"
+msgstr ""
+
+#. Tooltip for curse mvz2:LightBlock
+#: Curses meta file
+msgctxt "curse.tooltip"
+msgid "<color=red>让场地变得黑暗</color>"
+msgstr ""
+
+#. Name for curse mvz2:HerobrineSkull
+#: Curses meta file
+msgctxt "curse.name"
+msgid "<color=red>邪神头颅</color>"
+msgstr ""
+
+#. Tooltip for curse mvz2:HerobrineSkull
+#: Curses meta file
+msgctxt "curse.tooltip"
+msgid "<color=red>面对我</color>"
 msgstr ""
 

@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: minecraftvszombies2\n"
-"POT-Creation-Date: 2026-07-27 06:20+0800\n"
-"PO-Revision-Date: 2026-07-27 19:12+0800\n"
+"POT-Creation-Date: 2026-12-27 03:54+0800\n"
+"PO-Revision-Date: 2026-12-27 16:09+0800\n"
 "Last-Translator: \n"
 "Language-Team: English, United States\n"
 "Language: en_US\n"
@@ -488,10 +488,8 @@ msgstr ""
 #. Text for talk sentence 2 in talk group castle_3's section 0
 #: Talk meta file
 msgctxt "talk-mvz2:castle_3"
-msgid "不过，荧石的光能够防止周围的器械被它们控制。"
-msgstr ""
-"Well, the light from glowstone can prevent surrounding contraptions from "
-"being controlled."
+msgid "不过，荧石能够防止光照范围内的器械被它们控制。"
+msgstr "Well, the light from glowstone can prevent illuminated contraptions from being controlled."
 
 #. Text for talk sentence 3 in talk group castle_3's section 0
 #: Talk meta file
@@ -3224,9 +3222,8 @@ msgstr "Grave?"
 #. Text for talk sentence 11 in talk group dream_4_map's section 0
 #: Talk meta file
 msgctxt "talk-mvz2:dream_4_map"
-msgid "就是在那棵树旁边的的坟墓。你的梦中似乎一直出现它呢。"
-msgstr ""
-"The grave next to that tree. It seems to keep appearing in your dreams."
+msgid "就是在那棵树旁边的坟墓。你的梦中似乎一直出现它呢。"
+msgstr "The grave next to that tree. It seems to keep appearing in your dreams."
 
 #. Text for talk sentence 12 in talk group dream_4_map's section 0
 #: Talk meta file
@@ -5482,12 +5479,6 @@ msgctxt "archive"
 msgid "星之碎片教程"
 msgstr "Starshard Tutorial"
 
-#. Archive text for talk group starshard_tutorial's section 0
-#: Talk meta file
-msgctxt "archive"
-msgid "开始段落"
-msgstr "Start section"
-
 #. Text for talk sentence 0 in talk group starshard_tutorial's section 0
 #: Talk meta file
 msgctxt "talk-mvz2:starshard_tutorial"
@@ -5516,27 +5507,27 @@ msgctxt "talk-mvz2:starshard_tutorial"
 msgid "好了，现在来试试吧！"
 msgstr "Alright, let's try Magic Candy - the Starshard of this area!"
 
-#. Archive text for talk group starshard_tutorial's section 1
+#. Archive name for talk group halloween_2
 #: Talk meta file
 msgctxt "archive"
-msgid "教程完成后"
-msgstr "After tutorial"
+msgid "万圣夜第2天入场"
+msgstr "Halloween Day 2 Intro"
 
-#. Text for talk sentence 0 in talk group starshard_tutorial's section 1
+#. Text for talk sentence 0 in talk group halloween_2's section 0
 #: Talk meta file
-msgctxt "talk-mvz2:starshard_tutorial"
+msgctxt "talk-mvz2:halloween_2"
 msgid "干得不错！伙计！"
 msgstr "Good job, neighbor!"
 
-#. Text for talk sentence 1 in talk group starshard_tutorial's section 1
+#. Text for talk sentence 1 in talk group halloween_2's section 0
 #: Talk meta file
-msgctxt "talk-mvz2:starshard_tutorial"
+msgctxt "talk-mvz2:halloween_2"
 msgid "噢！天哪！看起来又有一大批客人来要我们招待了！"
 msgstr "Oh boy! Looks like more guests need to be entertained!"
 
-#. Text for talk sentence 2 in talk group starshard_tutorial's section 1
+#. Text for talk sentence 2 in talk group halloween_2's section 0
 #: Talk meta file
-msgctxt "talk-mvz2:starshard_tutorial"
+msgctxt "talk-mvz2:halloween_2"
 msgid "一起来吧！我——坑爹了！"
 msgstr "Let's go! I'M CRAZYYY!!!"
 
@@ -6286,6 +6277,12 @@ msgctxt "archive"
 msgid "蓝图槽位交易"
 msgstr "Slot deal"
 
+#. Archive text for talk group seventh_slot's section 0
+#: Talk meta file
+msgctxt "archive"
+msgid "开始段落"
+msgstr "Start section"
+
 #. Text for talk sentence 0 in talk group seventh_slot's section 0
 #: Talk meta file
 msgctxt "talk-mvz2:seventh_slot"
@@ -6705,10 +6702,8 @@ msgstr "Oh, how was it? What did she tell you?"
 #. Text for talk sentence 2 in talk group kourindou_visit_mausoleum_1's section 0
 #: Talk meta file
 msgctxt "talk-mvz2:kourindou_visit_mausoleum_1"
-msgid "她看到了我在辉针城的的那些功绩，还夸奖了我，昨晚因此还睡得格外舒服。"
-msgstr ""
-"She saw all the things I accomplished at Shining Needle Castle. She praised "
-"me, too. I slept exceptionally well last night because of it."
+msgid "她看到了我在辉针城的那些功绩，还夸奖了我，昨晚因此还睡得格外舒服。"
+msgstr "She saw all the things I accomplished at Shining Needle Castle. She praised me, too. I slept exceptionally well last night because of it."
 
 #. Text for talk sentence 3 in talk group kourindou_visit_mausoleum_1's section 0
 #: Talk meta file
@@ -10173,6 +10168,4275 @@ msgctxt "talk-mvz2:mausoleum_11_map"
 msgid "呜呜呜……呜呜呜……"
 msgstr "Waaaaah.... Waaaaah...."
 
+#. Archive name for talk group kourindou_visit_mountain_1
+#: Talk meta file
+msgctxt "archive"
+msgid "第七章-访问香霖堂"
+msgstr "Chapter 7-Visit to Kourindou"
+
+#. Text for talk sentence 0 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "然后呢，然后呢，之后发生了什么？"
+msgstr "And then? And then? What happened after?"
+
+#. Text for talk sentence 1 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "那时，我的家里根本就没有多少积蓄，戴夫得了病，家里就更没有收入了。"
+msgstr "At that time, our household barely had any money left. Dave also got sick, so there was even less income for us."
+
+#. Text for talk sentence 2 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "然后，我为了给戴夫治病，就离开了家，来到城市打工。"
+msgstr "Then, to pay for Dave's medical treatment, I left home to find work in the city."
+
+#. Text for talk sentence 3 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "可即使如此，我的收入依旧相当微薄。"
+msgstr "But even so, I was still barely making enough to get by."
+
+#. Text for talk sentence 4 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid ""
+"后来不知怎么的我陷入了很长时间的昏迷，醒来之后，我的右手不知道为什么就断了。"
+msgstr "Later, I somehow fell into a long coma, and when I woke up, my right hand had been replaced by a prosthetic for some reason."
+
+#. Text for talk sentence 5 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "而且我更奇怪的是，戴夫居然完全康复了！"
+msgstr "And what's even weirder is that Dave had fully recovered!"
+
+#. Text for talk sentence 6 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "诶，有这种事吗？"
+msgstr "Really? How is that possible?"
+
+#. Text for talk sentence 7 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "戴夫，你到底是吃了什么灵丹妙药？"
+msgstr "Dave, what kind of miracle pill did you take?"
+
+#. Text for talk sentence 8 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "你那时候病得很重，我都以为你撑不了多久了。"
+msgstr "You were so ill back then. I honestly thought you wouldn't make it."
+
+#. Text for talk sentence 9 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "当然是瞬间治疗药水和金苹果！"
+msgstr "Why, of course! It was an instant health potion and a golden apple!"
+
+#. Text for talk sentence 10 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "……可是我们家的钱买不了那些东西啊？"
+msgstr "...But we couldn't even afford those things with the money we had?"
+
+#. Text for talk sentence 11 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "当然是我们家祖传的！"
+msgstr "They were our family heirlooms!"
+
+#. Text for talk sentence 12 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "……就跟现在一样，他病是好了，可是人却疯了。"
+msgstr "...And just like now, he recovered physically, but lost his mind."
+
+#. Text for talk sentence 13 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "唉，史蒂夫先生好可怜……"
+msgstr "Aw, poor Mr. Steve..."
+
+#. Text for talk sentence 14 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid ""
+"不说这些伤心事了。朱鹭子，在我们来之前，有没有什么有意思的事情说来听听？"
+msgstr "Never mind those painful memories. Anyways, Tokiko, you got anything interesting to share from before we came to Gensokyo?"
+
+#. Text for talk sentence 15 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "在你们来之前吗？唔……"
+msgstr "Before you came to Gensokyo? Hmm..."
+
+#. Text for talk sentence 16 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "啊！说起来，他好像很久没来了呢。"
+msgstr "Ah! Now that I think about it, that man hasn't shown up in a long time."
+
+#. Text for talk sentence 17 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "哪位？"
+msgstr "...Who?"
+
+#. Text for talk sentence 18 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "你们到这里之前，香霖堂曾经来了一位奇怪的顾客。"
+msgstr "Before your arrival, Kourindou once had a very strange customer."
+
+#. Text for talk sentence 19 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid ""
+"他皮肤黝黑，高高的，非常瘦——几乎都皮包骨头了。所以我们常管他叫“骨瘦如柴先"
+"生”。"
+msgstr "He was tall, had dark skin, and was very skinny, almost like he was made entirely out of skin and bones. That's why we often call him \"Mr. Skinny\"."
+
+#. Text for talk sentence 20 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid ""
+"他常来香霖堂这里购买一些外界来的电子设备，而且，他好像就知道自己该怎么用那些"
+"东西一样。"
+msgstr "He frequently came to Kourindou to buy electronics from the outside world, and it seemed like he already knew how to use them."
+
+#. Text for talk sentence 21 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "幻想乡里面，会用这些东西的人可以说是相当稀有了。"
+msgstr "People who know how to use these things are pretty rare in Gensokyo, I'd say."
+
+#. Text for talk sentence 22 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "不过，自从你们来了之后，他好像就再也没来过这里了。他在哪里干什么呢？"
+msgstr "However, after you guys arrived, he hasn't shown up since then. I wonder where he could've gone?"
+
+#. Text for talk sentence 23 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "<color=blue>（“骨瘦如柴先生”……？好奇怪的人。）</color>"
+msgstr "<color=blue>(\"Mr. Skinny\"...? Sounds creepy.)</color>"
+
+#. Text for talk sentence 24 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "那个——史蒂夫先生？我其实有些好奇。"
+msgstr "Also... there's something I'm curious about."
+
+#. Text for talk sentence 25 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "你最近好像都一副无精打采的样子。有什么心事吗？"
+msgstr "You seem pretty down lately. Is something on your mind?"
+
+#. Text for talk sentence 26 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "啊……算是有吧。"
+msgstr "Oh... I suppose so."
+
+#. Text for talk sentence 27 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "其实，我——"
+msgstr "Actually, I—"
+
+#. Text for talk sentence 28 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid ""
+"自从我记事开始起，我就感觉，我一直在追寻着一些虚无飘渺的东西走，但是却永远走"
+"不到尽头。"
+msgstr "For as long as I can remember, I have felt as though I have been chasing something... nonexistent, and no matter what, I can never get it."
+
+#. Text for talk sentence 29 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "我几岁的时候，我将寻找亲生父母作为前行的方向。"
+msgstr "When I was little, finding my biological parents was my motivation to keep moving forward."
+
+#. Text for talk sentence 30 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "然而戴夫病重后，我又不得不打工赚钱，治好戴夫的病。"
+msgstr "But when Dave became seriously ill, I had no choice but to earn money to treat his illness."
+
+#. Text for talk sentence 31 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "等我从漫长的昏迷中醒来之后，我又发现戴夫莫名其妙地康复，却又疯掉了。"
+msgstr "And after my long coma, I woke up to find Dave miraculously healed, but he also went mad."
+
+#. Text for talk sentence 32 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid ""
+"我长久以来的坚持就这样突兀地失去意义，而剩下的想法只有让戴夫的余生好过一点。"
+msgstr "All the work I had put in and the things I endured suddenly became meaningless. The only goal I had left was to make Dave's life a little better."
+
+#. Text for talk sentence 33 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid ""
+"这次来幻想乡也是因为这个想法。然而就在这里，我最初的目的又被唤醒了——找回自己"
+"的父母。"
+msgstr "It was also this very idea that brought me to Gensokyo, and in this place, my original goal to find my biological parents was reawakened."
+
+#. Text for talk sentence 34 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "然后，就又是一场空。"
+msgstr "But then, I couldn't achieve anything. Again."
+
+#. Text for talk sentence 35 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "我最后还是什么都没有得到，而我已经不知道该走向哪里了。"
+msgstr "After all this time, I accomplished nothing. I'm at a loss now."
+
+#. Text for talk sentence 36 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "……"
+msgstr "..."
+
+#. Text for talk sentence 37 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "我不知道，我存在的意义到底是什么。"
+msgstr "Heck, I don't even know the meaning of my own existence."
+
+#. Text for talk sentence 38 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "村里的大家嘲笑我这个异类，所有人都排斥我。"
+msgstr "Everyone back in the village mocked me for being a freak, and they rejected me."
+
+#. Text for talk sentence 39 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "我是不是本来就不该存在于这个世界上？"
+msgstr "Was I even meant to exist in this world in the first place?"
+
+#. Text for talk sentence 40 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "不、不是的！史蒂夫先生帮了我们很多忙不是吗？"
+msgstr "N-no! That's not it, Mr. Steve! You've helped us so much already!"
+
+#. Text for talk sentence 41 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "史蒂夫先生当然有存在的意义了！呃……是……"
+msgstr "Of course your existence has a meaning! It's... uh..."
+
+#. Text for talk sentence 43 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "抱歉，我没办法帮史蒂夫先生回答这种问题，对不起。"
+msgstr "Sorry, Mr. Steve. I can't help you answer this kind of question."
+
+#. Text for talk sentence 44 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "不过史蒂夫先生确实帮了很多人啊，有神子小姐，白莲小姐，还有……"
+msgstr "But please, think about the people you've helped like Miss Miko, Miss Byakuren, and…"
+
+#. Text for talk sentence 45 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "没事的，不用安慰我的。"
+msgstr "It's fine, you don't need to comfort me over this."
+
+#. Text for talk sentence 46 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "史蒂夫先生……"
+msgstr "Mr. Steve..."
+
+#. Text for talk sentence 47 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "<color=blue>（……）</color>"
+msgstr "<color=blue>(...)</color>"
+
+#. Text for talk sentence 48 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "<color=blue>（不过，除此之外，有一件事仍然纠缠在我的心头。）</color>"
+msgstr "<color=blue>(Speaking of which, there's one thing that still weighs heavily on my mind.)</color>"
+
+#. Text for talk sentence 49 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid ""
+"<color=blue>（我之前在圣辇船做过一个可怕的猜想。如果那个猜想是真的，这场异变"
+"的原因可能是——）</color>"
+msgstr "<color=blue>(Back on the Palanquin Ship, I had a terrifying speculation. If it's true, then the cause of this incident could be—)</color>"
+
+#. Text for talk sentence 50 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "有、有、有人在吗？"
+msgstr "H-h-hello? Anyone in here?"
+
+#. Text for talk sentence 51 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "？"
+msgstr "?"
+
+#. Text for talk sentence 52 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "当然有人啦！进来说话！"
+msgstr "Yes, we're open! Come inside!"
+
+#. Text for talk sentence 53 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "啊——那个，我、我来找史蒂夫先生。"
+msgstr "G-good afternoon, I-I'm here to find Mr. Steve."
+
+#. Description for talk sentence 53 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "archive"
+msgid "（荷取入场）"
+msgstr "(Nitori enters)"
+
+#. Text for talk sentence 54 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "啊，我就是，您是？"
+msgstr "That's me. And you are?"
+
+#. Text for talk sentence 55 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "呼……"
+msgstr "Phew..."
+
+#. Text for talk sentence 56 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "我是——河城 荷取，是妖怪之山上的河童。"
+msgstr "I'm... Nitori Kawashiro, a kappa from Youkai Mountain."
+
+#. Text for talk sentence 57 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "今天是来找史蒂夫先生，有事要办的。"
+msgstr "I came to seek your help."
+
+#. Text for talk sentence 58 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "什么事？"
+msgstr "What do you need me for?"
+
+#. Text for talk sentence 59 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "呃——"
+msgstr "Well..."
+
+#. Text for talk sentence 60 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "妖怪之山上，最近出现了很多的方块怪物。它们就好像活过来的溺死尸体一样。"
+msgstr "Recently, a lot of blocky monsters have appeared at Youkai Mountain. They look like drowned corpses who came back to life."
+
+#. Text for talk sentence 61 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "希望您能帮我们把它们赶走——嗯，就这样。"
+msgstr "We were hoping you could help us get rid of them... Yeah, just that."
+
+#. Text for talk sentence 63 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "还是要我帮忙清理怪物吗？"
+msgstr "So, you want me to deal with the monsters?"
+
+#. Text for talk sentence 64 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "对、对！"
+msgstr "Y-yes!"
+
+#. Text for talk sentence 65 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "抱歉，容我拒绝。"
+msgstr "Sorry, but I have to refuse."
+
+#. Text for talk sentence 66 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "诶？史蒂夫先生？"
+msgstr "Eh? Mr. Steve?"
+
+#. Text for talk sentence 67 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "不行吗？！"
+msgstr "W-what?!"
+
+#. Text for talk sentence 68 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "从一开始来到这里，我已经帮别人做过太多的事情了。"
+msgstr "I've done too much for other people ever since I came here."
+
+#. Text for talk sentence 69 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "我一直在帮别人跑东跑西，自己的答案却一直都没得到解答。"
+msgstr "I've been running around doing things for others, yet I've never gotten any answers to my own problems."
+
+#. Text for talk sentence 70 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "我——不太想干了。"
+msgstr "I... don't really want to do this anymore."
+
+#. Text for talk sentence 71 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "怎么会……"
+msgstr "No way..."
+
+#. Text for talk sentence 72 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "那——贤者留给我的任务又怎么办……"
+msgstr "Then... what should I do with the task that the sages gave me?"
+
+#. Text for talk sentence 73 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "诶，贤者？是负责管理整个幻想乡的那些贤者吗？"
+msgstr "Wait, sages? Like, the sages who govern and manage all of Gensokyo?"
+
+#. Text for talk sentence 74 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "是。"
+msgstr "Yes."
+
+#. Text for talk sentence 75 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "她们给我留下了一个重要的任务，必须由某一个人亲自来完成。"
+msgstr "They left me with an extremely important task, which can only be done by one specific person, and only by that person's own hands."
+
+#. Text for talk sentence 76 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid ""
+"自从我听到史蒂夫先生你的消息之后，我越发越相信，史蒂夫先生就是贤者们提到的那"
+"个人。"
+msgstr "Ever since I heard the news about you, Mr. Steve, I've become increasingly convinced that you're the person whom the sages spoke of."
+
+#. Text for talk sentence 77 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "如果史蒂夫先生拒绝——那我也不知道该如何是好了。"
+msgstr "If even Mr. Steve refuses... then I don't know what to do anymore."
+
+#. Text for talk sentence 79 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "嘿，邻居！为啥不去看看呢！看看又不会掉块肉！"
+msgstr "Hey, neighbor! Why not go check it out? No harm in taking a look!"
+
+#. Text for talk sentence 80 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "况且说不定最后还会有大收获呢！"
+msgstr "Plus, who knows? There might even be a huge payoff in the end!"
+
+#. Text for talk sentence 81 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "戴夫……？"
+msgstr "Dave...?"
+
+#. Text for talk sentence 82 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "而且，之前不是听地灵殿那边说过，妖怪之山那边也是发生过情况的吗？"
+msgstr "Besides, didn't we hear that something happened at Youkai Mountain back when we were at the Palace?"
+
+#. Text for talk sentence 83 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "那就更得去探查一番了！"
+msgstr "All the more reason to go investigate!"
+
+#. Text for talk sentence 85 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "那，好吧。我就再去一次吧。"
+msgstr "Fine. I'll go."
+
+#. Text for talk sentence 86 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "您同意了？！太好了！"
+msgstr "You'll really do it?! Thank goodness!"
+
+#. Text for talk sentence 87 in talk group kourindou_visit_mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_1"
+msgid "我这就带您去目的地！实在是感激不尽！"
+msgstr "I'm truly grateful for your help! Let me take you there right away!"
+
+#. Archive name for talk group mountain_1
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第1天入场"
+msgstr "Mountain Day 1 Intro"
+
+#. Text for talk sentence 0 in talk group mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1"
+msgid "我们到了！"
+msgstr "We're here!"
+
+#. Text for talk sentence 1 in talk group mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1"
+msgid "……哪儿呢？"
+msgstr "Here...? Where?"
+
+#. Text for talk sentence 2 in talk group mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1"
+msgid "啊——这个基地其实是藏在瀑布后面的。"
+msgstr "Ah, our base is actually hidden behind the waterfall."
+
+#. Text for talk sentence 3 in talk group mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1"
+msgid "原、原来如此，这么神奇？"
+msgstr "Wh-whoa, really?"
+
+#. Text for talk sentence 4 in talk group mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1"
+msgid "嘿！那边好像有一群僵尸要游过来！"
+msgstr "Hey! Looks like a bunch of zombies are swimming towards us!"
+
+#. Text for talk sentence 5 in talk group mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1"
+msgid "又来了？！"
+msgstr "Already?!"
+
+#. Text for talk sentence 6 in talk group mountain_1's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1"
+msgid "那——还是由我来解决吧。"
+msgstr "In that case, I'll take care of them."
+
+#. Archive name for talk group mountain_1_over
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第1天结束"
+msgstr "Mountain Day 1 Outro"
+
+#. Text for talk sentence 0 in talk group mountain_1_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1_over"
+msgid "大枫车吱呀吱悠悠地转！"
+msgstr "The big Maplewheel squeaks and spins, round and round, slow and easy!"
+
+#. Text for talk sentence 1 in talk group mountain_1_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1_over"
+msgid "这个是枫车！它能够向敌人发射锐利的风刃！"
+msgstr "This is Maplewheel! It can fire sharp air slashes at enemies!"
+
+#. Text for talk sentence 2 in talk group mountain_1_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1_over"
+msgid "不仅如此，如果风刃穿过其他的枫车，那么风刃的伤害还会得到加强！"
+msgstr "Not only that, if those air slashes pass through other Maplewheels, then their damage will increase!"
+
+#. Text for talk sentence 3 in talk group mountain_1_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1_over"
+msgid "让怪物们感受风的力量！"
+msgstr "Let's show these monsters the power of the wind!"
+
+#. Archive name for talk group mountain_1_map
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第1天地图"
+msgstr "Mountain Day 1 Map"
+
+#. Text for talk sentence 0 in talk group mountain_1_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1_map"
+msgid "来吧，史蒂夫先生。"
+msgstr "Come on in, Mr. Steve."
+
+#. Text for talk sentence 1 in talk group mountain_1_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1_map"
+msgid "欢迎来到我们河童的一处基地。"
+msgstr "Welcome to one of our kappa bases."
+
+#. Text for talk sentence 2 in talk group mountain_1_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1_map"
+msgid "瀑布后面居然别有洞天，真是奇观。"
+msgstr "To think there's such a place hidden behind the waterfall... How amazing."
+
+#. Text for talk sentence 3 in talk group mountain_1_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1_map"
+msgid "我们河童栖息在任何水源丰富的地方，也是幻想乡里有名的工匠和发明家。"
+msgstr "We kappa live anywhere with plenty of water, and we are well-known inventors and craftsmen of Gensokyo."
+
+#. Text for talk sentence 4 in talk group mountain_1_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1_map"
+msgid "和机械有关的事情，找我们河童就对了！"
+msgstr "If you need anything related to machinery, just come to us kappa!"
+
+#. Text for talk sentence 5 in talk group mountain_1_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1_map"
+msgid "这些机器，从来没见过……太神奇了。"
+msgstr "I've never seen these machines before... They're incredible."
+
+#. Text for talk sentence 6 in talk group mountain_1_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1_map"
+msgid "嗯……？"
+msgstr "Hmm...?"
+
+#. Text for talk sentence 7 in talk group mountain_1_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1_map"
+msgid ""
+"<color=blue>（和想象中的不太一样，这里的建设，看起来怎么有些破旧？）</color>"
+msgstr "<color=blue>(This place isn't quite what I imagined. The structures here seem a bit... dilapidated?)</color>"
+
+#. Text for talk sentence 8 in talk group mountain_1_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1_map"
+msgid "<color=blue>（感觉好像已经很久没有好好维护过的样子……）</color>"
+msgstr "<color=blue>(Feels like they haven't been properly maintained for a long time...)</color>"
+
+#. Text for talk sentence 9 in talk group mountain_1_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1_map"
+msgid "怎么了，史蒂夫先生？"
+msgstr "Is something wrong, Mr. Steve?"
+
+#. Text for talk sentence 10 in talk group mountain_1_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1_map"
+msgid "啊，没什么。"
+msgstr "Ah, nothing."
+
+#. Text for talk sentence 11 in talk group mountain_1_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1_map"
+msgid "史蒂夫先生应该是很熟悉机器的吧？以后也请您多多指教了。"
+msgstr "Mr. Steve is also knowledgeable in machinery, right? I look forward to working with you."
+
+#. Text for talk sentence 12 in talk group mountain_1_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1_map"
+msgid "我是这里的河童们的领导者之一，以后要是有什么问题，就来找我吧。"
+msgstr "I am one of the leaders of the kappa here, so if you ever have any problems, feel free to come to me."
+
+#. Text for talk sentence 13 in talk group mountain_1_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1_map"
+msgid "好。"
+msgstr "Got it."
+
+#. Text for talk sentence 14 in talk group mountain_1_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1_map"
+msgid ""
+"嗯——那个，史蒂夫先生也可以看看我们这边的展柜，里面有很多稀奇的玩意，是我们河"
+"童的心血。"
+msgstr "Um... and also, please consider taking a look at our display case over here. It's full of cool trinkets that were made with our blood, sweat, and tears."
+
+#. Text for talk sentence 15 in talk group mountain_1_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1_map"
+msgid "如果有什么感兴趣的东西，欢迎您购买哦。"
+msgstr "If any of these items interest you, feel free to buy them!"
+
+#. Text for talk sentence 16 in talk group mountain_1_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1_map"
+msgid "我看看——"
+msgstr "Let me have a look..."
+
+#. Text for talk sentence 17 in talk group mountain_1_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1_map"
+msgid "能看到别人身高数字的眼镜？"
+msgstr "A pair of glasses that lets you see someone's height?"
+
+#. Text for talk sentence 18 in talk group mountain_1_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1_map"
+msgid "手摇式电风扇？"
+msgstr "A hand-cranked electric fan?"
+
+#. Text for talk sentence 19 in talk group mountain_1_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1_map"
+msgid "能看到自己背后的镜子组？这个还有点用，多少钱？"
+msgstr "A set of mirrors that lets you see your own back? That's pretty useful. How much is it?"
+
+#. Text for talk sentence 20 in talk group mountain_1_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1_map"
+msgid "这这这几个0啊！"
+msgstr "Wh-whoa! How many zeros is that?!"
+
+#. Text for talk sentence 21 in talk group mountain_1_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1_map"
+msgid "啊——"
+msgstr "Huh—?!"
+
+#. Text for talk sentence 22 in talk group mountain_1_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_1_map"
+msgid "那个，要不还是下次再来看看吧……"
+msgstr "Um, how about I just come back and look next time..."
+
+#. Archive name for talk group mountain_2
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第2天入场"
+msgstr "Mountain Day 2 Intro"
+
+#. Text for talk sentence 0 in talk group mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2"
+msgid "那些僵尸又来了！"
+msgstr "Those zombies are here again!"
+
+#. Text for talk sentence 1 in talk group mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2"
+msgid "诶，怎么还有——小的？"
+msgstr "Huh, why is there such a... tiny one?"
+
+#. Text for talk sentence 2 in talk group mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2"
+msgid "甚至还拿着泡泡枪玩具……这么小就失去了生命吗？"
+msgstr "He's even holding a toy bubble gun... did he really pass away at such a young age?"
+
+#. Text for talk sentence 3 in talk group mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2"
+msgid "不管他生前是什么样的，他现在是我们的敌人。"
+msgstr "No matter who he was when he was alive, he's our enemy now."
+
+#. Text for talk sentence 4 in talk group mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2"
+msgid "也不要因为他的体型而轻视了他！"
+msgstr "And don't underestimate him just because of his size!"
+
+#. Archive name for talk group mountain_2_over
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第2天结束"
+msgstr "Mountain Day 2 Outro"
+
+#. Text for talk sentence 0 in talk group mountain_2_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2_over"
+msgid "扔吧！"
+msgstr "Launch!"
+
+#. Text for talk sentence 1 in talk group mountain_2_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2_over"
+msgid "这是弹射器！它的里面可以放置其他器械！"
+msgstr "This is Ejector! You can place other contraptions inside it!"
+
+#. Text for talk sentence 2 in talk group mountain_2_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2_over"
+msgid "但它并不能起到保护作用，而是可以通过触发将它内部的器械发射出去砸人！"
+msgstr "However, it doesn't protect the contraption in it, but once it is triggered, it will launch the contraption to crush your enemies!"
+
+#. Text for talk sentence 3 in talk group mountain_2_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2_over"
+msgid "当然，你就不要指望被扔出去的器械能活着回来了！"
+msgstr "Of course, don't expect the launched contraption to make it back alive!"
+
+#. Archive name for talk group mountain_2_map
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第2天地图"
+msgstr "Mountain Day 2 Map"
+
+#. Text for talk sentence 0 in talk group mountain_2_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2_map"
+msgid "说起来，荷取。我听别人说，三年前妖怪之山这里发生过爆炸，对吗？"
+msgstr "I just remembered something, Nitori. I heard from others that there was an explosion here on Youkai Mountain three years ago. Is that correct?"
+
+#. Text for talk sentence 1 in talk group mountain_2_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2_map"
+msgid "诶——啊，对的。有什么问题想问吗？ "
+msgstr "Eh—oh, yeah. Got a question about it?"
+
+#. Text for talk sentence 2 in talk group mountain_2_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2_map"
+msgid ""
+"我听说这场爆炸之后，异变就开始发生了，然后，这些奇奇怪怪的方块形状的怪物也都"
+"开始涌了出来。"
+msgstr "I heard that the incident began after the explosion, and then those strange, blocky monsters started emerging everywhere."
+
+#. Text for talk sentence 3 in talk group mountain_2_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2_map"
+msgid "这场爆炸，可以说是这起异变的根源了吧？"
+msgstr "Which means, could this explosion be considered the root cause of the incident?"
+
+#. Text for talk sentence 4 in talk group mountain_2_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2_map"
+msgid "那么这场爆炸，具体在哪个位置？爆炸发生的原因是什么？"
+msgstr "If so, where exactly did this explosion occur? What was the cause of it?"
+
+#. Text for talk sentence 5 in talk group mountain_2_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2_map"
+msgid "啊，这个……说起来有些难以启齿。"
+msgstr "Ah, about that... it's a bit hard to bring up."
+
+#. Text for talk sentence 6 in talk group mountain_2_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2_map"
+msgid "其实就是在这个河童基地里，由我造成的。"
+msgstr "The explosion actually happened in this kappa base, and it was because of me."
+
+#. Text for talk sentence 7 in talk group mountain_2_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2_map"
+msgid "啊？"
+msgstr "Huh?"
+
+#. Text for talk sentence 8 in talk group mountain_2_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2_map"
+msgid "……不不不！别用这种看犯人的眼神看我啊！那次爆炸其实只是一场意外。"
+msgstr "...No no no! Don't look at me like you're looking at a criminal! That explosion was just an accident!"
+
+#. Text for talk sentence 9 in talk group mountain_2_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2_map"
+msgid "当时我、我在……调试机器！"
+msgstr "At that time, I-I was... testing a machine!"
+
+#. Text for talk sentence 10 in talk group mountain_2_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2_map"
+msgid "然后，那台机器就、就，呃……就炸了。"
+msgstr "And then that machine j-just... uh... exploded."
+
+#. Text for talk sentence 11 in talk group mountain_2_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2_map"
+msgid "就这样吗？"
+msgstr "Was that all?"
+
+#. Text for talk sentence 12 in talk group mountain_2_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2_map"
+msgid "实在是抱歉，不知道为什么，我对于这一段的记忆十分模糊。"
+msgstr "I'm really sorry, but for some reason, my memory of that accident is really fuzzy."
+
+#. Text for talk sentence 13 in talk group mountain_2_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2_map"
+msgid "总之，那次的爆炸就发生在我的实验室里，而且——"
+msgstr "Anyways, that explosion occurred in my lab, and..."
+
+#. Text for talk sentence 14 in talk group mountain_2_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2_map"
+msgid "我这次找史蒂夫先生您，也是要带您前去那里的。"
+msgstr "The reason I went to look for you, Mr. Steve, was also to bring you there."
+
+#. Text for talk sentence 15 in talk group mountain_2_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2_map"
+msgid "我？"
+msgstr "Me?"
+
+#. Text for talk sentence 16 in talk group mountain_2_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2_map"
+msgid "那个房间已经被封锁了。"
+msgstr "That room has been sealed."
+
+#. Text for talk sentence 17 in talk group mountain_2_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2_map"
+msgid "之前和史蒂夫先生您谈过的，是贤者们在异变发生之后找到了这个地方。"
+msgstr "The sages, whom I mentioned to you before, found this place after the incident started."
+
+#. Text for talk sentence 18 in talk group mountain_2_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2_map"
+msgid "她们在这里调查了一番，决定将这个房间封锁起来，不允许任何人进入。"
+msgstr "After they conducted an investigation here, they decided to seal off the entire room and to forbid anyone from entering."
+
+#. Text for talk sentence 19 in talk group mountain_2_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2_map"
+msgid "但是她们却留了一个例外：只能让真正能够解决这场异变的人进入。"
+msgstr "But they left an exception: only the person who can truly resolve this incident may enter."
+
+#. Text for talk sentence 20 in talk group mountain_2_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2_map"
+msgid ""
+"之前在报纸上看到史蒂夫先生您的各种出彩表现，我越发越觉得，贤者们说的可能就是"
+"您了。"
+msgstr "I read about all your outstanding deeds in the newspaper, and the more I think about it, the more I feel the sages meant you, Mr. Steve."
+
+#. Text for talk sentence 21 in talk group mountain_2_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2_map"
+msgid "所以我才特意前去找您，把您带到这里。"
+msgstr "That's why I went out of my way to bring you here."
+
+#. Text for talk sentence 22 in talk group mountain_2_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2_map"
+msgid "原来是这样啊。"
+msgstr "I see."
+
+#. Text for talk sentence 23 in talk group mountain_2_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_2_map"
+msgid "之后我会带您去那个地方的，这几天就请您在这里安顿下来吧。"
+msgstr "I will take you to that room soon. But for now, please just settle down here for a few days."
+
+#. Archive name for talk group mountain_3
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第3天入场"
+msgstr "Mountain Day 3 Intro"
+
+#. Text for talk sentence 0 in talk group mountain_3's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3"
+msgid "哦哦，这东西叫弹射器吗！"
+msgstr "Whoa, so this thing is called an Ejector?"
+
+#. Text for talk sentence 1 in talk group mountain_3's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3"
+msgid "真是不错的设计！居然有着可以投掷巨物的力量！"
+msgstr "What a fascinating design! Who would have thought it had the power to launch huge objects!"
+
+#. Text for talk sentence 2 in talk group mountain_3's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3"
+msgid "真想拿到它的专利啊。史蒂夫先生是它的专利权人吗？"
+msgstr "I really want to get my hands on its patent. Mr. Steve, are you the patent holder of this contraption?"
+
+#. Text for talk sentence 3 in talk group mountain_3's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3"
+msgid "怎么说呢，这东西不是我的，是我那边的世界的人发明的。"
+msgstr "Actually, that contraption isn't mine. It was invented by someone from my world."
+
+#. Text for talk sentence 4 in talk group mountain_3's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3"
+msgid "哦！意思就是说，我这下就不用担心侵权问题了是吗！"
+msgstr "Oh, so that means I don't have to worry about patent infringement for this beauty!"
+
+#. Text for talk sentence 5 in talk group mountain_3's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3"
+msgid "哎呀……"
+msgstr "Uh..."
+
+#. Archive name for talk group mountain_3_over
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第3天结束"
+msgstr "Mountain Day 3 Outro"
+
+#. Text for talk sentence 0 in talk group mountain_3_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_over"
+msgid "哦！又是一台机器！"
+msgstr "Whoa! It's another contraption!"
+
+#. Text for talk sentence 1 in talk group mountain_3_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_over"
+msgid ""
+"这是传送器！点击它之后，你就能选择一处地方的器械，让传送器和它进行交换！"
+msgstr "This is Teleporter! When you click on it, you can select any contraption on the battlefield and the teleporter will swap places with it!"
+
+#. Text for talk sentence 2 in talk group mountain_3_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_over"
+msgid "这么强？！真想把它拆开来好好研究一下原理！"
+msgstr "It's that powerful?! I really want to take it apart to study how it works!"
+
+#. Text for talk sentence 3 in talk group mountain_3_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_over"
+msgid "我觉得还是下次吧……"
+msgstr "Let's save that for next time..."
+
+#. Archive name for talk group mountain_3_map
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第3天地图"
+msgstr "Mountain Day 3 Map"
+
+#. Text for talk sentence 0 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "来，史蒂夫先生，这就是进入那个房间所需要的钥匙了。"
+msgstr "Here, Mr. Steve. This is the key needed to enter that room."
+
+#. Text for talk sentence 1 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "那个地方现在也被结界笼罩着，没有这把钥匙就无法进入。"
+msgstr "That place is currently surrounded by a barrier as well. You can't enter it without this key."
+
+#. Text for talk sentence 2 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "接下来，就请让我带您——"
+msgstr "Now, let me take you—"
+
+#. Text for talk sentence 3 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "！！！"
+msgstr "!!!"
+
+#. Description for talk sentence 3 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "archive"
+msgid "（巨大震动）"
+msgstr "(Massive rumbling)"
+
+#. Text for talk sentence 4 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "发、发生什么了！"
+msgstr "Wh-what's going on?!"
+
+#. Text for talk sentence 5 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "快跑！快藏起来！"
+msgstr "Run! We need to hide!"
+
+#. Text for talk sentence 6 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "这这这这这这这这是什么！"
+msgstr "Wh-wh-wh-what is that thing?!"
+
+#. Description for talk sentence 6 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "archive"
+msgid "（一只巨大的机械章鱼冒出水面，开始大声嚎叫）"
+msgstr "(A giant mechanical octopus emerges from the water, and begins to shriek loudly)"
+
+#. Text for talk sentence 7 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "别、别说话！它会发现我们的！"
+msgstr "Be quiet! Don't let it find us!"
+
+#. Text for talk sentence 8 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "呜——"
+msgstr "Mmm—"
+
+#. Text for talk sentence 9 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "出、出去吧，它好像走了。"
+msgstr "I-I think it left. Let's head back out."
+
+#. Description for talk sentence 9 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "archive"
+msgid "（一段时间过后）"
+msgstr "(After some time)"
+
+#. Text for talk sentence 10 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "那是什么东西啊！"
+msgstr "What in the world was that?!"
+
+#. Text for talk sentence 11 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "那——那个东西是……"
+msgstr "Th-that was..."
+
+#. Text for talk sentence 12 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "为什么……它怎么又活了过来？"
+msgstr "Why... how is it alive again?"
+
+#. Text for talk sentence 13 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "“又”？"
+msgstr "\"Again\"?"
+
+#. Text for talk sentence 14 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "那个东西是一台巨型的水上战争机器，我们都叫它克拉肯。"
+msgstr "That monster is a giant aquatic war machine. We call it the Kraken."
+
+#. Text for talk sentence 15 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "它也是在三年前伴随着其他怪物一起出现的。"
+msgstr "It also appeared three years ago, along with the other monsters."
+
+#. Text for talk sentence 16 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "当时它在妖怪之山的水域肆意妄为，造成了大量的破坏。"
+msgstr "At that time, it wreaked havoc in the waters of Youkai Mountain, causing mass destruction."
+
+#. Text for talk sentence 17 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "它的躯壳刀枪不入，我们全山的妖怪和神明联合了起来，才把它埋进了水底。"
+msgstr "Its armor is impenetrable even to blades and bullets. It took the combined efforts of all the mountain's gods and youkai to bury it deep into the water."
+
+#. Text for talk sentence 18 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "原来它根本就没有被彻底摧毁吗……"
+msgstr "Seems like it wasn't completely destroyed after all..."
+
+#. Text for talk sentence 19 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "真是个恐怖的怪物……"
+msgstr "What a terrifying monster..."
+
+#. Text for talk sentence 20 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "……诶？我的钥匙呢？"
+msgstr "...Huh? Where's my key?"
+
+#. Text for talk sentence 21 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "刚才逃命的时候好像是掉了——不、不会被克拉肯带走了吧！不、不可能！"
+msgstr "I think I dropped it while we were running for our lives—wait, don't tell me the Kraken took it! No, that can't be!"
+
+#. Text for talk sentence 22 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "哎呀……"
+msgstr "Uh-oh..."
+
+#. Text for talk sentence 23 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "呃——史蒂夫先生，我还是先在这里找找吧。"
+msgstr "Uh... Mr. Steve, I'll see if I can find the key here."
+
+#. Text for talk sentence 24 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "虽然比起这个，克拉肯再次复苏，这个问题更加头疼了……"
+msgstr "Still, compared to that, the resurgence of the Kraken is a much bigger headache..."
+
+#. Text for talk sentence 25 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "那你们打算怎么办？再次召集全山的妖怪和神明——？"
+msgstr "About that, what do you guys plan to do? Gather all the youkai and gods again or...?"
+
+#. Text for talk sentence 26 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "已经没那个必要啦。"
+msgstr "There's no need for that anymore."
+
+#. Text for talk sentence 27 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid ""
+"就在这几年时间里，我们通过研究克拉肯的部分残块，发现它的躯壳其实比较害怕高能"
+"量激光武器。"
+msgstr "In these past few years, we've thoroughly studied some fragments of the Kraken and discovered that its armor is actually quite vulnerable to high-energy laser weapons."
+
+#. Text for talk sentence 28 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "如果我们能造出来这样一把武器，也许凭它的力量就能彻底毁掉克拉肯。"
+msgstr "If we can develop a weapon like that, then perhaps we can use its power to finally destroy the Kraken once and for all."
+
+#. Text for talk sentence 29 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "这么高科技啊。"
+msgstr "Wow, that's pretty high-tech."
+
+#. Text for talk sentence 30 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "只不过，这把武器造起来肯定很贵的。"
+msgstr "The thing is, developing this weapon would definitely be very expensive."
+
+#. Text for talk sentence 31 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "如果史蒂夫先生不介意帮忙支持一下我们河童的经济，也许——"
+msgstr "So, if Mr. Steve doesn't mind supporting the economy of the kappa, then maybe—"
+
+#. Text for talk sentence 32 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "……还是别吧。"
+msgstr "...Maybe not."
+
+#. Text for talk sentence 33 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "啊，不、不好意思。"
+msgstr "A-ah, right. Sorry."
+
+#. Text for talk sentence 34 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "刚才有人提到“经济”？"
+msgstr "Did someone say \"economy\"?"
+
+#. Description for talk sentence 34 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "archive"
+msgid "（村民入场）"
+msgstr "(Villager enters)"
+
+#. Text for talk sentence 35 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "嘿！老板！我打算从你们这儿买一些有意思的货物上架！"
+msgstr "Hey, Shopkeeper! I wanna buy some fancy trinkets from you to stock my shelves!"
+
+#. Text for talk sentence 36 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "比如那颗闪闪发亮的光学仪器！"
+msgstr "Like that shiny optical instrument!"
+
+#. Text for talk sentence 37 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "哇！感谢您！这位先生真的很识货呢！"
+msgstr "Wow! Thank you! This gentleman's got a good eye!"
+
+#. Text for talk sentence 38 in talk group mountain_3_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_3_map"
+msgid "唉……"
+msgstr "Sigh..."
+
+#. Archive name for talk group mountain_4
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第4天入场"
+msgstr "Mountain Day 4 Intro"
+
+#. Text for talk sentence 0 in talk group mountain_4's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4"
+msgid "荷取，钥匙怎么样了？"
+msgstr "Nitori, did you manage to find the key?"
+
+#. Text for talk sentence 1 in talk group mountain_4's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4"
+msgid "抱歉，我在地上和水里都找遍了，都还是没找到，可能真是被克拉肯带走了。"
+msgstr "Sorry, I looked everywhere on the ground and even underwater, but I still couldn't find it. Perhaps the Kraken actually took it."
+
+#. Text for talk sentence 2 in talk group mountain_4's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4"
+msgid "该怎么办啊……"
+msgstr "What should I do..."
+
+#. Text for talk sentence 3 in talk group mountain_4's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4"
+msgid "唉……要不暂时先算了，今天还有很多怪物要打呢。"
+msgstr "Sigh... let's not worry about that right now. We still have a lot of zombies to fight today."
+
+#. Text for talk sentence 4 in talk group mountain_4's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4"
+msgid "说的也是。"
+msgstr "...Fair enough."
+
+#. Text for talk sentence 5 in talk group mountain_4's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4"
+msgid "啊，看！那边有穿着登山装备的溺尸！"
+msgstr "Ah, look! There's a drowned zombie wearing climbing gear!"
+
+#. Text for talk sentence 6 in talk group mountain_4's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4"
+msgid "它的手里——还拿着一把抓钩枪！"
+msgstr "And in its hand... it's holding a hookshot!"
+
+#. Text for talk sentence 7 in talk group mountain_4's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4"
+msgid "抓钩枪？"
+msgstr "A hookshot?"
+
+#. Text for talk sentence 8 in talk group mountain_4's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4"
+msgid "它会发射抓钩，把东西抓过来，或者把自己抓过去！"
+msgstr "That thing can shoot hooks, which can pull something to him, or pull himself to something!"
+
+#. Text for talk sentence 9 in talk group mountain_4's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4"
+msgid "小心点，史蒂夫先生！"
+msgstr "Be careful, Mr. Steve!"
+
+#. Archive name for talk group mountain_4_over
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第4天结束"
+msgstr "Mountain Day 4 Outro"
+
+#. Text for talk sentence 0 in talk group mountain_4_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_over"
+msgid "咦？！这个不是那位风神的——"
+msgstr "Eh?! Isn't this that wind goddess's..."
+
+#. Text for talk sentence 1 in talk group mountain_4_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_over"
+msgid "这个东西叫御柱！是一根巨大的木头！"
+msgstr "This thing's called an Onbashira! It's a giant log!"
+
+#. Text for talk sentence 2 in talk group mountain_4_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_over"
+msgid "但是可别小看它！它一开始是从天而降的，可以直接砸击你的敌人！"
+msgstr "But don't underestimate it! First it falls from the sky, and then crushes your enemies directly!"
+
+#. Text for talk sentence 3 in talk group mountain_4_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_over"
+msgid "落地之后，它还会插在地里或者水中，变得相当稳固，几乎没有人能挪的动！"
+msgstr "After it lands, it will lodge itself firmly in the ground or water, becoming so sturdy that almost nothing can move it!"
+
+#. Text for talk sentence 4 in talk group mountain_4_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_over"
+msgid "感受神明之怒吧！"
+msgstr "Feel the wrath of the gods!"
+
+#. Archive name for talk group mountain_4_map
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第4天地图"
+msgstr "Mountain Day 4 Map"
+
+#. Text for talk sentence 0 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "哦？老朋友史蒂夫，原来是你啊！"
+msgstr "Oh? If it isn't my old pal Mr. Steve!"
+
+#. Text for talk sentence 1 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "本来以为能找到一些那台怪兽的新闻，没想到竟然撞见你了！"
+msgstr "I thought I'd be able to find some news about that monster. Didn't expect to actually run into you!"
+
+#. Text for talk sentence 2 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "啊？我认得你吗？"
+msgstr "Huh? Do I know you?"
+
+#. Text for talk sentence 3 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "哇，你居然已经忘掉我了吗，真是让我心碎啊！"
+msgstr "Wow, you have actually forgotten about me already? That really breaks my heart!"
+
+#. Text for talk sentence 4 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "？"
+msgstr "???"
+
+#. Text for talk sentence 5 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid ""
+"要不是我给你的那些英雄事迹拍下来，写进报纸里，“史蒂夫”这个名字现在可能还不会"
+"这么出名呢！"
+msgstr "If I hadn't captured all your heroic acts and written them into my newspaper, the name \"Steve\" wouldn't be nearly as famous as it is today!"
+
+#. Text for talk sentence 6 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "原来是搞偷拍的！"
+msgstr "So you were just secretly taking photos of me without my permission!"
+
+#. Text for talk sentence 7 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "啊呀，别用这么贬义的词嘛，这叫“取材”！"
+msgstr "Ayaya, don't use such derogatory words. It's called \"gathering material\"!"
+
+#. Text for talk sentence 8 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "呃呃呃。"
+msgstr "Uhhh..."
+
+#. Text for talk sentence 9 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "<color=blue>（不过，说起来——她好像是一名记者来着？）</color>"
+msgstr "<color=blue>(Wait, now that I think about it... isn't she a reporter?)</color>"
+
+#. Text for talk sentence 10 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid ""
+"<color=blue>（也许能从她那里了解一些线索？比如异变发生时的各种事情？）</"
+"color>"
+msgstr "<color=blue>(Maybe I can gather some information from her? Like, about the beginning of the incident and such?)</color>"
+
+#. Text for talk sentence 11 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "那个，请问——"
+msgstr "Actually, can I ask—"
+
+#. Text for talk sentence 12 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "哦？请问是要订购我们的“文文。新闻”吗？"
+msgstr "Oho? Are you interested in subscribing to our \"Bunbunmaru Newspaper\"?"
+
+#. Text for talk sentence 13 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "……不是，我想向你了解一些——异变发生时的事情。就是三年前那段时间。"
+msgstr "...No, I wanted to ask you some things about... what happened when the incident occurred. Y'know, around three years ago."
+
+#. Text for talk sentence 14 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "三年前的事情啊，很可惜，新闻的“时效性”早就过了哦。"
+msgstr "Three years ago, was it? I'm sorry, but those news items have long lost their \"timeliness\"."
+
+#. Text for talk sentence 15 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "不不不，给我一点“旧闻”就可以。"
+msgstr "No, I'm not asking for \"new\" news. I'm asking for \"old\" news."
+
+#. Text for talk sentence 16 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "那好吧，我找找。"
+msgstr "I see, let me take a look..."
+
+#. Text for talk sentence 17 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "找着了！给你。"
+msgstr "Found it! Here you go."
+
+#. Text for talk sentence 18 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "呃，我看看——"
+msgstr "All right, let me see—"
+
+#. Text for talk sentence 19 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "！人类村庄的杀人案？"
+msgstr "! Murder in the Human Village?!"
+
+#. Text for talk sentence 20 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid ""
+"<color=blue>（在三年前的人类村庄，发生了一件匪夷所思的杀人案。）</color>"
+msgstr "<color=blue>(Three years ago, a bizarre murder case took place in the Human Village.)</color>"
+
+#. Text for talk sentence 21 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid ""
+"<color=blue>（多名被害者接连在光天化日，众目睽睽之下突然被杀死，现场的目击者"
+"没有一人目击到真正的凶手是谁。）</color>"
+msgstr "<color=blue>(Multiple victims were killed in broad daylight, but even with multiple witnesses, not a single one saw who the true killer was.)</color>"
+
+#. Text for talk sentence 22 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid ""
+"<color=blue>（那些目击者只看到了被害者致命部位受伤，随后倒地的惨象，这引起了"
+"大范围的恐慌。）</color>"
+msgstr "<color=blue>(The witnesses only saw the horrific scene of the victims suffering a fatal wound and collapsing, which sparked widespread panic.)</color>"
+
+#. Text for talk sentence 23 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid ""
+"<color=blue>（被杀死的五名被害者，以及一位幸存下来的受害者，全部都是伪装成人"
+"类居住在村庄里的妖怪。）</color>"
+msgstr "<color=blue>(The six victims, five of whom were killed and one of whom survived, were all youkai who lived in the Human Village disguised as humans.)</color>"
+
+#. Text for talk sentence 24 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid ""
+"<color=blue>（最后，有一名人类的尸体在运河中被发现，旁边找到了他亲自写下的遗"
+"书。）</color>"
+msgstr "<color=blue>(Eventually, a human corpse was found in the canal, alongside a suicide note he had written himself.)</color>"
+
+#. Text for talk sentence 25 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid ""
+"<color=blue>（在遗书的内容中，他承认了自己的罪行，以及自己对妖怪的憎恨与咒"
+"骂。）</color>"
+msgstr "<color=blue>(In the note, he confessed to his crimes and expressed his hatred and curses toward youkai.)</color>"
+
+#. Text for talk sentence 26 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "……匪夷所思啊。竟然还有这种事情。"
+msgstr "...Unbelievable. To think such a thing really happened."
+
+#. Text for talk sentence 27 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "哦，你原来对这种东西感兴趣啊！"
+msgstr "Oh, so you're interested in this type of news!"
+
+#. Text for talk sentence 28 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "作为赠品，我还可以告诉你当时大伙热议的一条话题哦。"
+msgstr "As a bonus, I can tell you about a hot topic everyone was buzzing about back then."
+
+#. Text for talk sentence 29 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "什么？"
+msgstr "What was it?"
+
+#. Text for talk sentence 30 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "看这个。"
+msgstr "Have a look at this."
+
+#. Text for talk sentence 31 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "<color=blue>（“雾之湖的幽灵”……？）</color>"
+msgstr "<color=blue>(\"The Ghost of Misty Lake\"...?)</color>"
+
+#. Text for talk sentence 32 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid ""
+"<color=blue>（有报告称，自己在雾之湖旁路过时，突然感觉自己被某种力量向湖中拉"
+"去。）</color>"
+msgstr "<color=blue>(According to a report, while passing by Misty Lake, someone suddenly felt themselves being pulled into the lake by some unknown force.)</color>"
+
+#. Text for talk sentence 33 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid ""
+"<color=blue>（报告者拼尽全力摆脱了力量的拉扯，之后便逃离了这里。）</color>"
+msgstr "<color=blue>(The witness exerted every ounce of strength to break free from the mysterious force and managed to escape.)</color>"
+
+#. Text for talk sentence 34 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid ""
+"<color=blue>（这种报告频繁出现，“雾之湖有幽灵”的传闻因此流行了起来。）</"
+"color>"
+msgstr "<color=blue>(As the frequency of these reports increased, rumors of \"The Ghost of Misty Lake\" began trending.)</color>"
+
+#. Text for talk sentence 35 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "<color=blue>（并且，雾之湖中居住的人鱼——若鹭姬也于同期失踪。）</color>"
+msgstr "<color=blue>(Additionally, the mermaid who lives in Misty Lake—Wakasagihime—also went missing at the same time.)</color>"
+
+#. Text for talk sentence 36 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid ""
+"<color=blue>（这可能是若鹭姬意外离世后，仍留于人间的怨灵吗？欲知后续，请订"
+"阅……呃。 ）</color>"
+msgstr "<color=blue>(Could the ghost be the vengeful spirit of Wakasagihime after she unexpectedly left the mortal realm? If you want to see the next part, please subscribe... dang it.)</color>"
+
+#. Text for talk sentence 37 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "这个怎么了？和异变有什么关系？"
+msgstr "What even is this? What does this have to do with the incident?"
+
+#. Text for talk sentence 38 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "没什么，只是觉得你可能会感兴趣而已！"
+msgstr "Absolutely nothing. I just thought you would be interested!"
+
+#. Text for talk sentence 39 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "请不要模仿推荐算法。"
+msgstr "Please don't imitate recommendation algorithms."
+
+#. Text for talk sentence 40 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid ""
+"可是，那起杀人案不也跟这些方块怪物的异变没什么关系嘛？史蒂夫先生看的可开心"
+"咯。"
+msgstr "But then, that serial murder case didn't have anything to do with the blocky-monster incident either, did it? You sure looked like you were quite interested in it, though~"
+
+#. Text for talk sentence 41 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "也、也是吧。"
+msgstr "Th-that may be true..."
+
+#. Text for talk sentence 42 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "<color=blue>（唉……还是什么线索都没有。）</color>"
+msgstr "<color=blue>(Sigh... still no leads.)</color>"
+
+#. Text for talk sentence 43 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "哦对了，如果您不介意，不妨订购我们后续的“文文。新闻”——"
+msgstr "Oh, and if you don't mind, why not read the next parts by subscribing to our \"Bunbunmaru Newspaper\"—"
+
+#. Text for talk sentence 44 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "不、不用了。"
+msgstr "No thanks."
+
+#. Text for talk sentence 45 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "啊呀啊呀，好吧。"
+msgstr "Ayaya, fine."
+
+#. Text for talk sentence 46 in talk group mountain_4_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_4_map"
+msgid "<color=blue>（一个一个的都掉钱眼里了……）</color>"
+msgstr "<color=blue>(These mountain youkai are all so greedy...)</color>"
+
+#. Archive name for talk group mountain_5
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第5天入场"
+msgstr "Mountain Day 5 Intro"
+
+#. Text for talk sentence 0 in talk group mountain_5's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_5"
+msgid "那台用于攻击克拉肯的激光武器怎么样了？"
+msgstr "How's that laser weapon you plan to use to attack the Kraken coming along?"
+
+#. Text for talk sentence 1 in talk group mountain_5's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_5"
+msgid "还在制造中！不过还需要一段时间。"
+msgstr "It's still in production! It'll take some time to be ready, though."
+
+#. Text for talk sentence 2 in talk group mountain_5's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_5"
+msgid "大概——5天左右？"
+msgstr "Maybe about... 5 days?"
+
+#. Text for talk sentence 3 in talk group mountain_5's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_5"
+msgid "其中有些材料是我从那位在山上的风神那边借来的，威力应该是没问题的！"
+msgstr "I borrowed some of the materials from the wind goddess on top of the mountain, so its power should be no problem!"
+
+#. Text for talk sentence 4 in talk group mountain_5's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_5"
+msgid "希望能管用吧。"
+msgstr "Let's hope it works."
+
+#. Archive name for talk group mountain_5_over
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第5天结束"
+msgstr "Mountain Day 5 Outro"
+
+#. Text for talk sentence 0 in talk group mountain_5_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_5_over"
+msgid "这是香蒲II型！可爱的猫咪！"
+msgstr "This is the CAT-TL MK-II! Cute, isn't it?"
+
+#. Text for talk sentence 1 in talk group mountain_5_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_5_over"
+msgid "不过它的可爱之下还藏着凶险，小心它尾部的尖刺！"
+msgstr "But behind its cuteness lies murderous intent; watch out for the spikes from its tail!"
+
+#. Text for talk sentence 2 in talk group mountain_5_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_5_over"
+msgid "它从尾部发射的尖刺可以自动追踪它的敌人！"
+msgstr "Those spikes will automatically home in on enemies!"
+
+#. Text for talk sentence 3 in talk group mountain_5_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_5_over"
+msgid "让它对你的敌人哈气吧！"
+msgstr "Let the cat hiss at your foes!"
+
+#. Archive name for talk group mountain_5_map
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第5天地图"
+msgstr "Mountain Day 5 Map"
+
+#. Text for talk sentence 0 in talk group mountain_5_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_5_map"
+msgid "我说邻居！她这儿的东西，价格确实不菲啊！"
+msgstr "I tell you, neighbor, the things she sells here certainly aren't cheap!"
+
+#. Text for talk sentence 1 in talk group mountain_5_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_5_map"
+msgid "那确实。"
+msgstr "Indeed."
+
+#. Text for talk sentence 2 in talk group mountain_5_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_5_map"
+msgid ""
+"虽然这里其实还是有很多又便宜又好用的东西的，河童们工作也很勤奋，我这次也算是"
+"大开了眼界。"
+msgstr "Although there are actually lots of cheap and useful things here, and the kappa work hard too, I guess this really opened my eyes."
+
+#. Text for talk sentence 3 in talk group mountain_5_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_5_map"
+msgid "但是，就是这样又勤奋又友善的朋友，他们的基地为什么那么破旧呢？"
+msgstr "But since there are such hard-working and friendly people here, why is their base so run-down?"
+
+#. Text for talk sentence 4 in talk group mountain_5_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_5_map"
+msgid "可能是因为懒得装修了吧！"
+msgstr "Maybe because they were too lazy to renovate it!"
+
+#. Text for talk sentence 5 in talk group mountain_5_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_5_map"
+msgid "还有，我刚从这里进了一些货物！回香霖堂看看吧！"
+msgstr "Also, I've just imported a bunch of new goods from here! Let's go back to Kourindou to take a look!"
+
+#. Text for talk sentence 6 in talk group mountain_5_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_5_map"
+msgid "至少回答一下我的问题吧……"
+msgstr "At least try to answer my questions..."
+
+#. Archive name for talk group kourindou_visit_mountain_2
+#: Talk meta file
+msgctxt "archive"
+msgid "访问香霖堂-妖怪之山"
+msgstr "Visit to Kourindou-Mountain"
+
+#. Text for talk sentence 0 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "啊，您这是？"
+msgstr "Ah, you are...?"
+
+#. Text for talk sentence 1 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "香霖堂里有人吗？"
+msgstr "Is there someone inside Kourindou?"
+
+#. Text for talk sentence 2 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "哦？"
+msgstr "Oh?"
+
+#. Text for talk sentence 3 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "啊，原来是那位——是“史莱姆”先生吧？"
+msgstr "Ah, you're that guy—\"Slime\", right?"
+
+#. Description for talk sentence 3 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "archive"
+msgid "（灵梦和朱鹭子登场）"
+msgstr "(Reimu and Tokiko enter)"
+
+#. Text for talk sentence 4 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "呃，我叫史蒂夫。"
+msgstr "Uh, it's Steve."
+
+#. Text for talk sentence 5 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "啊，抱歉。"
+msgstr "Oh, sorry."
+
+#. Text for talk sentence 6 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "我是博丽 灵梦，博丽神社的巫女，有的时候会负责解决这个幻想乡的异变。"
+msgstr "I am Reimu Hakurei, shrine maiden of the Hakurei Shrine, and sometimes responsible for resolving incidents in Gensokyo."
+
+#. Text for talk sentence 7 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "久闻大名了，没想到除了我们一行人之外还有其他能解决异变的能人义士。"
+msgstr "Your reputation precedes you; I never thought there would be other brave souls who can resolve incidents besides us."
+
+#. Text for talk sentence 8 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "博丽小姐这次前来，是为了——？"
+msgstr "Miss Hakurei, you're here to—?"
+
+#. Text for talk sentence 9 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "这个，我有个朋友拜托我一件事，请我帮她向这位朱鹭子赔个礼。"
+msgstr "About that, a friend asked me to run an errand for her. She wanted me to apologize to Tokiko on her behalf."
+
+#. Text for talk sentence 10 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "真是的……那家伙干嘛不自己来啊。"
+msgstr "Jeez... why wouldn't she do it herself?"
+
+#. Text for talk sentence 11 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "<color=blue>（朋友……？魔理沙小姐？）</color>"
+msgstr "<color=blue>(Friend...? Miss Marisa?)</color>"
+
+#. Text for talk sentence 12 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "这样啊，我明白了。"
+msgstr "Is that so... I understand."
+
+#. Text for talk sentence 13 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "说起来——博丽小姐，我一直都有一个疑问想问您。"
+msgstr "Actually—Miss Hakurei, I've always had a question I wanted to ask you."
+
+#. Text for talk sentence 14 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "博丽小姐是解决异变的巫女，为什么不去解决这场异变呢？"
+msgstr "You're a shrine maiden that resolves incidents, right? Why didn't you go resolve this one?"
+
+#. Text for talk sentence 15 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "喂，别把人说的好像是吃干饭的一样啊。"
+msgstr "Hey, don't make it sound like I'm not doing my job."
+
+#. Text for talk sentence 16 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid ""
+"别听某些人的流言就把我想得那么差劲，事关幻想乡的大事我还是不会坐视不管的。"
+msgstr "Don't think of me as some incompetent fool just because of some rumors. I would never just sit and watch when something that big is happening in Gensokyo."
+
+#. Text for talk sentence 17 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid ""
+"只不过，这次的这场异变实在是太特殊了，我在很久之前就已经出发尝试去解决了。"
+msgstr "It's just that this incident has been too extraordinary. I already tried to resolve this incident a long time ago."
+
+#. Text for talk sentence 18 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "然而我很快就发现，这场异变实在超出了我的能力范围。"
+msgstr "But I quickly realized that this incident was simply beyond my capabilities."
+
+#. Text for talk sentence 19 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid ""
+"后来大家至少也都能勉强维持在平安无事的状态，我也不知道该怎么解决，这件事就只"
+"能先这么算了。"
+msgstr "After a while, the people were able to maintain a status that was somewhat peaceful. I didn't know what to do to fix the situation, and the people could at least carry on with their lives, so I left this incident behind."
+
+#. Text for talk sentence 20 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "这样啊。"
+msgstr "I see."
+
+#. Text for talk sentence 21 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "啊，另外，我得提醒你一下。"
+msgstr "Oh, and also... I must warn you."
+
+#. Text for talk sentence 22 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "怎么了？"
+msgstr "What is it?"
+
+#. Text for talk sentence 23 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "小心一下最近到处出现的那个天邪鬼。"
+msgstr "Beware of the amanojaku that keeps showing up everywhere recently."
+
+#. Text for talk sentence 24 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "天邪鬼？你指的是正邪？"
+msgstr "Amanojaku? You mean Seija?"
+
+#. Text for talk sentence 25 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "对，就是那家伙。"
+msgstr "Yes, exactly her."
+
+#. Text for talk sentence 26 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid ""
+"这家伙不知道从哪里弄来了一些奇怪的星星一样的东西，又开始在幻想乡里捣乱。"
+msgstr "She somehow managed to get a weird star-shaped object from who knows where, and started causing trouble in Gensokyo again."
+
+#. Text for talk sentence 27 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid ""
+"虽然说她的实力和之前似乎没什么两样吧，不过既然她野心依旧，我也得担起提醒各位"
+"的责任。"
+msgstr "Even though her power doesn't seem too different from before, her heart still yearns for chaos, so I must bear the responsibility of warning everyone."
+
+#. Text for talk sentence 28 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "以后见到她了要小心。"
+msgstr "If you ever see her again, be careful."
+
+#. Text for talk sentence 29 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "呃，是。"
+msgstr "Uh, got it."
+
+#. Text for talk sentence 30 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid ""
+"<color=blue>（哎呀……果然还是在靠着从我身上带走的星之碎片到处捣乱啊。）</"
+"color>"
+msgstr "<color=blue>(Damn it... of course, she's using the starshards she took from me to cause trouble.)</color>"
+
+#. Text for talk sentence 31 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "我有事先走了，再见。"
+msgstr "Good, then I'll take my leave. Goodbye."
+
+#. Text for talk sentence 32 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "那么，新品上市！"
+msgstr "Alrighty then, it's time for some brand-new products!"
+
+#. Description for talk sentence 32 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "archive"
+msgid "（灵梦离开）"
+msgstr "(Reimu leaves)"
+
+#. Text for talk sentence 33 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "戴夫先生又要卖什么新东西了吗？"
+msgstr "What new stuff is Mr. Dave selling this time?"
+
+#. Text for talk sentence 34 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "来看看吧，我的邻居！这些可都是从河童那边进的货哦！"
+msgstr "Come take a look, my neighbor! These are all products imported from the kappa!"
+
+#. Text for talk sentence 35 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "……"
+msgstr "..."
+
+#. Text for talk sentence 36 in talk group kourindou_visit_mountain_2's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:kourindou_visit_mountain_2"
+msgid "唉……"
+msgstr "Sigh..."
+
+#. Archive name for talk group mountain_6
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第6天入场"
+msgstr "Mountain Day 6 Intro"
+
+#. Text for talk sentence 0 in talk group mountain_6's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6"
+msgid "诶？地震了！"
+msgstr "Oh? An earthquake!"
+
+#. Text for talk sentence 1 in talk group mountain_6's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6"
+msgid "啊？多少级？"
+msgstr "Huh? What magnitude?"
+
+#. Text for talk sentence 2 in talk group mountain_6's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6"
+msgid "啊，停了。好像也就4级左右。"
+msgstr "Ah, it stopped. Seems like it was only around magnitude 4."
+
+#. Text for talk sentence 3 in talk group mountain_6's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6"
+msgid "不过要小心，山上可能有落石！"
+msgstr "But be careful—there might be falling rocks on the mountain!"
+
+#. Text for talk sentence 4 in talk group mountain_6's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6"
+msgid "落石？啊！我有主意了！"
+msgstr "Falling rocks? Ah! I have an idea!"
+
+#. Text for talk sentence 5 in talk group mountain_6's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6"
+msgid "什么？"
+msgstr "What?"
+
+#. Text for talk sentence 6 in talk group mountain_6's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6"
+msgid "让你的敌人尝尝重力的滋味吧！"
+msgstr "Let your enemies get a taste of gravity!"
+
+#. Archive name for talk group mountain_6_over
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第6天结束"
+msgstr "Mountain Day 6 Outro"
+
+#. Text for talk sentence 0 in talk group mountain_6_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_over"
+msgid "这是寒冰发射器！"
+msgstr "This is the Freezenser!"
+
+#. Text for talk sentence 1 in talk group mountain_6_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_over"
+msgid "它会发射能让怪物减速的箭矢！"
+msgstr "It shoots arrows that can slow down monsters!"
+
+#. Text for talk sentence 2 in talk group mountain_6_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_over"
+msgid "冻你意思！"
+msgstr "Ice to meet you!"
+
+#. Archive name for talk group mountain_6_map
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第6天地图"
+msgstr "Mountain Day 6 Map"
+
+#. Text for talk sentence 0 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "嘿，这里要装个螺丝……"
+msgstr "Hm, I need to install a screw here..."
+
+#. Text for talk sentence 1 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "怎么样了，荷取？"
+msgstr "How's it going, Nitori?"
+
+#. Text for talk sentence 2 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "啊，史蒂夫先生！"
+msgstr "Ah, Mr. Steve!"
+
+#. Text for talk sentence 3 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "我们还在造着呢，今天史蒂夫先生也辛苦了！"
+msgstr "We're still doing our thing. You've been working hard today too, Mr. Steve!"
+
+#. Text for talk sentence 4 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "嗯……介意跟我讲讲你们河童的事情吗？"
+msgstr "Uhh... Would you mind telling me something about your people?"
+
+#. Text for talk sentence 5 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "啊，可以，您想了解点什么？"
+msgstr "Ah, sure. What would you like to know?"
+
+#. Text for talk sentence 6 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "说起来，我比较在意一件事情。你们的基地看起来——有点破？"
+msgstr "There's something I have been quite concerned about. Your base looks—a little run-down?"
+
+#. Description for talk sentence 6 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "archive"
+msgid "（视角切换到水下）"
+msgstr "(Perspective switches to underwater)"
+
+#. Text for talk sentence 7 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "啊，这件事啊……"
+msgstr "Ah, about that..."
+
+#. Text for talk sentence 8 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "怎么了？"
+msgstr "What's wrong?"
+
+#. Text for talk sentence 9 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "这件事，等附近没人了再说吧。现在说这些不太适合。"
+msgstr "Let's talk about it when no one's around. It's not the right time to discuss it now."
+
+#. Text for talk sentence 10 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "那——"
+msgstr "Well then—"
+
+#. Text for talk sentence 11 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "嗷嗷嗷嗷嗷嗷嗷嗷嗷嗷嗷嗷嗷——"
+msgstr "GRRRRAAAARRRRGH—!"
+
+#. Description for talk sentence 11 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "archive"
+msgid "（克拉肯突然出现并嚎叫）"
+msgstr "(The Kraken suddenly appears and shrieks)"
+
+#. Speaker Name for talk sentence 11 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "character.name"
+msgid "克拉肯"
+msgstr "The Kraken"
+
+#. Text for talk sentence 12 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "哇！！！"
+msgstr "Whoa!!!"
+
+#. Text for talk sentence 13 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "哇！！！快跑！！！！"
+msgstr "Wah!!! Run!!!!"
+
+#. Speaker Name for talk sentence 13 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "character.name"
+msgid "河童们"
+msgstr "The kappa"
+
+#. Text for talk sentence 14 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "史蒂夫先生！"
+msgstr "Mr. Steve!"
+
+#. Text for talk sentence 15 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "<color=blue>（该死！被抓住了！）</color>"
+msgstr "<color=blue>(Damn! I've been caught!)</color>"
+
+#. Description for talk sentence 15 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "archive"
+msgid "（克拉肯抓住了史蒂夫）"
+msgstr "(The Kraken grabs Steve)"
+
+#. Text for talk sentence 16 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "史蒂夫先生！！！"
+msgstr "Mr. Steve!!!"
+
+#. Text for talk sentence 17 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "放、放开我！"
+msgstr "L-let go of me!"
+
+#. Text for talk sentence 18 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "嗷嗷嗷嗷嗷嗷嗷嗷嗷——！！！"
+msgstr "GRAAAARGH—!!!"
+
+#. Text for talk sentence 19 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "不、不行，必须——"
+msgstr "N-no, I have to—"
+
+#. Text for talk sentence 20 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "可是，它还没有——"
+msgstr "But it's not finished—"
+
+#. Speaker Name for talk sentence 20 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "character.name"
+msgid "河童"
+msgstr "A kappa"
+
+#. Text for talk sentence 21 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "管不了那么多了！"
+msgstr "Who cares about all that anymore!"
+
+#. Text for talk sentence 22 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "史蒂夫先生，闭上眼睛！"
+msgstr "Mr. Steve, close your eyes!"
+
+#. Text for talk sentence 23 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "嗷嗷嗷嗷嗷嗷嗷嗷嗷嗷嗷嗷嗷！！！！！！！！！"
+msgstr "GRRRRAAAARRRRGH!!!!!!!!!"
+
+#. Description for talk sentence 23 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "archive"
+msgid "（荷取使用激光炮射击了克拉肯）"
+msgstr "(Nitori fires the laser cannon at the Kraken)"
+
+#. Text for talk sentence 24 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "哇啊啊啊啊啊啊！！！"
+msgstr "WAAAAH!!!"
+
+#. Text for talk sentence 25 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "<color=blue>（糟了！我不会游泳！）</color>"
+msgstr "<color=blue>(Oh no! I can't swim!)</color>"
+
+#. Description for talk sentence 25 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "archive"
+msgid "（史蒂夫掉进了河流里）"
+msgstr "(Steve falls into the river)"
+
+#. Text for talk sentence 26 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "救命！救、咳咳！救命！"
+msgstr "Help! Hel—cough cough! Help!"
+
+#. Text for talk sentence 28 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "咳咳咳咳！"
+msgstr "cough, cough, cough, cough..."
+
+#. Text for talk sentence 29 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "<color=blue>（不行！我正在被冲走！）</color>"
+msgstr "<color=blue>(No! I'm being swept away!)</color>"
+
+#. Text for talk sentence 30 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "救、救救我！快来人……"
+msgstr "S-save me! Someone, please..."
+
+#. Text for talk sentence 31 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid ""
+"<color=blue>（湍急的水流正在把我吞噬，我离最初的地方越来越远。）</color>"
+msgstr "<color=blue>(The rushing current swallowed me whole, and dragged me further and further from where I first fell in.)</color>"
+
+#. Text for talk sentence 32 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "<color=blue>（无论我怎么挣扎，也无法逃离这狂嚎的深渊。）</color>"
+msgstr "<color=blue>(No matter how I struggled, I couldn't escape the fate of being consumed by this howling abyss.)</color>"
+
+#. Text for talk sentence 33 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "<color=blue>（而我已经失去了我所有的力气，在水中下沉着。）</color>"
+msgstr "<color=blue>(Having lost all my strength, I sank in the water.)</color>"
+
+#. Text for talk sentence 34 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "救……命……"
+msgstr "Save... me..."
+
+#. Text for talk sentence 35 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "救……"
+msgstr "Save..."
+
+#. Text for talk sentence 36 in talk group mountain_6_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "……"
+msgstr "..."
+
+#. Archive text for talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "archive"
+msgid "沉默。"
+msgstr "Silence."
+
+#. Text for talk sentence 0 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "是的，我一直都是个怪胎。"
+msgstr "Yes, I have always been a freak."
+
+#. Text for talk sentence 1 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "别人总是用异样的眼光看着我，不敢和我接近……"
+msgstr "Others always looked at me with strange eyes and didn't dare come near me..."
+
+#. Text for talk sentence 2 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid ""
+"我就这么被排斥着、歧视着，我在这里从来没有过幸福，只有痛苦在我心中回荡。"
+msgstr "I was rejected and discriminated against because of this. I never found happiness here, only the pain echoing in my heart."
+
+#. Text for talk sentence 3 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "我没有朋友，一个也没有……我好孤独……"
+msgstr "I have no friends, not a single one... I'm so lonely..."
+
+#. Text for talk sentence 4 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "没有任何人愿意听我说话，没有任何人能够理解我……"
+msgstr "No one is willing to listen to me, no one can understand me..."
+
+#. Text for talk sentence 5 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "没错，这种感觉就好像……在深海中，下沉。向着黑暗，下沉……"
+msgstr "Yeah, this feeling is like... sinking—in the deep sea. Sinking—toward the darkness..."
+
+#. Text for talk sentence 7 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "我何尝又不是呢？"
+msgstr "Aren't I the same?"
+
+#. Text for talk sentence 8 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid ""
+"我来到这里的第一天，所有人都害怕我。他们尖叫着喊来守卫，要把我驱逐出这里……"
+msgstr "Yes, on my first day here, everyone was afraid of me. They screamed for the guards to drive me out..."
+
+#. Text for talk sentence 9 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid ""
+"但是，现在我已经习惯了这样的生活了。他们怎么看我是他们的事，我们只要做好自"
+"己。"
+msgstr "But, I've already gotten used to this kind of life. How they see me is their business. We just need to take care of ourselves."
+
+#. Text for talk sentence 10 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "别再哭了，我愿意做你的朋友。"
+msgstr "Stop crying, I'm willing to be your friend."
+
+#. Text for talk sentence 11 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "我们同病相怜，既然如此，我们为何不能成为朋友呢？"
+msgstr "We share the same plight. Since that's the case, why can't we become friends?"
+
+#. Text for talk sentence 12 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "如果你想的话，我可以陪你一起走下去。"
+msgstr "If you so desire, I can walk with you through it all."
+
+#. Text for talk sentence 13 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "朋友，加油活下去吧。"
+msgstr "Friend, stay strong and keep on living."
+
+#. Description for talk sentence 14 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "archive"
+msgid "（停顿）"
+msgstr "(Pause)"
+
+#. Text for talk sentence 15 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "父亲……？"
+msgstr "Father...?"
+
+#. Text for talk sentence 16 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "史……蒂夫……"
+msgstr "Ste...ve..."
+
+#. Text for talk sentence 17 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "父亲，您没事吧！"
+msgstr "Father, are you all right?!"
+
+#. Text for talk sentence 18 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "我的病好重……好难受……"
+msgstr "I feel so sick... so awful..."
+
+#. Text for talk sentence 19 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "父亲！我这就给您治病！"
+msgstr "Father! I'll treat you right away!"
+
+#. Text for talk sentence 20 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "快！药呢！"
+msgstr "Quick! Where's the medicine?!"
+
+#. Text for talk sentence 21 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "您的余额不足。"
+msgstr "Your balance is insufficient."
+
+#. Speaker Name for talk sentence 21 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "character.name"
+msgid "机器"
+msgstr "Machine"
+
+#. Text for talk sentence 22 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "！！！骗人的吧！"
+msgstr "!!! You've got to be kidding me!"
+
+#. Text for talk sentence 24 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid ""
+"您的余额不足。\n"
+"您的余额不足。"
+msgstr "Your balance is insufficient.\nYour balance is insufficient."
+
+#. Text for talk sentence 25 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid ""
+"<color=red>您  的  余  额  不  足。</color>\n"
+"<color=red>您  的  余  额  不  足。</color>\n"
+"<color=red>您  的  余  额  不  足。</color>\n"
+"<color=red>您  的  余  额  不  足。</color>"
+msgstr "<color=red>YOUR BALANCE IS INSUFFICIENT.\nYOUR BALANCE IS INSUFFICIENT.\nYOUR BALANCE IS INSUFFICIENT.\nYOUR BALANCE IS INSUFFICIENT.</color>"
+
+#. Text for talk sentence 27 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "父亲！父亲！"
+msgstr "Father! Father!"
+
+#. Text for talk sentence 28 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "父亲！求求你！！！"
+msgstr "Father! Please!!!"
+
+#. Text for talk sentence 29 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "不要离开我！！！！"
+msgstr "Don't leave me!!!!"
+
+#. Text for talk sentence 30 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "史蒂夫！"
+msgstr "Steve!"
+
+#. Text for talk sentence 31 in talk group mountain_6_map's section 1
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "这只是一场噩梦，快醒来！"
+msgstr "This is just a nightmare. Wake up!"
+
+#. Archive text for talk group mountain_6_map's section 2
+#: Talk meta file
+msgctxt "archive"
+msgid "史蒂夫醒了过来。"
+msgstr "Steve woke up."
+
+#. Text for talk sentence 0 in talk group mountain_6_map's section 2
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "！！！"
+msgstr "!!!"
+
+#. Text for talk sentence 2 in talk group mountain_6_map's section 2
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "这里是……哪儿？"
+msgstr "Where... am I?"
+
+#. Text for talk sentence 3 in talk group mountain_6_map's section 2
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "我在一片湖旁边？"
+msgstr "I'm by a lake?"
+
+#. Text for talk sentence 4 in talk group mountain_6_map's section 2
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "我还活着吗？"
+msgstr "Am I still alive?"
+
+#. Text for talk sentence 6 in talk group mountain_6_map's section 2
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "应该是还活着吧。"
+msgstr "I guess I'm still alive."
+
+#. Text for talk sentence 7 in talk group mountain_6_map's section 2
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "荷取？戴夫？你们在吗？"
+msgstr "Nitori? Dave? Are you there?"
+
+#. Text for talk sentence 9 in talk group mountain_6_map's section 2
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "这里雾好大，难道这里就是雾之湖？"
+msgstr "The fog here is so thick. Could this be Misty Lake?"
+
+#. Text for talk sentence 11 in talk group mountain_6_map's section 2
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "我记得我沉到了水底下的，可我现在却在岸上。"
+msgstr "I remember sinking to the bottom of the water, but now I'm on the shore."
+
+#. Text for talk sentence 12 in talk group mountain_6_map's section 2
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "是有人救了我吗？"
+msgstr "Did someone save me?"
+
+#. Text for talk sentence 13 in talk group mountain_6_map's section 2
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "说起雾之湖，总该不会是那个幽灵救了我吧……"
+msgstr "Speaking of Misty Lake, don't tell me it was that ghost who saved me..."
+
+#. Text for talk sentence 14 in talk group mountain_6_map's section 2
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "雾太大了，先不要到处乱走了，还是等荷取他们来找我吧。"
+msgstr "The fog is too thick. I'd better not wander around for now. I'll wait for Nitori and the others to find me."
+
+#. Text for talk sentence 15 in talk group mountain_6_map's section 2
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid ""
+"<color=blue>（之后我在这里大约待了十几分钟，我才隐隐约约地听到了他们的声"
+"音。）</color>"
+msgstr "<color=blue>(After that, I stayed here for about ten minutes before I vaguely heard their voices.)</color>"
+
+#. Text for talk sentence 17 in talk group mountain_6_map's section 2
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "我在这里！"
+msgstr "I'm here!"
+
+#. Text for talk sentence 18 in talk group mountain_6_map's section 2
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "太好了，史蒂夫先生……您没事。"
+msgstr "That's great, Mr. Steve... You're all right."
+
+#. Description for talk sentence 18 in talk group mountain_6_map's section 2
+#: Talk meta file
+msgctxt "archive"
+msgid "（荷取和村民入场）"
+msgstr "(Nitori and Villager enter)"
+
+#. Text for talk sentence 19 in talk group mountain_6_map's section 2
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "邻居！你看来还真是命大啊！"
+msgstr "Neighbor! Looks like you really are hard to kill!"
+
+#. Text for talk sentence 20 in talk group mountain_6_map's section 2
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "我本来以为自己死定了……但是不知道是谁救了我。"
+msgstr "I thought I was done for... but I don't know who saved me."
+
+#. Text for talk sentence 21 in talk group mountain_6_map's section 2
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "奇怪的是，我醒来之后就发现自己在岸上了，周围一个人都没有。"
+msgstr "Oddly enough, I woke up to find myself on the shore, completely alone."
+
+#. Text for talk sentence 22 in talk group mountain_6_map's section 2
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "这样啊……好奇怪。"
+msgstr "I see... How strange."
+
+#. Text for talk sentence 23 in talk group mountain_6_map's section 2
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_6_map"
+msgid "好了，邻居，先回妖怪之山再说吧！"
+msgstr "All right, neighbor, let's go back to Youkai Mountain first!"
+
+#. Archive name for talk group mountain_7
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第7天入场"
+msgstr "Mountain Day 7 Intro"
+
+#. Text for talk sentence 0 in talk group mountain_7's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7"
+msgid "话说，克拉肯怎么样了？"
+msgstr "By the way, how's the Kraken?"
+
+#. Text for talk sentence 1 in talk group mountain_7's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7"
+msgid "那个怪物啊，呃——"
+msgstr "That monster, uhh—"
+
+#. Text for talk sentence 2 in talk group mountain_7's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7"
+msgid ""
+"为了救您，我启动了那台武器，把它暂时打跑了。至少它最近应该是不会卷土重来了……"
+msgstr "To save you, I activated that weapon and temporarily drove it away. At least it shouldn't be coming back anytime soon..."
+
+#. Text for talk sentence 3 in talk group mountain_7's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7"
+msgid "那台武器呢？"
+msgstr "What about that weapon?"
+
+#. Text for talk sentence 4 in talk group mountain_7's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7"
+msgid "呃——它坏了。"
+msgstr "Uhh—it's broken."
+
+#. Text for talk sentence 5 in talk group mountain_7's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7"
+msgid "……"
+msgstr "..."
+
+#. Text for talk sentence 6 in talk group mountain_7's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7"
+msgid "换个话题吧。今天那些怪物——"
+msgstr "Let's change the subject. Today's monsters—"
+
+#. Text for talk sentence 7 in talk group mountain_7's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7"
+msgid "……这么弱？"
+msgstr "...are this weak?"
+
+#. Text for talk sentence 8 in talk group mountain_7's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7"
+msgid "等等，情况似乎有些不对劲！但我说不上来是什么原因……"
+msgstr "Hang on, something seems off! But I can't quite put my finger on it..."
+
+#. Text for talk sentence 9 in talk group mountain_7's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7"
+msgid "史蒂夫先生，还请您不要放松警惕！"
+msgstr "Mr. Steve, please don't let your guard down!"
+
+#. Archive name for talk group mountain_7_over
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第7天结束"
+msgstr "Mountain Day 7 Outro"
+
+#. Text for talk sentence 0 in talk group mountain_7_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_over"
+msgid "啊！这个是我们河童的得意之作！"
+msgstr "Ah! This is one of our proudest creations!"
+
+#. Text for talk sentence 1 in talk group mountain_7_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_over"
+msgid "这是自动兽夹！可以放在陆地上也可以放在水上！"
+msgstr "This is the Autotrap! It can be placed on land or on water!"
+
+#. Text for talk sentence 2 in talk group mountain_7_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_over"
+msgid "一旦有怪物踩到它，它就会死死地夹住怪物，持续攻击它！"
+msgstr "Once a monster steps on it, it will clamp tightly onto the monster and continuously attack it!"
+
+#. Text for talk sentence 3 in talk group mountain_7_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_over"
+msgid "并且，这种款式还是可复用性的！"
+msgstr "Additionally, this model is reusable!"
+
+#. Text for talk sentence 4 in talk group mountain_7_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_over"
+msgid "史蒂夫先生，请好好利用吧！"
+msgstr "Please put it to good use, Mr. Steve!"
+
+#. Archive name for talk group mountain_7_map
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第7天地图"
+msgstr "Mountain Day 7 Map"
+
+#. Text for talk sentence 0 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "……"
+msgstr "..."
+
+#. Text for talk sentence 1 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "史蒂夫先生居然有着这种经历吗……"
+msgstr "Mr. Steve actually had that kind of experience..."
+
+#. Text for talk sentence 2 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "父亲重病，经济拮据，这种感觉，实在是——"
+msgstr "Your father was seriously ill, and money was tight. That feeling, it must've been—"
+
+#. Text for talk sentence 3 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid ""
+"是啊。虽然这已经是很久的过去了，不过直到今天，这段记忆依然在持续地折磨着我。"
+msgstr "Yes. Although that was a long time ago, even today, this memory still torments me continuously."
+
+#. Text for talk sentence 4 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "对不起……之前似乎和您提了太多不合适的事情了。"
+msgstr "I'm sorry... Earlier I seem to have brought up too many inappropriate things."
+
+#. Text for talk sentence 5 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "没关系的，过去的事就让他过去吧。"
+msgstr "It's fine. Let bygones be bygones."
+
+#. Text for talk sentence 6 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "之前史蒂夫先生，对我问过一个问题，是吧？"
+msgstr "Mr. Steve, you asked me a question earlier, right?"
+
+#. Text for talk sentence 7 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "关于——我们的基地如此破败的原因。"
+msgstr "About—the reason our base is so dilapidated."
+
+#. Text for talk sentence 8 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "现在也许该和您说明一下了。"
+msgstr "Now perhaps it's time to explain it to you."
+
+#. Text for talk sentence 9 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "请讲。"
+msgstr "Please go ahead."
+
+#. Text for talk sentence 10 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid ""
+"我们河童一直是以科技和创新为生的。但是近些年来，我们的科技似乎已经达到了某种"
+"瓶颈。"
+msgstr "We kappa have always lived by technology and innovation. But in recent years, our technology seems to have reached some kind of bottleneck."
+
+#. Text for talk sentence 11 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid ""
+"大家都在因为发明问题而苦恼，河童间的氛围因此开始变得有些让人喘不过气来。"
+msgstr "Everyone was struggling to come up with new inventions, and the atmosphere among the kappa was becoming increasingly stifling."
+
+#. Text for talk sentence 12 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "到了三年前的那个时候，异变发生了，甚至还产生了克拉肯这样的巨大怪物……"
+msgstr "Then, three years ago, the incident occurred, and even a gigantic monster like the Kraken appeared..."
+
+#. Text for talk sentence 13 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "不管是经济上还是人员上，我们都失去了太多了。"
+msgstr "We've lost too much, both financially and in terms of lives."
+
+#. Text for talk sentence 14 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "因此我们只能被迫变得“勤劳”，变得“更加贪财”，却连修理基地的钱都赚不到。"
+msgstr "So we were forced to become \"hardworking\", to become \"even greedier\", yet we couldn't even earn enough money to repair the base."
+
+#. Text for talk sentence 15 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "这就是史蒂夫先生想要的答案了。"
+msgstr "That answers your question, Mr. Steve."
+
+#. Text for talk sentence 17 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "史蒂夫先生……？"
+msgstr "Mr. Steve...?"
+
+#. Text for talk sentence 18 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "荷取，这些宝石，请你收下吧。"
+msgstr "Nitori, please accept these gems."
+
+#. Text for talk sentence 19 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "史蒂夫先生，您这是在做什么！"
+msgstr "Mr. Steve, what are you doing?!"
+
+#. Text for talk sentence 20 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "我不想再看到有人因为金钱而陷入苦难，请收下吧。"
+msgstr "I don't want to see anyone suffer because of money again. Please take them."
+
+#. Text for talk sentence 21 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "请您不要这样！"
+msgstr "Please don't do this!"
+
+#. Text for talk sentence 23 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "您可能误会我们了。"
+msgstr "You may have misunderstood us."
+
+#. Text for talk sentence 24 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "是的，大家都说我们河童贪财，我们也确实这样。"
+msgstr "Yes, everyone says we kappa are greedy, and we indeed are."
+
+#. Text for talk sentence 25 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid ""
+"但是，我们希望的是靠自己的双手创造出财富，而不是靠他人的施舍，这是我们河童的"
+"底线。"
+msgstr "But what we want is to create wealth with our own hands, not through the charity of others. This is our bottom line as kappa."
+
+#. Text for talk sentence 26 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "靠别人的施舍来获得财富，这是一种耻辱。"
+msgstr "Relying on others' charity to obtain wealth is shameful."
+
+#. Text for talk sentence 27 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "所以，如果史蒂夫先生执意要把这些宝石交给我，请至少让我帮您做点什么！"
+msgstr "So, if Mr. Steve insists on giving me these gems, then at least let me do something for you!"
+
+#. Text for talk sentence 29 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "对了！这样怎么样？"
+msgstr "Oh right! How about this?"
+
+#. Text for talk sentence 30 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "史蒂夫先生的义肢……已经这么锈了。"
+msgstr "Mr. Steve's prosthetic... has already become so rusty."
+
+#. Text for talk sentence 31 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "这个，确实。"
+msgstr "That's... true."
+
+#. Text for talk sentence 32 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "这样吧，我亲自帮史蒂夫先生做一个吧。新的义肢。"
+msgstr "Tell you what—I'll personally make one for you—a new prosthetic."
+
+#. Text for talk sentence 33 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "诶？你帮我——？"
+msgstr "Hm? You'll make one for me—?"
+
+#. Text for talk sentence 34 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "嗯，就当是为了报答史蒂夫先生的恩情吧。"
+msgstr "Yeah, just consider it as repaying Mr. Steve's kindness."
+
+#. Text for talk sentence 36 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "这样真的可以吗？"
+msgstr "Is this really okay?"
+
+#. Text for talk sentence 37 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "对于我们河童来说，做这种东西简直就是小菜一碟！"
+msgstr "For us kappa, making this kind of thing is a piece of cake!"
+
+#. Text for talk sentence 38 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "好，那我可要用这些宝石，从你那边“买”点东西了。"
+msgstr "Okay, then I'll use these gems to \"buy\" something from you."
+
+#. Text for talk sentence 39 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "只是价钱会很贵的哦。"
+msgstr "It's just that it'll be very expensive."
+
+#. Text for talk sentence 40 in talk group mountain_7_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_7_map"
+msgid "哈，贵也值了！"
+msgstr "Ha, even if it's expensive, it's worth it!"
+
+#. Archive name for talk group mountain_8
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第8天入场"
+msgstr "Mountain Day 8 Intro"
+
+#. Text for talk sentence 0 in talk group mountain_8's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8"
+msgid "对了，我把那个东西拿回来了。"
+msgstr "By the way, I brought that thing back."
+
+#. Text for talk sentence 1 in talk group mountain_8's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8"
+msgid "基地深处的钥匙。"
+msgstr "The key to the depths of the base."
+
+#. Text for talk sentence 2 in talk group mountain_8's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8"
+msgid "哦？你拿回来了？"
+msgstr "Oh? You finally retrieved it?"
+
+#. Text for talk sentence 3 in talk group mountain_8's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8"
+msgid "嗯，就在克拉肯被轰击之后，它就把这把钥匙扔了回来。"
+msgstr "Yes. Right after the Kraken was blasted, it threw this key back."
+
+#. Text for talk sentence 4 in talk group mountain_8's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8"
+msgid "之前就答应您的，一定要带您去那个被封印的房间。"
+msgstr "As I promised, I'll take you to that sealed room."
+
+#. Text for talk sentence 5 in talk group mountain_8's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8"
+msgid "那么，在这场战斗之后，就务必让我带您去吧！"
+msgstr "So after this battle, please let me take you there!"
+
+#. Archive name for talk group mountain_8_over
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第8天结束"
+msgstr "Mountain Day 8 Outro"
+
+#. Text for talk sentence 0 in talk group mountain_8_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_over"
+msgid "嘿！这是我们河童常用的炸药！"
+msgstr "Hey! This is an explosive commonly used by us kappa!"
+
+#. Text for talk sentence 1 in talk group mountain_8_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_over"
+msgid "它叫套娃TNT，可以放置在陆地上或者水上！"
+msgstr "It's called the Nesting TNT, and you can place it on land or water!"
+
+#. Text for talk sentence 2 in talk group mountain_8_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_over"
+msgid "虽然它每次爆炸的威力比较弱，但是在爆炸后还会给你在其他位置放置的机会！"
+msgstr "Although the power of each explosion is relatively weak, it still gives you a chance to place it in another location after exploding!"
+
+#. Text for talk sentence 3 in talk group mountain_8_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_over"
+msgid "一共可以爆炸三次，适合清理一些脆弱的障碍！"
+msgstr "It can explode a total of three times, making it suitable for clearing some fragile obstacles!"
+
+#. Text for talk sentence 4 in talk group mountain_8_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_over"
+msgid "也请您务必试一试！"
+msgstr "Please be sure to give it a try!"
+
+#. Archive name for talk group mountain_8_map
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第8天地图"
+msgstr "Mountain Day 8 Map"
+
+#. Text for talk sentence 0 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "战斗结束了，按照约定，我现在可以带史蒂夫先生您去那个房间了。"
+msgstr "The battle is over. As promised, I can now take you to that room, Mr. Steve."
+
+#. Text for talk sentence 1 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "……"
+msgstr "..."
+
+#. Text for talk sentence 2 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "打开了，进去看看吧。"
+msgstr "It's open. Go in and take a look."
+
+#. Text for talk sentence 3 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "好黑啊。"
+msgstr "It's so dark."
+
+#. Description for talk sentence 3 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "archive"
+msgid "（史蒂夫和荷取进入了被封印的房间）"
+msgstr "(Steve and Nitori enter the sealed room)"
+
+#. Text for talk sentence 4 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid ""
+"是这样的。自从爆炸之后，这个房间已经很久没有人来过了。我来打一下手电筒。"
+msgstr "That's how it is. Since the explosion, no one has come to this room for a long time. Let me turn on a flashlight."
+
+#. Text for talk sentence 5 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "这里能看到一些散落一地的机器零件。这是当年荷取小姐制造的机器上的吗？"
+msgstr "I can see some machinery parts scattered all over the floor. Are these from the machine you made back then?"
+
+#. Text for talk sentence 6 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "应该是吧，我好像有点印象。"
+msgstr "I think so. I seem to have some memories of it."
+
+#. Text for talk sentence 7 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "这场爆炸在地上留了个大坑啊……"
+msgstr "This explosion left a big crater in the ground..."
+
+#. Text for talk sentence 8 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid ""
+"<color=blue>（不过话说回来，辉针城都能听到巨响，那这爆炸范围——其实好像也没想"
+"象中那么大？）</color>"
+msgstr "<color=blue>(Then again, the loud noise could be heard even at the Shining Needle Castle, so the blast radius—doesn't actually seem as big as I imagined?)</color>"
+
+#. Text for talk sentence 9 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "说起来，荷取小姐当时应该就在这个房间里？"
+msgstr "Come to think of it, Miss Nitori, weren't you in this room at the time?"
+
+#. Text for talk sentence 10 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "您没有被爆炸波及吗？"
+msgstr "Were you affected by the explosion?"
+
+#. Text for talk sentence 11 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "实际上，有一点吧。"
+msgstr "Actually, a little."
+
+#. Text for talk sentence 12 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "不过我当时为了保险起见穿着安全服装，应该是没受到什么严重的伤。"
+msgstr "But to be safe, I was wearing protective gear at the time, so I probably didn't sustain any serious injuries."
+
+#. Text for talk sentence 13 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "……？"
+msgstr "...?"
+
+#. Text for talk sentence 14 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "刚才似乎有什么东西闪了一下？"
+msgstr "Did I see something flash just now?"
+
+#. Text for talk sentence 15 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "这是什么？"
+msgstr "What is this?"
+
+#. Text for talk sentence 16 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "一片墨绿色的碎片？而且——好像很圆？"
+msgstr "A dark green fragment? And—it seems very round?"
+
+#. Description for talk sentence 16 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "archive"
+msgid "（史蒂夫拿起了一个墨绿色的碎片）"
+msgstr "(Steve picks up a dark green fragment)"
+
+#. Text for talk sentence 17 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "这个东西是？"
+msgstr "What is this thing?"
+
+#. Text for talk sentence 18 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "等等，这个东西是——末影珍珠？"
+msgstr "Wait, this thing is—an Ender Pearl?"
+
+#. Text for talk sentence 19 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "这个东西怎么会出现在这里？！"
+msgstr "How did this thing show up here?!"
+
+#. Text for talk sentence 20 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "怎么了，史蒂夫？"
+msgstr "What's wrong, Steve?"
+
+#. Text for talk sentence 21 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "这是末影珍珠，是一种拥有传送魔力的东西，并且也和某个特殊的维度有关。"
+msgstr "This is an Ender Pearl, a thing with teleportation magic, and it's also related to a certain special dimension."
+
+#. Text for talk sentence 22 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "但是，这个东西是来自于我们世界的啊，怎么会在这里呢！"
+msgstr "However, this thing comes from our world. How did it end up here?!"
+
+#. Text for talk sentence 23 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "！珍、珍珠？"
+msgstr "! A p-pearl?"
+
+#. Text for talk sentence 24 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "我好像有点印象……"
+msgstr "I think I vaguely remember it..."
+
+#. Text for talk sentence 25 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "怎么？"
+msgstr "What is it?"
+
+#. Text for talk sentence 26 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "我有点想起来了。"
+msgstr "I'm starting to remember."
+
+#. Text for talk sentence 27 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid ""
+"在三年前，爆炸发生之前的前些时间，我在山上捡到了一颗奇怪的墨绿色的珍珠。"
+msgstr "Three years ago, some time before the explosion happened, I found a strange dark green pearl on the mountain."
+
+#. Text for talk sentence 28 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "我之前从来没见过这种东西，而且似乎还散发着神奇的魔力。"
+msgstr "I had never seen this kind of thing before, and it even seemed to emit magical power."
+
+#. Text for talk sentence 29 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "这东西引起了我们很大的兴趣，于是就在这个房间里对它进行了研究。"
+msgstr "This thing aroused great interest in us, so we studied it in this room."
+
+#. Text for talk sentence 30 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid ""
+"我们的研究取得了不少成果，当时我们发现，这种东西甚至还可以用于在不同的世界之"
+"间穿梭。"
+msgstr "Our research achieved quite a few results. At the time, we discovered that this thing could even be used to travel between different worlds."
+
+#. Text for talk sentence 31 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid ""
+"于是我们以它为核心制造了一台测试用的机器——应该就是这个房间里的那些零件的主"
+"人。"
+msgstr "So we used it as the core to build a prototype machine. I believe these scattered parts in this room are what's left of it."
+
+#. Text for talk sentence 32 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "然后、然后……呃……"
+msgstr "Then, then... uh..."
+
+#. Text for talk sentence 33 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "我只记得我启动了机器，然后、然后……"
+msgstr "I only remember starting the machine, and then, then..."
+
+#. Text for talk sentence 34 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "然后就爆炸了。"
+msgstr "Then it exploded."
+
+#. Text for talk sentence 35 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "你想不起来了吗？"
+msgstr "You can't remember anything more?"
+
+#. Text for talk sentence 36 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "是。当时的记忆不知道为什么非常模糊。"
+msgstr "Yes. For some reason, my memory of that time is very blurry."
+
+#. Text for talk sentence 37 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "但是我仍然记得一件事情——那台机器本不应该爆炸的。"
+msgstr "But I am sure about one thing—that machine was not supposed to explode."
+
+#. Text for talk sentence 38 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid ""
+"我们在处理这种实验性机器的时候是慎之又慎的，经过多方面的检查之后，我们最后确"
+"定这台机器<b>绝对不可能</b>发生意外情况。"
+msgstr "We were extremely cautious when handling this sort of experimental machine. After multiple inspections, we finally determined that this machine <b>absolutely</b> could not malfunction."
+
+#. Text for talk sentence 39 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "甚至我自己也亲眼确认了很多遍，可是最后还是……"
+msgstr "I even verified it myself many times, but in the end..."
+
+#. Text for talk sentence 40 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "奇怪……如此精密的检查，竟然还是发生了意外？"
+msgstr "Strange... even with such meticulous inspections, an accident still happened?"
+
+#. Text for talk sentence 42 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid ""
+"<color=blue>（我们在这里又进行了很多调查，但是并没有什么其他让我们在意的地"
+"方。）</color>"
+msgstr "<color=blue>(We conducted many more investigations here, but there was nothing else that caught our attention.)</color>"
+
+#. Text for talk sentence 43 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid ""
+"<color=blue>（最后我们一起离开了这个房间。只不过，荷取小姐似乎看起来有些不对"
+"劲。）</color>"
+msgstr "<color=blue>(In the end, we left the room together. However, Miss Nitori appeared a bit off.)</color>"
+
+#. Text for talk sentence 44 in talk group mountain_8_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_8_map"
+msgid "<color=blue>（那种神色，似乎是某种——不安，以及恐惧？）</color>"
+msgstr "<color=blue>(That expression seemed to show... fear and uneasiness?)</color>"
+
+#. Archive name for talk group mountain_9
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第9天入场"
+msgstr "Mountain Day 9 Intro"
+
+#. Text for talk sentence 0 in talk group mountain_9's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9"
+msgid "哇！那边居然有一台机甲开过来了！"
+msgstr "Wow! There's a mech coming this way!"
+
+#. Text for talk sentence 1 in talk group mountain_9's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9"
+msgid "啥？！"
+msgstr "What?!"
+
+#. Text for talk sentence 2 in talk group mountain_9's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9"
+msgid "那台机甲看起来十分坚硬，甚至还是水中作业用的型号！"
+msgstr "That mech looks extremely sturdy, and it's even a model for underwater operations!"
+
+#. Text for talk sentence 3 in talk group mountain_9's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9"
+msgid "一定要小心那个大家伙！"
+msgstr "Be careful of that big guy!"
+
+#. Archive name for talk group mountain_9_over
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第9天结束"
+msgstr "Mountain Day 9 Outro"
+
+#. Text for talk sentence 0 in talk group mountain_9_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_over"
+msgid "哇！你要找我借钱吗？"
+msgstr "Wow! Are you looking to borrow money from me?"
+
+#. Text for talk sentence 1 in talk group mountain_9_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_over"
+msgid "这是借贷告示牌，你放下它之后，它会立即借给你两个星之碎片！"
+msgstr "This is the Loan Sign. After you place it, it will immediately lend you two starshards!"
+
+#. Text for talk sentence 2 in talk group mountain_9_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_over"
+msgid "但是，如果你一直没有还款，那么它会让一些坚不可摧的怪物找上门来！"
+msgstr "But if you never repay it, it will send indestructible monsters after you!"
+
+#. Text for talk sentence 3 in talk group mountain_9_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_over"
+msgid "如果你直接把它破坏掉，那么就会生成一大群那种怪物！"
+msgstr "If you directly destroy it, then a large group of those monsters will spawn!"
+
+#. Text for talk sentence 4 in talk group mountain_9_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_over"
+msgid "要么还钱，要么偿命！"
+msgstr "Pay back your debt, or pay with your life!"
+
+#. Archive name for talk group mountain_9_map
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第9天地图"
+msgstr "Mountain Day 9 Map"
+
+#. Text for talk sentence 0 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "史蒂夫……"
+msgstr "Steve..."
+
+#. Text for talk sentence 1 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "荷取？怎么了？"
+msgstr "Nitori? What's wrong?"
+
+#. Text for talk sentence 2 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "我想再和您谈谈，关于三年前的机器的事情。"
+msgstr "I want to talk to you again about the machine from three years ago."
+
+#. Text for talk sentence 3 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "不知道为什么，我对于这件事，一直有着奇怪的印象。"
+msgstr "For some reason, I've always had strange impressions about this matter."
+
+#. Text for talk sentence 4 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "怎么了？"
+msgstr "What's wrong?"
+
+#. Text for talk sentence 5 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "当时到底发生了什么，才导致机器的爆炸，我，我……"
+msgstr "What exactly happened back then to cause the machine to explode, I, I..."
+
+#. Text for talk sentence 6 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "我还是想不起来——我害怕……"
+msgstr "I still can't remember—I'm afraid..."
+
+#. Text for talk sentence 7 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "你害怕？"
+msgstr "You're afraid?"
+
+#. Text for talk sentence 8 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "是的。我的印象里，当时似乎发生了非常恐怖的事情。"
+msgstr "Yes. I remember something truly terrifying happening back then."
+
+#. Text for talk sentence 9 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "大概是为了保护自己，我的内心深深的把这段记忆封锁了。"
+msgstr "Perhaps as a way to protect myself, I locked this memory deep within me."
+
+#. Text for talk sentence 10 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "如果我真的回想起来那次的事情，我的精神可能会承受不住……"
+msgstr "If I really manage to recall what happened, my mind might not be able to bear it..."
+
+#. Text for talk sentence 11 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "荷取，先不要想这些了。"
+msgstr "Nitori, don't think about these things for now."
+
+#. Text for talk sentence 12 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid ""
+"过去的事已经过去，如果那种记忆只会让你感受到痛苦，那我觉得还是不要想起来的"
+"好。"
+msgstr "What's done is done. If that kind of memory only makes you feel pain, then I think it's better not to remember it."
+
+#. Text for talk sentence 13 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "嗯，谢谢您。"
+msgstr "Yeah, thank you."
+
+#. Text for talk sentence 14 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "说起来，克拉肯怎么样了？最近有检测到它的出现吗？"
+msgstr "That said, how's the Kraken? Has there been any sign of it recently?"
+
+#. Text for talk sentence 15 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "暂时是没有吧，但是它可能还会再卷土重来的。"
+msgstr "Not for the time being, but it may come back again."
+
+#. Text for talk sentence 16 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "我已经没有办法再造出来第二把武器了——材料不够了。"
+msgstr "I have no way to build a second weapon—there aren't enough materials."
+
+#. Text for talk sentence 17 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "我有些不知道该怎么办了……"
+msgstr "I'm not really sure what to do..."
+
+#. Text for talk sentence 18 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "要不还是我来吧。"
+msgstr "How about you let me do it instead?"
+
+#. Text for talk sentence 19 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "我来干掉那个家伙。"
+msgstr "I'll take care of that creature."
+
+#. Text for talk sentence 20 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "史蒂夫……！那个东西可是——很危险的！"
+msgstr "Steve...! That thing is—very dangerous!"
+
+#. Text for talk sentence 21 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "我知道。但是自从我来到这里之后，我已经战胜过不少危险了。"
+msgstr "I know. But ever since I came here, I've overcome quite a few dangers."
+
+#. Text for talk sentence 22 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "也许这次，我也能帮荷取解决这场危机。"
+msgstr "Perhaps this time, I can also help Nitori resolve this crisis."
+
+#. Text for talk sentence 23 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "真的不必！我不想您——"
+msgstr "There's really no need! I don't want you to—"
+
+#. Text for talk sentence 24 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "让我来吧！"
+msgstr "Let me do it!"
+
+#. Text for talk sentence 25 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "……"
+msgstr "..."
+
+#. Text for talk sentence 26 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "史蒂夫，你一直都在帮我们，我们却没什么办法帮你。"
+msgstr "Steve, you've been helping us all along, but there's not much we can do to help you."
+
+#. Text for talk sentence 27 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "对不起。"
+msgstr "I'm sorry."
+
+#. Text for talk sentence 28 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "……是啊，我这个人就是这样爱管闲事。"
+msgstr "...Yeah, that's just the kind of person I am, always meddling."
+
+#. Text for talk sentence 29 in talk group mountain_9_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_9_map"
+msgid "还是请你把它交给我吧。"
+msgstr "Please leave it to me."
+
+#. Archive name for talk group mountain_10
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第10天入场"
+msgstr "Mountain Day 10 Intro"
+
+#. Text for talk sentence 0 in talk group mountain_10's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_10"
+msgid "史蒂夫，之前答应你的义肢已经做好了！"
+msgstr "Steve, the prosthetic I promised you before is done!"
+
+#. Text for talk sentence 1 in talk group mountain_10's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_10"
+msgid "这样，等我结束今天的战斗，再去装也不迟！"
+msgstr "All right, the installation can wait until after I finish today's battle!"
+
+#. Text for talk sentence 2 in talk group mountain_10's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_10"
+msgid "那我等你回来！"
+msgstr "I'll wait for you to come back!"
+
+#. Archive name for talk group mountain_note
+#: Talk meta file
+msgctxt "archive"
+msgid "过时的报纸"
+msgstr "Outdated Newspaper"
+
+#. Text for talk sentence 0 in talk group mountain_note's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_note"
+msgid "……新闻？"
+msgstr "...News?"
+
+#. Text for talk sentence 1 in talk group mountain_note's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_note"
+msgid "啊，那个天狗写的。"
+msgstr "Ah, that tengu wrote it."
+
+#. Text for talk sentence 2 in talk group mountain_note's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_note"
+msgid "我读读。"
+msgstr "Let me read it."
+
+#. Text for talk sentence 3 in talk group mountain_note's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_note"
+msgid "……哦，这已经是几天前的新闻了，不知道是谁扔的。"
+msgstr "...Oh, this is already news from a few days ago. I don't know who dropped it."
+
+#. Text for talk sentence 4 in talk group mountain_note's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_note"
+msgid "不要乱丢垃圾啊！"
+msgstr "Don't litter!"
+
+#. Archive name for talk group mountain_10_map
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第10天地图"
+msgstr "Mountain Day 10 Map"
+
+#. Text for talk sentence 0 in talk group mountain_10_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_10_map"
+msgid "好了！史蒂夫，我来帮你换上义肢吧。"
+msgstr "All right! Steve, let me help you put on the prosthetic."
+
+#. Text for talk sentence 1 in talk group mountain_10_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_10_map"
+msgid "嗯，拜托你了。"
+msgstr "Sure, thanks for your help."
+
+#. Text for talk sentence 2 in talk group mountain_10_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_10_map"
+msgid "意外的还不错啊，很轻。"
+msgstr "Surprisingly, it's not bad at all—really light."
+
+#. Description for talk sentence 2 in talk group mountain_10_map's section 0
+#: Talk meta file
+msgctxt "archive"
+msgid "（史蒂夫装上了义肢）"
+msgstr "(Steve puts on the prosthetic)"
+
+#. Text for talk sentence 3 in talk group mountain_10_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_10_map"
+msgid ""
+"对的，这种材料是我们河童的特产，不容易生锈，而且让人在水中也能活动自如。"
+msgstr "Indeed, this material is a specialty of us kappa. It doesn't rust easily, and it also allows you to move freely in water."
+
+#. Text for talk sentence 4 in talk group mountain_10_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_10_map"
+msgid "谢谢你了，荷取。"
+msgstr "Thank you, Nitori."
+
+#. Text for talk sentence 5 in talk group mountain_10_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_10_map"
+msgid "……"
+msgstr "..."
+
+#. Text for talk sentence 6 in talk group mountain_10_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_10_map"
+msgid "怎么了？"
+msgstr "What's the matter?"
+
+#. Text for talk sentence 7 in talk group mountain_10_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_10_map"
+msgid "史蒂夫，我们实在欠你太多了。我一直想帮你做点什么……"
+msgstr "Steve, we really owe you too much. I've always wanted to do something for you..."
+
+#. Text for talk sentence 8 in talk group mountain_10_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_10_map"
+msgid "不要这么说，你其实已经帮了我很多了。"
+msgstr "Don't say that. You've actually helped me a lot already."
+
+#. Text for talk sentence 9 in talk group mountain_10_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_10_map"
+msgid "诶？"
+msgstr "Huh?"
+
+#. Text for talk sentence 10 in talk group mountain_10_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_10_map"
+msgid "如果当时不是你用那台武器轰击了克拉肯，说不定我现在已经离开这个世界了。"
+msgstr "If you hadn't blasted the Kraken with that weapon back then, I might have already left this world."
+
+#. Text for talk sentence 11 in talk group mountain_10_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_10_map"
+msgid "不要再因为这种事而内疚了，好吗？"
+msgstr "Don't feel guilty about this anymore, okay?"
+
+#. Text for talk sentence 12 in talk group mountain_10_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_10_map"
+msgid "嗯，谢谢……"
+msgstr "Okay, thank you..."
+
+#. Text for talk sentence 13 in talk group mountain_10_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_10_map"
+msgid "如果克拉肯再次来到这里，请告诉我吧，我会帮你解决它的！"
+msgstr "If the Kraken comes here again, please tell me, and I'll help you deal with it!"
+
+#. Text for talk sentence 14 in talk group mountain_10_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_10_map"
+msgid "明白了！"
+msgstr "Understood!"
+
+#. Archive name for talk group mountain_11
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第11天入场"
+msgstr "Mountain Day 11 Intro"
+
+#. Text for talk sentence 0 in talk group mountain_11's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11"
+msgid "探测器显示，克拉肯似乎又有活动的迹象了。"
+msgstr "The detector shows that the Kraken appears to be active again."
+
+#. Text for talk sentence 1 in talk group mountain_11's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11"
+msgid ""
+"之前我用激光武器给它的脑袋上留下了一道疤痕，那里面露出了它内部的一些核心。"
+msgstr "I had previously used the laser weapon to leave a scar on its head, exposing some of its internal core components."
+
+#. Text for talk sentence 2 in talk group mountain_11's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11"
+msgid "也许这可以成为我们击败它的致胜点？"
+msgstr "Could this be our key to victory?"
+
+#. Text for talk sentence 3 in talk group mountain_11's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11"
+msgid "也许是个好主意。可是我要怎么打到那里？那个位置很高啊。"
+msgstr "That might be a good idea. But how do I attack that spot? That position is very high."
+
+#. Text for talk sentence 4 in talk group mountain_11's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11"
+msgid "换个思路想想——你让它躺下不就行了！"
+msgstr "Think about it differently—just make it lie down!"
+
+#. Text for talk sentence 5 in talk group mountain_11's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11"
+msgid "……那，我又要怎么让它躺下？"
+msgstr "...So, how do I make it lie down?"
+
+#. Text for talk sentence 6 in talk group mountain_11's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11"
+msgid "嗯——也许有一些办法，我想想。"
+msgstr "Hmm—maybe there's a way. Let me think."
+
+#. Text for talk sentence 7 in talk group mountain_11's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11"
+msgid "第一，用很重的东西砸它的脸，直接让它失衡；"
+msgstr "First, smash its face with something very heavy to directly make it lose balance;"
+
+#. Text for talk sentence 8 in talk group mountain_11's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11"
+msgid "第二，从它的内部进行攻击，破坏它的某些平衡装置；"
+msgstr "Second, attack from its interior to disrupt some of its balancing mechanisms;"
+
+#. Text for talk sentence 9 in talk group mountain_11's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11"
+msgid "第三，借助某些从水面升起的力量，直接把它整个掀翻过来！"
+msgstr "Third, use a force that rises from the water surface to flip it over completely!"
+
+#. Text for talk sentence 10 in talk group mountain_11's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11"
+msgid "我能想到的就这些了。"
+msgstr "Those are all I can think of."
+
+#. Text for talk sentence 11 in talk group mountain_11's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11"
+msgid "这三点吗。我要好好考虑一下了。"
+msgstr "These three points... I'll consider them carefully."
+
+#. Archive name for talk group mountain_11_over
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第11天结束"
+msgstr "Mountain Day 11 Outro"
+
+#. Text for talk sentence 0 in talk group mountain_11_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_over"
+msgid "它倒下了！它倒下了！"
+msgstr "It has fallen! It has fallen!"
+
+#. Text for talk sentence 1 in talk group mountain_11_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_over"
+msgid "克拉肯似乎已经——失去了行动能力了！"
+msgstr "The Kraken seems to have lost its ability to move!"
+
+#. Text for talk sentence 2 in talk group mountain_11_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_over"
+msgid "干得好！邻居！你又帮幻想乡除去一“巨”害！"
+msgstr "Well done, neighbor! You've rid Gensokyo of another \"giant\" menace!"
+
+#. Text for talk sentence 3 in talk group mountain_11_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_over"
+msgid "谢谢你，史蒂夫！"
+msgstr "Thank you, Steve!"
+
+#. Text for talk sentence 4 in talk group mountain_11_over's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_over"
+msgid "你是我们所有河童的恩人！"
+msgstr "You are the benefactor of all of us kappa!"
+
+#. Archive name for talk group mountain_11_map
+#: Talk meta file
+msgctxt "archive"
+msgid "妖怪之山第11天地图"
+msgstr "Mountain Day 11 Map"
+
+#. Text for talk sentence 0 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "真是一番苦战啊，若不是荷取小姐的提示，恐怕这场战斗还要再打得更久一点。"
+msgstr "That was truly a tough battle. If it hadn't been for Miss Nitori's hints, I'm afraid the fight would have lasted even longer."
+
+#. Text for talk sentence 1 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "能帮上史蒂夫的忙真是太好了！"
+msgstr "I'm so glad I could help Steve!"
+
+#. Text for talk sentence 2 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "克拉肯已经被彻底摧毁了，大家都又重新燃起了希望！"
+msgstr "The Kraken has been completely destroyed, and everyone's hope has been rekindled!"
+
+#. Text for talk sentence 3 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "荷取，这些年来，也真是辛苦你们了。"
+msgstr "Nitori, you've all had it really hard all these years."
+
+#. Text for talk sentence 4 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "是啊，不过就算如此，我还是在咬牙坚持着。"
+msgstr "Yes, but even so, I kept gritting my teeth and holding on."
+
+#. Text for talk sentence 5 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "这些年来，我带领着大家一起寻找出路，不要放弃希望。"
+msgstr "All these years, I've led everyone to search for a way out and encouraged them never to give up hope."
+
+#. Text for talk sentence 6 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "如今，克拉肯已灭，我们的未来看起来一片光明！"
+msgstr "Now that the Kraken is destroyed, our future looks bright again!"
+
+#. Text for talk sentence 7 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "这都多亏了史蒂夫！"
+msgstr "This is all thanks to Steve!"
+
+#. Text for talk sentence 8 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "举手之劳，这都是我该做的。"
+msgstr "It was no trouble. It was simply what I should do."
+
+#. Text for talk sentence 9 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "啊，还有这个东西，送给你！"
+msgstr "Ah, and there's also this thing, a gift for you!"
+
+#. Text for talk sentence 10 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "这是我们河童的招牌科技——延展手臂！"
+msgstr "This is one of our signature inventions—the Extending Arm!"
+
+#. Text for talk sentence 11 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "它能让器械们够到更远的地方！"
+msgstr "It lets contraptions reach farther!"
+
+#. Text for talk sentence 12 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "看起来应该用处会不小啊。"
+msgstr "It looks like it will be quite useful."
+
+#. Text for talk sentence 13 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "这个东西，也是我们河童和最亲密的盟友之间的证明。"
+msgstr "This thing is also proof of the bond between us kappa and our closest ally."
+
+#. Text for talk sentence 14 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "史蒂夫，你永远是我们河童的盟友！"
+msgstr "Steve, you will always be the kappa's ally!"
+
+#. Text for talk sentence 15 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "<color=blue>（河童们在克拉肯沉入水底的遗骸旁不停忙碌。）</color>"
+msgstr "<color=blue>(The kappa are busily working beside the Kraken's sunken remains.)</color>"
+
+#. Text for talk sentence 16 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid ""
+"<color=blue>（只不过，不同于以往，大家的脸上都洋溢着灿烂的笑容。）</color>"
+msgstr "<color=blue>(But unlike before, everyone is smiling brightly.)</color>"
+
+#. Text for talk sentence 17 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "<color=blue>（那是对美好未来的展望。）</color>"
+msgstr "<color=blue>(That is a vision of a bright future.)</color>"
+
+#. Text for talk sentence 18 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "<color=blue>（看起来，似乎我在妖怪之山的旅途已经结束了。）</color>"
+msgstr "<color=blue>(It seems my journey on Youkai Mountain has come to an end.)</color>"
+
+#. Text for talk sentence 19 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "荷取大人！克拉肯的残躯已经捞上来了！"
+msgstr "Lady Nitori! The Kraken's remains have been salvaged!"
+
+#. Text for talk sentence 20 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "啊，我看看！"
+msgstr "Ah, let me take a look!"
+
+#. Text for talk sentence 21 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "真是个大家伙——"
+msgstr "What a massive creature—"
+
+#. Description for talk sentence 21 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "archive"
+msgid "（荷取看向了克拉肯的残躯）"
+msgstr "(Nitori looks at the Kraken's remains)"
+
+#. Text for talk sentence 22 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "呀啊啊啊啊啊啊啊啊啊啊啊！！！！"
+msgstr "KYAAAAAAAAAA!!!!"
+
+#. Description for talk sentence 22 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "archive"
+msgid "（荷取看到了克拉肯睁开的，已经失去光芒的眼睛）"
+msgstr "(Nitori sees the Kraken's open, lightless eyes)"
+
+#. Text for talk sentence 23 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "荷取！你怎么了！！！"
+msgstr "Nitori! What happened to you?!"
+
+#. Text for talk sentence 24 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "呜、呜呜——"
+msgstr "W—waah..."
+
+#. Text for talk sentence 25 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "我、我……"
+msgstr "I—I..."
+
+#. Text for talk sentence 26 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "我想起来了……"
+msgstr "I remember now..."
+
+#. Text for talk sentence 27 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "什么？"
+msgstr "What?"
+
+#. Text for talk sentence 28 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "三、三年前……那场爆炸发生时……到底发生了什么——"
+msgstr "Th-three years ago... when that explosion happened... what exactly happened—"
+
+#. Text for talk sentence 29 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "那、那时……我启动了那台机器——"
+msgstr "A-at that time... I turned on that machine—"
+
+#. Text for talk sentence 30 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "就在那一瞬间，我看到了——我看到了——"
+msgstr "In that instant, I saw—I saw—"
+
+#. Text for talk sentence 31 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "那台机器——它、它——"
+msgstr "That machine—it, it—"
+
+#. Text for talk sentence 32 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "它在看着我——"
+msgstr "It was looking at me—"
+
+#. Text for talk sentence 33 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "什、什么？"
+msgstr "Wh-what?"
+
+#. Text for talk sentence 34 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "那台机器上一开始明明没有什么眼睛一样的东西的！"
+msgstr "There was clearly nothing like an eye on that machine at first!"
+
+#. Description for talk sentence 34 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "archive"
+msgid "（机器上张开了一只眼睛）"
+msgstr "(An eye opens on the machine)"
+
+#. Text for talk sentence 35 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "可是那台机器！它当时，确实是在看着我！！！"
+msgstr "But that machine! At that moment, it really was looking at me!!!"
+
+#. Text for talk sentence 36 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "它用它的视线刺穿了我！！！"
+msgstr "It pierced through me with its gaze!!!"
+
+#. Text for talk sentence 37 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "<color=blue>（该死，三年前的那个时候，到底发生了什么……？）</color>"
+msgstr "<color=blue>(Dammit, what exactly had happened three years ago...?)</color>"
+
+#. Description for talk sentence 37 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "archive"
+msgid "（爆炸）"
+msgstr "(Explosion)"
+
+#. Text for talk sentence 38 in talk group mountain_11_map's section 0
+#: Talk meta file
+msgctxt "talk-mvz2:mountain_11_map"
+msgid "<color=blue>（怎么会这样？）</color>"
+msgstr "<color=blue>(How could this be?)</color>"
+
 #. Archive name for talk group kourindou_visit_palace_1
 #: Talk meta file
 msgctxt "archive"
@@ -10542,12 +14806,6 @@ msgctxt "talk-mvz2:kourindou_visit_palace_1"
 msgid "戴夫？你来了？"
 msgstr "Dave? You're finally here!"
 
-#. Description for talk sentence 24 in talk group kourindou_visit_palace_1's section 1
-#: Talk meta file
-msgctxt "archive"
-msgid "（村民入场）"
-msgstr "(Villager enters)"
-
 #. Text for talk sentence 25 in talk group kourindou_visit_palace_1's section 1
 #: Talk meta file
 msgctxt "talk-mvz2:kourindou_visit_palace_1"
@@ -10844,10 +15102,8 @@ msgstr "That should take care of them. So, uh..."
 #. Text for talk sentence 1 in talk group palace_1_map's section 0
 #: Talk meta file
 msgctxt "talk-mvz2:palace_1_map"
-msgid "找回记忆的事情，我会做些准备，你们现在这里安顿下来吧。"
-msgstr ""
-"As for restoring her memories, I'll make some preparations first. You all "
-"can settle in here for now."
+msgid "找回记忆的事情，我会做些准备，你们先在这里安顿下来吧。"
+msgstr "As for restoring her memories, I'll make some preparations first. You all can settle in here for now."
 
 #. Text for talk sentence 2 in talk group palace_1_map's section 0
 #: Talk meta file
@@ -11116,7 +15372,7 @@ msgstr ""
 #. Text for talk sentence 3 in talk group palace_2_map's section 0
 #: Talk meta file
 msgctxt "talk-mvz2:palace_2_map"
-msgid "这样吗？不过我还是想想试一试。"
+msgid "这样吗？不过我还是想试一试。"
 msgstr "Is that so? But I'd still like to give it a try."
 
 #. Text for talk sentence 4 in talk group palace_2_map's section 0
@@ -11993,7 +16249,7 @@ msgstr "It happened at Youkai Mountain, y'know. I go there pretty often."
 #. Text for talk sentence 4 in talk group palace_5_map's section 0
 #: Talk meta file
 msgctxt "talk-mvz2:palace_5_map"
-msgid "妖怪之山……就是幻想乡里的那一座非常高的山脉吧？"
+msgid "妖怪之山……就是幻想乡里的那一座非常高的山吧？"
 msgstr "Youkai Mountain... it's that really tall mountain in Gensokyo, right?"
 
 #. Text for talk sentence 5 in talk group palace_5_map's section 0
@@ -14216,6 +18472,12 @@ msgstr "If no"
 msgctxt "talk-mvz2:tutorial"
 msgid "记性不错嘛！朋友！"
 msgstr "You've got good memory, pal!"
+
+#. Archive text for talk group tutorial's section 3
+#: Talk meta file
+msgctxt "archive"
+msgid "教程完成后"
+msgstr "After tutorial"
 
 #. Text for talk sentence 0 in talk group tutorial's section 3
 #: Talk meta file
@@ -17965,13 +22227,6 @@ msgstr "Farewell, Steve. I wish you a safe journey."
 #~ msgctxt "talk-mvz2:palace_7_over"
 #~ msgid "射穿你的敌人！"
 #~ msgstr "Pierce your enemies! Now with more lasers!"
-
-#, fuzzy
-#~| msgctxt "talk-mvz2:ship_11_map"
-#~| msgid "什、什么！"
-#~ msgctxt "talk-mvz2:kourindou_visit_palace_1"
-#~ msgid "什、什么？"
-#~ msgstr "W-what!"
 
 #~ msgctxt "archive"
 #~ msgid "（正邪出现）"
