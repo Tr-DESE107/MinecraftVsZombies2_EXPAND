@@ -2440,6 +2440,7 @@
         <unlock>
             <condition required="mvz2:level.mountain_9" />
         </unlock>
+        <clear pickupModel="mvz2:entity.trophy" trophy="true" />
         <conveyor>
             <entry id="mvz2:lily_pad" count="6" />
             <entry id="mvz2:ejector" count="6" />
