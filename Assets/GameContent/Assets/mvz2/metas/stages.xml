@@ -402,7 +402,7 @@
     </stage>
     <stage id="halloween_15" name="万圣夜" dayNumber="15" type="boss" needBlueprints="false" unlock="mvz2:level.halloween_14" music="mvz2:ultimate_battle">
         <model preset="cloudy" />
-        
+        <clear pickupModel="mvz2:entity.money_chest" />
         <conveyor>
             <entry id="mvz2:obsidian" count="8" />
             <entry id="mvz2:GlowingObsidian" count="8" />
@@ -710,6 +710,7 @@
         <unlock>
             <condition required="mvz2:level.dream_11" />
         </unlock>
+        <clear pickupModel="mvz2:entity.money_chest" />
         <spawns flags="2" pointsMultiplier="3">
             <spawn id="mvz2:zombie" />
             <spawn id="mvz2:leather_capped_zombie" />
@@ -726,7 +727,6 @@
             <spawn id="mvz2:EnragedHostZombie" />
             <spawn id="mvz2:AngryGhast" />
             <spawn id="mvz2:PhaseSpider" />
-
         </spawns>
     </stage>
     
@@ -1036,9 +1036,6 @@
     </stage>
 
     <stage id="castle_12" name="辉针城" dayNumber="12" unlock="mvz2:level.castle_11" music="mvz2:Dungeon">
-        <talks>
-
-        </talks>
         <clear pickupModel="mvz2:entity.blueprint_pickup" pickupContentID="mvz2:DispenShield" />
         <spawns flags="2"  pointsAddition="3">
             <spawn id="mvz2:mesmerizer" />
@@ -1055,9 +1052,6 @@
     </stage>
 
     <stage id="castle_13" name="辉针城" dayNumber="13" unlock="mvz2:level.castle_12" music="mvz2:Dungeon">
-        <talks>
-            
-        </talks>
         <clear pickupModel="mvz2:entity.blueprint_pickup" pickupContentID="mvz2:CopperDropper" />
         <spawns flags="3" pointsAddition="3">
             <spawn id="mvz2:IronWitherSkeleton" />
@@ -1077,8 +1071,6 @@
     </stage>
 
     <stage id="castle_14" name="辉针城" dayNumber="14" unlock="mvz2:level.castle_13" music="mvz2:Dungeon">
-        <talks>
-        </talks>
         <clear pickupModel="mvz2:entity.artifact_pickup" pickupContentID="mvz2:wither_skeleton_skull" />
         <spawns flags="3" pointsAddition="3">
             <spawn id="mvz2:WitherSkeletonHorse" />
@@ -1098,9 +1090,7 @@
     </stage>
 
     <stage id="castle_15" name="辉针城" dayNumber="15" type="boss" needBlueprints="false" unlock="mvz2:level.castle_14" music="mvz2:castle_final">
-        <talks noStartMusic="true">
-
-        </talks>
+        <clear pickupModel="mvz2:entity.money_chest" />
         <conveyor>
             <entry id="mvz2:glowstone" count="8" minCount="0" />
             <entry id="mvz2:GlowingObsidian" count="5" />
@@ -1136,7 +1126,6 @@
             <spawn id="mvz2:KingofReverser" />
             <spawn id="mvz2:WintherMage" />
             <spawn id="mvz2:dullahan_head" />
-
         </spawns>
         <properties>
             <bool name="noEnergy" value="true" />
@@ -2289,7 +2278,7 @@
             <entry id="mvz2:freezenser" count="7" />
             <entry id="mvz2:autotrap" count="4" />
             <entry id="mvz2:nesting_tnt" count="3" minCount="0" />
-            <entry id="mvz2:ElectricShockCore" count="1" />
+            <entry id="mvz2:ElectricShockCore" count="3" />
         </conveyor>
         <clear pickupModel="mvz2:entity.money_chest" />
         <spawns flags="2" pointsMultiplier="3">
