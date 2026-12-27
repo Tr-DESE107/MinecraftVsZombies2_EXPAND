@@ -7230,5 +7230,234 @@
                 </flavor>
             </entry>
         </group>-->
+        <!--诅咒-->
+        <group id="mvz2:curses" name="诅咒" order="800">
+            <!--原版诅咒-->
+            <entry id="mvz2:the_creatures_brain" name="怪物的大脑">
+                <unlock>
+                    <condition requiredGroups="mvz2:curse.the_creatures_brain" />
+                </unlock>
+                <picture sprite="mvz2:curses/the_creatures_brain" fixedSize="true" zoom="false" />
+                <header>
+                    <p>怪物的大脑。</p>
+                </header>
+                <properties>
+                    <p>效果：<![CDATA[<color=red>怪物生成数量+50%</color>]]></p>
+                </properties>
+                <flavor>
+                    <p>众所周知，僵尸的第一目的都是吃掉你的大脑，所以携带这个脑子可以让你更加引人注目。</p>
+                </flavor>
+            </entry>
+            <entry id="mvz2:nightmares_tentacle" name="梦魇的触手">
+                <unlock>
+                    <condition requiredGroups="mvz2:curse.nightmares_tentacle" />
+                </unlock>
+                <picture sprite="mvz2:curses/nightmares_tentacle" fixedSize="true" zoom="false" />
+                <header>
+                    <p>梦魇的触手。</p>
+                </header>
+                <properties>
+                    <p>效果：<![CDATA[<color=red>星之碎片槽位-2</color>]]></p>
+                </properties>
+                <flavor>
+                    <p>梦魇的触手覆盖一切，遮蔽了光明的希望。</p>
+                </flavor>
+            </entry>
+            <entry id="mvz2:withers_skull" name="凋灵的头颅">
+                <unlock>
+                    <condition requiredGroups="mvz2:curse.withers_skull" />
+                </unlock>
+                <picture sprite="mvz2:curses/withers_skull" fixedSize="true" zoom="false" />
+                <header>
+                    <p>凋灵的头颅。</p>
+                </header>
+                <properties>
+                    <p>效果：<![CDATA[<color=red>所有器械的最大生命值×60%</color>]]></p>
+                </properties>
+                <flavor>
+                    <p>仅是注视着这个头颅就让人感受到生命被剥夺一般...</p>
+                </flavor>
+            </entry>
+            <entry id="mvz2:the_giants_flesh" name="巨人的肉块">
+                <unlock>
+                    <condition requiredGroups="mvz2:curse.the_giants_flesh" />
+                </unlock>
+                <picture sprite="mvz2:curses/the_giants_flesh" fixedSize="true" zoom="false" />
+                <header>
+                    <p>巨人的肉块。</p>
+                </header>
+                <properties>
+                    <p>效果：<![CDATA[<color=red>所有敌怪的最大生命值+25%</color>]]></p>
+                </properties>
+                <flavor>
+                    <p>一块野蛮增殖的肉块，据说只是碰到他就可以让自己的血肉野蛮的生长起来。</p>
+                    <p>离他远一点。</p>
+                </flavor>
+            </entry>
+            <entry id="mvz2:red_dragons_scale" name="红龙的鳞片">
+                <unlock>
+                    <condition requiredGroups="mvz2:curse.red_dragons_scale" />
+                </unlock>
+                <picture sprite="mvz2:curses/red_dragons_scale" fixedSize="true" zoom="false" />
+                <header>
+                    <p>红龙的鳞片。</p>
+                </header>
+                <properties>
+                    <p>效果：<![CDATA[<color=red>敌怪受到的爆炸和火焰伤害×75%</color>]]></p>
+                </properties>
+                <flavor>
+                    <p>龙鳞是上好的防具材料，使用其制成的护甲可以减少物理冲击和法术伤害。在某些地区，智慧生物会将龙的鳞片作为圣物崇拜。</p>
+                </flavor>
+            </entry>
+            <entry id="mvz2:locked_chests_chains" name="上锁箱子的锁链">
+                <unlock>
+                    <condition requiredGroups="mvz2:curse.locked_chests_chains" />
+                </unlock>
+                <picture sprite="mvz2:curses/locked_chests_chains" fixedSize="true" zoom="false" />
+                <header>
+                    <p>上锁箱子的锁链。</p>
+                </header>
+                <properties>
+                    <p>效果：<![CDATA[<color=red>能量大于500时持续流失</color>]]></p>
+                </properties>
+                <flavor>
+                    <p>这条锁链似乎连着一把无形的锁，锁住了一些重要的东西。</p>
+                </flavor>
+            </entry>
+            <entry id="mvz2:krakens_backplate" name="克拉肯的护板">
+                <unlock>
+                    <condition requiredGroups="mvz2:curse.krakens_backplate" />
+                </unlock>
+                <picture sprite="mvz2:curses/krakens_backplate" fixedSize="true" zoom="false" />
+                <header>
+                    <p>克拉肯的护板。</p>
+                </header>
+                <properties>
+                    <p>效果：<![CDATA[<color=red>所有敌怪的重量提升一级</color>]]></p>
+                </properties>
+                <flavor>
+                    <p>你都不敢想象克拉肯到底有多重，也不知道他怎么浮起来的。</p>
+                </flavor>
+            </entry>
+            <!--EXPAND诅咒-->
+            <entry id="mvz2:FrankensteinBrain" name="科学怪人之脑">
+                <unlock>
+                    <condition requiredGroups="mvz2:curse.FrankensteinBrain" />
+                </unlock>
+                <picture sprite="mvz2:curses/EXPAND_Curse/FrankensteinBrain" fixedSize="true" zoom="false" />
+                <header>
+                    <p>科学怪人的大脑。</p>
+                </header>
+                <properties>
+                    <p>效果：<![CDATA[<color=red>场上每有一个同类器械，该器械的能量消耗增加10，所有器械的冷却时间+33%，最大血量+25%</color>]]></p>
+                </properties>
+                <flavor>
+                    <p>即使肉体已经死亡，这个大脑也在不断汲取能量并活跃。</p>
+                    <p>希望这不意味着他知道发生了什么。</p>
+                </flavor>
+            </entry>
+            <entry id="mvz2:NightmareMask" name="梦魇之面">
+                <unlock>
+                    <condition requiredGroups="mvz2:curse.NightmareMask" />
+                </unlock>
+                <picture sprite="mvz2:curses/EXPAND_Curse/NightmareMask" fixedSize="true" zoom="false" />
+                <header>
+                    <p>梦魇的面具。</p>
+                </header>
+                <properties>
+                    <p>效果：<![CDATA[<color=red>敌人的攻击速度下降20%，但有33%概率不受到本次伤害。</color>]]></p>
+                </properties>
+                <flavor>
+                    <p>你确定你在攻击敌人吗？</p>
+                </flavor>
+            </entry>
+            <entry id="mvz2:WitherHeartShield" name="凋灵护心盾">
+                <unlock>
+                    <condition requiredGroups="mvz2:curse.WitherHeartShield" />
+                </unlock>
+                <picture sprite="mvz2:curses/EXPAND_Curse/WitherHeartShield" fixedSize="true" zoom="false" />
+                <header>
+                    <p>凋灵护心盾。</p>
+                </header>
+                <properties>
+                    <p>效果：<![CDATA[<color=red>使敌方非飞行怪物常态减少受到的75%伤害，但在攻击时额外受到25%的伤害，使我方怪物额外受到75%的伤害。</color>]]></p>
+                </properties>
+                <flavor>
+                    <p>这面盾牌以不公平的形式护卫着凋灵的"心脏"。</p>
+                </flavor>
+            </entry>
+            <entry id="mvz2:ShadowCellCore" name="暗影细胞核心">
+                <unlock>
+                    <condition requiredGroups="mvz2:curse.ShadowCellCore" />
+                </unlock>
+                <picture sprite="mvz2:curses/EXPAND_Curse/ShadowCellCore" fixedSize="true" zoom="false" />
+                <header>
+                    <p>暗影细胞核心。</p>
+                </header>
+                <properties>
+                    <p>效果：<![CDATA[<color=red>敌人死亡时会生成各种各样的头颅。</color>]]></p>
+                </properties>
+                <flavor>
+                    <p>暗影细胞核心能够唤醒怪物的有效部分。尸体复活不可怕，尸体的单独一部分复活才可怕。</p>
+                </flavor>
+            </entry>
+            <entry id="mvz2:RedDragonsSeveredWing" name="红龙的断翼">
+                <unlock>
+                    <condition requiredGroups="mvz2:curse.RedDragonsSeveredWing" />
+                </unlock>
+                <picture sprite="mvz2:curses/EXPAND_Curse/RedDragonsSeveredWing" fixedSize="true" zoom="false" />
+                <header>
+                    <p>红龙的断翼。</p>
+                </header>
+                <properties>
+                    <p>效果：<![CDATA[<color=red>全体敌怪持续缓慢向左漂移，原本进入玩家家中不会导致失败的无害怪物也会导致失败</color>]]></p>
+                </properties>
+                <flavor>
+                    <p>有人以物尽其用的名义砍下了死亡红龙的断翼，现在这个有魔力的断翼将发挥它复仇的功效。</p>
+                </flavor>
+            </entry>
+            <entry id="mvz2:LeftHandBow" name="左弓">
+                <unlock>
+                    <condition requiredGroups="mvz2:curse.LeftHandBow" />
+                </unlock>
+                <picture sprite="mvz2:curses/EXPAND_Curse/LeftHandBow" fixedSize="true" zoom="false" />
+                <header>
+                    <p>左弓。</p>
+                </header>
+                <properties>
+                    <p>效果：<![CDATA[<color=red>使得怪物拥有难以置信的攻击速度。</color>]]></p>
+                </properties>
+                <flavor>
+                    <p>吓哭了</p>
+                    <p><![CDATA[<color=blue>正在播放：恋人を射ち堕とした日 (射杀恋人的那天)</color>]]></p>
+                    <p/>
+                    <p><![CDATA[<color=white>有这个后我们就可以不用出左弓版了！</color>]]></p>
+                </flavor>
+            </entry>
+            <entry id="mvz2:HerobrineSkull" name="邪神头颅">
+                <unlock>
+                    <condition requiredGroups="mvz2:curse.HerobrineSkull" />
+                </unlock>
+                <picture sprite="mvz2:curses/EXPAND_Curse/HerobrineSkull" fixedSize="true" zoom="false" />
+                <flavor>
+                    <p align="center"><![CDATA[<color=red><size=300%><b>    面对我</b></size></color>]]></p>
+                </flavor>
+            </entry>
+            <entry id="mvz2:LightBlock" name="光源方块">
+                <unlock>
+                    <condition requiredGroups="mvz2:curse.LightBlock" />
+                </unlock>
+                <picture sprite="mvz2:curses/EXPAND_Curse/LightBlock" fixedSize="true" zoom="false" />
+                <header>
+                    <p>光源方块。</p>
+                </header>
+                <properties>
+                    <p>效果：<![CDATA[<color=red>使得场地变得极度昏暗。</color>]]></p>
+                </properties>
+                <flavor>
+                    <p>好黑啊，你没交电费吗？</p>
+                </flavor>
+            </entry>
+        </group>
     </misc>
 </almanac>
