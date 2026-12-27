@@ -126,8 +126,8 @@ TextureImporter:
       name: MegaMutantDrowned_0
       rect:
         serializedVersion: 2
-        x: 7
-        y: 188
+        x: 2
+        y: 187
         width: 55
         height: 40
       alignment: 0
@@ -147,7 +147,7 @@ TextureImporter:
       name: MegaMutantDrowned_1
       rect:
         serializedVersion: 2
-        x: 64
+        x: 59
         y: 168
         width: 35
         height: 67
@@ -168,7 +168,7 @@ TextureImporter:
       name: MegaMutantDrowned_2
       rect:
         serializedVersion: 2
-        x: 100
+        x: 95
         y: 168
         width: 34
         height: 65
@@ -189,7 +189,7 @@ TextureImporter:
       name: MegaMutantDrowned_3
       rect:
         serializedVersion: 2
-        x: 135
+        x: 130
         y: 183
         width: 47
         height: 45
@@ -210,7 +210,7 @@ TextureImporter:
       name: MegaMutantDrowned_4
       rect:
         serializedVersion: 2
-        x: 183
+        x: 178
         y: 179
         width: 40
         height: 49
@@ -231,7 +231,7 @@ TextureImporter:
       name: MegaMutantDrowned_5
       rect:
         serializedVersion: 2
-        x: 224
+        x: 219
         y: 179
         width: 40
         height: 49
@@ -252,7 +252,7 @@ TextureImporter:
       name: MegaMutantDrowned_6
       rect:
         serializedVersion: 2
-        x: 265
+        x: 260
         y: 198
         width: 53
         height: 31
@@ -273,7 +273,7 @@ TextureImporter:
       name: MegaMutantDrowned_7
       rect:
         serializedVersion: 2
-        x: 319
+        x: 314
         y: 137
         width: 61
         height: 97
@@ -294,7 +294,7 @@ TextureImporter:
       name: MegaMutantDrowned_8
       rect:
         serializedVersion: 2
-        x: 381
+        x: 376
         y: 137
         width: 61
         height: 97
@@ -315,7 +315,7 @@ TextureImporter:
       name: MegaMutantDrowned_9
       rect:
         serializedVersion: 2
-        x: 443
+        x: 438
         y: 137
         width: 61
         height: 97
@@ -336,7 +336,7 @@ TextureImporter:
       name: MegaMutantDrowned_10
       rect:
         serializedVersion: 2
-        x: 267
+        x: 262
         y: 161
         width: 46
         height: 31
@@ -357,10 +357,10 @@ TextureImporter:
       name: MegaMutantDrowned_11
       rect:
         serializedVersion: 2
-        x: 0
-        y: 103
-        width: 98
-        height: 33
+        x: 2
+        y: 104
+        width: 91
+        height: 32
       alignment: 5
       pivot: {x: 1, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -378,7 +378,7 @@ TextureImporter:
       name: MegaMutantDrowned_12
       rect:
         serializedVersion: 2
-        x: 99
+        x: 94
         y: 65
         width: 172
         height: 71
@@ -399,9 +399,9 @@ TextureImporter:
       name: MegaMutantDrowned_13
       rect:
         serializedVersion: 2
-        x: 272
+        x: 268
         y: 89
-        width: 165
+        width: 164
         height: 46
       alignment: 5
       pivot: {x: 1, y: 0.5}
@@ -420,7 +420,7 @@ TextureImporter:
       name: MegaMutantDrowned_14
       rect:
         serializedVersion: 2
-        x: 441
+        x: 436
         y: 113
         width: 22
         height: 23
@@ -441,7 +441,7 @@ TextureImporter:
       name: MegaMutantDrowned_15
       rect:
         serializedVersion: 2
-        x: 5
+        x: 0
         y: 0
         width: 66
         height: 60
@@ -462,7 +462,7 @@ TextureImporter:
       name: MegaMutantDrowned_16
       rect:
         serializedVersion: 2
-        x: 72
+        x: 67
         y: 0
         width: 64
         height: 51

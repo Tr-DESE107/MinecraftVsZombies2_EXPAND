@@ -3,7 +3,6 @@
 using System.Collections.Generic;
 using System.Linq;
 using MukioI18n;
-using MVZ2.GameContent.Areas;
 using MVZ2.GameContent.Contraptions;
 using MVZ2.GameContent.Placements;
 using MVZ2.Vanilla.Contraptions;
@@ -51,22 +50,26 @@ namespace MVZ2.GameContent.GlobalCallbacks
                     return;
                 if (level.IsDay())
                 {
-                    // 白天的夜间器械
+                    // 白天的夜间器械：已携带萤石粉可唤醒夜行性器械，不再提示
                     if (entityDef.IsNocturnal())
                     {
-                        callbackResult.SetFinalValue(true);
+                        if (!ChosenBlueprintsHasEntity(level, param.chosenBlueprints, VanillaContraptionID.GlowstoneDust))
+                        {
+                            callbackResult.SetFinalValue(true);
+                        }
                         return;
                     }
                 }
-                // 白天的荧石
-                if (entityID == VanillaContraptionID.glowstone)
-                {
-                    if (level.IsDay() && level.AreaID != VanillaAreaID.dream)
-                    {
-                        callbackResult.SetFinalValue(true);
-                        return;
-                    }
-                }
+                // 白天的荧石：原版判定已注释——EXP版萤石效果特殊(保护光环免疫1级魅惑+大招全场眩晕解魅惑)，
+                // 白天这些效果依然生效，很多关卡都用得上，不再强制"不推荐"
+                //if (entityID == VanillaContraptionID.glowstone)
+                //{
+                //    if (level.IsDay() && level.AreaID != VanillaAreaID.dream)
+                //    {
+                //        callbackResult.SetFinalValue(true);
+                //        return;
+                //    }
+                //}
                 var areaTags = level.AreaDefinition.GetAreaTags();
                 if (areaTags != null)
                 {
@@ -83,6 +86,23 @@ namespace MVZ2.GameContent.GlobalCallbacks
                     }
                 }
             }
+        }
+        // 判断已选卡中是否包含指定实体(通过种子定义的实体ID判定，兼容直接实体卡与蓝图卡)
+        private static bool ChosenBlueprintsHasEntity(LevelEngine level, NamespaceID[]? chosenBlueprints, NamespaceID entityID)
+        {
+            if (chosenBlueprints == null)
+                return false;
+            foreach (var id in chosenBlueprints)
+            {
+                if (id == entityID)
+                    return true;
+                var seedDef = level.Content.GetSeedDefinition(id);
+                if (seedDef == null)
+                    continue;
+                if (seedDef.GetSeedEntityID() == entityID)
+                    return true;
+            }
+            return false;
         }
         private void GetBlueprintWarningsCallback(LogicLevelCallbacks.GetBlueprintWarningsParams param, CallbackResultVoid callbackResult)
         {

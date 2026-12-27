@@ -49,12 +49,13 @@ namespace MVZ2Logic.Level
         #endregion
 
         #region 蓝图
-        public static bool IsBlueprintNotRecommmended(this LevelEngine level, NamespaceID blueprint)
+        public static bool IsBlueprintNotRecommmended(this LevelEngine level, NamespaceID blueprint, NamespaceID[]? chosenBlueprints = null)
         {
             var param = new LogicLevelCallbacks.GetBlueprintNotRecommondedParams()
             {
                 level = level,
-                blueprintID = blueprint
+                blueprintID = blueprint,
+                chosenBlueprints = chosenBlueprints
             };
             return level.Triggers.RunCallbackWithResultFiltered(LogicLevelCallbacks.GET_BLUEPRINT_NOT_RECOMMENDED, param, false, blueprint);
         }

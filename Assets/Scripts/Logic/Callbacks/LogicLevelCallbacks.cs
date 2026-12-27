@@ -22,11 +22,22 @@ namespace MVZ2Logic.Callbacks
         {
             public LevelEngine level;
             public NamespaceID blueprintID;
+            /// <summary>
+            /// 当前已选择的蓝图(选卡阶段)，可为空(无法获取已选卡的场景)。
+            /// </summary>
+            public NamespaceID[]? chosenBlueprints;
 
             public GetBlueprintNotRecommondedParams(LevelEngine level, NamespaceID blueprintID)
             {
                 this.level = level;
                 this.blueprintID = blueprintID;
+                this.chosenBlueprints = null;
+            }
+            public GetBlueprintNotRecommondedParams(LevelEngine level, NamespaceID blueprintID, NamespaceID[]? chosenBlueprints)
+            {
+                this.level = level;
+                this.blueprintID = blueprintID;
+                this.chosenBlueprints = chosenBlueprints;
             }
         }
         public struct GetBlueprintWarningsParams

@@ -3202,7 +3202,7 @@
             <variables>
                 <variable name="horse_hp">property("mvz2:entity/maxHealth", "mvz2:skeleton_horse", "entity")</variable>
                 <variable name="horse_speed">property("mvz2:entity/speed", "mvz2:skeleton_horse", "entity") * 2</variable>
-                <variable name="horse_speed_jumped">toDouble(local("horse_speed")) * 0.5</variable>
+                <variable name="horse_speed_jumped">local("horse_speed") * 0.5</variable>
                 <variable name="head_hp">property("mvz2:entity/maxHealth", "mvz2:dullahan_head", "entity")</variable>
                 <variable name="head_speed">property("mvz2:entity/speed", "mvz2:dullahan_head", "entity")</variable>
             </variables>
@@ -3217,7 +3217,7 @@
             </header>
             <properties>
                 <p>生命：<![CDATA[<color=red><var local="horse_hp" />（马），<var id="mvz2:entity_health" />（身体），<var local="head_hp" />（头）</color>]]></p>
-                <p>马速度：<![CDATA[<color=red>2（跳跃前），1（跳跃后）</color>]]></p>
+                <p>马速度：<![CDATA[<color=red><var local="horse_speed" />（跳跃前），<var local="horse_speed_jumped" />（跳跃后）</color>]]></p>
                 <p>身体速度：<![CDATA[<color=red><var id="mvz2:entity_speed" /></color>]]></p>
                 <p>头颅速度：<![CDATA[<color=red><var local="head_speed" /></color>]]></p>
                 <p>弱点：<![CDATA[<color=red><tag id="mvz2:damage_type" enum="mvz2:gold"/>金质物品，无法跳过<tag id="mvz2:tall" />高器械</color>]]></p>
@@ -3401,9 +3401,16 @@
         </entry>
 
         <entry id="mvz2:AssaultDullahan">
+            <variables>
+                <variable name="horse_hp">property("mvz2:entity/maxHealth", "mvz2:skeleton_horse", "entity")</variable>
+                <variable name="horse_speed">property("mvz2:entity/speed", "mvz2:skeleton_horse", "entity") * 2</variable>
+                <variable name="horse_speed_jumped">local("horse_speed") * 0.5</variable>
+                <variable name="head_hp">property("mvz2:entity/maxHealth", "mvz2:dullahan_head", "entity")</variable>
+                <variable name="head_speed">property("mvz2:entity/speed", "mvz2:dullahan_head", "entity")</variable>
+            </variables>
             <tags>
-                <tag id="mvz2:shell_head" value="mvz2:nether" />
-                <tag id="mvz2:shell_horse" value="mvz2:nether" />
+                <tag id="mvz2:shell_head" value="mvz2:wither_bone" />
+                <tag id="mvz2:shell_horse" value="mvz2:bone" />
                 <tag id="mvz2:mass_head" value="-1" />
                 <tag id="mvz2:mass_horse" value="0" />
             </tags>
@@ -5601,7 +5608,7 @@
                 <picture sprite="mvz2:misc/giant_in_mausoleum[4]" />
                 <variables>
                     <variable name="hp1">property("mvz2:entity/maxHealth", "mvz2:the_giant", "entity")</variable>
-                    <variable name="hp2">toDouble(local("hp1")) * 0.4</variable>
+                    <variable name="hp2">local("hp1") * 0.4</variable>
                 </variables>
                 <header>
                     <p>巨人是众多僵尸的集合体，它吞噬、吞噬，要吃掉一切。</p>
@@ -5898,11 +5905,7 @@
                     <condition required="mvz2:level.castle_1" />
                 </unlock>
                 <picture model="mvz2:entity.reverse_satellite" />
-                <tags>
-                    <tag id="mvz2:shell" value="mvz2:metal" />
-                    <tag id="mvz2:flying" />
-                    <tag id="mvz2:not_undead" />
-                </tags>
+                <tags sourceEntity="mvz2:reverse_satellite"/>
                 <variables>
                     <variable name="hp">property("mvz2:entity/maxHealth", "mvz2:reverse_satellite", "entity")</variable>
                 </variables>
@@ -5975,6 +5978,7 @@
                     <tag id="mvz2:shell" value="mvz2:flesh"/>
                     <tag id="mvz2:mass" value="0"/>
                     <tag id="mvz2:shell_shield" value="mvz2:leather"/>
+                    <tag id="mvz2:Category" value="mvz2:Zombie_Exp" />
                 </tags>
                 <variables>
                     <variable name="hp">property("mvz2:entity/maxHealth", "mvz2:zombie", "entity")</variable>

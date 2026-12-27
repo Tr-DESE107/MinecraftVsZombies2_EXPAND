@@ -1865,13 +1865,6 @@ MonoBehaviour:
     - Main
     - Sprite
     FlaggedDuringContentUpdateRestriction: 0
-  - m_GUID: 154153ca303503d449a42cf9b5e7ab55
-    m_Address: mvz2:enemy/mountain/DrownedJockey
-    m_ReadOnly: 0
-    m_SerializedLabels:
-    - Main
-    - Model
-    FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: 1546c0185bf83ea42991ba610bc03cd9
     m_Address: mvz2:decrepify
     m_ReadOnly: 0
@@ -15180,6 +15173,13 @@ MonoBehaviour:
     m_SerializedLabels:
     - Main
     - Sprite
+    FlaggedDuringContentUpdateRestriction: 0
+  - m_GUID: ad6fd77c3c8dfde40950bd5d89768ccc
+    m_Address: mvz2:enemy/mountain/DrownedJockey
+    m_ReadOnly: 0
+    m_SerializedLabels:
+    - Main
+    - Model
     FlaggedDuringContentUpdateRestriction: 0
   - m_GUID: ad7423e6dcaf9324384fd5caf5ec4d66
     m_Address: mvz2:projectile/poison_javelin

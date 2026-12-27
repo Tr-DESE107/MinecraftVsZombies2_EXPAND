@@ -163,7 +163,7 @@ namespace MVZ2.Level
             UpdateControllerIndexes();
 
             // 更新可选蓝图UI。
-            UpdateBlueprintChooseItem(seedID, item.isCommandBlock);
+            UpdateAllBlueprintChooseItems();
         }
         private void UnbindChosenBlueprint(int index)
         {
@@ -334,7 +334,7 @@ namespace MVZ2.Level
             if (!targetBlueprint.Exists())
             {
                 // 如果目标位置不存在，则直接更新目标位置。
-                UpdateBlueprintChooseItem(id, commandBlock);
+                UpdateAllBlueprintChooseItems();
                 Destroy(chosenController.gameObject);
             }
             else
@@ -349,7 +349,7 @@ namespace MVZ2.Level
                 movingBlueprint.SetMotion(sourcePos, targetBlueprint.transform);
                 movingBlueprint.OnMotionFinished += (movingBlueprint) =>
                 {
-                    UpdateBlueprintChooseItem(id, commandBlock);
+                    UpdateAllBlueprintChooseItems();
                     DestroyMovingBlueprint(movingBlueprint);
                 };
             }
@@ -694,6 +694,20 @@ namespace MVZ2.Level
                 UpdateBlueprintChooseItem(index);
             }
         }
+        /// <summary>
+        /// 全量刷新所有可选卡片的禁用/灰暗状态。
+        /// 选择或移除卡片后，其他卡片(如夜行性器械)的"不推荐"状态可能随之变化，需要整体重算。
+        /// </summary>
+        private void UpdateAllBlueprintChooseItems()
+        {
+            if (choosingBlueprints == null)
+                return;
+            for (int i = 0; i < choosingBlueprints.Length; i++)
+            {
+                UpdateBlueprintChooseItem(i);
+            }
+            UpdateCommandBlockItem();
+        }
         private void UpdateBlueprintChooseItem(int index)
         {
             var blueprintChooseItem = chooseUI.GetBlueprintChooseItem(index);
@@ -703,7 +717,7 @@ namespace MVZ2.Level
             if (!NamespaceID.IsValid(id))
                 return;
             bool selected = chosenBlueprintControllers.Any(i => i.GetDefinitionID() == id && !i.IsCommandBlock());
-            bool notRecommended = Level.IsBlueprintNotRecommmended(id);
+            bool notRecommended = Level.IsBlueprintNotRecommmended(id, GetChosenBlueprintIDs());
 
             blueprintChooseItem.SetDisabled(selected);
             blueprintChooseItem.SetRecharge((selected || notRecommended) ? 1 : 0);
@@ -750,6 +764,16 @@ namespace MVZ2.Level
         #endregion
 
         #region 提示文本
+        /// <summary>
+        /// 获取当前已选择的卡片ID列表(不含命令方块)。
+        /// </summary>
+        private NamespaceID[] GetChosenBlueprintIDs()
+        {
+            return chosenBlueprintControllers
+                .Where(i => !i.IsCommandBlock())
+                .Select(i => i.GetDefinitionID())
+                .ToArray();
+        }
         public bool GetChosenBlueprintTooltipError(int index, out string? errorMessage)
         {
             errorMessage = null;
@@ -805,7 +829,7 @@ namespace MVZ2.Level
                     return true;
                 }
             }
-            if (level.IsBlueprintNotRecommmended(blueprintID))
+            if (level.IsBlueprintNotRecommmended(blueprintID, GetChosenBlueprintIDs()))
             {
                 errorMessage = Main.LanguageManager._(LogicStrings.NOT_RECOMMONEDED_IN_LEVEL);
                 return true;
@@ -1446,7 +1470,7 @@ namespace MVZ2.Level
                     viewData.disabled = true;
                     viewData.recharge = 1;
                 }
-                bool notRecommended = Level.IsBlueprintNotRecommmended(id);
+                bool notRecommended = Level.IsBlueprintNotRecommmended(id, GetChosenBlueprintIDs());
                 if (notRecommended)
                 {
                     viewData.recharge = 1;
