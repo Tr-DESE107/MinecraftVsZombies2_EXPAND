@@ -3,15 +3,18 @@
 using System.Collections.Generic;
 using MVZ2.GameContent.Areas;
 using MVZ2.GameContent.Artifacts;
+using MVZ2.GameContent.Damages;
 using MVZ2.GameContent.Detections;
 using MVZ2.GameContent.Obstacles;
 using MVZ2.Vanilla.Audios;
 using MVZ2.Vanilla.Detections;
 using MVZ2.Vanilla.Entities;
 using MVZ2.Vanilla.Level;
+using MVZ2.Vanilla.Properties;
 using MVZ2.Vanilla.Unlocks;
 using MVZ2Logic.Entities;
 using MVZ2Logic.Level;
+using PVZEngine.Damages;
 using PVZEngine.Definitions;
 using PVZEngine.Entities;
 using PVZEngine.Models;
@@ -61,7 +64,15 @@ namespace MVZ2.GameContent.Effects
             foreach (var target in detectBuffer)
             {
                 if (target.ImmuneInstakill())
+                {
+                    // 免疫秒杀的实体无法被湮灭移除，改为受到一次 VOID 属性伤害
+                    if (!target.GetProperty<bool>(PROP_VOID_DAMAGE_DONE))
+                    {
+                        target.TakeDamage(INSTAKILL_IMMUNE_DAMAGE, new DamageEffectList(VanillaDamageEffects.VOID), entity);
+                        target.SetProperty(PROP_VOID_DAMAGE_DONE, true);
+                    }
                     continue;
+                }
                 target.RemoveDie();
             }
         }
@@ -72,5 +83,9 @@ namespace MVZ2.GameContent.Effects
         }
         private List<Entity> detectBuffer = new List<Entity>();
         private Detector absorbDetector;
+
+        // 对免疫秒杀实体造成的 VOID 伤害(每个实体只结算一次)
+        public const float INSTAKILL_IMMUNE_DAMAGE = 2990;
+        private static readonly VanillaEntityPropertyMeta<bool> PROP_VOID_DAMAGE_DONE = new VanillaEntityPropertyMeta<bool>("annihilationVoidDamageDone");
     }
 }

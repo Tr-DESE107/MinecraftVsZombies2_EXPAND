@@ -3164,7 +3164,7 @@
 
         <entry id="mvz2:berserker">
             <variables>
-                <variable name="explosion_damage">toDouble(global("mvz2:entity_damage")) * 3</variable>
+                <variable name="explosion_damage">global("mvz2:entity_damage") * 6</variable>
             </variables>
             <header>
                 <p>狂战士在死亡时会产生猛烈的爆炸。</p>
@@ -3172,6 +3172,7 @@
             <properties>
                 <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" />+<var id="armor_hp" /></color>]]></p>
                 <p>速度：<![CDATA[<color=red><var id="entity_speed" /></color>]]></p>
+                <p>半径：<![CDATA[<color=red><var id="mvz2:FireRange" />格</color>]]></p>
                 <p>爆炸伤害：<![CDATA[<color=red><var local="explosion_damage" /><tag id="mvz2:damage_type" enum="mvz2:explosion"/></color>]]></p>
             </properties>
             <flavor>
@@ -3430,6 +3431,7 @@
                 <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" /></color>]]></p>
                 <p>速度：<![CDATA[<color=red><var id="mvz2:entity_speed" /></color>]]></p>
                 <p>伤害：<![CDATA[<color=red>100，爆炸伤害600</color>]]></p>
+                <p>半径：<![CDATA[<color=red><var id="mvz2:FireRange" />格</color>]]></p>
             </properties>
             <flavor>
                 <p>爆裂头颅正如其名，是会爆裂的头颅。许多人一见到爆裂头颅便会不自觉的认为他们是<![CDATA[<ref=[enemies]mvz2:berserker>狂战士</ref>]]>的头颅——其实不全是。部分凋零骷髅使用了一些邪术，让自己的头颅变得易爆。另一些凋零骷髅用不起邪术，买了些tnt塞在自己的头颅里。</p>
@@ -4092,12 +4094,17 @@
             </flavor>
         </entry>
         <entry id="mvz2:WraithBerserker">
+            <variables>
+                <variable name="explosion_damage">global("mvz2:entity_damage") * 3</variable>
+            </variables>
             <header>
                 <p><![CDATA[亡魂狂战士需要等级为<color=grey>0</color>和<color=orange>2</color>的（<color=grey>白色</color>或<color=orange>橙色</color>）光照亮才能被正常伤害，死亡后会发生爆炸。]]></p>
             </header>
             <properties>
                 <p>生命：<![CDATA[<color=red><var id="mvz2:entity_health" />+<var id="helmet_hp" />（头盔）</color>]]></p>
                 <p>速度：<![CDATA[<color=red><var id="mvz2:entity_speed" /></color>]]></p>
+                <p>爆炸伤害：<![CDATA[<color=red><var local="explosion_damage" /><tag id="mvz2:damage_type" enum="mvz2:explosion"/></color>]]></p>
+                <p>半径：<![CDATA[<color=red><var id="mvz2:FireRange" />格</color>]]></p>
                 <p>特点：<![CDATA[<color=red>需要等级为<color=grey>0</color>和<color=orange>2</color>的（<color=grey>白色</color>或<color=orange>橙色</color>）光照亮才能被正常伤害</color>]]></p>
             </properties>
             <flavor>

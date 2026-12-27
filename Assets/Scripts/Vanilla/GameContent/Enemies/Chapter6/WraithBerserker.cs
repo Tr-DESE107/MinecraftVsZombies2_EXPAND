@@ -44,7 +44,7 @@ namespace MVZ2.GameContent.Enemies
         }
         public void DeathEffects(Entity entity, DeathInfo info)
         {
-            Explode(entity, entity.GetDamage() * 3, entity.GetFaction());
+            Explode(entity, entity.GetDamage() * 6, entity.GetFaction());
             entity.Remove();
         }
         public static void Explode(Entity entity, float damage, int faction)

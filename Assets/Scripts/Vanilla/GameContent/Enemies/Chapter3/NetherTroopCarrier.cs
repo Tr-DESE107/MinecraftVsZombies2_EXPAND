@@ -2,28 +2,29 @@
 
 using MVZ2.GameContent.Damages;
 using MVZ2.GameContent.Effects;
-using MVZ2.GameContent.Entities;
 using MVZ2.Vanilla.Audios;
 using MVZ2.Vanilla.Entities;
 using MVZ2.Vanilla.Level;
 using MVZ2.Vanilla.Properties;
 using MVZ2Logic.Entities;
-using MVZ2Logic.Level;
 using PVZEngine;
-using PVZEngine.Collisions;
 using PVZEngine.Damages;
 using PVZEngine.Definitions;
 using PVZEngine.Entities;
-using PVZEngine.Models;
 using PVZEngine.Tools;
 using PVZEngine.Tools.Random;
-using PVZEngine.Tools.Timing;
 using UnityEngine;
 
 namespace MVZ2.GameContent.Enemies
 {
+    /// <summary>
+    /// 下界运兵车：地狱战车(HellChariot)的子类。
+    /// 穿刺/破碎/碾压走父类逻辑(碾压由 XML 的 vehicle_crush 通用行为驱动)。
+    /// 运兵车特性：每损失 1000 血生成骷髅、死亡时爆炸并生成阿努比斯头骨/地狱先锋/愤怒逆转者。
+    /// 与地狱战车一致移除了近战行为(enemy_melee)，只保留碾压——不会触发金苹果的近战魅惑回调。
+    /// </summary>
     [AutoEntityBehaviourDefinition(VanillaEnemyNames.NetherTroopCarrier)]
-    public class NetherTroopCarrier : AIEntityBehaviour, IDestroyBySpikesEntityBehaviour, IDeathEffectsBehaviour
+    public class NetherTroopCarrier : HellChariot, IDeathEffectsBehaviour
     {
         public NetherTroopCarrier(string nsp, string name) : base(nsp, name)
         {
@@ -33,54 +34,25 @@ namespace MVZ2.GameContent.Enemies
         public override void Init(Entity entity)
         {
             base.Init(entity);
-            SetPunctureTimer(entity, new FrameTimer(PUNCTURE_TIME));
-            if (!entity.IsPreviewEnemy())
-            {
-                entity.PlaySound(VanillaSoundID.trainWhistle);
-                entity.Level.AddLoopSoundEntity(VanillaSoundID.trainTravel, entity.ID);
-            }
             SetLastTriggerHealth(entity, entity.Health);
         }
+
         protected override void UpdateLogic(Entity entity)
         {
             base.UpdateLogic(entity);
 
-            bool broken = entity.Health <= BROKEN_THRESOLD;
-            if (!entity.IsDead && broken)
-            {
-                entity.Health -= 2;
-                if (entity.Health <= 0)
-                {
-                    entity.Die();
-                }
-            }
-            // 设置血量状态。
-            bool punctured = IsPunctured(entity);
-            var hp = entity.Health;
-            if (punctured)
-            {
-                var timer = GetPunctureTimer(entity);
-                if (timer != null)
-                {
-                    // 如果被刺穿，进入死亡倒计时
-                    if (timer.RunToExpired())
-                    {
-                        entity.Die();
-                    }
-                    else
-                    {
-                        // 根据剩余时间计算血量百分比，用于显示伤害效果
-                        hp *= timer.Frame / (float)timer.MaxFrame;
-                    }
-                }
-                // 播放音效
-                entity.PlaySound(VanillaSoundID.shieldHit);
-            }
-            entity.SetModelDamagePercent(hp, entity.GetMaxHealth());
-            entity.SetAnimationBool("Shaking", broken || punctured);
-
             // 检查是否触发血量损失事件
             CheckHealthLossTrigger(entity);
+        }
+
+        public override void PostDeath(Entity entity, DeathInfo info)
+        {
+            base.PostDeath(entity, info);
+            if (!entity.WillRemoveOnDeath(info))
+            {
+                Explode(entity, 120, 1200);
+            }
+            entity.Remove();
         }
 
         /// <summary>
@@ -110,7 +82,7 @@ namespace MVZ2.GameContent.Enemies
             }
         }
 
-        public NamespaceID GetRandomSkeletonID(RandomGenerator rng)
+        public NamespaceID GetRandomSkeletonID(PVZEngine.Tools.Random.RandomGenerator rng)
         {
             var index = rng.WeightedRandom(RandomSkeletonWeights);
             return RandomSkeleton[index];
@@ -138,42 +110,6 @@ namespace MVZ2.GameContent.Enemies
             4,
         };
 
-        // 存储上次触发时的血量值字段
-        private static readonly VanillaEntityPropertyMeta<float> PROP_LAST_TRIGGER_HEALTH = new VanillaEntityPropertyMeta<float>("LastTriggerHealth");
-
-        private static float GetLastTriggerHealth(Entity entity) =>
-            entity.GetBehaviourField<float>(ID, PROP_LAST_TRIGGER_HEALTH);
-
-        private static void SetLastTriggerHealth(Entity entity, float hp) =>
-            entity.SetBehaviourField(ID, PROP_LAST_TRIGGER_HEALTH, hp);
-
-
-        public override void PostCollision(EntityCollision collision, int state)
-        {
-            base.PostCollision(collision, state);
-            if (state == EntityCollisionHelper.STATE_EXIT)
-                return;
-            if (!collision.Collider.IsForMain())
-                return;
-            var other = collision.Other;
-            if (!other.IsVulnerableEntity())
-                return;
-            var chariot = collision.Entity;
-            if (IsPunctured(chariot) || !chariot.IsHostile(other))
-                return;
-
-            Crush(chariot, collision.OtherCollider);
-        }
-        public override void PostDeath(Entity entity, DeathInfo info)
-        {
-            base.PostDeath(entity, info);
-            if (!entity.WillRemoveOnDeath(info))
-            {
-                Explosion.Spawn(entity, entity.GetCenter(), entity.GetScaledSize());
-                Explode(entity, 120, 1200);
-            }
-            entity.Remove();
-        }
         public static DamageOutput[] Explode(Entity entity, float range, float damage)
         {
             var damageEffects = new DamageEffectList(VanillaDamageEffects.MUTE, VanillaDamageEffects.DAMAGE_BODY_AFTER_ARMOR_BROKEN, VanillaDamageEffects.EXPLOSION);
@@ -195,6 +131,7 @@ namespace MVZ2.GameContent.Enemies
 
             return damageOutputs;
         }
+
         public void DeathEffects(Entity entity, DeathInfo info)
         {
             // 阿努比斯偏移量
@@ -210,78 +147,18 @@ namespace MVZ2.GameContent.Enemies
         }
         #endregion
 
-        public bool CanBeDestroyedBySpikes(Entity entity, Entity source)
-        {
-            return !IsPunctured(entity);
-        }
-        public void DestroyBySpikes(Entity entity, Entity source)
-        {
-            Puncture(entity);
-        }
-        public static void Puncture(Entity entity)
-        {
-            if (IsPunctured(entity))
-                return;
-            SetPunctured(entity, true);
-            var timer = GetPunctureTimer(entity);
-            timer?.Reset();
-        }
-        public static void Crush(Entity chariot, IEntityCollider otherCollider)
-        {
-            var other = otherCollider.Entity;
-            float damage = other.GetTakenCrushDamage();
-            var vehicleInteraction = other.GetVehicleInteraction();
-            switch (vehicleInteraction)
-            {
-                case VehicleInteraction.BLOCK:
-                    damage = chariot.GetDamage() * 0.1f;
-                    break;
-                case VehicleInteraction.IGNORE:
-                    return;
-            }
-
-            if (!other.IsDead)
-            {
-                if (vehicleInteraction == VehicleInteraction.BLOCK || other.IsInvincible())
-                {
-                    var vel = chariot.Velocity;
-                    if (vel.x * chariot.GetFacingX() > 0)
-                    {
-                        vel.x = 0;
-                    }
-                    chariot.Velocity = vel;
-                }
-                DamageEffectList damageEffects = new DamageEffectList(VanillaDamageEffects.GRIND, VanillaDamageEffects.DAMAGE_BODY_AFTER_ARMOR_BROKEN);
-                otherCollider.TakeDamage(damage, damageEffects, chariot)?.Let(o =>
-                {
-                    if (o.BodyResult != null && o.BodyResult.Fatal)
-                    {
-                        if (other.Type == EntityTypes.PLANT || other.Type == EntityTypes.OBSTACLE)
-                        {
-                            other.PlaySound(VanillaSoundID.smash);
-                        }
-                        else if (other.Type == EntityTypes.ENEMY)
-                        {
-                            other.PlaySound(VanillaSoundID.grind);
-                        }
-                    }
-                });
-            }
-        }
-
         #region 字段
-        public static bool IsPunctured(Entity entity) => entity.GetBehaviourField<bool>(ID, FIELD_PUNCTURED);
-        public static void SetPunctured(Entity entity, bool value) => entity.SetBehaviourField(ID, FIELD_PUNCTURED, value);
+        // 存储上次触发时的血量值字段
+        private static readonly VanillaEntityPropertyMeta<float> PROP_LAST_TRIGGER_HEALTH = new VanillaEntityPropertyMeta<float>("LastTriggerHealth");
 
-        public static FrameTimer? GetPunctureTimer(Entity entity) => entity.GetBehaviourField<FrameTimer>(ID, FIELD_PUNCTURE_TIMER);
-        public static void SetPunctureTimer(Entity entity, FrameTimer value) => entity.SetBehaviourField(ID, FIELD_PUNCTURE_TIMER, value);
-        #endregion
+        private static float GetLastTriggerHealth(Entity entity) =>
+            entity.GetBehaviourField<float>(ID, PROP_LAST_TRIGGER_HEALTH);
 
-        public const float BROKEN_THRESOLD = 200;
+        private static void SetLastTriggerHealth(Entity entity, float hp) =>
+            entity.SetBehaviourField(ID, PROP_LAST_TRIGGER_HEALTH, hp);
+
         public static readonly Vector3 ANUBISAND_OFFSET = new Vector3(-48, 32, 0);
-        public const int PUNCTURE_TIME = 40;
-        private static readonly VanillaEntityPropertyMeta<bool> FIELD_PUNCTURED = new VanillaEntityPropertyMeta<bool>("Punctured");
-        private static readonly VanillaEntityPropertyMeta<FrameTimer> FIELD_PUNCTURE_TIMER = new VanillaEntityPropertyMeta<FrameTimer>("PunctureTimer");
         private static readonly NamespaceID ID = VanillaEnemyID.NetherTroopCarrier;
+        #endregion
     }
 }

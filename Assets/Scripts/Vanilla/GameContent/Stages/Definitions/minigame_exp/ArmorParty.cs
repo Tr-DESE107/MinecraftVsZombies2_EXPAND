@@ -71,8 +71,15 @@ namespace MVZ2.GameContent.Stages
         //VanillaArmorID.cannon,
             };
 
-            // 使用实体的随机数生成器随机选择一个盔甲  
+            // 使用实体的随机数生成器随机选择一个盔甲（HostMutant 不装备 BedrockHelmet，重摇直到随机到其他头盔）
             var randomHelmet = helmetOptions[entity.RNG.Next(0, helmetOptions.Length)];
+            if (entity.IsEntityOf(VanillaEnemyID.HostMutant))
+            {
+                while (randomHelmet == VanillaArmorID.BedrockHelmet)
+                {
+                    randomHelmet = helmetOptions[entity.RNG.Next(0, helmetOptions.Length)];
+                }
+            }
             var randomShield = ShieldOptions[entity.RNG.Next(0, ShieldOptions.Length)];
 
             // 装备选中的盔甲  
