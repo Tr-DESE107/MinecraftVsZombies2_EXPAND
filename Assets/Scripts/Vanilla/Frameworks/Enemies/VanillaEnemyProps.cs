@@ -176,6 +176,15 @@ namespace MVZ2.Vanilla.Enemies
             enemy.SetProperty<bool>(REMOVE_WHEN_ENTER_HOUSE, value);
         }
         #endregion
+
+        #region 随机生成权重
+        public static readonly PropertyMeta<int> RANDOM_SPAWN_WEIGHT = Get<int>("randomSpawnWeight", 1);
+        /// <summary>该实体在随机敌人池中的权重，缺省为1，0或负数表示不参与随机生成。</summary>
+        public static int GetRandomSpawnWeight(this EntityDefinition definition)
+        {
+            return definition.GetProperty<int>(RANDOM_SPAWN_WEIGHT);
+        }
+        #endregion
     }
 }
 

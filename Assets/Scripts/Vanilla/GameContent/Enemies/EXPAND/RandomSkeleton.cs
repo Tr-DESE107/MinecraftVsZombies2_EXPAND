@@ -4,6 +4,7 @@ using MVZ2.GameContent.Damages;
 using MVZ2.GameContent.Detections;
 using MVZ2.GameContent.Difficulties;
 using MVZ2.GameContent.Entities;
+using MVZ2.Vanilla;
 using MVZ2.Vanilla.Detections;
 using MVZ2.Vanilla.Entities;
 using MVZ2.Vanilla.Projectiles;
@@ -130,32 +131,12 @@ namespace MVZ2.GameContent.Enemies
         {
             base.PostDeath(entity, info);
 
-            // 死亡后召唤骷髅种族（Skeleton_Exp）的敌人
-            HealthLossSpawnHelper.SpawnOnDeath(entity, info, SpawnWhitelist, SpawnWeights);
+            // 死亡后从骷髅种族（mvz2:Skeleton_Exp）中随机召唤，池由 entities.xml 的分类与权重自动生成
+            HealthLossSpawnHelper.SpawnOnDeathFromCategory(entity, info, SkeletonCategory);
         }
 
-        #region 可生成敌人加权池
-
-        // 骷髅种族（mvz2:Skeleton_Exp）敌人列表，不含随机系列
-        private static NamespaceID[] SpawnWhitelist = new NamespaceID[]
-        {
-            VanillaEnemyID.skeleton,
-            VanillaEnemyID.skeletonHorse,
-            VanillaEnemyID.FlagSkeleton,
-            VanillaEnemyID.MeleeSkeleton,
-            VanillaEnemyID.PirateSkeleton,
-            VanillaEnemyID.PirateBucketSkeleton,
-            VanillaEnemyID.skeletonWarrior,
-            VanillaEnemyID.skeletonMage,
-        };
-
-        // 对应每种敌人的生成权重，数值越大越容易被抽中（默认 1，待细调）
-        private static int[] SpawnWeights = new int[]
-        {
-            1, 1, 1, 1, 1, 1, 1, 1,
-        };
-
-        #endregion
+        // 骷髅种族分类，对应 entities.xml 中的 mvz2:Category
+        private static readonly NamespaceID SkeletonCategory = new NamespaceID(VanillaMod.spaceName, "Skeleton_Exp");
 
         public static int GetBowPower(Entity enemy) => enemy.GetBehaviourField<int>(ID, PROP_BOW_POWER);
         public static bool GetBowFired(Entity enemy) => enemy.GetBehaviourField<bool>(ID, PROP_BOW_FIRED);

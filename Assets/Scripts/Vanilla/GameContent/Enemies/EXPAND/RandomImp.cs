@@ -19,28 +19,11 @@ namespace MVZ2.Vanilla.Enemies
         public override void PostDeath(Entity entity, DeathInfo info)
         {
             base.PostDeath(entity, info);
-            // 死亡时按加权随机池在原位生成新敌人并移除尸体（消除类伤害不生成）
-            HealthLossSpawnHelper.SpawnOnDeath(entity, info, SpawnWhitelist, SpawnWeights);
+            // 死亡后从小鬼种族（mvz2:Imp_Exp）中随机召唤，池由 entities.xml 的分类与权重自动生成
+            HealthLossSpawnHelper.SpawnOnDeathFromCategory(entity, info, ImpCategory);
         }
 
-        #region 可生成敌人加权池
-
-        // 小鬼种族（mvz2:Imp_Exp，使用 <Imp_Exp> 模板）敌人列表，不含随机系列
-        private static NamespaceID[] SpawnWhitelist = new NamespaceID[]
-        {
-            VanillaEnemyID.imp,
-            VanillaEnemyID.HostIMP,
-            VanillaEnemyID.PirateIMP,
-        };
-
-        // 对应每种敌人的生成权重，数值越大越容易被抽中（默认 1，待细调）
-        private static int[] SpawnWeights = new int[]
-        {
-            1,
-            1,
-            1,
-        };
-
-        #endregion
+        // 小鬼种族分类，对应 entities.xml 中的 mvz2:Category
+        private static readonly NamespaceID ImpCategory = new NamespaceID(VanillaMod.spaceName, "Imp_Exp");
     }
 }

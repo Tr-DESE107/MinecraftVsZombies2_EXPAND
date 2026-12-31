@@ -605,7 +605,7 @@
     <model name="KogasaZombie" type="entity" path="mvz2:enemy/ship/KogasaZombie" width="98" height="116" xOffset="30" yOffset="-46">
         <armorconfig>mvz2:humanoid</armorconfig>
     </model>
-    <model name="ChiefCannoneerZombie" type="entity" path="mvz2:enemy/ship/ChiefCannoneerZombie" width="96" height="112" xOffset="18" yOffset="-46">
+    <model name="ChiefCannoneerZombie" type="entity" path="mvz2:enemy/ship/ChiefCannoneerZombie" width="96" height="112" xOffset="18" yOffset="-48">
         <armorconfig>mvz2:humanoid</armorconfig>
     </model>
     <model name="PirateIMP" type="entity" path="mvz2:enemy/ship/PirateIMP" width="70" height="60" xOffset="15" yOffset="-25">
@@ -647,7 +647,7 @@
     <model name="SatoriSkeleton" type="entity" path="mvz2:enemy/palace/SatoriSkeleton" width="64" height="96" xOffset="10" yOffset="-44">
         <armorconfig>mvz2:humanoid</armorconfig>
     </model>
-    <model name="KoishiSkeleton" type="entity" path="mvz2:enemy/palace/KoishiSkeleton" width="64" height="96" xOffset="10" yOffset="-44">
+    <model name="KoishiSkeleton" type="entity" path="mvz2:enemy/palace/KoishiSkeleton" width="80" height="96" xOffset="8" yOffset="-44">
         <armorconfig>mvz2:humanoid</armorconfig>
     </model>
 
@@ -658,18 +658,18 @@
     <model name="SnorkelZombie" type="entity" path="mvz2:enemy/mountain/SnorkelZombie" width="64" height="96" xOffset="10" yOffset="-42">
         <armorconfig>mvz2:humanoid</armorconfig>
     </model>
-    <model name="DivingDrownedCoach" type="entity" path="mvz2:enemy/mountain/DivingDrownedCoach" width="64" height="96" xOffset="10" yOffset="-42">
+    <model name="DivingDrownedCoach" type="entity" path="mvz2:enemy/mountain/DivingDrownedCoach" width="64" height="120" xOffset="10" yOffset="-48">
         <armorconfig>mvz2:humanoid</armorconfig>
     </model>
     <model name="MutantDrowned" type="entity" path="mvz2:enemy/mountain/MutantDrowned" width="200" height="180" xOffset="0" yOffset="-90" />
-    <model name="MegaMutantDrowned" type="entity" path="mvz2:enemy/mountain/MegaMutantDrowned" width="200" height="180" xOffset="0" yOffset="-90" />
-    <model name="ZombieNautilusJockey" type="entity" path="mvz2:enemy/mountain/ZombieNautilusJockey" width="96" height="120" xOffset="10" yOffset="-64">
+    <model name="MegaMutantDrowned" type="entity" path="mvz2:enemy/mountain/MegaMutantDrowned" width="200" height="192" xOffset="0" yOffset="-90" />
+    <model name="ZombieNautilusJockey" type="entity" path="mvz2:enemy/mountain/ZombieNautilusJockey" width="96" height="120" xOffset="2" yOffset="-60">
         <armorconfig>mvz2:humanoid</armorconfig>
     </model>
-    <model name="DrownedJockey" type="entity" path="mvz2:enemy/mountain/DrownedJockey" width="96" height="108" xOffset="12" yOffset="-54">
+    <model name="DrownedJockey" type="entity" path="mvz2:enemy/mountain/DrownedJockey" width="64" height="96" xOffset="10" yOffset="-42">
         <armorconfig>mvz2:humanoid</armorconfig>
     </model>
-    <model name="ImpMermaidDrowned" type="entity" path="mvz2:enemy/mountain/ImpMermaidDrowned" width="48" height="56" xOffset="0" yOffset="-28">
+    <model name="ImpMermaidDrowned" type="entity" path="mvz2:enemy/mountain/ImpMermaidDrowned" width="60" height="60" xOffset="0" yOffset="-28">
         <armorconfig>mvz2:humanoid</armorconfig>
     </model>
     <model name="CoralArmoredDrowned" type="entity" path="mvz2:enemy/mountain/CoralArmoredDrowned" width="64" height="96" xOffset="10" yOffset="-44">
@@ -743,7 +743,7 @@
     <model name="Cobblestone" type="entity" path="mvz2:enemy/EXPAND/Cobblestone" width="64" height="64" xOffset="0" yOffset="-28" />
     <!--EXPAND RANDOM-->
     <model name="RandomMutant" type="entity" path="mvz2:enemy/Random/RandomMutant" width="200" height="180" xOffset="0" yOffset="-90" />
-    <model name="RandomZombie" type="entity" path="mvz2:enemy/Random/RandomZombie" width="64" height="96" xOffset="10" yOffset="-44">
+    <model name="RandomZombie" type="entity" path="mvz2:enemy/Random/RandomZombie" width="64" height="100" xOffset="10" yOffset="-44">
         <armorconfig>mvz2:humanoid</armorconfig>
     </model>
     <model name="RandomImp" type="entity" path="mvz2:enemy/Random/RandomImp" width="48" height="64" xOffset="0" yOffset="-28">

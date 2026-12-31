@@ -22,32 +22,12 @@ namespace MVZ2.Vanilla.Enemies
         {
             base.PostDeath(entity, info);
 
-            // 死亡后召唤突变僵尸种族（Mutant_Exp，使用 <mutantZombie> 模板）的敌人
-            HealthLossSpawnHelper.SpawnOnDeath(entity, info, SpawnWhitelist, SpawnWeights);
+            // 死亡后从突变僵尸种族（mvz2:Mutant_Exp）中随机召唤，池由 entities.xml 的分类与权重自动生成
+            HealthLossSpawnHelper.SpawnOnDeathFromCategory(entity, info, MutantCategory);
         }
 
-        #region 可生成敌人加权池
-
-        // 突变僵尸种族（mvz2:Mutant_Exp）敌人列表，不含随机系列
-        private static NamespaceID[] SpawnWhitelist = new NamespaceID[]
-        {
-            VanillaEnemyID.mutantZombie,
-            VanillaEnemyID.megaMutantZombie,
-            VanillaEnemyID.HostMutant,
-            VanillaEnemyID.HeavyGutant,
-            VanillaEnemyID.MutantVillager,
-            VanillaEnemyID.MegaMutantVillager,
-            VanillaEnemyID.MutantMannequin,
-            VanillaEnemyID.XCarrierMutant,
-        };
-
-        // 对应每种敌人的生成权重，数值越大越容易被抽中（默认 1，待细调）
-        private static int[] SpawnWeights = new int[]
-        {
-            1, 1, 1, 1, 1, 1, 1, 1,
-        };
-
-        #endregion
+        // 突变僵尸种族分类，对应 entities.xml 中的 mvz2:Category
+        private static readonly NamespaceID MutantCategory = new NamespaceID(VanillaMod.spaceName, "Mutant_Exp");
 
         private static readonly NamespaceID ID = VanillaEnemyID.RandomMutant;
     }

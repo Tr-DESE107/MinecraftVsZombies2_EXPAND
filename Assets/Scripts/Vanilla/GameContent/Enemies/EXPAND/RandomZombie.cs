@@ -3,6 +3,7 @@
 using MVZ2.GameContent.Buffs.Enemies;
 using MVZ2.GameContent.Effects;
 using MVZ2.GameContent.Entities;
+using MVZ2.Vanilla;
 using MVZ2Logic.Level;
 using PVZEngine.Buffs;
 using PVZEngine.Damages;
@@ -58,59 +59,11 @@ namespace MVZ2.GameContent.Enemies
                 });
             }
 
-            // 死亡后召唤僵尸种族（Zombie_Exp，使用 <zombie> 模板）的敌人
-            HealthLossSpawnHelper.SpawnOnDeath(entity, info, SpawnWhitelist, SpawnWeights);
+            // 死亡后从僵尸种族（mvz2:Zombie_Exp）中随机召唤，池由 entities.xml 的分类与权重自动生成
+            HealthLossSpawnHelper.SpawnOnDeathFromCategory(entity, info, ZombieCategory);
         }
 
-        #region 可生成敌人加权池
-
-        // 僵尸种族（mvz2:Zombie_Exp）敌人列表，不含随机系列与彩蛋
-        private static NamespaceID[] SpawnWhitelist = new NamespaceID[]
-        {
-            VanillaEnemyID.zombie,
-            VanillaEnemyID.flagZombie,
-            VanillaEnemyID.leatherCappedZombie,
-            VanillaEnemyID.ironHelmettedZombie,
-            VanillaEnemyID.diamondHelmettedZombie,
-            VanillaEnemyID.reflectiveBarrierZombie,
-            VanillaEnemyID.talismanZombie,
-            VanillaEnemyID.wickedHermitZombie,
-            VanillaEnemyID.shikaisenZombie,
-            VanillaEnemyID.emperorZombie,
-            VanillaEnemyID.cannoneerZombie,
-            VanillaEnemyID.MegaZombie,
-            VanillaEnemyID.SuperMegaZombie,
-            VanillaEnemyID.HostZombie,
-            VanillaEnemyID.BloodlustHostZombie,
-            VanillaEnemyID.EnragedHostZombie,
-            VanillaEnemyID.MonkZombie,
-            VanillaEnemyID.LeatherMonkZombie,
-            VanillaEnemyID.IronMonkZombie,
-            VanillaEnemyID.FlagbearerZombie,
-            VanillaEnemyID.SixQiZombie,
-            VanillaEnemyID.TorchKongfuZombie,
-            VanillaEnemyID.DrunkardMonkZombie,
-            VanillaEnemyID.Hemperor,
-            VanillaEnemyID.PirateZombie,
-            VanillaEnemyID.LeatherPirateZombie,
-            VanillaEnemyID.KogasaZombie,
-            VanillaEnemyID.ChiefCannoneerZombie,
-            VanillaEnemyID.MusketeerZombie,
-            VanillaEnemyID.JollyRogerZombie,
-            VanillaEnemyID.SailorZombie,
-        };
-
-        // 对应每种敌人的生成权重，数值越大越容易被抽中（默认 1，待细调）
-        private static int[] SpawnWeights = new int[]
-        {
-            1, 1, 1, 1, 1,
-            1, 1, 1, 1, 1,
-            1, 1, 1, 1, 1,
-            1, 1, 1, 1, 1,
-            1, 1, 1, 1, 1,
-            1, 1, 1, 1, 1,
-        };
-
-        #endregion
+        // 僵尸种族分类，对应 entities.xml 中的 mvz2:Category
+        private static readonly NamespaceID ZombieCategory = new NamespaceID(VanillaMod.spaceName, "Zombie_Exp");
     }
 }

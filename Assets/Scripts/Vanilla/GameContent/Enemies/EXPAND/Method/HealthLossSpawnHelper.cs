@@ -1,10 +1,12 @@
 #nullable enable
 
 using System;
+using System.Collections.Generic;
 using System.Linq;
 using MVZ2.GameContent.Buffs.Contraptions;
 using MVZ2.GameContent.Contraptions;
 using MVZ2.Vanilla.Entities;
+using MVZ2.Vanilla.Enemies;
 using MVZ2.Vanilla.Properties;
 using MVZ2Logic;
 using MVZ2Logic.Entities;
@@ -139,5 +141,95 @@ namespace MVZ2.GameContent.Enemies
             entity.Spawn(enemyID, entity.Position, spawnParam);
             entity.Remove();
         }
+
+        // ===== 生成策略 5：死亡时按种族（mvz2:Category）自动构建加权随机池 =====
+        /// <summary>
+        /// 在 PostDeath 中调用：自动收集指定种族内的敌人，按 mvz2:randomSpawnWeight 加权随机生成一个敌人
+        /// （继承阵营与生成参数），并移除尸体。池为空时不生成任何敌人。
+        /// 死亡原因为消除类（REMOVE_ON_DEATH）或实体标记为死亡即移除时不生成。
+        /// </summary>
+        public static void SpawnOnDeathFromCategory(Entity entity, DeathInfo info, NamespaceID category)
+        {
+            if (entity.WillRemoveOnDeath(info))
+                return;
+
+            // 分类、权重、图鉴收录都是运行期不变的静态数据，只在首次使用时构建并缓存。
+            // 已解锁状态会随存档变化，因此每次生成时重新判断。
+            var pool = GetCategoryPool(entity.Level.Content, category);
+            var saves = Global.Saves;
+
+            int totalWeight = 0;
+            for (int i = 0; i < pool.ids.Length; i++)
+            {
+                if (saves.IsEnemyUnlocked(pool.ids[i]))
+                    totalWeight += pool.weights[i];
+            }
+
+            if (totalWeight > 0)
+            {
+                int value = entity.RNG.Next(0, totalWeight);
+                for (int i = 0; i < pool.ids.Length; i++)
+                {
+                    if (!saves.IsEnemyUnlocked(pool.ids[i]))
+                        continue;
+                    value -= pool.weights[i];
+                    if (value < 0)
+                    {
+                        var spawnParam = entity.GetSpawnParams();
+                        spawnParam.SetProperty(EngineEntityProps.FACTION, entity.GetFaction());
+                        entity.Spawn(pool.ids[i], entity.Position, spawnParam);
+                        break;
+                    }
+                }
+            }
+            entity.Remove();
+        }
+        private static CategoryPool GetCategoryPool(IGameContent content, NamespaceID category)
+        {
+            if (categoryPools.TryGetValue(category, out var cached) && ReferenceEquals(cached.content, content))
+                return cached;
+
+            var candidates = new List<EntityDefinition>();
+            foreach (var def in content.GetAllEntityDefinitions())
+            {
+                if (def == null || def.Type != EntityTypes.ENEMY)
+                    continue;
+                if (def.GetCategory() != category)
+                    continue;
+                if (def.GetRandomSpawnWeight() <= 0)
+                    continue;
+                // 图鉴收录查询内部是线性扫描，折进缓存避免每次生成重复遍历图鉴条目。
+                if (!Global.Almanac.IsEnemyInAlmanac(def.GetID()))
+                    continue;
+                candidates.Add(def);
+            }
+            // 排序保证同一随机种子下的抽取结果稳定，不依赖定义列表的内部顺序。
+            candidates.Sort(CompareDefinitionID);
+
+            var pool = new CategoryPool()
+            {
+                content = content,
+                ids = new NamespaceID[candidates.Count],
+                weights = new int[candidates.Count],
+            };
+            for (int i = 0; i < candidates.Count; i++)
+            {
+                pool.ids[i] = candidates[i].GetID();
+                pool.weights[i] = candidates[i].GetRandomSpawnWeight();
+            }
+            categoryPools[category] = pool;
+            return pool;
+        }
+        private static int CompareDefinitionID(EntityDefinition a, EntityDefinition b)
+        {
+            return string.CompareOrdinal(a.GetID().ToString(), b.GetID().ToString());
+        }
+        private class CategoryPool
+        {
+            public IGameContent content;
+            public NamespaceID[] ids;
+            public int[] weights;
+        }
+        private static readonly Dictionary<NamespaceID, CategoryPool> categoryPools = new Dictionary<NamespaceID, CategoryPool>();
     }
 }
