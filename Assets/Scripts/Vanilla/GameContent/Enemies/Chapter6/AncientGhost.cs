@@ -48,7 +48,10 @@ namespace MVZ2.GameContent.Enemies
 
                 var level = source.Level;
 
-                foreach (var enemy in level.GetEntities(EntityTypes.ENEMY))
+                // 复用缓冲列表，避免光环每次刷新都分配临时数组。
+                enemyBuffer.Clear();
+                level.FindEntitiesNonAlloc(e => e.Type == EntityTypes.ENEMY, enemyBuffer);
+                foreach (var enemy in enemyBuffer)
                 {
                     if (!enemy.ExistsAndAlive())
                         continue;
@@ -60,6 +63,7 @@ namespace MVZ2.GameContent.Enemies
                     results.Add(enemy);
                 }
             }
+            private readonly List<Entity> enemyBuffer = new List<Entity>();
         }
     }
 }

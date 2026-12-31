@@ -93,7 +93,7 @@ namespace MVZ2.GameContent.Enemies
 
         private bool CheckBuildable(Entity entity)
         {
-            return entity.Level.FindEntities(VanillaEnemyID.MeleeSkeleton).Length < MAX_BONE_WALL_COUNT;
+            return entity.Level.GetEntityCount(VanillaEnemyID.MeleeSkeleton) < MAX_BONE_WALL_COUNT;
         }
 
         private void BuildBoneWalls(Entity entity)

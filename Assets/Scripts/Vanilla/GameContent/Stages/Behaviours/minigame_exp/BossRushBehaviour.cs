@@ -1,5 +1,6 @@
 #nullable enable
 
+using System.Collections.Generic;
 using MVZ2.GameContent.Bosses;
 using MVZ2.GameContent.Buffs.Enemies;
 using MVZ2.GameContent.Buffs.Level;
@@ -31,6 +32,8 @@ namespace MVZ2.GameContent.Stages
         public BossRushBehaviour(StageDefinition stageDef) : base(stageDef)
         {
         }
+
+        private readonly List<Entity> enemyBuffer = new List<Entity>();
 
         // ============ Boss 顺序 ============
         // 科学怪人 -> 梦魇 -> 正邪 -> 凋灵 -> 巨人 -> 红龙 -> 上锁的箱子
@@ -533,9 +536,12 @@ namespace MVZ2.GameContent.Stages
                 return IsNightmareBossAlive(level);
             return IsBossAlive(level, bossID);
         }
-        private static void ClearEnemies(LevelEngine level)
+        private void ClearEnemies(LevelEngine level)
         {
-            foreach (var entity in level.FindEntities(e => e.Type == EntityTypes.ENEMY && !e.IsDead && e.IsHostileEntity()))
+            // 过场期间每帧执行，复用缓冲列表避免每帧分配临时数组。
+            enemyBuffer.Clear();
+            level.FindEntitiesNonAlloc(e => e.Type == EntityTypes.ENEMY && !e.IsDead && e.IsHostileEntity(), enemyBuffer);
+            foreach (var entity in enemyBuffer)
             {
                 entity.Die(new DamageEffectList(VanillaDamageEffects.NO_REVIVAL));
             }

@@ -1,5 +1,6 @@
 ﻿#nullable enable
 
+using System.Collections.Generic;
 using MVZ2.GameContent.Buffs.Entities;
 using MVZ2.GameContent.Damages;
 using MVZ2.GameContent.Effects;
@@ -19,6 +20,7 @@ using PVZEngine.Definitions;
 using PVZEngine.Entities;
 using PVZEngine.Grids;
 using PVZEngine.Timing;
+using PVZEngine.Tools;
 using PVZEngine.Tools.Timing;
 using UnityEngine;
 
@@ -85,7 +87,11 @@ namespace MVZ2.GameContent.Buffs.Grids
             var level = grid.Level;  
             // 用 FindEntities 按“当前所在格子”判定：      
             // 这样行走中的怪物（不占格）也能命中，而不仅是占格的器械。      
-            foreach (var entity in level.FindEntities(e => e.GetGrid() == grid))  
+            // 本方法每帧执行，复用谓词与缓冲列表，避免每帧分配闭包和临时数组。
+            gridEntityPredicator.grid = grid;
+            entityBuffer.Clear();
+            level.FindEntitiesNonAlloc(gridEntityPredicator, entityBuffer);
+            foreach (var entity in entityBuffer)  
             {  
                 if (entity == null || !entity.ExistsAndAlive())  
                     continue;  
@@ -103,28 +109,17 @@ namespace MVZ2.GameContent.Buffs.Grids
                     if (Armor.Exists(armor) && !armor.IsIgnored())  
                     {  
                         // 有盔甲：50% 穿甲伤害，再乘高度衰减。      
-                        var effects = new DamageEffectList(  
-                            VanillaDamageEffects.MUTE,  
-                            VanillaDamageEffects.IGNORE_ARMOR,  
-                            VanillaDamageEffects.NO_DEATH_EFFECTS,  
-                            VanillaDamageEffects.RADIATION  
-                            );  
                         entity.TakeDamageSourced(  
                             RADIATION_DAMAGE * ARMORED_PENETRATION_RATIO * heightFactor,  
-                            effects,  
+                            ARMORED_EFFECTS,  
                             new GridSourceReference(grid));  
                     }  
                     else  
                     {  
                         // 盔甲为空：100% 原本伤害（打身体），再乘高度衰减。      
-                        var effects = new DamageEffectList(  
-                            VanillaDamageEffects.MUTE,  
-                            VanillaDamageEffects.NO_DEATH_EFFECTS,  
-                            VanillaDamageEffects.RADIATION  
-                            );  
                         entity.TakeDamageSourced(  
                             RADIATION_DAMAGE * heightFactor,  
-                            effects,  
+                            UNARMORED_EFFECTS,  
                             new GridSourceReference(grid));  
                     }  
                 }  
@@ -253,5 +248,28 @@ namespace MVZ2.GameContent.Buffs.Grids
         public static readonly VanillaBuffPropertyMeta<EntityID> PROP_LIGHT = new VanillaBuffPropertyMeta<EntityID>("light");  
         public const float MIN_ALPHA = 0.01f;  
         public static readonly Vector3 LIGHT_RANGE_FULL = new Vector3(120, 120, 120);  
+
+        // 伤害效果列表不含格子信息，可静态复用（原本每次伤害都新建一次）。
+        private static readonly DamageEffectList ARMORED_EFFECTS = new DamageEffectList(
+            VanillaDamageEffects.MUTE,
+            VanillaDamageEffects.IGNORE_ARMOR,
+            VanillaDamageEffects.NO_DEATH_EFFECTS,
+            VanillaDamageEffects.RADIATION);
+        private static readonly DamageEffectList UNARMORED_EFFECTS = new DamageEffectList(
+            VanillaDamageEffects.MUTE,
+            VanillaDamageEffects.NO_DEATH_EFFECTS,
+            VanillaDamageEffects.RADIATION);
+
+        // 每帧查询“位于本格子的实体”，复用谓词与缓冲列表（零闭包、零临时数组分配）。
+        private readonly List<Entity> entityBuffer = new List<Entity>();
+        private readonly GridEntityPredicator gridEntityPredicator = new GridEntityPredicator();
+        private class GridEntityPredicator : IPredicator<Entity>
+        {
+            public LawnGrid? grid;
+            public bool IsMatch(Entity entity)
+            {
+                return entity.GetGrid() == grid;
+            }
+        }
     }  
 }

@@ -75,8 +75,12 @@ namespace MVZ2.GameContent.Buffs.Level
             public override void GetAuraTargets(AuraEffect auraEffect, List<IBuffTarget> results)
             {
                 var level = auraEffect.Source.GetLevel();
-                results.AddRange(level.GetEntities(EntityTypes.ENEMY));
+                // 复用缓冲列表，避免光环每次刷新都分配临时数组。
+                enemyBuffer.Clear();
+                level.FindEntitiesNonAlloc(e => e.Type == EntityTypes.ENEMY, enemyBuffer);
+                results.AddRange(enemyBuffer);
             }
+            private readonly List<Entity> enemyBuffer = new List<Entity>();
         }
     }
 }

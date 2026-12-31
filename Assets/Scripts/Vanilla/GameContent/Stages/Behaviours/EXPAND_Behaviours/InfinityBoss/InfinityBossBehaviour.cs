@@ -53,7 +53,40 @@ namespace MVZ2.GameContent.Stages
             //Boss 的 Type 是 BOSS 而非 ENEMY，因此不能加 filter；目标筛选由 IsUpgradeTarget 完成。
             stageDef.AddTrigger(VanillaLevelCallbacks.PRE_ENTITY_TAKE_DAMAGE, PreBossTakeDamageCallback);
             stageDef.AddTrigger(VanillaLevelCallbacks.POST_ENTITY_TAKE_DAMAGE, PostBossTakeDamageCallback);
+            aliveBossPredicator = new AliveBossPredicator(this);
+            deadBossPredicator = new DeadBossPredicator(this);
         }
+
+        #region EXPAND 实体查询谓词
+        // FindEntities 每次枚举都会新建数组；Boss 存活判定在战斗中每帧执行，
+        // 因此统一改为 EntityExists / FindEntitiesNonAlloc + 复用的谓词（无每帧闭包与数组分配）。
+        private readonly IPredicator<Entity> aliveBossPredicator;
+        private readonly IPredicator<Entity> deadBossPredicator;
+        private class AliveBossPredicator : IPredicator<Entity>
+        {
+            public AliveBossPredicator(InfinityBossBehaviour behaviour)
+            {
+                this.behaviour = behaviour;
+            }
+            public bool IsMatch(Entity entity)
+            {
+                return entity.IsEntityOf(behaviour.BossID) && entity.IsHostileEntity() && !entity.IsDead;
+            }
+            private readonly InfinityBossBehaviour behaviour;
+        }
+        private class DeadBossPredicator : IPredicator<Entity>
+        {
+            public DeadBossPredicator(InfinityBossBehaviour behaviour)
+            {
+                this.behaviour = behaviour;
+            }
+            public bool IsMatch(Entity entity)
+            {
+                return entity.IsEntityOf(behaviour.BossID) && entity.IsDead;
+            }
+            private readonly InfinityBossBehaviour behaviour;
+        }
+        #endregion
 
         #region 子类定制点（必须实现）  
         // 本关的 Boss ID。  
@@ -218,7 +251,11 @@ namespace MVZ2.GameContent.Stages
             level.SetMusicVolume(1);
             // 把已死亡但仍留在场上的 Boss（如正邪倒地小人）从 Boss 血条统计中排除，  
             // 否则下一个 Boss 的血条会把先前尸体的最大血量也算进分母，导致开场血条不满。  
-            foreach (var deadBoss in level.FindEntities(e => e.IsEntityOf(BossID) && e.IsDead))
+            // 用池化局部列表：遍历中会移除尸体 Buff，避免与其它方法的共享缓冲相互影响。
+            using var deadBossItem = ListPool<Entity>.Rent();
+            var deadBosses = deadBossItem.Value;
+            level.FindEntitiesNonAlloc(deadBossPredicator, deadBosses);
+            foreach (var deadBoss in deadBosses)
             {
                 deadBoss.SetProperty(LogicBossProps.DONT_COUNT_BOSS_HP, true);
                 //EXPAND 移除尸体上外挂的再生Buff（正邪的尸体刻意保留在场，不应继续显示再生特效）。
@@ -318,15 +355,16 @@ namespace MVZ2.GameContent.Stages
         // Boss 是否已由过场动画生成完毕（子类可覆盖，如红龙需等待飞抵 IDLE）。
         protected virtual bool IsBossSpawned(LevelEngine level)
         {
-            return level.EntityExists(e => e.IsEntityOf(BossID) && e.IsHostileEntity() && !e.IsDead);
+            return level.EntityExists(aliveBossPredicator);
         }
 
         // 查找刚生成的 Boss 实体（子类可覆盖，如梦魇阶段1生成的是瘦长鬼影）。
         protected virtual Entity? FindSpawnedBoss(LevelEngine level)
         {
-            foreach (var e in level.FindEntities(e => e.IsEntityOf(BossID) && e.IsHostileEntity() && !e.IsDead))
-                return e;
-            return null;
+            using var bossItem = ListPool<Entity>.Rent();
+            var bosses = bossItem.Value;
+            level.FindEntitiesNonAlloc(aliveBossPredicator, bosses);
+            return bosses.Count > 0 ? bosses[0] : null;
         }
 
         // Boss 登场是否走过场动画（由关卡过渡Buff生成）；默认直接生成。
@@ -355,7 +393,7 @@ namespace MVZ2.GameContent.Stages
         }
         protected virtual bool IsBossAlive(LevelEngine level)
         {
-            return level.EntityExists(e => e.IsEntityOf(BossID) && !e.IsDead && e.IsHostileEntity());
+            return level.EntityExists(aliveBossPredicator);
         }
 
         // ============ EXPAND Boss 增强选项系统 ============
@@ -369,7 +407,9 @@ namespace MVZ2.GameContent.Stages
         private void ShowUpgradeChoice(LevelEngine level)
         {
             // 构建可用选项池：血量封顶 / 限伤到底后从池中排除（攻击与再生可无限累积）。
-            var pool = new List<int>();
+            // 该列表不会被弹窗回调捕获，可安全池化。
+            using var poolItem = ListPool<int>.Rent();
+            var pool = poolItem.Value;
             if (BossHealthStart + GetHealthBonus(level) < BossHealthMax)
                 pool.Add(UPGRADE_HEALTH);
             pool.Add(UPGRADE_ATTACK);
@@ -514,7 +554,10 @@ namespace MVZ2.GameContent.Stages
         protected virtual void SpawnBossGemReward(LevelEngine level)
         {
             // 位置：取一个已死亡 Boss 的中心；尸体已被移除的 Boss 退化为场地中央。
-            var deadBoss = level.FindEntities(e => e.IsEntityOf(BossID) && e.IsDead).FirstOrDefault();
+            using var gemBossItem = ListPool<Entity>.Rent();
+            var gemBosses = gemBossItem.Value;
+            level.FindEntitiesNonAlloc(deadBossPredicator, gemBosses);
+            var deadBoss = gemBosses.Count > 0 ? gemBosses[0] : null;
             Vector3 position;
             if (deadBoss != null)
                 position = deadBoss.GetCenter();

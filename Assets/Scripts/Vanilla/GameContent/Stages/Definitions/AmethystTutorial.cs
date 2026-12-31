@@ -168,23 +168,23 @@ namespace MVZ2.GameContent.Stages
 
                 // 每种怨灵：清场即进入下一种  
                 case STATE_WRAITH_WARRIOR:
-                    if (level.GetEntities(EntityTypes.ENEMY).Length <= 0)
+                    if (!level.EntityExists(e => e.Type == EntityTypes.ENEMY))
                         StartState(level, STATE_WRAITH_ARCHER);
                     break;
                 case STATE_WRAITH_ARCHER:
-                    if (level.GetEntities(EntityTypes.ENEMY).Length <= 0)
+                    if (!level.EntityExists(e => e.Type == EntityTypes.ENEMY))
                         StartState(level, STATE_WRAITH_BERSERKER);
                     break;
                 case STATE_WRAITH_BERSERKER:
-                    if (level.GetEntities(EntityTypes.ENEMY).Length <= 0)
+                    if (!level.EntityExists(e => e.Type == EntityTypes.ENEMY))
                         StartState(level, STATE_WRAITH_VANGUARD);
                     break;
                 case STATE_WRAITH_VANGUARD:
-                    if (level.GetEntities(EntityTypes.ENEMY).Length <= 0)
+                    if (!level.EntityExists(e => e.Type == EntityTypes.ENEMY))
                         StartState(level, STATE_WRAITH_HEADLESS);
                     break;
                 case STATE_WRAITH_HEADLESS:
-                    if (level.GetEntities(EntityTypes.ENEMY).Length <= 0)
+                    if (!level.EntityExists(e => e.Type == EntityTypes.ENEMY))
                         StartState(level, STATE_FINAL);
                     break;
 

@@ -39,8 +39,12 @@ namespace MVZ2.GameContent.Artifacts
             {
                 var level = auraEffect.Source.GetLevel();
                 // 全场我方器械（植物且友方）。  
-                results.AddRange(level.FindEntities(e => e.Type == EntityTypes.PLANT && e.IsFriendlyEntity()));
+                // 复用静态缓冲列表，避免光环每次刷新都分配临时数组。
+                plantBuffer.Clear();
+                level.FindEntitiesNonAlloc(e => e.Type == EntityTypes.PLANT && e.IsFriendlyEntity(), plantBuffer);
+                results.AddRange(plantBuffer);
             }
+            private static readonly List<Entity> plantBuffer = new List<Entity>();
 
             // 设置该光环 buff 的保护等级为 0.8（减免 80%）。  
             public override void UpdateTargetBuff(AuraEffect effect, IBuffTarget target, Buff buff)

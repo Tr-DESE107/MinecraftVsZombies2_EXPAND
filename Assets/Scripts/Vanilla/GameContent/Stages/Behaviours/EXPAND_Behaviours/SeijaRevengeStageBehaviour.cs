@@ -40,8 +40,9 @@ namespace MVZ2.GameContent.Stages
         {  
             base.BossFightWaveUpdate(level);  
             // 如果所有 Boss 死亡，进入 Boss 后阶段；否则不停生成怪物。  
-            var targetBosses = level.FindEntities(e => e.Type == EntityTypes.BOSS && e.IsHostileEntity() && e.ExistsAndAlive());  
-            if (targetBosses.Length <= 0)  
+            // 每帧执行，改用 EntityExists 判定存在即可，避免每帧分配临时数组。
+            var bossAlive = level.EntityExists(e => e.Type == EntityTypes.BOSS && e.IsHostileEntity() && e.ExistsAndAlive());  
+            if (!bossAlive)  
             {  
                 level.WaveState = VanillaLevelStates.STATE_AFTER_BOSS;  
                 level.StopMusic();  

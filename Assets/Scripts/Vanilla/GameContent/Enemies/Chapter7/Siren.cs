@@ -20,6 +20,7 @@ using PVZEngine.Collisions;
 using PVZEngine.Collisions.Level;
 using PVZEngine.Definitions;
 using PVZEngine.Entities;
+using PVZEngine.Tools;
 using PVZEngine.Tools.Timing;
 using UnityEngine;
 
@@ -102,9 +103,11 @@ namespace MVZ2.GameContent.Enemies
         }
         private void CharmListeners(Entity siren)
         {
-            var candidates = new List<Entity>();
+            using var candidatesItem = ListPool<Entity>.Rent();
+            var candidates = candidatesItem.Value;
             CollectNearbyContraptions(siren, candidates);
-            var targets = new List<Entity>();
+            using var targetsItem = ListPool<Entity>.Rent();
+            var targets = targetsItem.Value;
             foreach (var candidate in candidates)
             {
                 // 只魅惑已经听过歌声(有标记 buff)的器械
@@ -183,7 +186,8 @@ namespace MVZ2.GameContent.Enemies
                 if (siren == null || !siren.ExistsAndAlive())
                     return;
                 // 光环目标：范围内所有敌对器械(不带歌声标记过滤，否则 buff 永远挂不上)
-                var targets = new List<Entity>();
+                using var targetsItem = ListPool<Entity>.Rent();
+                var targets = targetsItem.Value;
                 CollectNearbyContraptions(siren, targets);
                 foreach (var target in targets)
                 {

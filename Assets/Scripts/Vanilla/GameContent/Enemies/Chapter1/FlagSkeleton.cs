@@ -44,7 +44,10 @@ namespace MVZ2.GameContent.Enemies
 
                 var level = source.Level;
 
-                foreach (var enemy in level.GetEntities(EntityTypes.ENEMY))
+                // 复用缓冲列表，避免光环每次刷新都分配临时数组。
+                enemyBuffer.Clear();
+                level.FindEntitiesNonAlloc(e => e.Type == EntityTypes.ENEMY, enemyBuffer);
+                foreach (var enemy in enemyBuffer)
                 {
                     if (!enemy.ExistsAndAlive())
                         continue;
@@ -59,10 +62,15 @@ namespace MVZ2.GameContent.Enemies
 
             private bool IsSkeletonCategory(NamespaceID category)
             {
-                return category == new NamespaceID("mvz2", "Skeleton_Exp")
-                    || category == new NamespaceID("mvz2", "WitherSkeleton_Exp")
-                    || category == new NamespaceID("mvz2", "WINtherSkeleton_Exp");
+                return category == SKELETON_CATEGORY
+                    || category == WITHER_SKELETON_CATEGORY
+                    || category == WINTER_SKELETON_CATEGORY;
             }
+            // 静态缓存，避免每次判断都新建 NamespaceID。
+            private static readonly NamespaceID SKELETON_CATEGORY = new NamespaceID("mvz2", "Skeleton_Exp");
+            private static readonly NamespaceID WITHER_SKELETON_CATEGORY = new NamespaceID("mvz2", "WitherSkeleton_Exp");
+            private static readonly NamespaceID WINTER_SKELETON_CATEGORY = new NamespaceID("mvz2", "WINtherSkeleton_Exp");
+            private readonly List<Entity> enemyBuffer = new List<Entity>();
             public override void UpdateTargetBuff(AuraEffect effect, IBuffTarget target, Buff buff)
             {
                 base.UpdateTargetBuff(effect, target, buff);
