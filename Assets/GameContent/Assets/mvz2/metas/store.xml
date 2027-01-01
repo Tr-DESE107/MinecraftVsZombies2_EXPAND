@@ -497,5 +497,23 @@
                 </stage>
             </stages>
         </product>
+        <product id="newyear_box" sprite="mvz2:products/blueprint_slot">
+            <talks>
+                <talk character="mvz2:crazy_villager">年货盒子！买一个，过个热闹年！</talk>
+                <talk character="mvz2:tokiko">这是年货盒子，打开它就能开启或关闭春节的气氛！</talk>
+            </talks>
+            <stages>
+                <stage text="开启春节模式" price="888" unlocks="mvz2:newyear">
+                    <conditions>
+                        <condition requiredNot="mvz2:newyear" />
+                    </conditions>
+                </stage>
+                <stage text="关闭春节模式" price="888" relocks="mvz2:newyear">
+                    <conditions>
+                        <condition required="mvz2:newyear" />
+                    </conditions>
+                </stage>
+            </stages>
+        </product>
     </products>
 </store>

@@ -3,6 +3,7 @@
 using System.Collections.Generic;
 using MVZ2.GameContent.Buffs;
 using MVZ2.GameContent.Detections;
+using MVZ2.GameContent.Effects;
 using MVZ2.GameContent.Projectiles;
 using MVZ2.Vanilla.Audios;
 using MVZ2.Vanilla.Detections;
@@ -21,6 +22,7 @@ using PVZEngine.Tools;
 using PVZEngine.Tools.Timing;
 using UnityEngine;
 using MVZ2Logic;
+using MVZ2Logic.Festivals;
 using PVZEngine.Tools.Random;
 
 namespace MVZ2.GameContent.Contraptions
@@ -46,6 +48,13 @@ namespace MVZ2.GameContent.Contraptions
             entity.SetEvoked(true);
             entity.PlaySound(VanillaSoundID.gunReload);
             entity.PlaySound(VanillaSoundID.fuse);
+            // 春节彩蛋：开大时喊一句“新年快乐”。
+            if (FestivalHelper.IsNewYear)
+            {
+                var text = entity.Spawn(VanillaEffectID.floatingText, entity.GetCenter());
+                if (text != null)
+                    FloatingText.SetText(text, "新年快乐");
+            }
         }
         protected override void UpdateAI(Entity entity)
         {

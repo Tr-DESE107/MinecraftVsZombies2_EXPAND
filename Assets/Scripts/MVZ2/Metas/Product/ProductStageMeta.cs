@@ -12,6 +12,8 @@ namespace MVZ2.Metas
         public string Text { get; private set; } = string.Empty;
         public int Price { get; private set; }
         public NamespaceID? Unlocks { get; private set; }
+        /// <summary>购买本阶段时要移除的解锁变量（与 Unlocks 相反，用于把商品做成可反复切换的开关）。</summary>
+        public NamespaceID? Relocks { get; private set; }
         public XMLConditionList? Conditions { get; private set; }
         public ProductStatMeta[]? Stats { get; private set; }
         public static ProductStageMeta FromXmlNode(XmlNode node, string defaultNsp)
@@ -19,6 +21,7 @@ namespace MVZ2.Metas
             var text = node.GetAttribute("text") ?? string.Empty;
             var price = node.GetAttributeInt("price") ?? 0;
             var unlocks = node.GetAttributeNamespaceID("unlocks", defaultNsp);
+            var relocks = node.GetAttributeNamespaceID("relocks", defaultNsp);
 
             XMLConditionList? conditions = null;
             var conditionsNode = node["conditions"];
@@ -47,6 +50,7 @@ namespace MVZ2.Metas
                 Text = text,
                 Price = price,
                 Unlocks = unlocks,
+                Relocks = relocks,
                 Conditions = conditions,
                 Stats = stats.ToArray()
             };

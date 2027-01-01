@@ -12,6 +12,7 @@ using MVZ2.Talk;
 using MVZ2Logic;
 using MVZ2Logic.Audios;
 using MVZ2Logic.Callbacks;
+using MVZ2Logic.Festivals;
 using MVZ2Logic.Localization;
 using MVZ2Logic.Saves;
 using MVZ2Logic.Talk;
@@ -201,6 +202,12 @@ namespace MVZ2.Store
                         Main.SaveManager.Unlock(stage.Unlocks);
                         operated = true;
                     }
+                    // 移除解锁内容（用于把商品做成可反复切换的开关）
+                    else if (NamespaceID.IsValid(stage.Relocks))
+                    {
+                        Main.SaveManager.Relock(stage.Relocks);
+                        operated = true;
+                    }
                     // 设置统计
                     var stats = stage.Stats;
                     if (stats != null && stats.Length > 0)
@@ -232,6 +239,8 @@ namespace MVZ2.Store
                     Main.SaveManager.SaveToFile(); // 购买物品后保存游戏
                     UpdateMoney();
                     UpdatePage();
+                    // 解锁/移除解锁后刷新节日缓存，使开关立即生效。
+                    FestivalHelper.Refresh();
                 });
             }
             else
